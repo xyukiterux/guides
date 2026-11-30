@@ -1,0 +1,859 @@
+{
+ "note": "Hand-written guide text. Every line lists the source keys it comes from (see build.py build_sources). A line citing an outside source carries 'q': words copied from that source (checked word for word by the build). [[Name]] must be a name in the pulled data; a line naming a skill cites that skill's game text; every number must appear in the cited source text. 'guide' = a step about using this guide; 'advice' = this guide's own advice, shown as such (neither may state game numbers).",
+ "wiki_pages": [
+  "Wirebug",
+  "MHRS: Switch Skills",
+  "MHRS: Endemic Life List",
+  "MHRS: Qurious Crafting",
+  "Afflicted Monsters",
+  "Risen Elder Dragons",
+  "Sharpness",
+  "Status Effects",
+  "MHRise: Village Quests",
+  "MHRise: Hub Quests",
+  "MHRS: Hub Quests",
+  "The Rampage",
+  "Apex Monsters (MHRise)",
+  "Turf War",
+  "Monster Hunter Rise: Sunbreak"
+ ],
+ "fextra_pages": [
+  "Buddies",
+  "Palicoes",
+  "Palamutes",
+  "Buddy_Dojo",
+  "Support_Moves",
+  "Buddy_Skills"
+ ],
+ "sections": [
+  {
+   "id": "start",
+   "kind": "How-to",
+   "title": "How to come back after a break",
+   "need": "You'll need: your save, one weapon type you want to play, and this guide open next to the game.",
+   "steps": [
+    {
+     "t": "Open Weapons in this guide and pick your weapon type.",
+     "src": [
+      "guide"
+     ]
+    },
+    {
+     "t": "Read that weapon's Hunter's Notes cards: they are the game's own text for its core mechanics.",
+     "src": [
+      "guide"
+     ]
+    },
+    {
+     "t": "Open your Item Box in the game.",
+     "src": [
+      "wiki:MHRS: Switch Skills"
+     ],
+     "q": "Switch skills can be swapped out at any time by accessing one's Item Box"
+    },
+    {
+     "t": "Set your Switch Skills there.",
+     "src": [
+      "wiki:MHRS: Switch Skills"
+     ],
+     "q": "Switch skills can be swapped out at any time by accessing one's Item Box",
+     "note": "You can swap them at any time from the Item Box."
+    },
+    {
+     "t": "Fill both Switch Skill loadouts (Red Scroll and Blue Scroll), so the Switch Skill Swap can change them during a hunt.",
+     "src": [
+      "wiki:MHRS: Switch Skills"
+     ],
+     "q": "two loadouts of switch skills (applied to Red Scrolls and Blue Scrolls respectively) on the fly using the Switch Skill Swap"
+    },
+    {
+     "t": "After a Switch Skill Swap, use the Swap Evade to dodge an attack.",
+     "src": [
+      "wiki:MHRS: Switch Skills"
+     ],
+     "q": "After using a Switch Skill Swap, hunters can also perform a Swap Evade, which allows them to quickly dodge oncoming attacks"
+    },
+    {
+     "t": "Practise Wiredash (Upward) in a quiet area of a map: press [ZL] + [X] on the ground.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "[ZL] + [X] on the ground: Wiredash (Upward)"
+    },
+    {
+     "t": "Practise Wiredash (Forward): press [ZL] + [A] on the ground.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "[ZL] + [A] on the ground: Wiredash (Forward)"
+    },
+    {
+     "t": "Practise Wirefall: when a monster knocks you back or sends you flying, press [ZL] + [B].",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "[ZL] + [B] when knocked back or sent flying: Wirefall"
+    },
+    {
+     "t": "Open Quests in this guide and find the next Key or Urgent quest for your rank.",
+     "src": [
+      "guide"
+     ]
+    },
+    {
+     "t": "Before each hunt, open the target's monster card and note its best element and the parts with the highest hitzone values.",
+     "src": [
+      "guide"
+     ]
+    }
+   ],
+   "check": {
+    "t": "You can Wiredash, Wirefall and swap scrolls without looking at the controls.",
+    "src": [
+     "guide"
+    ]
+   },
+   "why": "wirebug"
+  },
+  {
+   "id": "wirebug",
+   "kind": "How-to",
+   "title": "How to move and recover with Wirebugs",
+   "need": "You'll need: any weapon, sheathed for the first steps. Controls are the Nintendo Switch defaults; PC players use their own bindings for the same actions.",
+   "steps": [
+    {
+     "t": "Sheathe your weapon.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "Weapon Sheathed Actions"
+    },
+    {
+     "t": "Press [ZL] + [X] on the ground to Wiredash upward.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "[ZL] + [X] on the ground: Wiredash (Upward)"
+    },
+    {
+     "t": "Press [ZL] + [A] on the ground to Wiredash forward.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "[ZL] + [A] on the ground: Wiredash (Forward)"
+    },
+    {
+     "t": "In the air, press [ZL] + [A] to Wiredash downward.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "[ZL] + [A] while airborne: Wiredash (Downward)"
+    },
+    {
+     "t": "In the air, press [ZL] + [X] to Wiredash forward again.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "[ZL] + [X] while airborne: Wiredash (Forward)"
+    },
+    {
+     "t": "Press [ZL] + [ZR] to Wiredash toward the point you are aiming at.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "[ZL] + [ZR]: Wiredash (Targeted)"
+    },
+    {
+     "t": "Press [A] in midair to stop in the air (Midair Stop).",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "[A] in midair: Midair Stop"
+    },
+    {
+     "t": "From the Midair Stop, press [B] to drop down.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "Drop down with [B]"
+    },
+    {
+     "t": "To evade from the Midair Stop instead, tilt the left stick and press [B].",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "evade with (LS) + [B]"
+    },
+    {
+     "t": "If a monster knocks you back or sends you flying, press [ZL] + [B] to Wirefall and recover.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "[ZL] + [B] when knocked back or sent flying: Wirefall"
+    },
+    {
+     "t": "With your weapon drawn, press [ZL] + [X] or [ZL] + [A] for your weapon's Silkbind attacks.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "[ZL] + [X] or [A] with your weapon drawn: Silkbind"
+    },
+    {
+     "t": "With a bowgun or bow, press [R] + [X] or [R] + [A] while unsheathing for the gunner Silkbind attacks.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "[R] + [X] or [A] while unsheathing your weapon: Gunner: Silkbind"
+    },
+    {
+     "t": "To keep extra Wirebugs longer, add the [[Wirebug Whisperer]] skill: it extends the time you can keep a Wirebug.",
+     "src": [
+      "skill:wirebug-whisperer"
+     ],
+     "q": "Extends the duration you can keep a Wirebug by 30%"
+    }
+   ],
+   "check": {
+    "t": "You can reach a ledge with Wiredash and recover from a knock-back with Wirefall.",
+    "src": [
+     "guide"
+    ]
+   },
+   "why": "riding"
+  },
+  {
+   "id": "riding",
+   "kind": "How-to",
+   "title": "How to start Wyvern Riding",
+   "need": "You'll need: a hunt with two large monsters, or a Puppet Spider.",
+   "steps": [
+    {
+     "t": "Hit the monster with Silkbind (Wirebug) attacks until it can be mounted.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "If monsters are damaged enough with Wirebug attacks, letting them fight each other, or using certain Endemic Life, they can be placed into a \"mountable state\"",
+     "note": "Monsters fighting each other, or some endemic life, also put it in this mountable state."
+    },
+    {
+     "t": "If you carry a [[Puppet Spider]], use it on the monster instead: it makes the monster mountable the same way.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "Alternatively, players can also use a Puppet Spider which does the same thing"
+    },
+    {
+     "t": "Walk up to the mountable monster.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "Approach a monster in this state"
+    },
+    {
+     "t": "Land one hit on it to start Wyvern Riding.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "land a blow, or sheathe your weapon and press the corresponding button to start Wyvern Riding"
+    },
+    {
+     "t": "If your weapon is sheathed, press [A] next to it instead.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "Press A when you approach the monster to ride it"
+    },
+    {
+     "t": "Steer the monster: while riding, your Wirebugs control it.",
+     "src": [
+      "wiki:Wirebug"
+     ],
+     "q": "Hunters can initate wyvern riding which has wirebugs control the monsters"
+    }
+   ],
+   "check": {
+    "t": "Your hunter is on the monster's back and you are steering it.",
+    "src": [
+     "guide"
+    ]
+   }
+  },
+  {
+   "id": "read-monster",
+   "kind": "How-to",
+   "title": "How to read a monster card before a hunt",
+   "need": "You'll need: the monster's name. Example values below are Rathian's, from the game files. A hitzone value is the number the game files give one body part for one kind of damage (Slash, Impact, Shot, the five elements, Stun); this guide treats a higher number as a softer target.",
+   "steps": [
+    {
+     "t": "Open Monsters in this guide and type the monster's name in the filter box.",
+     "src": [
+      "guide"
+     ]
+    },
+    {
+     "t": "Bring a weapon of the first element in the monster's Element row.",
+     "src": [
+      "guide"
+     ],
+     "note": "The guide lists the five elements by the highest hitzone value the monster has for each."
+    },
+    {
+     "t": "Look at [[Rathian]]'s Head row as an example: Slash 70, Impact 75 and Dragon 30.",
+     "src": [
+      "monster:001_00"
+     ],
+     "q": "part Head phase 0 v 70 75 65 0 15 15 20 30",
+     "note": "These are the highest values on her body for those three damage types."
+    },
+    {
+     "t": "Aim your strongest attacks at the parts listed under Aim at for your weapon's damage type.",
+     "src": [
+      "guide"
+     ],
+     "note": "Aim at lists, for Slash, Impact and Shot, the parts with the highest hitzone value in the base phase; parts that tie are all listed."
+    },
+    {
+     "t": "Target the parts with a Break or Sever value under Breakable parts.",
+     "src": [
+      "guide"
+     ],
+     "note": "A Break value means the part can be broken, a Sever value that it can be cut off. Broken parts give the Broken part rewards."
+    },
+    {
+     "t": "Read Ailments: the lowest First value is the ailment that triggers first with the least buildup.",
+     "src": [
+      "guide"
+     ]
+    },
+    {
+     "t": "Read Drops for the rank you play (Low Rank, High Rank or Master Rank) to see which reward table holds the part you need.",
+     "src": [
+      "guide"
+     ]
+    }
+   ],
+   "check": {
+    "t": "You know which element to bring, where to hit, and which part to break for the material you want.",
+    "src": [
+     "guide"
+    ]
+   }
+  },
+  {
+   "id": "ailments",
+   "kind": "How-to",
+   "title": "How to use status ailments well",
+   "need": "You'll need: a weapon or ammo with poison, paralysis, sleep or blast, and the monster's card.",
+   "steps": [
+    {
+     "t": "Open the monster card and find its Ailments table.",
+     "src": [
+      "guide"
+     ],
+     "note": "'First' is the buildup needed the first time, '+ each time' is how much it grows after each trigger, and 'Max' is the cap."
+    },
+    {
+     "t": "Read [[Rathian]]'s Paralyze row as an example: she needs 180 buildup the first time.",
+     "src": [
+      "monster:001_00"
+     ],
+     "q": "name Paralyze first 180 inc 130 max 570",
+     "note": "Each later time she needs 130 more, and never more than 570."
+    },
+    {
+     "t": "If your weapon offers a choice, pick the ailment with the lowest First value.",
+     "src": [
+      "advice"
+     ]
+    },
+    {
+     "t": "Expect each later trigger to need more buildup: the monster's tolerance rises after each one.",
+     "src": [
+      "wiki:Status Effects"
+     ],
+     "q": "the monster's tolerance increases like with the main status effects"
+    },
+    {
+     "t": "For blast, add the [[Blast Attack]] skill: it increases the rate of blast buildup.",
+     "src": [
+      "skill:blast-attack"
+     ],
+     "q": "Increases the rate of blast buildup"
+    },
+    {
+     "t": "For poison, add the [[Poison Attack]] skill: each level raises poison buildup.",
+     "src": [
+      "skill:poison-attack"
+     ],
+     "q": "Increases the rate of poison buildup"
+    },
+    {
+     "t": "Do not confuse it with [[Bombardier]]: that skill raises the damage of explosive items, not blast buildup.",
+     "src": [
+      "skill:bombardier"
+     ],
+     "q": "Increases the damage of explosive items"
+    }
+   ],
+   "check": {
+    "t": "Your ailment triggers during the hunt and you know roughly when the next one will come.",
+    "src": [
+     "guide"
+    ]
+   }
+  },
+  {
+   "id": "sharpness",
+   "kind": "How-to",
+   "title": "How to keep your melee weapon sharp",
+   "need": "You'll need: a melee weapon and a Whetstone.",
+   "steps": [
+    {
+     "t": "Check the sharpness bar on the weapon card: each colour is a sharpness level, and the level sets how much damage each hit does.",
+     "src": [
+      "wiki:Sharpness"
+     ],
+     "q": "The sharpness level dictates the percentage of damage a melee weapon deals with each strike"
+    },
+    {
+     "t": "Keep the weapon at the sharpness a monster needs to land hits, usually Green or higher.",
+     "src": [
+      "wiki:Sharpness"
+     ],
+     "q": [
+      "Using a level of sharpness (usually Green) or higher will allow successful attacks, while lower levels will cause the weapon to bounce",
+      "different parts of a monster may need higher or lower sharpness"
+     ],
+     "note": "Lower levels make the weapon bounce, and harder parts can need more."
+    },
+    {
+     "t": "Sharpen on a [[Whetstone]] from your item bar.",
+     "src": [
+      "wiki:Sharpness"
+     ],
+     "q": "The animation for sharpening must finish for the item to be successful",
+     "note": "The sharpening animation must finish for it to count."
+    },
+    {
+     "t": "Sharpen while the monster is far away or asleep, so the animation is not cut short.",
+     "src": [
+      "advice"
+     ]
+    },
+    {
+     "t": "If the weapon card shows a Handicraft bar, add the [[Handicraft]] skill to unlock it: each level adds sharpness, up to Weapon sharpness +50 at the top level.",
+     "src": [
+      "skill:handicraft"
+     ],
+     "q": "Weapon sharpness +50"
+    }
+   ],
+   "check": {
+    "t": "Your attacks stop bouncing off the monster.",
+    "src": [
+     "guide"
+    ]
+   }
+  },
+  {
+   "id": "rank",
+   "kind": "How-to",
+   "title": "How to raise your Hunter Rank and Master Rank",
+   "need": "You'll need: the Quests page of this guide. LR, HR and MR mean Low Rank, High Rank and Master Rank (the game's quest list groups quests as Low rank, High rank and Master rank by star).",
+   "steps": [
+    {
+     "t": "Open Quests and choose Village, Hub (Low and High Rank) or Master Rank.",
+     "src": [
+      "guide"
+     ]
+    },
+    {
+     "t": "Clear the Key quests of your current star.",
+     "src": [
+      "wiki:MHRise: Village Quests"
+     ],
+     "q": [
+      "Complete two 1★ Key Quests to unlock",
+      "Key Quests required: 2",
+      "Key Quests required: 3"
+     ],
+     "note": "Each star needs a set number: Village 1★ needs 2 Key quests, Village 2★ needs 3."
+    },
+    {
+     "t": "In the Hub, the Urgent quest of a star unlocks once enough of its Key quests are done: three 1★ Key quests unlock the first one.",
+     "src": [
+      "wiki:MHRise: Hub Quests"
+     ],
+     "q": "Must complete three 1★ Key Quests to unlock"
+    },
+    {
+     "t": "Clear the Urgent quest: this guide marks it Urgent under its star.",
+     "src": [
+      "guide"
+     ]
+    },
+    {
+     "t": "In Master Rank (Sunbreak), clear the Key quests in batches: the game files ask for 2 of 4, then 2 of 5 Key quests at Master Rank 1★.",
+     "src": [
+      "keygates"
+     ],
+     "q": [
+      "Master Rank 1 clear 2 of 4 Key quests",
+      "Master Rank 1 clear 2 of 5 Key quests"
+     ]
+    },
+    {
+     "t": "Expect no Key quests at Village 6★ and Master Rank 6★: the wiki marks none there, so this guide lists their quests as Optional.",
+     "src": [
+      "quests"
+     ],
+     "q": [
+      "Village 6 Optional",
+      "Master Rank 6 Optional"
+     ]
+    },
+    {
+     "t": "If a Key quest is too hard, open its target's monster card.",
+     "src": [
+      "advice"
+     ],
+     "note": "Change your weapon's element or your weapon to match what the card shows, then try again."
+    }
+   ],
+   "check": {
+    "t": "The next star's quests appear on the quest board.",
+    "src": [
+     "guide"
+    ]
+   }
+  },
+  {
+   "id": "anomaly-howto",
+   "kind": "How-to",
+   "title": "How to climb Anomaly Investigations",
+   "need": "You'll need: the Sunbreak main story finished. Anomaly Research and Investigations are Master Rank post-game.",
+   "steps": [
+    {
+     "t": "Finish the Sunbreak main story to open Anomaly Research.",
+     "src": [
+      "wiki:MHRS: Qurious Crafting"
+     ],
+     "q": "once the player has completed the main story and reached the main post-game features (Anomaly Research)"
+    },
+    {
+     "t": "Clear Anomaly Research quests: they raise the maximum level of Investigations you can take.",
+     "src": [
+      "wiki:Afflicted Monsters"
+     ],
+     "q": "The maximum level of the Investigation is increased by completing Anomaly Researches"
+    },
+    {
+     "t": "Take Anomaly Investigations.",
+     "src": [
+      "wiki:Afflicted Monsters"
+     ],
+     "q": "randomly-set level between 1 and 300; the higher it is, the stronger monsters become",
+     "note": "Their level runs from 1 to 300; the higher it is, the stronger the monster."
+    },
+    {
+     "t": "Expect Bloodblight: Afflicted monsters can inflict it with most physical attacks.",
+     "src": [
+      "wiki:Afflicted Monsters"
+     ],
+     "q": "Afflicted Monsters can inflict Bloodblight with most of their physical attacks"
+    },
+    {
+     "t": "Destroy the glowing Anomaly Cores that appear on the monster in its Delirious State.",
+     "src": [
+      "wiki:Afflicted Monsters"
+     ],
+     "q": "During the Delirious State, several glowing \"Anomaly Cores\" appear on their bodies; these cause significant damage if destroyed",
+     "note": "Destroying a core causes significant damage to the monster."
+    },
+    {
+     "t": "Do not bring traps for a capture: Afflicted monsters cannot be captured.",
+     "src": [
+      "wiki:Afflicted Monsters"
+     ],
+     "q": "Afflicted Monsters cannot be captured"
+    },
+    {
+     "t": "Spend Anomaly Research points at the lab on [[Amber Essence]] (25 points, research level 1).",
+     "src": [
+      "lab"
+     ],
+     "q": "Amber Essence 25 1"
+    },
+    {
+     "t": "Later spend them on [[Amber Essence+]] (40 points, research level 31) for Qurious Crafting.",
+     "src": [
+      "lab"
+     ],
+     "q": "Amber Essence+ 40 31"
+    }
+   ],
+   "check": {
+    "t": "Higher-level Investigations appear in your list.",
+    "src": [
+     "guide"
+    ]
+   },
+   "why": "qurious"
+  },
+  {
+   "id": "qurious",
+   "kind": "How-to",
+   "title": "How to Qurious craft weapons and armor",
+   "need": "You'll need: Afflicted materials from Anomaly quests and Investigations, and Amber Essence for armor.",
+   "steps": [
+    {
+     "t": "For a weapon, pick a Rarity 10 weapon.",
+     "src": [
+      "wiki:MHRS: Qurious Crafting"
+     ],
+     "q": "only Rarity 10 weapons can be enabled for Qurious Crafting",
+     "note": "Only those can be Qurious crafted."
+    },
+    {
+     "t": "Enable it by spending Afflicted materials worth 10 points in total.",
+     "src": [
+      "wiki:MHRS: Qurious Crafting"
+     ],
+     "q": "by spending Afflicted Materials with a total value of 10 points"
+    },
+    {
+     "t": "Unlock augments one by one.",
+     "src": [
+      "wiki:MHRS: Qurious Crafting"
+     ],
+     "q": "unequipping an augment will not refund the materials spent to unlock the augment",
+     "note": "Unequipping an augment does not refund its materials."
+    },
+    {
+     "t": "Add Anomaly Slots to the weapon.",
+     "src": [
+      "wiki:MHRS: Qurious Crafting"
+     ],
+     "q": "maximum amount of Anomaly Slots as of Title Update 4 is 9, with 3 slots unlocked by default",
+     "note": "A weapon starts with 3 Anomaly Slots and, as of Title Update 4, can reach 9."
+    },
+    {
+     "t": "For armor, pick any Master Rank piece.",
+     "src": [
+      "wiki:MHRS: Qurious Crafting"
+     ],
+     "q": [
+      "Master Rank armors of all rarities are eligible for Qurious Crafting",
+      "Rarity 8: 1 Amber Essence and 10pts of Afflicted Materials"
+     ],
+     "note": "Rarity 8 needs 1 [[Amber Essence]] and 10 points of Afflicted materials."
+    },
+    {
+     "t": "Bring the essence and Afflicted material points for the piece's rarity.",
+     "src": [
+      "wiki:MHRS: Qurious Crafting"
+     ],
+     "q": "Rarity 9: 1 Amber Essence+ and 20pts of Afflicted Materials Rarity 10: 1 Prime Amber Essence and 30pts",
+     "note": "Rarity 9 needs 1 [[Amber Essence+]] and 20 points; Rarity 10 needs 1 [[Prime Amber Essence]] and 30 points."
+    },
+    {
+     "t": "To add a skill through armor Qurious crafting, check the skill's Qurious cost on its card in this guide (game files).",
+     "src": [
+      "guide"
+     ]
+    }
+   ],
+   "check": {
+    "t": "The weapon or armor shows its Qurious upgrades in the equipment details.",
+    "src": [
+     "guide"
+    ]
+   }
+  },
+  {
+   "id": "buddies-howto",
+   "kind": "How-to",
+   "title": "How to set up and train your buddies",
+   "need": "You'll need: Kamura Village's Buddy Plaza, and the Palico & Palamute page of this guide. Buddy mechanics come from the Fextralife Rise wiki; the five support types are confirmed by the game's own request text.",
+   "steps": [
+    {
+     "t": "Choose a Palico by its support type.",
+     "src": [
+      "fextra:Buddies",
+      "requests"
+     ],
+     "q": [
+      "Healer - A support type that focuses on recovery moves",
+      "Places traps to weaken monsters",
+      "with a Healer-type Palico and learn a new Secret Support Move"
+     ],
+     "note": "Healer heals, Assist sets traps, Fight boosts its own attack, Bombardier uses large bombs, and Gathering pilfers items."
+    },
+    {
+     "t": "Check its support moves before you hire it: each Palico learns up to five, set when it is created or hired.",
+     "src": [
+      "fextra:Palicoes"
+     ],
+     "q": "Each Palico can learn up to five Support Moves, which are pre-determined upon creation or hiring of the Palico"
+    },
+    {
+     "t": "Hire more buddies by scouting at the Buddy Plaza: you can hire up to 35 Palicoes.",
+     "src": [
+      "fextra:Palicoes"
+     ],
+     "q": "going to the Buddy Plaza and scouting and hire up to 35 Palicoes"
+    },
+    {
+     "t": "Bring two buddies when you hunt alone.",
+     "src": [
+      "fextra:Buddies"
+     ],
+     "q": "in single-player mode, you can take any combination of two Buddies with you but in multiplayer mode, you can only bring along one Buddy",
+     "note": "In multiplayer you can bring only one."
+    },
+    {
+     "t": "Send the buddies you leave at home to the Buddy Dojo.",
+     "src": [
+      "fextra:Buddy_Dojo"
+     ],
+     "q": "The Buddy Dojo allows a Hunter to train Buddies that are on standby"
+    },
+    {
+     "t": "Select up to 6 buddies for training there.",
+     "src": [
+      "fextra:Buddy_Dojo"
+     ],
+     "q": "Select up to 6 Buddies to undergo training"
+    },
+    {
+     "t": "Set the training rounds: up to 10 at a time.",
+     "src": [
+      "fextra:Buddy_Dojo"
+     ],
+     "q": "You can assign a maximum of 10 rounds"
+    },
+    {
+     "t": "Go on any quest: each quest runs one training round.",
+     "src": [
+      "fextra:Buddy_Dojo"
+     ],
+     "q": "simply set out on a quest to progress one round"
+    },
+    {
+     "t": "Equip Buddy Skills with the Buddy Expert: each skill uses Skill Memory.",
+     "src": [
+      "fextra:Buddy_Skills"
+     ],
+     "q": [
+      "Select Buddy Skill Lesson when interacting with the Buddy Expert to change buddy skills",
+      "Skill memory is required to equip skills"
+     ]
+    },
+    {
+     "t": "Give a buddy a Eurekacorn to raise its Skill Memory, up to three times.",
+     "src": [
+      "fextra:Buddy_Skills"
+     ],
+     "q": "A Buddy's Skill Memory can be increased a total of three times"
+    },
+    {
+     "t": "Ride your Palamute to cross a map: you use no stamina while riding.",
+     "src": [
+      "fextra:Palamutes"
+     ],
+     "q": "As long as you're riding a Palamute, you will not consume any stamina"
+    },
+    {
+     "t": "Open Palico & Palamute in this guide to compare buddy weapons and armor by rarity, attack and defense.",
+     "src": [
+      "guide"
+     ]
+    }
+   ],
+   "check": {
+    "t": "Your buddies gain levels from the Dojo after each quest, and their skills fit your hunt.",
+    "src": [
+     "guide"
+    ]
+   }
+  },
+  {
+   "id": "about-rise",
+   "kind": "Explanation",
+   "title": "About Rise, Sunbreak and the monster variants",
+   "paras": [
+    {
+     "t": "Sunbreak is the expansion to Monster Hunter Rise. It adds the Master Rank quest difficulty, new monsters and the Elgado Outpost. It released on June 30, 2022.",
+     "src": [
+      "wiki:Monster Hunter Rise: Sunbreak"
+     ],
+     "q": [
+      "new monsters, new additions to combat, the Master Rank quest difficulty",
+      "the port of Elgado Outpost",
+      "June 30, 2022"
+     ]
+    },
+    {
+     "t": "LR, HR and MR in this guide mean Low Rank, High Rank and Master Rank: the game's quest list groups quests that way, by star.",
+     "src": [
+      "questlist"
+     ],
+     "q": "Low rank 1★ Low rank 2★ Low rank 3★ Master rank 1★"
+    },
+    {
+     "t": "A hitzone value is the number the game files give one body part for one kind of damage. This guide treats a higher number as a softer target and does not use a damage formula.",
+     "src": [
+      "guide"
+     ]
+    },
+    {
+     "t": "The Rampage is a base-game quest type. Rampage quests first unlock with the Urgent quest The Rampage Approaches and have no Master Rank version.",
+     "src": [
+      "wiki:The Rampage"
+     ],
+     "q": [
+      "Rampage Quests are first unlocked as an Urgent Quest called The Rampage Approaches",
+      "The Rampage Quests do not receive a Master Rank version"
+     ]
+    },
+    {
+     "t": "Apex monsters lead the hordes that attack Kamura Village's Red Stronghold during the Rampage. Arzuros, Rathian, Mizutsune, Rathalos, Diablos and Zinogre have Apex forms.",
+     "src": [
+      "wiki:Apex Monsters (MHRise)"
+     ],
+     "q": [
+      "Apex Monsters lead hordes of monsters that attack Kamura Village's Red Stronghold",
+      "Apex forms are Arzuros , Rathian , Mizutsune , Rathalos , Diablos and Zinogre"
+     ]
+    },
+    {
+     "t": "Afflicted monsters are monsters possessed by the Qurio, met in Master Rank. They cannot be captured.",
+     "src": [
+      "wiki:Afflicted Monsters"
+     ],
+     "q": [
+      "monsters that have been possessed and driven mad by Qurio",
+      "Afflicted Monsters cannot be captured"
+     ]
+    },
+    {
+     "t": "Risen Elder Dragons are Elder Dragons that overcame the Qurio. They arrived in Sunbreak's second title update.",
+     "src": [
+      "wiki:Risen Elder Dragons"
+     ],
+     "q": [
+      "Elder Dragons that survived and overcame the dreaded Anomaly plague",
+      "Monster Hunter Rise: Sunbreak 's second title update"
+     ]
+    },
+    {
+     "t": "When two monsters meet they can start a Turf War, where one or both take significant damage and drop an item.",
+     "src": [
+      "wiki:Turf War"
+     ],
+     "q": "either one or both monsters take significant damage and drop an item"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1572 @@
+{
+ "note": "Hand-written steps. Every step lists its sources (keys into data/raw: topics/<Wiki page>, items/<Item>, champions/<Champion>, meta/hirez = Hi-Rez New & Returning Player Guide, meta/steam = official Steam news feed). build.py fails if a number in a step is missing from its sources or a [[name]] is not a champion, item, card, talent, ability or map in the data. A step that says what Hi-Rez or the wiki says must carry \"q\": the words it rests on, copied from the cited source (build.py checks they are there).",
+ "sections": [
+  {
+   "id": "comeback",
+   "group": "Start",
+   "nav": "Come back after a break",
+   "kind": "How-to",
+   "title": "How to come back after a break",
+   "need": "You'll need: the game installed (Steam, Epic, PlayStation or Xbox).",
+   "steps": [
+    {
+     "t": "Check what changed while you were away: the official Steam news shows no update since Wekono's Wake on 2025-01-29 and its hotfix on 2025-02-03. The numbers in this guide are for that patch.",
+     "src": [
+      "meta/steam"
+     ],
+     "q": [
+      "Wekono's Wake Hotfix 1 2025-02-03"
+     ]
+    },
+    {
+     "t": "Open the Shooting Range before you play a match.",
+     "src": [
+      "topics/Champions",
+      "topics/Shooting Range"
+     ],
+     "q": [
+      "Locked champions can be tested in the Shooting Range or in Training Matches before purchase"
+     ]
+    },
+    {
+     "t": "Try two or three champions there, locked ones included.",
+     "src": [
+      "topics/Champions",
+      "topics/Shooting Range"
+     ],
+     "tip": true,
+     "q": [
+      "Locked champions can be tested in the Shooting Range or in Training Matches before purchase"
+     ]
+    },
+    {
+     "t": "Pick one role for your first sessions. Hi-Rez calls Damage the easiest class to start out with.",
+     "src": [
+      "meta/hirez"
+     ],
+     "q": "This class is usually the easiest to start out with"
+    },
+    {
+     "t": "Pick one champion for that role from Easy champions to start with (this guide). The 8 free champions are [[Ash]], [[Furia]], [[Khan]], [[Lex]], [[Maeve]], [[Seris]], [[Tiberius]] and [[Viktor]].",
+     "src": [
+      "topics/Champions"
+     ],
+     "q": [
+      "New players start with 8 champions unlocked by default"
+     ]
+    },
+    {
+     "t": "Open the champion's Loadouts screen.",
+     "src": [
+      "topics/Cards"
+     ],
+     "q": [
+      "Players can create their own customized loadouts through the Loadout screen which can be found in the Champion's profile"
+     ]
+    },
+    {
+     "t": "Pick one of the 3 pre-built loadouts. Each one is built around one of the champion's Talents.",
+     "src": [
+      "topics/Cards",
+      "meta/hirez"
+     ],
+     "q": "There are 3 default card decks for each Champion, each designed after one of their Talents"
+    },
+    {
+     "t": "Leave Auto Purchase on if you want the game to buy items for you: it is on by default.",
+     "src": [
+      "topics/Items",
+      "meta/hirez"
+     ],
+     "q": [
+      "By default Auto Purchase is enabled"
+     ]
+    },
+    {
+     "t": "If you want to choose items yourself, turn Auto Purchase off in the Item Store or in the Gameplay tab of Options.",
+     "src": [
+      "topics/Items"
+     ],
+     "q": [
+      "This feature can be toggled on and off within the Item Store menu or in the Gameplay tab in the Options menu"
+     ]
+    },
+    {
+     "t": "Play Quick Play Siege until you know your champion's 5 skills. Siege is also the mode Ranked uses.",
+     "src": [
+      "topics/Siege",
+      "topics/Ranked"
+     ],
+     "tip": true,
+     "q": [
+      "The game mode played in Ranked is Siege"
+     ]
+    },
+    {
+     "t": "If you want to play Ranked, check the account level and owned-champion count on the in-game Ranked screen (free-rotation champions do not count). The sources differ on the numbers: see [[>ranked|Ranked and draft]].",
+     "src": [
+      "topics/Ranked"
+     ],
+     "q": [
+      "champions in Free-Rotation do not count"
+     ]
+    }
+   ],
+   "check": "You can name your champion's 3 Talents, you have one loadout you like, and you know whether Auto Purchase is on."
+  },
+  {
+   "id": "siege",
+   "group": "How to play",
+   "nav": "Win a Siege match",
+   "kind": "How-to",
+   "title": "How to win a Siege match",
+   "need": "Siege: 5 against 5, round based, first team to 4 points wins.",
+   "steps": [
+    {
+     "t": "Spend your starting 500 Credits on items in the spawn room before the round starts.",
+     "src": [
+      "topics/Siege",
+      "topics/Credits"
+     ],
+     "q": [
+      "At the start of a match each player receives 500 Credits which can be spent right away"
+     ]
+    },
+    {
+     "t": "Move to the Capture Point in the middle of the map with your team, not alone.",
+     "src": [
+      "topics/Siege",
+      "topics/Capture Point"
+     ],
+     "tip": true,
+     "q": [
+      "Capture Point is a large area located in the middle of maps that run the Siege and Onslaught game modes"
+     ]
+    },
+    {
+     "t": "Stand inside the point while no enemy is on it. Each team has its own capture bar, and it never goes down.",
+     "src": [
+      "topics/Siege"
+     ],
+     "q": [
+      "To capture a point at least one player needs to stand inside its designated area",
+      "Each team has a separate capture progress bar that won't be depleted in any way"
+     ]
+    },
+    {
+     "t": "Push or kill every enemy that stands on the point: while both teams are on it, nobody makes progress.",
+     "src": [
+      "topics/Siege"
+     ],
+     "q": [
+      "If players from both teams are standing in the capture point's radius neither team will be able to make progress until their opponents are removed from the area"
+     ]
+    },
+    {
+     "t": "If your capture is interrupted near the end, get back on the point. Progress resumes after a 3 seconds delay (Overtime).",
+     "src": [
+      "topics/Siege"
+     ],
+     "q": [
+      "there will be a 3 seconds delay (Overtime) before that team can resume capture"
+     ]
+    },
+    {
+     "t": "After you capture, stand next to your Payload to push it. A full push takes 60s and the Payload phase lasts 2 minutes and 30 seconds.",
+     "src": [
+      "topics/Siege"
+     ],
+     "q": [
+      "Payload takes 60s to push from start to finish on all Siege maps",
+      "The Payload phase lasts 2 minutes and 30 seconds"
+     ]
+    },
+    {
+     "t": "If you are defending, stand next to the enemy Payload: it stops while any defender is near it. Holding it until time runs out gives your team a point.",
+     "src": [
+      "topics/Siege"
+     ],
+     "q": [
+      "the payload will immediately stop moving if any players from the defending team stand near it",
+      "Defending enemy team's Payload until the time runs out (+1)"
+     ]
+    },
+    {
+     "t": "If the timer ends while attackers touch the Payload, keep one attacker on it. Overtime ends after 6 seconds with no attacker near it.",
+     "src": [
+      "topics/Siege"
+     ],
+     "q": [
+      "The overtime ends when either the payload reaches its destination or after 6 seconds of no attackers standing near the payload"
+     ]
+    },
+    {
+     "t": "If your team is 2 points behind, take the next point fight: the Comeback Mechanic gives you 3.9% capture per tick against 3% for the leader.",
+     "src": [
+      "topics/Comeback Mechanic"
+     ],
+     "q": [
+      "The Full Comeback Mechanic always occurs when a team is two points behind at the capture phase",
+      "The losing team receives 3.9% per tick while capturing. The team in the lead receives regular 3% per tick"
+     ]
+    },
+    {
+     "t": "Plan your 4th point on attack. A match cannot be won on defense: the last point must come from a capture or a Payload push.",
+     "src": [
+      "topics/Siege"
+     ],
+     "q": [
+      "A match cannot be won on defense the 4th point can only be earned by either capturing the point or escorting the payload"
+     ]
+    }
+   ],
+   "check": "The scoreboard shows 4 points for your team.",
+   "why": "ref"
+  },
+  {
+   "id": "loadout",
+   "group": "How to play",
+   "nav": "Build a card loadout",
+   "kind": "How-to",
+   "title": "How to build a card loadout",
+   "need": "You'll need: one champion. A loadout is 5 of that champion's 16 cards with ranks that add up to 15.",
+   "steps": [
+    {
+     "t": "Open Champions.",
+     "src": [
+      "topics/Cards"
+     ],
+     "q": [
+      "CHAMPIONS → PICK CHAMPION → LOADOUTS"
+     ]
+    },
+    {
+     "t": "Select your champion.",
+     "src": [
+      "topics/Cards"
+     ],
+     "q": [
+      "CHAMPIONS → PICK CHAMPION → LOADOUTS"
+     ]
+    },
+    {
+     "t": "Open Loadouts.",
+     "src": [
+      "topics/Cards"
+     ],
+     "q": [
+      "CHAMPIONS → PICK CHAMPION → LOADOUTS"
+     ]
+    },
+    {
+     "t": "Choose the Talent you will play. A Talent changes how your abilities work; extra Talents unlock with Champion Mastery (the level is on each champion page here).",
+     "src": [
+      "topics/Talents",
+      "topics/Cards"
+     ],
+     "q": [
+      "Talents have different effect to the abilities that can evolve the playstyle",
+      "But some talents must be unlocked by leveling the Champion Masteries up"
+     ]
+    },
+    {
+     "t": "Copy the pre-built loadout made for that Talent (shown on each champion page in this guide).",
+     "src": [
+      "topics/Cards",
+      "meta/hirez"
+     ],
+     "q": [
+      "There are 3 default card decks for each Champion, each designed after one of their Talents"
+     ]
+    },
+    {
+     "t": "Read each card at the rank you plan to give it. This guide shows every card at ranks 1 to 5.",
+     "src": [
+      "topics/Cards"
+     ],
+     "tip": true,
+     "q": [
+      "The rank which can be from 1 to 5 is displayed at the bottom left corner of the card"
+     ]
+    },
+    {
+     "t": "Put exactly 5 cards in the loadout, each at rank 1 to 5.",
+     "src": [
+      "topics/Cards"
+     ],
+     "q": [
+      "These loadouts must consist of 5 cards with a combined card rank of 15"
+     ]
+    },
+    {
+     "t": "Check the total is 15. A loadout that does not total 15 cannot be saved.",
+     "src": [
+      "topics/Cards"
+     ],
+     "q": [
+      "Loadouts cannot be saved if they don't meet the requirements"
+     ]
+    },
+    {
+     "t": "Save it. You can keep up to 9 custom loadouts per champion.",
+     "src": [
+      "topics/Cards"
+     ],
+     "q": [
+      "Players have can have a maximum of 9 custom loadouts per Champion"
+     ]
+    },
+    {
+     "t": "If you want to switch loadout in a match, press U in the spawn room before the round starts. After that it is locked.",
+     "src": [
+      "topics/Cards"
+     ],
+     "q": [
+      "if the round has not started players can repick their loadouts by pressing the loadout key U (by default) while in the spawn room"
+     ]
+    }
+   ],
+   "check": "The loadout screen shows 5 cards and 15 points, and the loadout is selectable in the champion's profile.",
+   "why": "champions"
+  },
+  {
+   "id": "items-howto",
+   "group": "How to play",
+   "nav": "Buy items",
+   "kind": "How-to",
+   "title": "How to buy items in a match",
+   "need": "Items cost Credits, which you earn in the match. You can own 4 items, each with 3 tiers (12 tiers at most).",
+   "steps": [
+    {
+     "t": "Press I in the spawn room to open the Item Store.",
+     "src": [
+      "topics/Items"
+     ],
+     "q": [
+      "Items can be purchased at the spawn rooms by pressing the item store key (I by default)"
+     ]
+    },
+    {
+     "t": "Spend your starting 500 Credits before the first fight.",
+     "src": [
+      "topics/Credits",
+      "topics/Siege"
+     ],
+     "q": [
+      "At the start of a match each player receives 500 Credits which can be spent right away"
+     ]
+    },
+    {
+     "t": "If you want [[Hoard]], buy it first. The wiki's tip: never buy it past 5 minutes into the match.",
+     "src": [
+      "items/Hoard"
+     ],
+     "q": "Never buy this item past 5 minutes after the match has started"
+    },
+    {
+     "t": "If the enemy has a lot of crowd control (stuns, slows, knockbacks), buy [[Resilience]]. It cuts their effect by 25% per tier.",
+     "src": [
+      "items/Resilience"
+     ],
+     "q": [
+      "It passively reduces the duration or effectiveness of Crowd Control effects for the whole match by 25% per rank"
+     ]
+    },
+    {
+     "t": "If the enemy hides behind shields, buy [[Wrecker]]: weapon shots deal 50% more damage to Shields per tier.",
+     "src": [
+      "items/Wrecker",
+      "topics/Shields"
+     ],
+     "q": [
+      "It provides a 50% damage bonus against Shields to Weapon Shots per rank"
+     ]
+    },
+    {
+     "t": "If the enemy has turrets, totems, pets or illusions, buy [[Bulldozer]]: 50% more weapon damage to Deployables (objects a champion places), Pets and Illusions per tier.",
+     "src": [
+      "items/Bulldozer"
+     ],
+     "q": [
+      "It provides a 50% damage bonus per rank against Deployables, Pets and Illusions to Weapon Shots"
+     ]
+    },
+    {
+     "t": "If most enemy damage is explosions (area damage), buy [[Blast Shields]]: 6% less area damage per tier.",
+     "src": [
+      "items/Blast Shields"
+     ],
+     "q": [
+      "It provides 6% Damage Reduction of Area Damage per rank"
+     ]
+    },
+    {
+     "t": "If most enemy damage is bullets and direct hits, buy [[Haven]]: 6% less direct damage per tier.",
+     "src": [
+      "items/Haven"
+     ],
+     "q": [
+      "It provides 6% Damage Reduction of Direct Damage per rank"
+     ]
+    },
+    {
+     "t": "If you heal others or yourself with abilities, buy [[Rejuvenate]]: Hi-Rez names it the most notable counter to Anti-Healing.",
+     "src": [
+      "items/Rejuvenate",
+      "meta/hirez"
+     ],
+     "q": "This can be countered by a few effects, most notably the Item Rejuvenate"
+    },
+    {
+     "t": "If your champion has no movement ability, buy [[Nimble]]: 10% more movement speed per tier.",
+     "src": [
+      "items/Nimble"
+     ],
+     "q": "This item could be very useful for Champions without any Movement Abilities"
+    },
+    {
+     "t": "If you reload often, buy [[Deft Hands]]: 20% faster reload per tier. The wiki names [[Dredge]] and [[Mal'Damba]] as champions it suits.",
+     "src": [
+      "items/Deft Hands"
+     ],
+     "q": "This could be very effective for Champions that fire a reload projectile like Dredge or Mal'Damba"
+    },
+    {
+     "t": "On big maps such as Ice Mines, buy [[Master Riding]] to get back to the fight sooner: 15% more mount speed per tier.",
+     "src": [
+      "items/Master Riding"
+     ],
+     "q": "This item could be useful on big maps like Ice Mines to reduce the time it takes to get back into combat"
+    },
+    {
+     "t": "If you want a bigger health pool, buy [[Veteran]]: 6% more base maximum Health per tier.",
+     "src": [
+      "items/Veteran"
+     ],
+     "q": [
+      "It provides a 6% Health bonus of the base maximum Health per rank"
+     ]
+    },
+    {
+     "t": "Upgrade an item by buying its next tier. Tier 2 costs 2 times and tier 3 costs 3 times the first price (not [[Hoard]]).",
+     "src": [
+      "topics/Items"
+     ],
+     "q": [
+      "Each upgrade costs the original value multiplied by 2 or 3 (except for Hoard)"
+     ]
+    },
+    {
+     "t": "If you bought the wrong item, sell or downgrade it before you leave the spawn room.",
+     "src": [
+      "topics/Items"
+     ],
+     "q": [
+      "Once purchased or upgraded items can be sold or downgraded as long as the player has not left the spawn room"
+     ]
+    },
+    {
+     "t": "When you die, open the Item Store on the respawn screen and spend your Credits.",
+     "src": [
+      "topics/Respawn"
+     ],
+     "q": [
+      "Players may purchase Items from the Item Shop with Credits while waiting to respawn"
+     ]
+    }
+   ],
+   "check": "You never walk out of spawn with unspent Credits, and you own 4 items by mid game.",
+   "why": "items"
+  },
+  {
+   "id": "ult",
+   "group": "How to play",
+   "nav": "Use your ultimate",
+   "kind": "How-to",
+   "title": "How to use your ultimate",
+   "need": "The ultimate is the 5th skill. It has no cooldown; it charges a meter instead.",
+   "steps": [
+    {
+     "t": "Fill the meter by dealing damage and by healing allies' missing health. It also fills by itself: 1% every 3.33s.",
+     "src": [
+      "topics/Ultimate Ability"
+     ],
+     "q": [
+      "It can be actively increased by dealing damage to enemies and restoring the missing health of allies",
+      "The meter passively gains a 1% charge every 3.33s"
+     ]
+    },
+    {
+     "t": "Use it when it wins a fight now: securing one kill or saving your healer is usually better than holding it for 2 minutes.",
+     "src": [
+      "topics/Ultimate Ability"
+     ],
+     "q": [
+      "Guaranteeing a single kill or saving the teams healer is often a better decision than holding on to the ultimate for another 2 minutes"
+     ]
+    },
+    {
+     "t": "If the enemy is about to push the Payload through and you are already behind, save your ultimate for the next point fight, where the Comeback Mechanic helps you.",
+     "src": [
+      "topics/Ultimate Ability",
+      "topics/Comeback Mechanic"
+     ],
+     "q": [
+      "On the payload defense the player should consider the Comeback Mechanic because ultimates can decide if the team wins the next objective fight"
+     ]
+    },
+    {
+     "t": "Do not panic when you die with a full meter: ultimate progress persists through death.",
+     "src": [
+      "topics/Ultimate Ability"
+     ],
+     "q": [
+      "Progress towards an Ultimate persists through death"
+     ]
+    },
+    {
+     "t": "Kill enemies on a long kill streak: a killing blow on an Unstoppable (7 kills) enemy gives 20% extra charge, up to 100% at 15+ kills.",
+     "src": [
+      "topics/Ultimate Ability"
+     ],
+     "q": [
+      "Landing a Killing Blow on an enemy with a high killstreak grants an additional 10% ultimate charge for each kill streak after the 5th"
+     ]
+    },
+    {
+     "t": "If your ultimate is your win condition, buy [[Morale Boost]]: 10% faster charge per tier.",
+     "src": [
+      "items/Morale Boost"
+     ],
+     "q": [
+      "It provides a 10% ultimate charge rate bonus per rank"
+     ]
+    }
+   ],
+   "check": "You used your ultimate at least once per fight you could have won with it.",
+   "why": "ref"
+  },
+  {
+   "id": "role-frontline",
+   "group": "Roles",
+   "nav": "Play Front Line",
+   "kind": "How-to",
+   "title": "How to play Front Line",
+   "need": "Front Line: the tank. You hold the objective and protect your team.",
+   "steps": [
+    {
+     "t": "Walk onto the objective first: Front Line champions are the best at holding objectives.",
+     "src": [
+      "topics/Champions",
+      "meta/hirez"
+     ],
+     "q": [
+      "These champions are the best at maintaining control of objectives"
+     ]
+    },
+    {
+     "t": "Put your shield or body between the enemy and your backline. Allies can shoot through your deployable shield; enemies cannot.",
+     "src": [
+      "topics/Champions",
+      "topics/Shields"
+     ],
+     "q": [
+      "All Shields allow Champions to absorb a limited amount of damage from enemies while allowing allies to shoot through them"
+     ]
+    },
+    {
+     "t": "Lead each push. Hi-Rez calls Front Line the backbone of every push.",
+     "src": [
+      "meta/hirez"
+     ],
+     "q": "be the backbone of every push"
+    },
+    {
+     "t": "If your champion creates shields, buy [[Guardian]]: shields are 20% stronger per tier.",
+     "src": [
+      "items/Guardian",
+      "topics/Shields"
+     ],
+     "q": [
+      "It increases the effectiveness of Shields by 20% per rank"
+     ]
+    },
+    {
+     "t": "If the enemy stuns or knocks you off the point, buy [[Resilience]].",
+     "src": [
+      "items/Resilience"
+     ],
+     "q": [
+      "It passively reduces the duration or effectiveness of Crowd Control effects for the whole match by 25% per rank"
+     ]
+    },
+    {
+     "t": "If your Support goes down, play safer until they are back. Hi-Rez: without Supports, many teams cannot sustain themselves through a fight.",
+     "src": [
+      "meta/hirez"
+     ],
+     "q": "Without Supports, many teams will be unable to sustain themselves throughout a fight"
+    }
+   ],
+   "check": "Your team spent most of each fight on the point, behind you.",
+   "why": "champions"
+  },
+  {
+   "id": "role-damage",
+   "group": "Roles",
+   "nav": "Play Damage",
+   "kind": "How-to",
+   "title": "How to play Damage",
+   "need": "Damage: the most consistent way to deal damage and control areas with abilities. The easiest class to start with.",
+   "steps": [
+    {
+     "t": "Let your Front Line lead: Hi-Rez says it forces enemies to focus their fire on it, which leaves them open to your damage.",
+     "src": [
+      "meta/hirez"
+     ],
+     "tip": true,
+     "q": [
+      "forcing enemies to focus their fire into them"
+     ]
+    },
+    {
+     "t": "Deal damage all fight long: Damage champions get 100% more Credits for damage to enemy champions.",
+     "src": [
+      "topics/Credits"
+     ],
+     "q": [
+      "Damage champions gain 100% more Credits credits for dealing damage to enemy champions"
+     ]
+    },
+    {
+     "t": "Use your abilities to control areas: Hi-Rez says Damage champions control areas with their abilities.",
+     "src": [
+      "meta/hirez"
+     ],
+     "q": [
+      "Damage characters are the most consistent way to deal out damage towards your opponents while controlling areas with their abilities"
+     ]
+    },
+    {
+     "t": "Break enemy shields with [[Wrecker]] if they keep blocking your shots.",
+     "src": [
+      "items/Wrecker"
+     ],
+     "q": [
+      "It provides a 50% damage bonus against Shields to Weapon Shots per rank"
+     ]
+    },
+    {
+     "t": "If you take fights alone, buy [[Life Rip]]: your weapon shots heal you (20% lifesteal per tier).",
+     "src": [
+      "items/Life Rip"
+     ],
+     "tip": true,
+     "q": [
+      "It provides a 20% Lifesteal bonus per rank"
+     ]
+    },
+    {
+     "t": "Peek corners to your right when you can: you can shoot while showing less of your body.",
+     "src": [
+      "topics/Advanced Mechanics"
+     ],
+     "q": [
+      "When peeking corners to the player's right the player are able to fire at enemies while minimizing the amount of the hitbox that appears for them to hit"
+     ]
+    }
+   ],
+   "check": "You have the highest damage on your team at the end of the match.",
+   "why": "champions"
+  },
+  {
+   "id": "role-flank",
+   "group": "Roles",
+   "nav": "Play Flank",
+   "kind": "How-to",
+   "title": "How to play Flank",
+   "need": "Flank: mobility and burst damage. You attack the enemy from behind.",
+   "steps": [
+    {
+     "t": "Go around the fight, not through it, and reach the enemy backline.",
+     "src": [
+      "meta/hirez",
+      "topics/Champions"
+     ],
+     "q": [
+      "sneaking around behind enemy teams"
+     ]
+    },
+    {
+     "t": "Pick off stray targets first, especially Supports.",
+     "src": [
+      "meta/hirez"
+     ],
+     "q": [
+      "eliminating stray characters like Supports"
+     ]
+    },
+    {
+     "t": "Get the killing blow: Flank champions earn 30% more Credits for killing blows.",
+     "src": [
+      "topics/Credits"
+     ],
+     "q": [
+      "Flank champions gain 30% more Credits credits for killing blows on enemies"
+     ]
+    },
+    {
+     "t": "If two or more enemies turn on you, leave. Flank health is low and multiple enemies overwhelm you.",
+     "src": [
+      "topics/Champions"
+     ],
+     "q": [
+      "However their low health makes them vulnerable to getting overwhelmed by multiple enemies"
+     ]
+    },
+    {
+     "t": "Heal up while out of combat: after 5 seconds without fighting you regain 300 health plus 4% of your maximum health every second.",
+     "src": [
+      "topics/Out of Combat"
+     ],
+     "q": [
+      "their current health will be regenerated by 300 HP + 4% of their maximum health per second"
+     ]
+    },
+    {
+     "t": "If you rely on eliminations to keep going, buy [[Lethality]], [[Sentinel]] or [[Trigger Scent]]. All three trigger on an Elimination; [[Trigger Scent]] adds 6% weapon damage per tier for 5s.",
+     "src": [
+      "items/Lethality",
+      "items/Sentinel",
+      "items/Trigger Scent"
+     ],
+     "q": [
+      "It provides a 6% weapon damage increase per level for 5s after getting an Elimination"
+     ]
+    }
+   ],
+   "check": "You forced enemies to turn around, and you died less than you killed.",
+   "why": "champions"
+  },
+  {
+   "id": "role-support",
+   "group": "Roles",
+   "nav": "Play Support",
+   "kind": "How-to",
+   "title": "How to play Support",
+   "need": "Support: healing and utility. Without a Support most teams cannot sustain a fight.",
+   "steps": [
+    {
+     "t": "Heal allies who are missing health. Healing a full-health ally gives no ultimate charge.",
+     "src": [
+      "topics/Champions"
+     ],
+     "q": [
+      "Healing that restores 0 Health (for example healing someone who is at full health) won't provide ultimate charge"
+     ]
+    },
+    {
+     "t": "Earn Credits by healing: Supports get 100% more Credits for healing allies (self-healing does not count).",
+     "src": [
+      "topics/Credits"
+     ],
+     "q": [
+      "Support champions gain 100% more Credits credits for healing allies",
+      "Self-healing does not count"
+     ]
+    },
+    {
+     "t": "Buy [[Rejuvenate]] early to offset Anti-Healing, which grows during the match.",
+     "src": [
+      "items/Rejuvenate",
+      "meta/hirez",
+      "topics/Anti-Healing Mechanic"
+     ],
+     "tip": true,
+     "q": [
+      "most notably the Item Rejuvenate"
+     ]
+    },
+    {
+     "t": "If your skills are your healing, buy [[Chronos]]: 10% shorter cooldowns per tier.",
+     "src": [
+      "items/Chronos"
+     ],
+     "q": [
+      "It provides a 10% cooldown reduction for Champions Abilities bonus per rank"
+     ]
+    },
+    {
+     "t": "Pick a Support that fits your team: Hi-Rez calls a versatile Support that matches the team essential.",
+     "src": [
+      "meta/hirez"
+     ],
+     "q": "having one that is versatile and matches your team composition is essential"
+    }
+   ],
+   "check": "Your team won fights where they were outnumbered for a few seconds.",
+   "why": "champions"
+  },
+  {
+   "id": "comp",
+   "group": "Teams & ranked",
+   "nav": "Build a team",
+   "kind": "How-to",
+   "title": "How to build a team composition",
+   "need": "5 players per team and 4 classes: Front Line, Damage, Flank and Support.",
+   "steps": [
+    {
+     "t": "Look at what your team has picked before you lock in.",
+     "src": [
+      "meta/hirez"
+     ],
+     "tip": true
+    },
+    {
+     "t": "If nobody picked a Support, pick one: without Supports many teams cannot sustain a fight.",
+     "src": [
+      "meta/hirez"
+     ],
+     "q": [
+      "Without Supports, many teams will be unable to sustain themselves throughout a fight"
+     ]
+    },
+    {
+     "t": "If nobody picked a Front Line, pick one: they hold the objective and lead pushes.",
+     "src": [
+      "meta/hirez",
+      "topics/Champions"
+     ],
+     "q": [
+      "This class is the tank of the group built to hold objectives"
+     ]
+    },
+    {
+     "t": "Fill the rest with Damage for steady damage and Flank for kills on the enemy backline.",
+     "src": [
+      "meta/hirez"
+     ],
+     "q": [
+      "Damage characters are the most consistent way to deal out damage towards your opponents",
+      "eliminating stray characters like Supports"
+     ]
+    },
+    {
+     "t": "If the enemy has strong healing, make sure your team lands weapon shots: every weapon hit applies Anti-Healing, 25% at the start up to 90% late.",
+     "src": [
+      "topics/Anti-Healing Mechanic"
+     ],
+     "q": [
+      "Your Weapon shots reduce the effect of healing on your target by 25% for 1.5s"
+     ]
+    },
+    {
+     "t": "If you want to fully stop healing, bring [[Willo]] (Dead Zone) or [[Rei]] with the Restraint talent.",
+     "src": [
+      "topics/Healing Reduction"
+     ],
+     "q": [
+      "Willo's Dead Zone ability and Rei's Spirit Link ability with the Restraint Talent completely nullify any Healing the target receives"
+     ]
+    },
+    {
+     "t": "If the enemy relies on Deployables (objects and creatures a champion places), have one player buy [[Bulldozer]].",
+     "src": [
+      "meta/hirez",
+      "items/Bulldozer"
+     ],
+     "q": [
+      "Countered by Bulldozer."
+     ]
+    },
+    {
+     "t": "If the enemy relies on Shields, have your Damage players buy [[Wrecker]].",
+     "src": [
+      "meta/hirez",
+      "items/Wrecker"
+     ],
+     "q": [
+      "Improved by Guardian, countered by Wrecker."
+     ]
+    }
+   ],
+   "check": "Your team has at least one Front Line and one Support before the match starts.",
+   "why": "tiers"
+  },
+  {
+   "id": "ranked",
+   "group": "Teams & ranked",
+   "nav": "Play Ranked and draft",
+   "kind": "How-to",
+   "title": "How to play Ranked and draft",
+   "need": "You'll need: the account level and number of owned champions shown on the in-game Ranked screen (the sources differ, see below; free rotation does not count). Ranked is played on Siege.",
+   "steps": [
+    {
+     "t": "Play your 5 qualifier matches. You can queue with one friend during placements.",
+     "src": [
+      "topics/Ranked"
+     ],
+     "q": [
+      "Players must play 5 qualifier matches to be assigned into a tier",
+      "During placements you can queue with one friend"
+     ]
+    },
+    {
+     "t": "Keep a backup champion for every role you play, because a banned champion can't be used by either team.",
+     "src": [
+      "topics/Ranked"
+     ],
+     "q": [
+      "Banned champions can't be used by either team"
+     ],
+     "tip": true
+    },
+    {
+     "t": "Count the bans for your rank: 2 per team in Gold and below, 3 in Platinum and 4 in Diamond and above (the wiki's numbers; sources differ, see the note above).",
+     "src": [
+      "topics/Ranked"
+     ],
+     "q": [
+      "Gold & below lobbies will have 2 bans, Platinum lobbies will have 3 bans and Diamond+ lobbies will have 4 bans"
+     ]
+    },
+    {
+     "t": "Ban during the first ban phase (20s). The first two bans per team happen at the start.",
+     "src": [
+      "topics/Ranked"
+     ],
+     "q": [
+      "the ban phase lasts 20s",
+      "The first two bans for each team are selected at the start of the round"
+     ]
+    },
+    {
+     "t": "Pick within 30s. If someone runs out of time, a shared bonus of 60s is used for the whole team.",
+     "src": [
+      "topics/Ranked"
+     ],
+     "q": [
+      "Pick phase lasts 30s",
+      "An additional \"bonus\" of 60s will be added to each team if a player has not selected a champion past the pick phase"
+     ]
+    },
+    {
+     "t": "In Platinum and above, if a ban could take your champion, pick it among your team's first 3, because the 3rd and 4th bans come after 3 players on each team have picked.",
+     "src": [
+      "topics/Ranked"
+     ],
+     "q": [
+      "the third and fourth bans are chosen after 3 members of each team have selected their champions"
+     ],
+     "tip": true
+    },
+    {
+     "t": "Do not plan to play the newest champion: new releases are usually not allowed in Ranked until the following update.",
+     "src": [
+      "topics/Ranked"
+     ],
+     "q": [
+      "the latest champion releases will be automatically unavailable in Ranked generally until the following update"
+     ]
+    },
+    {
+     "t": "Win matches to earn Triumph Points (TP). 100 TP moves you up a division. Bronze to Diamond have 5 divisions each; Master and Grandmaster have none.",
+     "src": [
+      "topics/Ranked"
+     ],
+     "q": [
+      "once you accumulate 100 TP in your current Division you are immediately promoted to the next Division",
+      "Each tier from Bronze to Diamond is divided in 5 divisions"
+     ]
+    },
+    {
+     "t": "If you are Gold or higher, play regularly: absence and losses cost TP, and decay stops at Gold 5.",
+     "src": [
+      "topics/Ranked"
+     ],
+     "q": [
+      "Players in Gold tier or higher who lose matches or remain absent from Ranked for too long will lose TP",
+      "The decay stops at Gold 5"
+     ]
+    },
+    {
+     "t": "Queue in a group of up to 5 in Bronze to Platinum, and up to 2 in Diamond and above.",
+     "src": [
+      "topics/Ranked"
+     ],
+     "q": [
+      "players may queue together in groups of up to 5",
+      "players may queue together in groups of up to 2"
+     ]
+    }
+   ],
+   "check": "You have a placement rank and a backup champion for your main role.",
+   "why": "tiers",
+   "note": {
+    "t": "Sources differ on two things. Requirements: the official 8.1 patch notes raised the champion count from 18 to 24, and the wiki's Ranked page says account level 35; Hi-Rez's 2024 player guide still says level 15 and 16 champions. Bans: the wiki gives 2, 3 or 4 bans per team by rank; the same Hi-Rez guide says teams ban 3 champions each. Check the Ranked screen and the draft in the game.",
+    "src": [
+     "patches/Paladins Version 8.1.5838.0",
+     "topics/Ranked",
+     "meta/hirez"
+    ],
+    "q": [
+     "Increased the number of Champions required from 18 → 24",
+     "Players are required to be at account level 35",
+     "players are required to own at least 16 Champions & have leveled their account to 15 to enter Ranked",
+     "Gold & below lobbies will have 2 bans",
+     "teams take turns selecting and banning 3 Champions each"
+    ]
+   }
+  },
+  {
+   "id": "healing",
+   "group": "How to play",
+   "nav": "Handle healing and anti-heal",
+   "kind": "How-to",
+   "title": "How to deal with healing and Anti-Healing",
+   "need": "Every weapon shot reduces the target's healing. The effect grows during the match.",
+   "steps": [
+    {
+     "t": "Keep shooting the target that is being healed: each weapon hit cuts its healing for 1.5s.",
+     "src": [
+      "topics/Anti-Healing Mechanic"
+     ],
+     "q": [
+      "Your Weapon shots reduce the effect of healing on your target by 25% for 1.5s"
+     ]
+    },
+    {
+     "t": "Check the Anti-Healing value under the scoreboard during the match.",
+     "src": [
+      "topics/Anti-Healing Mechanic",
+      "meta/hirez"
+     ],
+     "q": [
+      "You can always check & see the progress of Anti-Healing under the scoreboard"
+     ]
+    },
+    {
+     "t": "Expect healing to fall off in long Siege matches: the wiki says Anti-Healing rises by 5% every 40s and reaches 90% after 10min 50s. Those two numbers do not fit each other, so go by the scoreboard value.",
+     "src": [
+      "topics/Anti-Healing Mechanic"
+     ],
+     "q": [
+      "+5% anti-healing every 40s in a match",
+      "A match has to be over 10min 50s long to get the maximum anti-healing value of 90%"
+     ]
+    },
+    {
+     "t": "If you are a healer, buy [[Rejuvenate]] to push back against it.",
+     "src": [
+      "items/Rejuvenate",
+      "meta/hirez"
+     ],
+     "q": [
+      "most notably the Item Rejuvenate"
+     ]
+    },
+    {
+     "t": "If you get a lot of kills, buy [[Bloodbath]]: its healing is True Healing and ignores Anti-Healing.",
+     "src": [
+      "items/Bloodbath",
+      "topics/Anti-Healing Mechanic"
+     ],
+     "q": [
+      "the healing is not affected by the Anti-Healing Mechanic hence \"True Heal\""
+     ]
+    },
+    {
+     "t": "Leave the fight to heal: 5 seconds out of combat starts fast regeneration.",
+     "src": [
+      "topics/Out of Combat"
+     ],
+     "q": [
+      "To activate the Out of Combat mechanic a player must spend 5 seconds without"
+     ]
+    },
+    {
+     "t": "If you leave fights to heal often, buy [[Meditation]]: it heals you faster out of combat.",
+     "src": [
+      "items/Meditation"
+     ],
+     "q": [
+      "this item heals an additional 2.5% of your maximum health every 0.25s per level"
+     ]
+    }
+   ],
+   "check": "Late in the match you no longer try to out-heal the enemy; you win with kills and positioning.",
+   "why": "ref"
+  },
+  {
+   "id": "settings",
+   "group": "Setup",
+   "nav": "Settings and commands",
+   "kind": "How-to",
+   "title": "How to set up your settings and commands",
+   "need": "The wiki and Hi-Rez do not publish recommended graphics or sensitivity values, and no cached page lists every Options tab (the wiki names only the Gameplay and Video tabs). These are the settings and commands they do document; the settings videos below go further.",
+   "steps": [
+    {
+     "t": "If you want to choose items yourself, turn off Auto Purchase in Options, Gameplay tab. It is on by default.",
+     "src": [
+      "topics/Items",
+      "meta/hirez"
+     ],
+     "q": [
+      "By default Auto Purchase is enabled",
+      "in the Gameplay tab in the Options menu"
+     ]
+    },
+    {
+     "t": "Turn on the FPS counter with F9 (or type /stat fps in chat).",
+     "src": [
+      "topics/System Commands"
+     ],
+     "q": [
+      "You can also press F9 to toggle this"
+     ]
+    },
+    {
+     "t": "If your FPS is low, watch the 2025 config video under Videos below: it installs a config file first and then goes through the graphics settings.",
+     "src": [
+      "video/R2F8Ya7ssCs"
+     ],
+     "tip": true,
+     "q": [
+      "Installing the config",
+      "Graphics settings options"
+     ]
+    },
+    {
+     "t": "Set brightness in the Video tab of the settings (or /gamma with a value between 0 and 5).",
+     "src": [
+      "topics/System Commands"
+     ],
+     "q": [
+      "Value is between 0 and 5. This can also be changed in the Video tab of the settings menu"
+     ]
+    },
+    {
+     "t": "If the game stutters, type /stat unit in chat to see an advanced frame time indicator.",
+     "src": [
+      "topics/System Commands"
+     ],
+     "q": [
+      "Toggle an advanced frame time indicator"
+     ]
+    },
+    {
+     "t": "To set your mouse sensitivity to an exact value, type /setsensitivity with a decimal number in chat.",
+     "src": [
+      "topics/System Commands"
+     ],
+     "q": [
+      "modifies the sensitivity in decimal number variables"
+     ]
+    },
+    {
+     "t": "Learn the two match keys: I opens the Item Store and U changes loadout in the spawn room.",
+     "src": [
+      "topics/Items",
+      "topics/Cards"
+     ],
+     "q": [
+      "pressing the item store key (I by default)",
+      "pressing the loadout key U (by default) while in the spawn room"
+     ]
+    },
+    {
+     "t": "If you disconnect, type /reconnect in chat to rejoin your match.",
+     "src": [
+      "topics/System Commands"
+     ],
+     "q": [
+      "Rejoin your game in progress"
+     ]
+    },
+    {
+     "t": "Type /dnd to block whispers and party invites while you play Ranked.",
+     "src": [
+      "topics/System Commands"
+     ],
+     "q": [
+      "While in DnD mode you cannot receive whispers or party invites"
+     ]
+    }
+   ],
+   "check": "You can see your FPS in a match and you know whether Auto Purchase is on.",
+   "why": "videos"
+  }
+ ],
+ "about": [
+  {
+   "id": "about-match",
+   "title": "About a Paladins match",
+   "paras": [
+    {
+     "t": "Paladins is a free-to-play, fantasy, class-based first-person shooter. Two teams of 5 pick Champions from 4 classes.",
+     "src": [
+      "meta/hirez"
+     ]
+    },
+    {
+     "t": "Each champion has a weapon, several abilities and an Ultimate. Before the match you pick 1 of 3 Talents and a loadout of 5 cards with 15 points. During the match you buy up to 4 Items with Credits.",
+     "src": [
+      "topics/Champions",
+      "topics/Cards",
+      "topics/Items"
+     ]
+    },
+    {
+     "t": "Siege is the main mode: capture the point in the middle, then push a Payload; first to 4 points wins. Onslaught and King of the Hill are race-to-400-ticket modes; Team Deathmatch is first to 40 kills.",
+     "src": [
+      "topics/Siege",
+      "topics/Game Modes"
+     ]
+    }
+   ],
+   "glossary": [
+    {
+     "term": "Credits",
+     "t": "Match money for Items. Everyone starts with 500.",
+     "src": [
+      "topics/Credits"
+     ],
+     "q": [
+      "At the start of a match each player receives 500 Credits which can be spent right away"
+     ]
+    },
+    {
+     "term": "Payload",
+     "t": "The cart the attacking team pushes in the second phase of a Siege round.",
+     "src": [
+      "topics/Siege"
+     ],
+     "q": [
+      "Siege is a round based game mode with two phases: Point capture and Payload push"
+     ]
+    },
+    {
+     "term": "Tick",
+     "t": "One step of capture progress. The point advances 3% per tick, or more with the Comeback Mechanic.",
+     "src": [
+      "topics/Capture Point"
+     ],
+     "q": [
+      "The capture point progress advances in ticks of 3% unless Comeback Mechanic is present"
+     ]
+    },
+    {
+     "term": "Overtime",
+     "t": "Extra time when the timer runs out while attackers are still at the objective.",
+     "src": [
+      "topics/Siege"
+     ],
+     "q": [
+      "If the timer runs out but there are still attackers around the objective an Overtime phase will begin"
+     ]
+    },
+    {
+     "term": "Hitscan",
+     "t": "A weapon whose shots have no travel time: they hit the moment you fire.",
+     "src": [
+      "topics/Common terms"
+     ],
+     "q": [
+      "Its also used to name any weapon without bullet travel time"
+     ]
+    },
+    {
+     "term": "Deployables",
+     "t": "Objects and creatures a champion places with an ability. They can be destroyed.",
+     "src": [
+      "topics/Common terms"
+     ],
+     "q": [
+      "Objects and creatures that can be placed via certain Abilities and can be destroyed if dealt enough damage"
+     ]
+    },
+    {
+     "term": "Focus",
+     "t": "Everyone attacks the same target.",
+     "src": [
+      "topics/Common terms"
+     ],
+     "q": [
+      "Direct all attacks to a single target or player"
+     ]
+    },
+    {
+     "term": "TP (Triumph Points)",
+     "t": "Ranked points you earn by winning. 100 TP moves you up a division.",
+     "src": [
+      "topics/Ranked"
+     ],
+     "q": [
+      "once you accumulate 100 TP in your current Division you are immediately promoted to the next Division"
+     ]
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "id": "t-siege",
+   "title": "Siege numbers",
+   "src": "topics/Siege|topics/Respawn|topics/Credits",
+   "cols": [
+    "What",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Players per team",
+     "5"
+    ],
+    [
+     "Points to win",
+     "4"
+    ],
+    [
+     "Starting Credits",
+     "500"
+    ],
+    [
+     "Passive Credits",
+     "1 per second"
+    ],
+    [
+     "Credits for capturing the point",
+     "300 per player"
+    ],
+    [
+     "Payload phase length",
+     "2 minutes 30 seconds"
+    ],
+    [
+     "Full Payload push",
+     "60s"
+    ],
+    [
+     "Respawn, capture phase",
+     "12s"
+    ],
+    [
+     "Respawn, escort phase",
+     "8s attackers, 14s defenders"
+    ],
+    [
+     "Overtime ends after",
+     "6 seconds with no attacker"
+    ]
+   ]
+  },
+  {
+   "id": "t-credits",
+   "title": "How you earn Credits",
+   "src": "topics/Credits",
+   "cols": [
+    "Action",
+    "Credits"
+   ],
+   "rows": [
+    [
+     "Start of match",
+     "500"
+    ],
+    [
+     "Time (Siege)",
+     "1 every second"
+    ],
+    [
+     "Time (Team Deathmatch, Onslaught)",
+     "5 every second"
+    ],
+    [
+     "Standing on the Capture Point",
+     "4 every 2 seconds (4 every second if contested)"
+    ],
+    [
+     "Standing near the Payload",
+     "2 every second"
+    ],
+    [
+     "Capturing the point (whole team)",
+     "300 each"
+    ],
+    [
+     "Dealing damage",
+     "20 per 6000 (Damage class: 100% more)"
+    ],
+    [
+     "Killing blow",
+     "30 + 10 x enemy kill streak (Flank: 30% more)"
+    ],
+    [
+     "Elimination",
+     "15 + 5 x enemy kill streak"
+    ],
+    [
+     "Taking or absorbing damage",
+     "20 per 6000"
+    ],
+    [
+     "Healing allies",
+     "20 per 6000 (Support: 100% more)"
+    ]
+   ]
+  },
+  {
+   "id": "t-antiheal",
+   "title": "Anti-Healing by mode",
+   "src": "topics/Anti-Healing Mechanic",
+   "cols": [
+    "Mode",
+    "Growth",
+    "Reaches 90% after"
+   ],
+   "rows": [
+    [
+     "Siege",
+     "+5% every 40s",
+     "10min 50s"
+    ],
+    [
+     "King of the Hill",
+     "+5% every 30s",
+     "9min 45s"
+    ],
+    [
+     "Onslaught",
+     "+5% every 30s",
+     "8min 40s"
+    ],
+    [
+     "Team Deathmatch",
+     "+5% every 25s",
+     "6min 30s"
+    ]
+   ]
+  },
+  {
+   "id": "t-ult",
+   "title": "Bonus ultimate charge for killing a streaking enemy",
+   "src": "topics/Ultimate Ability",
+   "cols": [
+    "Enemy kill streak",
+    "Bonus charge"
+   ],
+   "rows": [
+    [
+     "Rampage (5 kills) or less",
+     "0%"
+    ],
+    [
+     "Unstoppable (7 kills)",
+     "20%"
+    ],
+    [
+     "Savage (9 kills)",
+     "40%"
+    ],
+    [
+     "Immortal (11 kills)",
+     "60%"
+    ],
+    [
+     "Godlike (13 kills)",
+     "80%"
+    ],
+    [
+     "Annihilation (15+ kills)",
+     "100%"
+    ]
+   ]
+  },
+  {
+   "id": "t-ranked",
+   "title": "Ranked rules",
+   "src": "topics/Ranked|meta/hirez|patches/Paladins Version 8.1.5838.0",
+   "cols": [
+    "Rule",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Account level and owned champions",
+     "Shown on the in-game Ranked screen; sources differ (see How to play Ranked and draft). Free rotation does not count"
+    ],
+    [
+     "Mode",
+     "Siege"
+    ],
+    [
+     "Placement matches",
+     "5"
+    ],
+    [
+     "Bans per team",
+     "2 in Gold and below, 3 in Platinum, 4 in Diamond and above (wiki; sources differ, see How to play Ranked and draft)"
+    ],
+    [
+     "Pick phase",
+     "30s"
+    ],
+    [
+     "Ban phase",
+     "20s"
+    ],
+    [
+     "Shared bonus time",
+     "60s"
+    ],
+    [
+     "TP to rank up a division",
+     "100"
+    ],
+    [
+     "Divisions per tier (Bronze to Diamond)",
+     "5"
+    ],
+    [
+     "Group size, Bronze to Platinum",
+     "up to 5"
+    ],
+    [
+     "Group size, Diamond and above",
+     "up to 2"
+    ],
+    [
+     "Decay stops at",
+     "Gold 5"
+    ]
+   ]
+  },
+  {
+   "id": "t-respawn",
+   "title": "Respawn time by mode",
+   "src": "topics/Respawn",
+   "cols": [
+    "Mode",
+    "Respawn"
+   ],
+   "rows": [
+    [
+     "Siege, capture phase",
+     "12s"
+    ],
+    [
+     "Siege, escort phase",
+     "8s attackers, 14s defenders"
+    ],
+    [
+     "Onslaught",
+     "8s, up to 12s for the winning team"
+    ],
+    [
+     "Team Deathmatch",
+     "3s"
+    ]
+   ]
+  }
+ ]
+}

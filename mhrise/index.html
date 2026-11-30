@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noai, noimageai, noarchive"><meta name="googlebot" content="noarchive">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Monster Hunter Rise + Sunbreak: Hunter's Scroll</title>
+<meta name="description" content="Monster Hunter Rise and Sunbreak guide: every large monster's weaknesses, parts and drops, all 14 weapon types with Hunter's Notes, Switch Skills and every weapon, armor, skills, decorations, Rampage skills, quests, Anomaly research and Qurious crafting.">
+<meta name="theme-color" content="#15110e">
+<meta property="og:title" content="Monster Hunter Rise + Sunbreak: Hunter's Scroll">
+<meta property="og:description" content="Weaknesses, drops, every weapon and armor piece, skills, quests to rank up, Anomaly research and dated creator builds, all from the game files.">
+<meta property="og:image" content="card.jpg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{
+  --sumi:#15110e;--ink:#1c1714;--ink2:#241e1a;--ink3:#2e2621;--well:#110e0c;
+  --line:rgba(239,229,210,.10);--line2:rgba(239,229,210,.18);
+  --washi:#f0e6d3;--muted:#bdb19b;--dim:#93887a;
+  --shu:#d4472b;--shu2:#ee6b4c;--kin:#cfa85e;--ai:#7d9cc4;--matcha:#97b673;--sakura:#e8a3b4;
+  --fire:#ec6a43;--water:#4fa3ea;--ice:#9edcf0;--thunder:#ecd056;--dragon:#a77be0;
+  --head:"Yu Mincho","YuMincho","Hiragino Mincho ProN","Noto Serif JP","Noto Serif CJK JP","Source Han Serif JP","Shippori Mincho",Georgia,"Times New Roman",serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Helvetica Neue",Arial,sans-serif;
+  --r:6px;
+}
+*{box-sizing:border-box}
+html{background:var(--sumi);-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;color:var(--washi);font:16px/1.6 var(--body);overflow-x:hidden;
+  background:
+   radial-gradient(1200px 520px at 78% -8%,rgba(212,71,43,.13),transparent 60%),
+   radial-gradient(900px 700px at -8% 105%,rgba(125,156,196,.08),transparent 62%),
+   radial-gradient(1400px 380px at 50% 100%,rgba(0,0,0,.45),transparent 70%),
+   repeating-linear-gradient(97deg,rgba(240,230,211,.012) 0 2px,transparent 2px 7px),
+   repeating-linear-gradient(7deg,rgba(240,230,211,.010) 0 1px,transparent 1px 11px),var(--sumi);
+  background-attachment:fixed}
+a{color:var(--kin)}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4{font-family:var(--head);font-weight:700;margin:0 0 .45em;line-height:1.25;letter-spacing:.01em}
+h2{font-size:1.7rem}h3{font-size:1.18rem}
+.shell{display:grid;grid-template-columns:268px minmax(0,1fr);min-height:100vh}
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:18px 14px 40px;border-right:1px solid rgba(212,71,43,.25);
+  background:linear-gradient(180deg,rgba(28,23,20,.96),rgba(17,14,12,.96))}
+.brand{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--washi)}
+.seal{width:40px;height:40px;flex:none;display:grid;place-items:center;background:var(--shu);color:#fbefe0;border-radius:4px;
+  font:700 1.35rem var(--head);box-shadow:inset 0 0 0 2px rgba(251,239,224,.55),inset 0 0 0 4px var(--shu),0 3px 12px rgba(212,71,43,.35);transform:rotate(-3deg)}
+.brand b{display:block;font-family:var(--head);font-size:1.12rem;line-height:1.2}
+.brand small{color:var(--shu2);letter-spacing:.2em;font-size:.68rem;text-transform:uppercase}
+#checked{font-size:.8rem;color:var(--muted);margin:12px 2px;line-height:1.5}
+#checked a{color:var(--ai)}
+.search{position:relative}
+.search input{width:100%;padding:10px 12px 10px 36px;border-radius:var(--r);border:1px solid var(--line2);background:rgba(10,8,7,.65);color:var(--washi);font:inherit;outline:none}
+.search input:focus{border-color:var(--shu);box-shadow:0 0 0 3px rgba(212,71,43,.18)}
+.search svg{position:absolute;left:12px;top:13px;opacity:.6}
+.results{position:absolute;left:0;right:0;top:48px;background:var(--ink2);border:1px solid var(--line2);border-radius:var(--r);max-height:64vh;overflow:auto;z-index:40;display:none;box-shadow:0 18px 40px rgba(0,0,0,.55)}
+.results.on{display:block}
+.results div{padding:8px 12px;cursor:pointer;font-size:.92rem;display:flex;align-items:center;gap:9px}
+.results div img{width:24px;height:24px;object-fit:contain}
+.results div i{margin-left:auto;font-style:normal;color:var(--dim);font-size:.76rem;white-space:nowrap}
+.results div:hover,.results div.sel{background:rgba(212,71,43,.14)}
+.results .none{color:var(--muted);cursor:default}
+nav{margin-top:12px;display:flex;flex-direction:column;gap:1px}
+nav .grp{font-size:.7rem;letter-spacing:.22em;color:var(--shu2);opacity:.85;margin:16px 8px 4px;text-transform:uppercase}
+nav a{display:flex;gap:10px;align-items:center;padding:7px 10px;border-radius:4px;color:var(--washi);text-decoration:none;font-size:.95rem}
+nav a:hover{background:rgba(240,230,211,.05)}
+nav a.on{background:linear-gradient(90deg,rgba(212,71,43,.25),rgba(212,71,43,.04));box-shadow:inset 3px 0 0 var(--shu)}
+nav a .n{margin-left:auto;font-size:.74rem;color:var(--dim)}
+main{min-width:0;padding:26px clamp(14px,2.6vw,44px) 90px}
+.topbar{display:none}
+.card,.tile,.mcard,.glass{background:linear-gradient(180deg,rgba(240,230,211,.045),rgba(240,230,211,.012)),var(--ink);border:1px solid var(--line2);border-radius:var(--r);box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.card{padding:16px 18px;min-width:0;position:relative}
+.card p{margin:.35em 0}
+.sec{margin:30px 0 12px}
+.sec h2{display:flex;align-items:center;gap:14px}
+.sec h2::after{content:"";flex:1;min-width:30px;height:6px;border-radius:3px;opacity:.8;
+  background:radial-gradient(ellipse at left,rgba(212,71,43,.85),rgba(212,71,43,.25) 40%,transparent 75%)}
+.sec p{margin:.25em 0 0;color:var(--muted)}
+.kicker{display:inline-block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--shu2);font-weight:700}
+.muted{color:var(--muted)}.small{font-size:.9rem}.tiny{font-size:.8rem}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.hero{position:relative;overflow:hidden;border-radius:8px;padding:clamp(22px,4vw,48px);margin-bottom:22px;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate;border:1px solid rgba(212,71,43,.35)}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%;z-index:-2;filter:saturate(.75) contrast(1.05)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(21,17,14,.97) 6%,rgba(21,17,14,.6) 55%,rgba(21,17,14,.25)),linear-gradient(90deg,rgba(21,17,14,.9),transparent 75%)}
+.hero h1{font-size:clamp(2.1rem,5.4vw,4rem);margin:.1em 0 .2em;text-shadow:0 3px 16px rgba(0,0,0,.7)}
+.hero p{max-width:820px;color:#e6dac4;font-size:1.05rem;margin:0}
+.hero .seal{position:absolute;right:clamp(16px,3vw,40px);top:clamp(16px,3vw,36px);width:58px;height:58px;font-size:2rem}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:2px 9px;border-radius:3px;font-size:.8rem;border:1px solid var(--line2);background:rgba(10,8,7,.5);color:#e6dac4;white-space:nowrap}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.pill.shu{background:var(--shu);border-color:var(--shu);color:#fff3e6;font-weight:700}
+.pill.kin{color:var(--kin);border-color:rgba(207,168,94,.5)}
+.el{display:inline-flex;align-items:center;gap:6px;padding:2px 9px;border-radius:3px;font-size:.82rem;font-weight:700;border:1px solid currentColor;background:rgba(10,8,7,.5)}
+.el.Fire{color:var(--fire)}.el.Water{color:var(--water)}.el.Ice{color:var(--ice)}.el.Thunder{color:var(--thunder)}.el.Dragon{color:var(--dragon)}
+.el.Poison{color:#b07ad8}.el.Paralyze,.el.Paralysis{color:#e9cf5a}.el.Sleep{color:#7fb6e8}.el.Blast{color:#ec8a4a}
+.note{border-left:3px solid var(--shu);background:rgba(212,71,43,.08);padding:10px 14px;border-radius:0 6px 6px 0;color:#e6dac4;margin:12px 0}
+.note.kin{border-left-color:var(--kin);background:rgba(207,168,94,.08)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+.tabs button{padding:7px 14px;border-radius:3px;border:1px solid var(--line2);background:var(--ink);cursor:pointer;font-size:.92rem}
+.tabs button.on{background:var(--shu);color:#fff3e6;border-color:var(--shu);font-weight:700}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:6px 0 14px}
+.filters input,.filters select{background:rgba(10,8,7,.65);color:var(--washi);border:1px solid var(--line2);border-radius:4px;padding:8px 11px;font:inherit;min-width:0;max-width:100%}
+.filters input[type=search]{width:min(100%,320px)}
+.filters label{font-size:.9rem;color:var(--muted);display:flex;gap:6px;align-items:center}
+.tablewrap{overflow-x:auto;border:1px solid var(--line2);border-radius:var(--r);background:rgba(17,14,12,.7);max-width:100%}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{padding:8px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:rgba(46,38,33,.95);font:600 .74rem var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--kin);white-space:nowrap;position:sticky;top:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.click{cursor:pointer}tr.click:hover td{background:rgba(212,71,43,.08)}
+td .hi{color:var(--shu2);font-weight:700}
+.mgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
+.mcard{display:flex;gap:10px;align-items:center;padding:10px;text-decoration:none;color:var(--washi);transition:border-color .15s,transform .15s}
+.mcard:hover{border-color:var(--shu);transform:translateY(-1px)}
+.mcard img{width:58px;height:58px;flex:none;border-radius:4px;background:var(--well)}
+.mcard b{font-family:var(--head);display:block;line-height:1.2}
+.igrid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr))}
+.tile{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px 12px;cursor:pointer;text-align:center;font-size:.9rem;line-height:1.25;text-decoration:none;color:var(--washi);border-top:3px solid var(--shu)}
+.tile:hover{border-color:var(--shu)}
+.tile img{width:56px;height:56px;object-fit:contain}
+.ico{width:28px;height:28px;object-fit:contain;vertical-align:middle;flex:none}
+.lk{color:var(--kin);cursor:pointer;text-decoration:underline;text-decoration-color:rgba(207,168,94,.35);text-underline-offset:2px}
+.lk:hover{color:var(--shu2)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:10px 0;display:flex;flex-direction:column;gap:8px}
+.steps li{position:relative;padding:12px 14px 12px 58px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:11px;width:30px;height:30px;border-radius:4px;background:var(--shu);color:#fff3e6;display:grid;place-items:center;font:700 1rem var(--head);transform:rotate(-3deg)}
+.src{font-size:.78rem;color:var(--dim)}.src a{color:var(--dim)}
+kbd{font:600 .82rem var(--body);background:var(--ink3);border:1px solid var(--line2);border-bottom-width:2px;border-radius:4px;padding:0 5px;color:var(--washi);white-space:nowrap}
+.kv{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;font-size:.92rem;margin:8px 0}
+.kv dt{color:var(--muted)}.kv dd{margin:0}
+.sharp{display:flex;height:12px;border-radius:2px;overflow:hidden;background:#000;border:1px solid var(--line2);max-width:420px}
+.sharp span{display:block;height:100%}
+.sharp.hc{height:6px;opacity:.65;margin-top:3px}
+.s0{background:#c9322a}.s1{background:#e2823b}.s2{background:#e8d14a}.s3{background:#6dbb47}.s4{background:#4a8fe0}.s5{background:#f2f2f2}.s6{background:#a35ad8}
+.statrow{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.stat{padding:10px 14px;min-width:110px}
+.stat b{display:block;font:700 1.4rem var(--head);color:var(--kin)}
+.stat span{font-size:.8rem;color:var(--muted)}
+.mhead{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;align-items:start}
+.mhead img.big{width:150px;height:150px;border-radius:8px;background:var(--well);border:1px solid var(--line2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:3px;background:rgba(10,8,7,.5);border:1px solid var(--line);font-size:.88rem;color:var(--washi);text-decoration:none}
+a.chip:hover,.chip.lk:hover{border-color:var(--shu)}
+.vid{display:flex;gap:12px;align-items:center;padding:12px;cursor:pointer;color:var(--washi)}
+.vid .play{flex:none;width:52px;height:52px;border-radius:6px;display:grid;place-items:center;background:var(--shu);box-shadow:0 6px 16px rgba(212,71,43,.3)}
+.vid b{display:block;font-size:.95rem;line-height:1.3}
+details.more{margin-top:10px}
+details.more>summary{cursor:pointer;color:var(--kin);font-weight:600;list-style:none;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid rgba(207,168,94,.4);border-radius:4px}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::before{content:"+";font-weight:700}
+details.more[open]>summary::before{content:"\2212"}
+details.more>div{margin-top:10px}
+.modal{position:fixed;inset:0;background:rgba(8,6,5,.75);display:none;align-items:center;justify-content:center;z-index:60;padding:12px}
+.modal.on{display:flex}
+.modal .box{background:linear-gradient(180deg,#261f1b,#191412);border:1px solid rgba(212,71,43,.4);border-radius:8px;max-width:720px;width:100%;max-height:90vh;overflow:auto;padding:22px;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.modal .box.wide{max-width:980px}
+.modal .x{position:absolute;right:10px;top:6px;background:none;border:0;font-size:1.9rem;cursor:pointer;color:var(--muted);line-height:1}
+.ic-head{display:flex;gap:14px;align-items:center;margin-bottom:8px;padding-right:30px}
+.ic-head img{width:64px;height:64px;object-fit:contain;border-radius:6px;background:var(--well);padding:6px;border-bottom:3px solid var(--shu)}
+.isec{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
+.isec h4{font-family:var(--body);font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--kin);margin:0 0 6px}
+.mat{display:inline-flex;align-items:center;gap:5px;margin:2px 10px 2px 0;font-size:.9rem}
+.mat img{width:22px;height:22px}
+.bar{height:6px;border-radius:3px;background:rgba(240,230,211,.08);overflow:hidden;min-width:60px}
+.bar span{display:block;height:100%;background:var(--shu)}
+.notefoot{margin-top:40px;color:var(--dim);font-size:.82rem;border-top:1px solid var(--line);padding-top:12px}
+.more-btn{margin:12px 0;padding:8px 16px;border-radius:4px;border:1px solid var(--line2);background:var(--ink2);cursor:pointer}
+.tag-unv{color:var(--sakura);font-size:.8rem;font-weight:700;letter-spacing:.06em}
+.grid.top{align-items:start}
+td.sub{color:var(--kin);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;padding-top:10px;border-bottom:1px solid var(--line2)}
+.src q{color:var(--muted);font-style:italic}
+.src .adv{color:var(--sakura);font-weight:700}
+.bcard{display:flex;gap:10px;align-items:center;padding:10px 12px;cursor:pointer}
+.bcard img{width:44px;height:44px;flex:none;object-fit:contain;background:var(--well);border-radius:4px}
+.bcard b{display:block;line-height:1.25}
+.ecard{display:flex;gap:12px;align-items:flex-start}
+.ecard img{width:56px;height:56px;flex:none;object-fit:contain;background:var(--well);border-radius:6px}
+::selection{background:var(--shu);color:#fff}
+*{scrollbar-color:rgba(212,71,43,.5) transparent}
+:focus-visible{outline:2px solid var(--kin);outline-offset:2px}
+.hsearch{display:none;width:100%;margin:12px 0 0;padding:12px 14px;font:inherit;font-size:1rem;border-radius:6px;border:1px solid var(--line,#5a4a3a);background:rgba(10,8,6,.72);color:inherit}
+@media (max-width:900px){
+  .shell{grid-template-columns:1fr}
+  aside{position:fixed;inset:0 auto 0 0;width:min(310px,88vw);z-index:50;transform:translateX(-102%);transition:transform .2s}
+  aside.open{transform:none;box-shadow:20px 0 50px rgba(0,0,0,.6)}
+  .topbar{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:30;padding:10px 14px;background:rgba(21,17,14,.95);border-bottom:1px solid rgba(212,71,43,.3)}
+  .topbar button{background:var(--ink2);border:1px solid var(--line2);border-radius:4px;padding:6px 12px;cursor:pointer}
+  .topbar b{font-family:var(--head);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  main{padding:16px 12px 80px}
+  .mhead{grid-template-columns:84px minmax(0,1fr);gap:12px}
+  .mhead img.big{width:84px;height:84px}
+  h2{font-size:1.4rem}
+  table{font-size:.86rem}
+  th,td{padding:7px 8px}
+  .hero{min-height:240px}
+  .hero .seal{width:44px;height:44px;font-size:1.5rem}
+  .hero .kicker{display:block;padding-right:56px}
+  .hsearch{display:block}
+  .pills a.pill{min-height:40px;padding:6px 12px;font-size:.88rem}
+  [id^="w-"]{scroll-margin-top:64px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="topbar"><button id="menuBtn" aria-label="Open sections">Menu</button><b>MH Rise: Hunter's Scroll</b></div>
+<div class="shell">
+<aside id="side">
+  <a class="brand" href="#home"><span class="seal" aria-hidden="true">狩</span><span><b>Monster Hunter Rise</b><small>+ Sunbreak guide</small></span></a>
+  <div id="checked"></div>
+  <div class="search">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Search the guide…" autocomplete="off" aria-label="Search the guide">
+    <div class="results" id="res" role="listbox"></div>
+  </div>
+  <nav id="nav"></nav>
+</aside>
+<main id="main"><p class="muted">Loading the guide…</p></main>
+</div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Details"><div class="box"><button class="x" aria-label="Close">&times;</button><div id="mbody"></div></div></div>
+<noscript><p style="padding:20px">This guide needs JavaScript.</p></noscript>
+<script src="data/mhrise.js?v=2026-11-26-4363226"></script>
+<script>
+(function(){
+'use strict';
+const D=window.MH||{monsters:[],items:{},skills:[],decos:[],armor:[],rampage:[],rdecos:[],weapon_types:[],quests:[],endemic:[],howto:{sections:[]},meta:{},sources:{},topics:{},tiers:{}};
+const $=s=>document.querySelector(s), main=$('#main');
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dict=pairs=>Object.assign(Object.create(null),Object.fromEntries(pairs));
+const M=D.meta||{};
+const ELS=['Fire','Water','Ice','Thunder','Dragon'];
+const MB=dict(D.monsters.map(m=>[m.slug,m])), MN=dict(D.monsters.map(m=>[m.name,m]));
+const IT=dict(Object.entries(D.items).map(([k,v])=>[k,v])), IN=dict(Object.values(D.items).map(i=>[i.name,i]));
+const SK=dict(D.skills.map(s=>[s.id,s])), SN=dict(D.skills.map(s=>[s.name,s])), DC=dict(D.decos.map(d=>[d.id,d]));
+const DE=dict(D.decos.map(x=>[x.id,x]));
+const RS=dict(D.rampage.map(r=>[r.id,r]));
+const AR=dict(D.armor.map(a=>[a.slug,a]));
+const PIECE=dict(D.armor.flatMap(a=>a.pieces.map(p=>[p.name,{p,a}])));
+const WT=dict(D.weapon_types.map(t=>[t.key,t]));
+const ERR="this.style.visibility='hidden'";
+const img=(src,cls='ico',alt='')=>src?`<img class="${cls}" src="${esc(src)}" alt="${esc(alt)}" loading="lazy" onerror="${ERR}">`:'';
+const n0=x=>x==null?'—':Number(x).toLocaleString('en-US');
+const btn=t=>esc(t).replace(/\[([A-Za-z ]+)\]/g,'<kbd>$1</kbd>');
+const rich=t=>btn(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const elChip=(e,v)=>`<span class="el ${esc(e)}">${esc(e)}${v!=null?' '+esc(v):''}</span>`;
+const itemLink=id=>{const i=IT[id];return i?`<span class="lk" data-item="${i.id}">${esc(i.name)}</span>`:'';};
+const monLink=s=>{const m=MB[s];return m?`<a class="lk" href="#monster/${m.slug}">${esc(m.name)}</a>`:esc(s);};
+const skLink=id=>{const s=SK[id];return s?`<span class="lk" data-skill="${s.id}">${esc(s.name)}</span>`:'';};
+const RANKNAME={LR:'Low Rank',HR:'High Rank',MR:'Master Rank'};
+let WD=null; // weapons data, loaded on demand
+
+// ---------- header line
+const LP=M.last_patch||{}, LC=M.last_content||{};
+$('#checked').innerHTML=`Last checked against <a href="https://mhrise.mhrice.info/" target="_blank" rel="noopener">MHRice game-file data</a> and the <a href="https://monsterhunter.fandom.com/" target="_blank" rel="noopener">Monster Hunter Wiki</a> on ${esc(M.pulled)}. Game version: <a href="${esc(LP.url||'#')}" target="_blank" rel="noopener">Ver.${esc(LP.ver||'?')}</a> (last patch, ${esc(LP.date||'?')}); game data extracted by MHRice from Ver.${esc(M.mhrice&&M.mhrice.versions||'?')}.`;
+
+// ---------- navigation
+const howtos=(D.howto&&D.howto.sections)||[];
+const NAV=[
+ ['Start',[['home','Home'],['start','Come back after a break']]],
+ ['How to play well',howtos.filter(s=>s.id!=='start').map(s=>[s.id,s.title.replace(/^How to /,'').replace(/^./,c=>c.toUpperCase())])],
+ ['Hunt',[['monsters','Monsters',D.monsters.length],['quests','Key & Urgent quests',D.quests.length],['anomaly','Anomaly research']]],
+ ['Gear',[['weapons','Weapons (14 types)'],['armor','Armor sets',D.armor.filter(a=>!a.event).length],['skills','Skills & decorations',D.skills.length],['rampage','Rampage skills',D.rampage.length]]],
+ ['Buddies & life',[['buddies','Palico & Palamute'],['endemic','Endemic life & Petalaces',D.endemic.length]]],
+ ['Meta',[['builds','Builds by weapon'],['tiers','Tier list'],['videos','Videos'],['sources','Sources & method']]],
+];
+function navHtml(cur){return NAV.map(([g,l])=>`<div class="grp">${g}</div>`+l.map(([id,t,n])=>`<a href="#${id}" class="${cur===id?'on':''}">${esc(t)}${n?`<span class="n">${n}</span>`:''}</a>`).join('')).join('');}
+
+const R=Object.create(null);
+function sec(title,sub,kicker){return `<div class="sec">${kicker?`<span class="kicker">${esc(kicker)}</span>`:''}<h2>${title}</h2>${sub?`<p>${sub}</p>`:''}</div>`;}
+
+// ---------- home
+R.home=()=>{const nW=D.weapon_types.reduce((a,t)=>a+t.count,0);
+ return `<section class="hero"><img class="bg" src="assets/keyart.webp" alt="" onerror="${ERR}"><span class="seal" aria-hidden="true">狩</span>
+ <span class="kicker">Kamura · Elgado · Hunter's Scroll</span><h1>Monster Hunter Rise <span style="color:var(--shu2)">+ Sunbreak</span></h1>
+ <p>What is here to plan your hunts again: every large monster's weak spots and drops, all 14 weapon types with the game's own notes, every weapon and armor piece, skills, the quests that raise your rank, and Anomaly research. Numbers come from the game files. Last checked against the sources on ${esc(M.pulled)}.</p><input id="hq" class="hsearch" type="search" placeholder="Search the guide…" autocomplete="off" aria-label="Search the guide"></section>
+ <div class="grid">
+ ${[['start','Come back after a break','A short checklist: weapon notes, Switch Skills, Wirebugs, next quest.'],
+    ['monsters','Monsters',`${D.monsters.length} large monsters: element ranking, where to hit, ailments, drops.`],
+    ['weapons','Weapons',`${D.weapon_types.length} types, ${n0(nW)} weapons, Switch Skills and progression builds.`],
+    ['builds','Builds','Low, High and Master Rank builds from Game8 with full armor, plus dated creator videos.'],
+    ['quests','Rank up',`${D.quests.filter(q=>q.type!=='Optional').length} Key and Urgent quests (and ${D.quests.filter(q=>q.type==='Optional').length} Optional) from Village 1★ to Master Rank.`],
+    ['skills','Skills & decorations',`${D.skills.length} skills, ${D.decos.length} decorations, where to get each.`],
+    ['anomaly','Anomaly research','Afflicted levels, Qurious crafting and the research-point shop.'],
+    ['buddies','Palico & Palamute','Support types, support moves, buddy skills and all buddy gear.'],
+    ['tiers','Tier list','Why there is no current one, and the dated lists that exist.']].map(([r,t,s])=>`<a class="card" href="#${r}" style="text-decoration:none;color:inherit"><h3>${t}</h3><p class="muted small">${s}</p><span class="lk small">Open</span></a>`).join('')}
+ </div>
+ ${sec('How to play well','Step-by-step how-tos. Each step names its source.')}
+ <div class="grid">${howtos.map(s=>`<a class="card" href="#${s.id}" style="text-decoration:none;color:inherit"><span class="kicker">${esc(s.kind)}</span><h3 style="margin-top:4px">${esc(s.title)}</h3><p class="muted small">${esc((s.steps||s.paras||[]).length)} ${s.steps?'steps':'notes'}</p></a>`).join('')}</div>
+ <p class="note kin small">Use the search box (top left, or Menu on a phone) to jump to any monster, weapon, armor piece, skill, decoration, item or quest.</p>`;};
+
+// ---------- how-to pages
+function srcLine(keys,q){const S=D.sources||{};if((keys||[]).length===1&&keys[0]==='advice')return `<span class="src"><span class="adv">Advice</span> from this guide, not a sourced fact.</span>`;
+ const qs=(Array.isArray(q)?q:(q?[q]:[]));
+ return `<span class="src">Source: ${(keys||[]).map(k=>{const s=S[k];if(!s)return esc(k);return s.url&&s.url[0]!=='#'?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:`<a href="${esc(s.url||'#sources')}">${esc(s.title)}</a>`;}).join(' · ')}${qs.length?`. It says: ${qs.map(x=>`<q>${esc(x)}</q>`).join(' … ')}`:''}</span>`;}
+function prose(t){return btn(t).replace(/\[\[([^\]]+)\]\]/g,(m,n)=>{n=n.replace(/&#39;/g,"'").replace(/&amp;/g,'&');const mo=MN[n];if(mo)return `<a class="lk" href="#monster/${mo.slug}">${esc(n)}</a>`;const it=IN[n];if(it)return itemLink(it.id);const s=SN[n];if(s)return skLink(s.id);return `<b>${esc(n)}</b>`;});}
+function howtoPage(s){
+ let h=sec(esc(s.title),s.intro?esc(s.intro):'',s.kind);
+ if(s.need) h+=`<p class="note kin">${esc(s.need)}</p>`;
+ if(s.steps) h+=`<ol class="steps">${s.steps.map(p=>`<li class="card">${prose(p.t)}${p.note?`<br><span class="small muted">${prose(p.note)}</span>`:''}<br>${srcLine(p.src,p.q)}</li>`).join('')}</ol>`;
+ if(s.paras) h+=s.paras.map(p=>`<div class="card" style="margin-bottom:10px"><p>${prose(p.t)}</p>${srcLine(p.src,p.q)}</div>`).join('');
+ if(s.check) h+=`<p class="note"><b>Check:</b> ${prose(s.check.t)}</p>`;
+ if(s.why){const w=howtos.find(x=>x.id===s.why);if(w)h+=`<p class="small muted">Next: <a href="#${w.id}">${esc(w.title)}</a></p>`;}
+ const T=(D.topics||{})['topic:'+({start:'start',wirebug:'wirebug','anomaly-howto':'anomaly',qurious:'qurious','buddies-howto':'buddies'}[s.id]||'')];
+ if(T&&T.length) h+=sec('Watch','Recent video guides on this topic (dates shown; check them against the patch history on Sources).')+`<div class="grid wide">${T.map(vidCard).join('')}</div>`;
+ return h;}
+howtos.forEach(s=>{R[s.id]=()=>howtoPage(s);});
+
+// ---------- monsters
+let MQ='',MTYPE='all',MEL='all';
+function bestEl(m){return ELS.slice().sort((a,b)=>(m.el_best[b]||0)-(m.el_best[a]||0));}
+function bestEls(m){const mx=Math.max(...ELS.map(e=>m.el_best[e]||0));return mx>0?ELS.filter(e=>(m.el_best[e]||0)===mx):[];}
+R.monsters=()=>{const types=[...new Set(D.monsters.map(m=>m.type).filter(Boolean))].sort();
+ const L=D.monsters.filter(m=>(!MQ||m.name.toLowerCase().includes(MQ))&&(MTYPE==='all'||m.type===MTYPE)&&(MEL==='all'||bestEls(m).includes(MEL)));
+ return sec('Monsters',`All ${D.monsters.length} large monsters in Rise and Sunbreak (including Apex, Risen and variant forms) with data from the game files. The coloured tag is the element with the highest hitzone value on the monster in its normal phase (phase 0, or the phase named Normal); when elements tie, each is shown. Special phases can differ: see the hitzone table on each monster.`)+
+ `<div class="filters"><input id="mq" type="search" placeholder="Filter by name" value="${esc(MQ)}" aria-label="Filter monsters">
+ <label>Type <select id="mtype"><option value="all">All types</option>${types.map(t=>`<option ${MTYPE===t?'selected':''}>${esc(t)}</option>`).join('')}</select></label>
+ <label>Best element <select id="mel"><option value="all">Any</option>${ELS.map(e=>`<option ${MEL===e?'selected':''}>${e}</option>`).join('')}</select></label><span class="small muted">${L.length} shown</span></div>
+ <div class="mgrid">${L.map(m=>{const b=bestEl(m)[0];return `<a class="mcard" href="#monster/${m.slug}">${img(m.icon,'',m.name)}<span><b>${esc(m.name)}</b><span class="tiny muted">${esc(m.type||'')}${m.threat?' · threat '+m.threat:''}</span><br>${bestEls(m).map(e=>elChip(e)).join(' ')}</span></a>`;}).join('')||'<p class="muted">No monster matches.</p>'}</div>`;};
+
+function hzTable(m){const base=m.hitzones;const cols=['Slash','Impact','Shot','Fire','Water','Ice','Thunder','Dragon','Stun'];
+ const mx=cols.map((c,i)=>Math.max(...base.map(h=>h.v[i])));
+ return `<div class="tablewrap"><table><thead><tr><th>Part</th><th>Phase</th>${cols.map(c=>`<th class="num">${c}</th>`).join('')}</tr></thead><tbody>${base.map(h=>`<tr><td>${esc(h.part)}</td><td>${esc(h.phase)}</td>${h.v.map((v,i)=>`<td class="num">${v===mx[i]&&v>0?`<span class="hi">${v}</span>`:v}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;}
+function rewardTabs(m){const ranks=['LR','HR','MR'].filter(r=>m.rewards[r]);if(!ranks.length)return '<p class="muted">No reward tables in the data.</p>';
+ return ranks.map(r=>`<details class="more" ${r===ranks[ranks.length-1]?'open':''}><summary>${RANKNAME[r]} drops</summary><div class="grid two top">${m.rewards[r].map(t=>`<div class="card"><h4 style="font-family:var(--body);color:var(--kin);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase">${esc(t.title)}</h4>${t.lines.some(l=>String(l[3]).startsWith('lot:'))?'<p class="tiny muted">The game rolls each group below on its own; the chances inside one roll add up to 100%.</p>':''}<table><tbody>${(()=>{const lots=[...new Set(t.lines.map(l=>String(l[3]||'')).filter(g=>g.startsWith('lot:')))];return t.lines.map((l,i)=>{const g=String(l[3]||''),pg=i?String(t.lines[i-1][3]||''):'';const head=g&&g!==pg?`<tr><td colspan="2" class="sub">${g.startsWith('lot:')?'Drop roll '+(lots.indexOf(g)+1):esc(g)}</td></tr>`:'';return head+`<tr><td>${l[4]!=null?(IT[l[4]]?img(IT[l[4]].img):'')+' '+itemLink(l[4]):esc(l[0])}${l[1]>1?' x'+l[1]:''}</td><td class="num">${esc(l[2])}</td></tr>`;}).join('');})()}</tbody></table></div>`).join('')}</div></details>`).join('');}
+// per-rank numbers only for the ranks the monster is fought in (build.py: by_rank); LR and HR share one HP value
+function hpPill(m){const R=(m.by_rank||[]).filter(x=>x.hp);if(!R.length)return '';const lh=R.filter(x=>x.rank!=='MR'),mr=R.find(x=>x.rank==='MR');
+ const parts=[];if(lh.length)parts.push(`${n0(lh[0].hp)} (${lh.map(x=>x.rank).join('/')})`);if(mr)parts.push(`${n0(mr.hp)} (MR)`);
+ return `<span class="pill">Base HP ${parts.join(' · ')}</span>`;}
+function capLine(m){const R=(m.by_rank||[]).slice().reverse();if(!R.length)return '<p class="small muted">No reward table in the game files ties this monster to Low, High or Master Rank, so no capture or limp values are shown.</p>';
+ const cap=m.capturable?`Capture below ${R.map(x=>`${x.capture}% HP in ${RANKNAME[x.rank]}`).join(', ')}.`:'<b>Cannot be captured.</b>';
+ const lp=R.filter(x=>x.limp);
+ return `<p class="small muted">${cap}${lp.length?' Limps below '+lp.map(x=>`${x.limp}% in ${RANKNAME[x.rank]}`).join(', ')+'.':''}</p>`;}
+R.monster=(sl)=>{const m=MB[sl];if(!m)return `<p>Monster not found. <a href="#monsters">All monsters</a></p>`;
+ const order=bestEl(m);const st=(m.status||[]).filter(s=>s.first>0).sort((a,b)=>a.first-b.first);
+ const unnamed=(m.parts||[]).filter(p=>!p.named).length;
+ return `<div class="mhead">${img(m.icon,'big',m.name)}<div><span class="kicker">${esc(m.type||'Monster')}</span><h2 style="font-size:2.1rem;margin:.1em 0">${esc(m.name)}</h2>
+ <div class="pills">${m.threat?`<span class="pill kin">Threat level ${m.threat}</span>`:''}${hpPill(m)}${m.afflicted?`<span class="pill shu" style="white-space:normal">Afflicted from ${esc(m.afflicted[0])} (${m.afflicted[1]?'Investigation level '+m.afflicted[1]:'any Investigation level'})</span> <a class="tiny lk" href="#anomaly">what the A rank and Lv mean</a>`:''}</div>
+ <p style="margin:.4em 0"><b>Element, best first (normal phase):</b> ${order.map(e=>elChip(e,m.el_best[e])).join(' ')}</p>
+ <p style="margin:.4em 0 .1em"><b>Aim at</b> <span class="tiny muted">(highest hitzone values, base phase; ties all shown)</span></p>${Object.keys(m.aim||{}).length?`<dl class="kv aim">${Object.entries(m.aim).map(([k,l])=>`<dt>${k}</dt><dd>${l.map(([p,v])=>`${esc(p)} <span class="muted">${v}</span>`).join(', ')}</dd>`).join('')}</dl>`:'<p>—</p>'}</div></div>
+ ${(m.desc||[]).length?`<details class="more"><summary>In-game description</summary><div><p class="muted">${(m.desc||[]).map(esc).join('</p><p class="muted">')}</p></div></details>`:''}
+ <div class="grid two top" style="margin-top:16px">
+  <div class="card"><h3>Breakable &amp; severable parts</h3><p><b>Break:</b> ${(m.breakable||[]).map(esc).join(', ')||'none in the reward data'}</p><p><b>Sever:</b> ${(m.severable||[]).map(esc).join(', ')||'none'}</p>
+   ${capLine(m)}</div>
+  <div class="card"><h3>Ailments</h3><p class="small muted">Buildup needed the first time, how much it grows after each trigger, and the cap (game files, the values MHRice shows by default). Lower first = easier. Ride = Wyvern Riding buildup; Fire/Water/Ice/Thunder = elemental blight on the monster.</p>
+   <table><thead><tr><th>Ailment</th><th class="num">First</th><th class="num">+ each time</th><th class="num">Max</th></tr></thead><tbody>${st.map(s=>`<tr><td>${esc(s.name)}</td><td class="num">${s.first}</td><td class="num">${s.inc}</td><td class="num">${s.max}</td></tr>`).join('')}</tbody></table></div>
+ </div>
+ ${sec('Hitzones','A hitzone value is the number the game files give one body part for one kind of damage. This guide treats a higher number as a softer target (the highest in each column is marked) and uses no damage formula. Phase 0 (or Normal) is the normal state; other phases are special states such as enraged or charged.')}
+ <details class="more"><summary>Show all ${m.hitzones.length} hitzone rows</summary><div>${hzTable(m)}</div></details>
+ ${(m.parts||[]).some(p=>p.named)?`<details class="more"><summary>Part durability (stagger, break, sever)</summary><div class="tablewrap" style="margin-top:8px"><table><thead><tr><th>Part</th><th class="num">Stagger</th><th>Break</th><th>Sever</th></tr></thead><tbody>${m.parts.filter(p=>p.named).map(p=>`<tr><td>${esc(p.name)}</td><td class="num">${esc(p.stagger)}</td><td>${esc(p.break||'—')}</td><td>${esc(p.sever||'—')}</td></tr>`).join('')}</tbody></table></div>${unnamed?`<p class="tiny muted">${unnamed} more part rows have only an internal (Japanese) name in the data and are not shown.</p>`:''}</details>`:''}
+ ${sec('Drops','Reward tables per rank from the game files. Tap an item for where else it comes from and what it crafts.')}
+ ${rewardTabs(m)}
+ <p class="small muted" style="margin-top:14px">${m.quests?`Appears in ${m.quests} quests in the game files. `:''}Video help: <a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent('Monster Hunter Rise Sunbreak '+m.name+' guide')}">search YouTube for a ${esc(m.name)} guide</a> (opens YouTube; not checked by this guide).</p>`;};
+
+// ---------- weapons (data/weapons.js loaded on demand)
+function needWeapons(cb){if(WD){cb();return;}if(window.MHW){WD=window.MHW.weapons;cb();return;}
+ const s=document.createElement('script');s.src='data/weapons.js?v=2026-11-26-4363226';s.onload=()=>{WD=(window.MHW||{}).weapons||{};render(false);};s.onerror=()=>{main.innerHTML='<p class="note">Could not load data/weapons.js.</p>';};document.head.appendChild(s);main.innerHTML='<p class="muted">Loading weapons…</p>';}
+R.weapons=()=>sec('Weapons','All 14 weapon types. Each page has the game\'s Hunter\'s Notes for that weapon, its Switch Skills, progression picks, creator builds and every weapon with full stats.')+
+ `<div class="igrid">${D.weapon_types.map(t=>`<a class="tile" href="#weapon/${t.key}">${img(t.img,'',t.name)}<b>${esc(t.name)}</b><span class="tiny muted">${t.count} weapons</span></a>`).join('')}</div>`;
+let WQ='',WRK='all',WEL='all',WFIN=false,WN=60;
+function sharpBar(w){if(!w.sharp)return '';const tot=Math.max(1,w.sharp.reduce((a,b)=>a+b,0)+(w.hc||[]).reduce((a,b)=>a+b,0));
+ const seg=l=>l.map((v,i)=>v?`<span class="s${i}" style="width:${v/tot*100}%"></span>`:'').join('');
+ const hcl=w.hc&&w.hc.some(x=>x)?(()=>{const out=[];let i=w.sharp.length-1;while(i>0&&!w.sharp[i])i--;let lv=i;w.hc.forEach((v,k)=>{if(v)out.push(`<span class="s${Math.min(6,lv+k)}" style="width:${v/tot*100}%"></span>`);});return `<div class="sharp hc" title="Extra sharpness with Handicraft"><span style="width:${w.sharp.reduce((a,b)=>a+b,0)/tot*100}%;background:transparent"></span>${out.join('')}</div>`;})():'';
+ return `<div class="sharp" title="Sharpness">${seg(w.sharp)}</div>${hcl}`;}
+function slotsTxt(s){const o=[];(s||[]).forEach((n,i)=>{for(let k=0;k<n;k++)o.push(i+1);});return o.length?o.sort((a,b)=>b-a).map(x=>`<kbd>${x}</kbd>`).join(' '):'—';}
+function wRow(t,w){return `<tr class="click" data-w="${t}:${w.id}"><td>${img(w.img)} ${esc(w.name)}${w.final?' <span class="tiny" style="color:var(--kin)">final</span>':''}</td><td>${esc(w.rank)}</td><td class="num">${w.rare}</td><td class="num">${w.atk}</td><td class="num">${w.aff}%</td><td>${w.el?elChip(w.el[0],w.el[1]):'—'}</td><td>${slotsTxt(w.slots)}</td></tr>`;}
+R.weapon=(key)=>{const t=WT[key];if(!t)return '<p>Weapon type not found. <a href="#weapons">All weapons</a></p>';
+ if(!WD){needWeapons(()=>{});return main.innerHTML;}
+ const L=(WD[key]||[]);const WB=dict(L.map(w=>[w.id,w]));
+ const F=L.filter(w=>(!WQ||w.name.toLowerCase().includes(WQ))&&(WRK==='all'||w.rank===WRK)&&(WEL==='all'||(WEL==='none'?!w.el:(w.el&&w.el[0]===WEL)))&&(!WFIN||w.final));
+ const pk=t.picks||{};
+ const sw=t.switch||[];
+ return `<div class="mhead">${img(t.img,'big',t.name)}<div><span class="kicker">Weapon type</span><h2 style="font-size:2.1rem;margin:.1em 0">${esc(t.name)}</h2><p class="muted">${t.count} weapons in the game files · ${sw.length} Switch Skills · ${(t.notes.mechanics||[]).length} Hunter's Notes entries</p>
+ <div class="pills"><a class="pill kin" href="#weapon/${key}" data-jump="w-notes">How it plays</a><a class="pill kin" href="#weapon/${key}" data-jump="w-switch">Switch Skills</a><a class="pill kin" href="#weapon/${key}" data-jump="w-prog">Progression</a><a class="pill kin" href="#weapon/${key}" data-jump="w-builds">Builds</a><a class="pill kin" href="#weapon/${key}" data-jump="w-all">All weapons</a></div></div></div>
+ <div id="w-notes">${sec("How it plays: Hunter's Notes","The game's own explanation of this weapon (Hunter's Notes, Nintendo Switch buttons). Highlighted words are highlighted in the game.")}</div>
+ <div class="grid two">${(t.notes.mechanics||[]).map(x=>`<div class="card"><h3>${esc(x.name||'Mechanic')}</h3><p class="small">${rich(x.text)}</p></div>`).join('')}</div>
+ ${t.notes.moves.length?`<details class="more"><summary>All ${t.notes.moves.length} named moves</summary><div class="chips">${t.notes.moves.map(m=>`<span class="chip">${esc(m)}</span>`).join('')}</div></details>`:''}${t.notes.moves.length<3?`<p class="small muted">Hunter's Notes names ${t.notes.moves.length?'only '+t.notes.moves.length+' move'+(t.notes.moves.length>1?'s':''):'no moves'} for this weapon; its special moves are the <a class="lk" href="#weapon/${key}" data-jump="w-switch">Switch Skills</a> below.</p>`:''}
+ <div id="w-switch">${sec('Switch Skills','Names from the game files (6 in the base game, 5 more in Sunbreak). Descriptions and unlock conditions come from the Monster Hunter Wiki. Where the wiki is blank, the game\'s own Hunter\'s Notes text is used, and after that the Fextralife wiki\'s page for the skill; each card says which. Controls (Switch buttons) come from the Monster Hunter Wiki where it gives them, else from Fextralife; where both give an input and they differ, both are shown. No pulled source lists how the Sunbreak Switch Skills unlock: the wiki\'s Unlock column is empty for them.')}</div>
+ <div class="grid two">${sw.map(x=>`<div class="card"><h3 style="font-size:1.05rem">${esc(x.name)} <span class="pill ${x.era==='Sunbreak'?'shu':''}" style="font-family:var(--body);font-weight:400">${esc(x.era)}</span></h3><p class="small">${x.desc?(x.desc_src==='notes'?rich(x.desc)+' <span class="tiny muted">(Hunter\'s Notes, game files; the wiki page has no text)</span>':x.desc_src==='fextra'?rich(x.desc)+` <span class="tiny muted">(<a href="${esc(x.fx_url)}" target="_blank" rel="noopener">Fextralife wiki</a>; the Monster Hunter Wiki page has no text)</span>`:esc(x.desc)):'<span class="tag-unv">No description in any pulled source</span>'}</p>${x.wcontrols?`<p class="tiny">Controls: ${rich(x.wcontrols)} <span class="muted">(Monster Hunter Wiki)</span></p>`:''}${(x.controls||[]).length&&(!x.wcontrols||x.controls_differ)?`<p class="tiny">${x.controls_differ?'<span class="tag-unv">Sources disagree</span> Fextralife gives: ':'Controls: '}${x.controls.map(c=>rich(c)).join(' · ')} <span class="muted">(<a href="${esc(x.fx_url)}" target="_blank" rel="noopener">Fextralife</a>)</span></p>`:''}${x.unlock?`<p class="tiny muted">Unlock: ${esc(x.unlock)}</p>`:x.era==='Sunbreak'?'<p class="tiny muted">Unlock: not listed in any pulled source</p>':''}</div>`).join('')}</div>
+ <div id="w-prog">${g8Block(t,key,WB)}</div>
+ <details class="more"><summary>Highest numbers per rank (this guide's own formula, not a build)</summary><div><p class="small muted">For each rank: the weapon with the highest attack x (1 + 0.25 x affinity%), negative affinity lowering the score, and the weapon with the highest value for each element. It ignores sharpness, slots and Rampage skills, so a high score can still be a poor weapon (the best sharpness colour is shown). Use the Game8 builds above for what to forge.</p>
+ <div class="grid">${['LR','HR','MR'].filter(r=>pk[r]).map(r=>{const p=pk[r];const raw=WB[p.raw];return `<div class="card"><h3>${RANKNAME[r]}</h3>${raw?`<p class="small"><b>Raw:</b> <span class="lk" data-w="${key}:${raw.id}">${esc(raw.name)}</span> <span class="muted">${raw.atk} atk, ${raw.aff}% → score ${p.score}${topSharp(raw)}</span></p>`:''}${ELS.filter(e=>p.el[e]!=null).map(e=>{const w=WB[p.el[e]];return w?`<p class="small" style="margin:.2em 0">${elChip(e,w.el[1])} <span class="lk" data-w="${key}:${w.id}">${esc(w.name)}</span></p>`:'';}).join('')}</div>`;}).join('')}</div></div></details>
+ <div id="w-builds">${buildBlock(t)}</div>
+ ${t.videos&&t.videos.length?sec('Guides for this weapon','Video guides found by search, newest first (see Videos for the rule).')+`<div class="grid wide">${t.videos.map(vidCard).join('')}</div>`:sec('Guides for this weapon',`No guide video matched the search rule. <a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent('Monster Hunter Rise Sunbreak '+t.name+' guide')}">Search YouTube yourself</a>.`)}
+ <div id="w-all">${sec('All '+esc(t.name)+' weapons',`${L.length} weapons. Rank is from rarity (the rarity bands of the regular armor; event and collab sets left out). Tap a row for the full card.`)}</div>
+ <div class="filters"><input id="wq" type="search" placeholder="Filter by name" value="${esc(WQ)}" aria-label="Filter weapons">
+ <label>Rank <select id="wrk"><option value="all">All</option>${['LR','HR','MR'].map(r=>`<option value="${r}" ${WRK===r?'selected':''}>${RANKNAME[r]}</option>`).join('')}</select></label>
+ <label>Element <select id="wel"><option value="all">Any</option><option value="none" ${WEL==='none'?'selected':''}>None (raw)</option>${[...new Set(L.filter(w=>w.el).map(w=>w.el[0]))].sort().map(e=>`<option ${WEL===e?'selected':''}>${esc(e)}</option>`).join('')}</select></label>
+ <label><input id="wfin" type="checkbox" ${WFIN?'checked':''}> Final upgrades only</label><span class="small muted">${F.length} shown</span></div>
+ <div class="tablewrap"><table><thead><tr><th>Weapon</th><th>Rank</th><th class="num">Rarity</th><th class="num">Attack</th><th class="num">Affinity</th><th>Element / status</th><th>Slots</th></tr></thead><tbody>${F.slice(0,WN).map(w=>wRow(key,w)).join('')}</tbody></table></div>
+ ${F.length>WN?`<button class="more-btn" data-more="1">Show ${Math.min(60,F.length-WN)} more (${F.length-WN} left)</button>`:''}`;};
+const SHARPN=['Red','Orange','Yellow','Green','Blue','White','Purple'];
+function topSharp(w){if(!w.sharp)return '';let i=w.sharp.length-1;while(i>0&&!w.sharp[i])i--;return ', best sharpness '+SHARPN[i];}
+function g8Src(id){const p=((D.game8||{}).pages||{})[id];return p?`<a href="${esc(p.url)}" target="_blank" rel="noopener">Game8: ${esc(p.title)}</a>, first published ${esc(p.published)}, page updated ${esc(p.modified)}`:'';}
+function g8Build(b,key,WB,open){const w=WB[b.weapon];
+ return `<div class="card"><span class="kicker">${esc(b.stage)}</span><h3 style="font-size:1.05rem;margin-top:4px">${esc(b.name)}</h3>
+ <p class="small"><b>Weapon:</b> ${w?`<span class="lk" data-w="${key}:${w.id}">${esc(w.name)}</span>`:'?'}${b.alt&&b.alt.length?` <span class="muted">(or ${b.alt.map(i=>WB[i]?`<span class="lk" data-w="${key}:${i}">${esc(WB[i].name)}</span>`:'').join(', ')})</span>`:''}</p>
+ <p class="small" style="margin:.2em 0"><b>Armor:</b></p><ul class="small" style="margin:.2em 0 .5em 1.1em;padding:0">${b.armor.map(a=>`<li>${a.names.map(n=>`<span class="lk" data-piece="${esc(n)}">${esc(n)}</span>`).join(' or ')}${a.decos.length?` <span class="muted">· ${a.decos.map(d=>esc(DC[d]?DC[d].name:'')).join(', ')}</span>`:''}</li>`).join('')}</ul>
+ ${b.talisman&&(b.talisman.text||b.talisman.decos.length)?`<p class="tiny muted">Talisman (Game8's words): ${esc(b.talisman.text)}${b.talisman.decos.length?' · '+b.talisman.decos.map(d=>esc(DC[d]?DC[d].name:'')).join(', '):''}</p>`:''}
+ ${b.skills.length?`<details class="more"${open?' open':''}><summary>Skills (${b.skills.length})</summary><div class="chips">${b.skills.map(([i,l])=>SK[i]?`<span class="chip lk" data-skill="${i}">${esc(SK[i].name)} ${l}</span>`:'').join('')}</div></details>`:''}
+ <p class="src">${g8Src(b.src)}</p></div>`;}
+function g8Block(t,key,WB){const G=t.g8||{};const ranks=['LR','HR','MR'].filter(r=>(G[r]||[]).length);
+ return sec('Progression builds','Low Rank, High Rank and Master Rank builds from Game8, early to endgame: one build per stage, with the weapon, armor pieces, decorations and skills as Game8 lists them. Every name is matched to the game files. This is one site\'s recommendation with its page date; no second recent source agrees with it, so this guide does not call any build "best". Older stages were written for earlier title updates.')+
+ (ranks.length?ranks.map(r=>{const L=G[r];const stages=[...new Set(L.map(b=>b.stage_order))].sort((a,b)=>a-b);const first=stages.map(o=>L.find(b=>b.stage_order===o));const rest=L.filter(b=>!first.includes(b));
+  return `<h3 style="margin:16px 0 8px">${RANKNAME[r]}</h3><div class="grid wide">${first.map(b=>g8Build(b,key,WB,false)).join('')}</div>${rest.length?`<details class="more"><summary>${rest.length} more ${RANKNAME[r]} builds on the same page</summary><div class="grid wide">${rest.map(b=>g8Build(b,key,WB,false)).join('')}</div></details>`:''}`;}).join(''):'<p class="muted">No sourced progression build for this weapon.</p>');}
+function buildBlock(t){const B=t.builds||[];
+ return sec('Builds','Endgame build videos uploaded on or after '+esc(M.build_min?M.build_min.replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3'):'?')+' (the Bonus Update, the last update that added gear). The skill list under each video is every game skill name said at least twice in that video\'s English automatic captions; it is what the creator talks about, not a verified armor set (see Progression builds above for full loadouts). These are older than 60 days, so this guide does not call any of them "best".')+
+ (B.length?`<div class="grid wide">${B.map(v=>`<div class="card">${vidInner(v)}<div class="isec"><h4>Skills mentioned in the captions (2+ times)</h4>${(v.skills||[]).length?`<div class="chips">${v.skills.map(n=>SN[n]?`<span class="chip lk" data-skill="${SN[n].id}">${esc(n)}</span>`:`<span class="chip">${esc(n)}</span>`).join('')}</div>`:`<p class="small muted">${v.captions===false?'No English captions available for this video.':'No skill name said twice in the captions.'}</p>`}</div></div>`).join('')}</div>
+ ${(t.agree||[]).length?`<div class="card" style="margin-top:12px"><h3>Skills these dated sources have in common</h3><p class="tiny muted" style="margin-top:-.3em">Not a current meta claim: the sources are from different patches.</p><div class="chips">${t.agree.map(n=>`<span class="chip lk" data-skill="${SN[n]?SN[n].id:''}" title="${esc((t.agree_by||{})[n]?t.agree_by[n].join(', '):'')}">${esc(n)} <span class="tiny muted">x${t.agree_n[n]}</span></span>`).join('')}</div><p class="tiny muted">Sources: the creator videos above (skills said 2+ times) and Game8's latest Master Rank builds for this weapon. Hover or long-press a skill for who uses it. All are older than 60 days.</p></div>`:'<p class="small muted" style="margin-top:12px">No skill is used by two or more of these sources.</p>'}`
+ :'<p class="muted">No build video matched the search rule.</p>');}
+function weaponCard(key,id){const t=WT[key];const L=(WD||{})[key]||[];const WB=dict(L.map(w=>[w.id,w]));const w=WB[id];if(!w)return '<p>Not found.</p>';
+ const kv=[['Rarity',w.rare],['Rank',RANKNAME[w.rank]||w.rank],['Attack',w.atk],['Affinity',w.aff+'%'],['Element / status',w.el?elChip(w.el[0],w.el[1]):'none'],['Defense bonus',w.def||0],['Decoration slots',slotsTxt(w.slots)],['Rampage slot',slotsTxt(w.rslots)]];
+ if(w.phial)kv.push(['Phial',esc(w.phial[0])+(w.phial[1]?' '+w.phial[1]:'')]);if(w.shell)kv.push(['Shelling',esc(w.shell[0])+' Lv'+w.shell[1]]);if(w.kinsect_lv)kv.push(['Kinsect level',w.kinsect_lv]);
+ if(w.melodies)kv.push(['Melodies',w.melodies.map(esc).join(', ')]);if(w.shots)kv.push(['Charge shots',w.shots.map(esc).join(', ')]);if(w.arc)kv.push(['Arc shot',esc(w.arc)]);
+ if(w.reload!=null&&key.includes('bowgun')){kv.push(['Reload / recoil',esc(w.reload)+' / '+esc(w.recoil)]);kv.push(['Deviation',esc(w.dev)]);}
+ const mats=l=>(l||[]).map(m=>m.id!=null?`<span class="mat">${IT[m.id]?img(IT[m.id].img):''}${itemLink(m.id)||esc(m.id)} x${m.n}</span>`:`<span class="mat">${esc(m.cat)} x${m.n}</span>`).join('');
+ return `<div class="ic-head">${img(w.img,'',t.name)}<div><h2 style="margin:0">${esc(w.name)}</h2><div class="pills"><span class="pill shu">${esc(t.name)}</span><span class="pill">${RANKNAME[w.rank]||w.rank}</span>${w.final?'<span class="pill kin">Final upgrade</span>':''}</div></div></div>
+ <p class="small muted">${esc(w.desc)}</p>${w.sharp?`<div class="isec"><h4>Sharpness</h4>${sharpBar(w)}</div>`:''}
+ <dl class="kv">${kv.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
+ ${w.rsk&&w.rsk.length?`<div class="isec"><h4>Rampage skills to choose from</h4><p class="small">${w.rsk.map(r=>RS[r]?`<b>${esc(RS[r].name)}</b> <span class="muted">${esc(RS[r].desc)}</span>`:'').join('<br>')}</p></div>`:''}
+ ${w.ammo?`<div class="isec"><h4>Ammo (capacity)</h4><div class="chips">${w.ammo.map(a=>`<span class="chip">${esc(a[0])} <b>${a[1]}</b></span>`).join('')}</div></div>`:''}
+ <div class="isec"><h4>How to get it</h4>${w.forge&&w.forge.length?`<p class="small"><b>Forge:</b> ${mats(w.forge)}</p>`:''}${w.prev!=null&&WB[w.prev]?`<p class="small"><b>Upgrade from</b> <span class="lk" data-w="${key}:${w.prev}">${esc(WB[w.prev].name)}</span>${w.upgrade&&w.upgrade.length?' with '+mats(w.upgrade):''}</p>`:''}${!(w.forge&&w.forge.length)&&w.prev==null?'<p class="small muted">No forge or upgrade recipe in the data (event, DLC or default weapon).</p>':''}</div>
+ ${w.next&&w.next.length?`<div class="isec"><h4>Upgrades into</h4><p class="small">${w.next.map(n=>WB[n]?`<span class="lk" data-w="${key}:${n}">${esc(WB[n].name)}</span>`:'').join(', ')}</p></div>`:''}
+ <p class="src">Game files via MHRice (data export). Rarity ${w.rare}.</p>`;}
+
+// ---------- builds overview
+R.builds=()=>sec('Builds by weapon','For each weapon type: Game8\'s latest Master Rank build with its armor (open the weapon for every Low, High and Master Rank stage), the skills these dated sources have in common (not a current meta claim), and the dated creator videos. One site\'s builds and videos older than 60 days: nothing here is called "best".')+
+ (()=>{if(!WD){needWeapons(()=>{});return '<p class="muted">Loading weapons…</p>';}return D.weapon_types.map(t=>{const WB=dict((WD[t.key]||[]).map(w=>[w.id,w]));const mr=(t.g8||{}).MR||[];const top=Math.max(...mr.map(b=>b.stage_order));const b=mr.find(x=>x.stage_order===top);const w=b&&WB[b.weapon];
+ return `<div class="card" style="margin-bottom:12px"><h3><a class="lk" href="#weapon/${t.key}">${esc(t.name)}</a> <span class="tiny muted">${Object.values(t.g8||{}).reduce((a,l)=>a+l.length,0)} Game8 builds · ${(t.builds||[]).length} build videos</span></h3>
+ ${b?`<p class="small"><b>Game8 endgame (${esc(b.stage)}):</b> ${esc(b.name)}. Weapon ${w?`<span class="lk" data-w="${t.key}:${w.id}">${esc(w.name)}</span>`:'?'}; armor ${b.armor.map(a=>a.names.map(n=>`<span class="lk" data-piece="${esc(n)}">${esc(n)}</span>`).join(' or ')).join(', ')}.</p><p class="src">${g8Src(b.src)}</p>`:'<p class="small muted">No sourced Master Rank build.</p>'}
+ ${(t.agree||[]).length?`<p class="small"><b>Skills these dated sources have in common</b> <span class="muted">(not a current meta claim; the sources are from different patches)</span>: ${t.agree.map(n=>SN[n]?skLink(SN[n].id):esc(n)).join(', ')}</p>`:'<p class="small muted">No skill used by two or more of the sources.</p>'}<p class="small muted">${(t.builds||[]).map(v=>`${esc(v.channel)} (${esc(v.date)})`).join(' · ')||'No build video found.'}</p></div>`;}).join('');})();
+
+// ---------- armor
+let AQ='',ARK='all',ASK='',AN=40;
+R.armor=()=>{const AE=D.armor.filter(a=>!a.event),EV=D.armor.length-AE.length;const L=D.armor.slice().sort((a,b)=>(a.event?1:0)-(b.event?1:0)).filter(a=>(ARK==='all'||a.rank===ARK)&&(!AQ||(a.name+' '+a.pieces.map(p=>p.name).join(' ')).toLowerCase().includes(AQ))&&(!ASK||a.pieces.some(p=>p.skills.some(s=>String(s.id)===ASK))));
+ const opts=D.skills.slice().sort((a,b)=>a.name.localeCompare(b.name));
+ return sec('Armor sets',`${AE.length} armor series, ${AE.reduce((a,s)=>a+s.pieces.length,0)} pieces, from the game files, plus ${EV} event sets that have no defense and no skills in the game files (listed last and tagged; they may be layered or event looks). Filter by a skill to find every set that gives it. Tap a piece for its card.`)+
+ `<div class="filters"><input id="aq" type="search" placeholder="Filter by set or piece name" value="${esc(AQ)}" aria-label="Filter armor"><label>Rank <select id="ark"><option value="all">All</option>${['LR','HR','MR'].map(r=>`<option value="${r}" ${ARK===r?'selected':''}>${RANKNAME[r]}</option>`).join('')}</select></label>
+ <label>Skill <select id="ask"><option value="">Any skill</option>${opts.map(s=>`<option value="${s.id}" ${ASK===String(s.id)?'selected':''}>${esc(s.name)}</option>`).join('')}</select></label><span class="small muted">${L.length} sets</span></div>
+ <div class="grid wide">${L.slice(0,AN).map(a=>`<div class="card" id="armor-${a.slug}"><h3>${esc(a.name)} <span class="tiny muted">${RANKNAME[a.rank]||a.rank} · rarity ${a.rare}</span>${a.event?' <span class="tag-unv" style="font-family:var(--body);font-size:.75rem">Event set: no defense or skills in the data</span>':''}</h3>
+ ${a.pieces.map(p=>`<div style="display:flex;gap:8px;align-items:center;margin:5px 0;cursor:pointer" data-piece="${esc(p.name)}">${img(p.img)}<span class="lk small">${esc(p.name)}</span><span class="tiny muted" style="margin-left:auto;text-align:right">${p.skills.map(s=>SK[s.id]?esc(SK[s.id].name)+' '+s.lv:'').join(', ')}</span></div>`).join('')}
+ <p class="tiny muted">Total defense ${a.pieces.reduce((x,p)=>x+p.def,0)} (base)</p></div>`).join('')}</div>
+ ${L.length>AN?`<button class="more-btn" data-amore="1">Show more (${L.length-AN} left)</button>`:''}`;};
+function pieceCard(name){const x=PIECE[name];if(!x)return '<p>Not found.</p>';const p=x.p,a=x.a;
+ return `<div class="ic-head">${img(p.img)}<div><h2 style="margin:0">${esc(p.name)}</h2><div class="pills"><span class="pill shu">${esc(a.name)} set</span><span class="pill">${RANKNAME[a.rank]||a.rank}</span><span class="pill">Rarity ${p.rare}</span></div></div></div>
+ <dl class="kv"><dt>Defense</dt><dd>${p.def} (base)</dd><dt>Resistances</dt><dd>${ELS.map((e,i)=>`${elChip(e,p.res[i])}`).join(' ')}</dd><dt>Decoration slots</dt><dd>${slotsTxt(p.slots)}</dd></dl>
+ <div class="isec"><h4>Skills</h4>${p.skills.map(s=>SK[s.id]?`<p class="small" style="margin:.2em 0">${skLink(s.id)} <b>+${s.lv}</b> <span class="muted">${esc(SK[s.id].desc)}</span></p>`:'').join('')||'<p class="small muted">None.</p>'}</div>
+ <div class="isec"><h4>How to get it</h4>${p.mats.length?`<p class="small">${p.mats.map(m=>m.id!=null?`<span class="mat">${IT[m.id]?img(IT[m.id].img):''}${itemLink(m.id)} x${m.n}</span>`:'').join('')}</p>`:'<p class="small muted">No forge recipe in the data (event, DLC or layered piece).</p>'}</div>
+ <p class="src">Game files via MHRice.</p>`;}
+
+// ---------- skills & decorations
+let SQ='',SN_=40;
+R.skills=()=>{const L=D.skills.filter(s=>!SQ||(s.name+' '+s.desc).toLowerCase().includes(SQ)).sort((a,b)=>a.name.localeCompare(b.name));
+ return sec('Skills & decorations',`${D.skills.length} armor skills and ${D.decos.length} decorations from the game files. Each skill shows every level, its decorations (slot size) and the Qurious crafting cost where it has one.`)+
+ `<div class="filters"><input id="sq" type="search" placeholder="Filter skills by name or effect" value="${esc(SQ)}" aria-label="Filter skills"><span class="small muted">${L.length} skills</span></div>
+ <div class="grid wide">${L.slice(0,SN_).map(s=>`<div class="card" data-skill="${s.id}" style="cursor:pointer"><h3 style="display:flex;gap:8px;align-items:center">${img(s.img)}${esc(s.name)} <span class="tiny muted">max ${s.max}</span></h3><p class="small muted">${esc(s.desc)}</p>
+  <p class="small">${s.decos.length?s.decos.map(d=>DE[d]?`<span class="chip">${esc(DE[d].name)} <kbd>${DE[d].slot}</kbd></span>`:'').join(' '):'<span class="muted">No decoration</span>'}${s.qurious?` <span class="pill kin">Qurious ${s.qurious} pt</span>`:''}</p></div>`).join('')}</div>
+ ${L.length>SN_?`<button class="more-btn" data-smore="1">Show more (${L.length-SN_} left)</button>`:''}
+ ${sec('All decorations','Slot size, skill and materials.')}
+ <details class="more"><summary>Show all ${D.decos.length} decorations</summary><div class="tablewrap" style="margin-top:8px"><table><thead><tr><th>Decoration</th><th class="num">Slot</th><th>Skill</th><th>Materials</th></tr></thead><tbody>${D.decos.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(d=>`<tr><td>${img(d.img)} ${esc(d.name)}</td><td class="num">${d.slot}</td><td>${d.skills.map(s=>skLink(s.id)+' +'+s.lv).join(', ')}</td><td class="small">${d.mats.map(m=>itemLink(m.id)+' x'+m.n).join(', ')}</td></tr>`).join('')}</tbody></table></div></details>`;};
+function skillCard(id){const s=SK[id];if(!s)return '';
+ return `<div class="ic-head">${img(s.img)}<div><h2 style="margin:0">${esc(s.name)}</h2><div class="pills"><span class="pill shu">Armor skill</span><span class="pill">Max level ${s.max}</span>${s.qurious?`<span class="pill kin">Qurious crafting ${s.qurious} pt</span>`:''}</div></div></div>
+ <p>${esc(s.desc)}</p><div class="isec"><h4>Levels</h4><ol class="small" style="margin:0;padding-left:1.4em">${s.levels.map(l=>`<li>${esc(l)}</li>`).join('')}</ol></div>
+ <div class="isec"><h4>Decorations</h4>${s.decos.map(d=>DE[d]?`<p class="small" style="margin:.2em 0">${img(DE[d].img)} <b>${esc(DE[d].name)}</b> (slot ${DE[d].slot}): ${DE[d].mats.map(m=>itemLink(m.id)+' x'+m.n).join(', ')}</p>`:'').join('')||'<p class="small muted">No decoration for this skill.</p>'}</div>
+ <div class="isec"><h4>Armor sets with it (${s.armor.length})</h4><p class="small">${s.armor.slice(0,40).map(sl=>AR[sl]?`<a class="lk" href="#armor" data-armorskill="${s.id}">${esc(AR[sl].name)}</a>`:'').join(', ')||'None.'}</p></div><p class="src">Game files via MHRice.</p>`;}
+
+// ---------- rampage
+R.rampage=()=>sec('Rampage skills',`${D.rampage.length} Rampage skills (weapon-only skills chosen at the smithy) and ${D.rdecos.length} Rampage decorations, from the game files. "Weapons" = how many weapons can pick it.`)+
+ `<div class="tablewrap"><table><thead><tr><th>Rampage skill</th><th>Effect</th><th class="num">Weapons</th></tr></thead><tbody>${D.rampage.filter(r=>r.weapons).sort((a,b)=>b.weapons-a.weapons).map(r=>`<tr><td>${img(r.img)} ${esc(r.name)}</td><td class="small">${esc(r.desc)}</td><td class="num">${r.weapons}</td></tr>`).join('')}</tbody></table></div>
+ ${sec('Rampage decorations','Slot into a weapon\'s Rampage slot.')}<div class="tablewrap"><table><thead><tr><th>Decoration</th><th class="num">Slot</th><th>Skill</th></tr></thead><tbody>${D.rdecos.map(d=>`<tr><td>${esc(d.name)}</td><td class="num">${d.slot}</td><td class="small">${RS[d.skill]?esc(RS[d.skill].name)+' · '+esc(RS[d.skill].desc):''}</td></tr>`).join('')}</tbody></table></div>`;
+
+// ---------- quests
+let QR='Village';
+function starNeed(rank,s,qs){const G=D.mr_gates||{};
+ if(rank==='Master Rank'&&G[s])return `Key quests needed: ${G[s].map((g,i)=>`${g.need} of the ${g.quests.length} in batch ${i+1}`).join(', then ')} <span class="tiny muted">(game files: quest unlock table)</span>`;
+ const u=qs.filter(q=>q.type==='Urgent'&&q.needs);
+ if(u.length)return `Key quests needed: ${u.map(q=>`${q.needs} to unlock <b>${esc(q.name)}</b>`).join('; ')} <span class="tiny muted">(wiki quest notes)</span>`;
+ if(!qs.some(q=>q.type==='Key'))return `No Key quests at this star: the wiki marks none${rank==='Master Rank'?', and the game files have no Key-quest group for it':''}. ${qs.some(q=>q.type==='Urgent')?'Only the Urgent quest is marked.':'Nothing here is needed to move on.'}`;
+ return '';}
+function qOpen(u){if(!u)return '';return `<br><span class="tiny muted">Requirement MR ${u.req}${u.after?` · opens after you clear: ${u.after.map(esc).join(', ')}`:u.how==='random'?' · appears at random after a hunt (random unlock table)':u.how==='dialogue'?' · opens through an NPC dialogue':' · the unlock tables do not list it'}</span>`;}
+function qRow(q,batch){return `<tr><td><b>${esc(q.name)}</b>${q.wiki_name?` <span class="tiny muted">(wiki spells it "${esc(q.wiki_name)}")</span>`:''}${qOpen(q.unlock)}</td><td>${q.type==='Urgent'?'<span class="pill shu">Urgent</span>':q.type==='Key'?`<span class="pill">Key${batch?' · batch '+batch:''}</span>`:'<span class="pill kin">Optional</span>'}</td><td class="small">${linkMonsters(q.goal)}</td><td class="small">${esc(q.where)}</td></tr>`;}
+R.quests=()=>{const ranks=['Village','Hub','Master Rank'];const L=D.quests.filter(q=>q.rank===QR);const stars=[...new Set(L.map(q=>q.star))].sort((a,b)=>a-b);const G=D.mr_gates||{};
+ const head='<thead><tr><th>Quest</th><th>Type</th><th>Goal</th><th>Where</th></tr></thead>';
+ return sec('Key & Urgent quests','The quests that move you up a star, per the Monster Hunter Wiki quest pages; every name is checked against the game files\' quest list, and the Master Rank Key quests match the game files\' own Key-quest groups. Clear enough of a star\'s Key quests to unlock its Urgent quest, then clear the Urgent quest. See <a href="#rank">How to raise your rank</a>.')+
+ `<div class="tabs" data-set="QR">${ranks.map(r=>`<button data-v="${r}" class="${QR===r?'on':''}">${r}${r==='Hub'?' (LR + HR)':''}</button>`).join('')}</div>
+ ${stars.map(s=>{const qs=L.filter(q=>q.star===s);const main=qs.filter(q=>q.type!=='Optional').sort((a,b)=>(a.type==='Urgent')-(b.type==='Urgent'));const opt=qs.filter(q=>q.type==='Optional').sort((a,b)=>a.unlock&&b.unlock?(a.unlock.req-b.unlock.req)||((a.unlock.after||[]).length-(b.unlock.after||[]).length):0);const path=opt.some(q=>q.unlock);
+  const batch=q=>{if(QR!=='Master Rank'||!G[s])return 0;const i=G[s].findIndex(g=>g.quests.includes(q.name));return i<0?0:i+1;};
+  return `<h3 style="margin:18px 0 4px">${esc(QR)} ${s}★</h3><p class="small muted" style="margin:0 0 8px">${starNeed(QR,s,qs)}</p>
+  ${main.length?`<div class="tablewrap"><table>${head}<tbody>${main.map(q=>qRow(q,batch(q))).join('')}</tbody></table></div>`:''}
+  ${path?`<p class="small" style="margin:6px 0">How the ${opt.length} other ${esc(QR)} ${s}★ quests open, from the game files (as MHRice shows them): each quest's MR requirement, then the quests you must clear first, a random unlock, or an NPC dialogue. Sorted by requirement, then by fewest quests to clear first.</p>`:''}
+  ${opt.length?`<details class="more"${path?' open':''}><summary>${opt.length} other quests at ${esc(QR)} ${s}★ (not Key or Urgent)</summary><div class="tablewrap"><table>${head}<tbody>${opt.map(q=>qRow(q,0)).join('')}</tbody></table></div></details>`:''}`;}).join('')}
+ <p class="tiny muted">Source pages: ${[...new Set(D.quests.map(q=>q.src))].map(s=>`<a href="https://monsterhunter.fandom.com/wiki/${encodeURIComponent(s.replace(/ /g,'_'))}" target="_blank" rel="noopener">${esc(s)}</a>`).join(' · ')}; Master Rank Key-quest batches from the game files' quest unlock table (via MHRice).</p>`;};
+function linkMonsters(t){let s=esc(t);D.monsters.slice().sort((a,b)=>b.name.length-a.name.length).forEach(m=>{const re=new RegExp('(^|[^\\w>])('+m.name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')(?![\\w<])');if(re.test(s))s=s.replace(re,`$1<a class="lk" href="#monster/${m.slug}">$2</a>`);});return s;}
+
+// ---------- anomaly
+R.anomaly=()=>{const A=D.monsters.filter(m=>m.afflicted).sort((a,b)=>a.afflicted[1]-b.afflicted[1]);
+ return sec('Anomaly research','Master Rank post-game. The Afflicted ranks, each Afflicted monster with the rank and Investigation level where it first appears Afflicted, and Qurious crafting. How-tos: <a href="#anomaly-howto">climb Investigations</a> · <a href="#qurious">Qurious craft</a>.')+
+ `<div class="card" style="margin-bottom:14px"><h3>What A1, A2 … mean</h3><p class="small">A1 to A${(D.aranks||[]).length} are the Afflicted ranks (A★): the star rank of Anomaly Quests and Investigations. <b>MR</b> = Master Rank, <b>AR</b> = your Anomaly Research level. <b>Lv</b> = the level of one Anomaly Investigation (1 to 300), a separate number from AR.</p>
+ <div class="tablewrap"><table><thead><tr><th>Rank</th><th>Anomaly Quests open at</th><th>Investigations open at</th><th>Lowest Investigation level in its material table</th></tr></thead><tbody>${(D.aranks||[]).map(r=>`<tr><td><b>${esc(r.rank)}★</b></td><td>${esc(r.quest||'–')}</td><td>${esc(r.inv||'–')}</td><td>${r.lv!=null?'Lv'+r.lv:'–'}</td></tr>`).join('')}</tbody></table></div>
+ <p class="tiny muted">Monster Hunter Wiki, <a href="https://monsterhunter.fandom.com/wiki/Afflicted_Monsters" target="_blank" rel="noopener">Afflicted Monsters</a> (material table). "–" = the wiki gives none.</p></div>
+ <div class="tablewrap"><table><thead><tr><th>Monster</th><th>Afflicted from</th><th>Investigation maps</th></tr></thead><tbody>${A.map(m=>`<tr><td>${img(m.icon)} ${monLink(m.slug)}</td><td>${esc(m.afflicted[0])} (${m.afflicted[1]?'Investigation level '+m.afflicted[1]:'any Investigation level'})</td><td class="small">${esc(m.anomaly_maps||'')}</td></tr>`).join('')}</tbody></table></div>
+ <p class="tiny muted">Game files via MHRice (monster pages, "Anomaly investigation": "Appear as afflicted at A3 (Lv21)" is shown as A3, Investigation level 21). ${A.length} of ${D.monsters.length} monsters have an Afflicted level.</p>
+ ${sec('Qurious crafting costs for skills','Armor Qurious crafting can add a skill for this many points (game files). Sorted cheapest first.')}
+ <div class="chips">${D.skills.filter(s=>s.qurious).sort((a,b)=>a.qurious-b.qurious||a.name.localeCompare(b.name)).map(s=>`<span class="chip lk" data-skill="${s.id}">${esc(s.name)} <b>${s.qurious}</b></span>`).join('')}</div>`;};
+
+// ---------- buddies
+let BK='palico',BQ='',BN=40;
+const BKIND={palico:['Palico weapons','weapon'],palamute:['Palamute weapons','weapon'],palico_armor:['Palico armor','armor'],palamute_armor:['Palamute armor','armor']};
+function buddyLine(x){return BKIND[BK][1]==='weapon'?`${esc(x.range)} · ${x.atk.join(' / ')} atk${x.el[0]&&x.el[0]!=='None'?' · '+esc(x.el[0])+' '+x.el[1].join('/'):''}${x.aff?' · '+x.aff+'%':''}`:`${esc(x.part)} · ${x.def} def · ${esc(x.series)}`;}
+function buddyCard(kind,i){const x=((D.buddies||{})[kind]||[])[i];if(!x)return '<p>Not found.</p>';const w=BKIND[kind][1]==='weapon';
+ const kv=w?[['Rarity',x.rare],['Range type',esc(x.range)],['Attack (melee / ranged)',x.atk.join(' / ')+' <span class="tiny muted">'+esc(x.type)+'</span>'],['Element',x.el[0]&&x.el[0]!=='None'?elChip(x.el[0],x.el[1].join(' / ')):'none'],['Affinity',x.aff+'%'],['Defense bonus',x.def||0]]
+  :[['Rarity',x.rare],['Part',esc(x.part)],['Series',esc(x.series)],['Defense',x.def],['Resistances',ELS.map((e,k)=>elChip(e,x.res[k])).join(' ')]];
+ return `<div class="ic-head">${img(x.img)}<div><h2 style="margin:0">${esc(x.name)}</h2><div class="pills"><span class="pill shu">${esc(BKIND[kind][0].replace(/s$/,''))}</span><span class="pill">Rarity ${x.rare}</span></div></div></div>
+ <dl class="kv">${kv.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
+ <div class="isec"><h4>How to get it</h4>${(x.mats||[]).length?`<p class="small">${x.mats.map(m=>`<span class="mat">${IT[m.id]?img(IT[m.id].img):''}${itemLink(m.id)} x${m.n}</span>`).join('')}</p>`:'<p class="small muted">No forge recipe in the data (event, DLC or default gear).</p>'}</div><p class="src">Game files via MHRice.</p>`;}
+R.buddies=()=>{const B=D.buddies||{};const I=D.buddy_info||{types:[],skills:{}};const L0=(B[BK]||[]).map((x,i)=>[x,i]);
+ const L=L0.filter(([x])=>!BQ||(x.name+' '+(x.series||'')).toLowerCase().includes(BQ)).sort((a,b)=>b[0].rare-a[0].rare||((b[0].atk||[b[0].def])[0]-(a[0].atk||[a[0].def])[0]));
+ const fx=k=>srcLine(['fextra:'+k]);
+ return sec('Palico & Palamute',`Your two hunting buddies: Palico support types and moves, buddy skills, and all buddy gear from the game files (${(B.palico||[]).length} Palico and ${(B.palamute||[]).length} Palamute weapons, ${(B.palico_armor||[]).length+(B.palamute_armor||[]).length} armor pieces). How-to: <a href="#buddies-howto">set up and train your buddies</a>.`)+
+ sec('Palico support types','Each Palico has one support type, which sets its support moves. The five types are confirmed by the game\'s own request text ("... with a Healer-type Palico ..."); descriptions and move lists come from the Fextralife Rise wiki.')+
+ `<div class="grid wide top">${I.types.map(t=>`<div class="card"><h3>${esc(t.name)}${t.game&&t.game!==t.name?` <span class="tiny muted">(game text: ${esc(t.game)})</span>`:''}</h3><p class="small">${esc(t.desc)}</p><div class="isec"><h4>Support moves</h4><div class="chips">${t.moves.map(m=>`<span class="chip">${esc(m)}</span>`).join('')}</div></div></div>`).join('')}</div>
+ <p>${fx('Support_Moves')}</p>
+ ${sec('Buddy skills','Skills you teach Palicoes and Palamutes at the Buddy Expert; each uses Skill Memory.')}
+ <div class="grid top">${Object.entries(I.skills||{}).map(([g,l])=>`<div class="card"><h3>${esc(g)}</h3><div class="chips">${l.map(n=>`<span class="chip">${esc(n)}</span>`).join('')}</div></div>`).join('')}</div>
+ <p>${fx('Buddy_Skills')}</p>
+ ${sec('Buddy gear','Game files. Highest rarity first. Tap a card for its stats and materials.')}
+ <div class="tabs" data-set="BK">${Object.keys(BKIND).map(k=>`<button data-v="${k}" class="${BK===k?'on':''}">${BKIND[k][0]} <span class="tiny">${(B[k]||[]).length}</span></button>`).join('')}</div>
+ <div class="filters"><input id="bq" type="search" placeholder="Filter by name or series" value="${esc(BQ)}" aria-label="Filter buddy gear"><span class="small muted">${L.length} shown</span></div>
+ <div class="grid">${L.slice(0,BN).map(([x,i])=>`<div class="card bcard" data-buddy="${BK}:${i}">${img(x.img,'',x.name)}<span><b>${esc(x.name)}</b><span class="tiny muted">Rarity ${x.rare} · ${buddyLine(x)}</span></span></div>`).join('')}</div>
+ ${L.length>BN?`<button class="more-btn" data-bmore="1">Show more (${L.length-BN} left)</button>`:''}
+ ${((D.topics||{})['topic:buddies']||[]).length?sec('Watch','Buddy setup videos (dated).')+`<div class="grid wide">${D.topics['topic:buddies'].map(vidCard).join('')}</div>`:''}`;};
+
+// ---------- endemic + petalace + kinsects
+R.endemic=()=>{const G=[...new Set(D.endemic.map(e=>e.group))];
+ return sec('Endemic life','From the Monster Hunter Wiki endemic life lists (Rise and Sunbreak), with the game icon the wiki shows for each. Spiribirds raise your health, stamina, attack or defense; your Petalace sets the maximum boost. Where the wiki text says what a creature does for you, that sentence is shown first as its Effect.')+
+ G.map(g=>`<h3 style="margin:18px 0 8px">${esc(g)}</h3><div class="grid wide top">${D.endemic.filter(e=>e.group===g).map(e=>`<div class="card ecard">${img(e.img,'',e.name)}<div><h3 style="font-size:1.05rem;margin-bottom:.2em">${esc(e.name)}${e.sunbreak?'':' <span class="tiny muted">(base game list)</span>'}</h3>${e.effect?`<p class="small" style="margin:0"><b>Effect:</b> ${esc(e.effect)}</p>`:''}<p class="small${e.effect?' muted':''}" style="margin:${e.effect?'.3em':'0'} 0 0">${esc(e.effect?e.desc.replace(e.effect,'').trim():e.desc)}</p>${e.where?`<p class="tiny muted" style="margin:.3em 0 0">Found in: ${esc(e.where)}</p>`:''}</div></div>`).join('')}</div>`).join('')+
+ sec('Petalaces','Game files. Max = the most each stat can rise from Spiribirds with this Petalace (health, stamina, attack, defense); per bird = gain from one Spiribird.')+
+ `<div class="grid top">${(D.petalace||[]).map(p=>`<div class="card"><div class="ic-head" style="margin:0;padding:0">${img(p.img,'',p.name)}<div><h3 style="margin:0;font-size:1.05rem">${esc(p.name)}</h3><span class="tiny muted">Rarity ${p.rare}</span></div></div><p class="small" style="margin:.6em 0 0"><b>Max</b> <span class="muted">(health / stamina / attack / defense)</span>: ${p.limit.slice(0,4).join(' / ')}<br><b>Per bird:</b> ${p.per_bird.join(' / ')}</p></div>`).join('')}</div>
+ ${sec('Kinsects','Insect Glaive kinsects (game files, with the labels MHRice prints): attack type (Severing or Blunt), kinsect type, bonus and rarity.')}<div class="grid">${(D.kinsects||[]).map(k=>`<div class="card bcard" style="cursor:default">${img(k.img,'',k.name)}<span><b>${esc(k.name)}</b><span class="tiny muted">${esc(k.atk_type)} · ${esc(k.kind)} type · rarity ${k.rare}${k.bonus?'<br>Bonus: '+esc(k.bonus):''}</span></span></div>`).join('')}</div>`;};
+
+// ---------- tiers
+R.tiers=()=>{const T=D.tiers||{};
+ return sec('Tier list','Status: <b style="color:var(--sakura)">'+esc(T.status||'')+'</b>')+
+ `<div class="card"><p>${esc(T.why||'')}</p><p class="small muted">Rule used: a tier or "best" claim needs two or more agreeing sources dated within the last ${T.window_days} days (on or after ${esc(T.cutoff)}). Found inside that window: ${(T.recent||[]).length}.</p></div>
+ ${sec('Published weapon tier lists (dated, not current)','Found by the video search; not watched or checked by this guide. Watch them for reasoning, not as a current ranking.')}
+ <div class="grid wide">${(T.lists||[]).map(v=>`<div class="card">${vidInner(v)}<p class="tiny muted">Uploaded ${esc(v.date)}. ${v.date>=(M.last_content&&M.last_content.date||'9')?'After':'Before'} the last content update (${esc(M.last_content&&M.last_content.date||'?')}).</p></div>`).join('')}</div>
+ ${sec('What to use instead','Data-backed choices in this guide')}
+ <ul class="small"><li>Monster cards rank elements by the monster's own hitzone values.</li><li>Each weapon page lists Game8\'s Low, High and Master Rank builds with their dates (one source each, so not called best).</li><li>Builds show the skills that two or more dated sources have in common for the same weapon. The sources are from different patches, so this is not a current meta claim.</li></ul>`;};
+
+// ---------- videos
+function vidInner(v){return `<div class="vid" data-vid="${esc(v.videoId)}" data-title="${esc(v.title)}" style="padding:0"><span class="play"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span><b>${esc(v.title)}</b><span class="tiny muted">${esc(v.channel)} · ${esc(v.date)}${v.duration?' · '+Math.round(v.duration/60)+' min':''}</span></span></div>`;}
+function vidCard(v){return `<div class="card">${vidInner(v)}</div>`;}
+// how old the videos are: none is recent, which the page says in so many words (dates from the video data)
+function vidAge(T){const A=[...Object.values(T).flat(),...D.weapon_types.flatMap(t=>[...(t.videos||[]),...(t.builds||[])])].filter(v=>v&&v.date);if(!A.length)return '';
+ const newest=A.map(v=>v.date).sort().pop(),cut=(D.tiers||{}).cutoff||'',lp=(M.last_patch||{}).date||'';
+ const inWin=A.filter(v=>cut&&v.date>=cut).length,afterPatch=A.filter(v=>lp&&v.date>=lp).length;
+ return `<div class="card"><p class="small" style="margin:0"><b>${inWin?`Only ${inWin} of these ${A.length} videos ${inWin>1?'are':'is'} recent.`:'None of these videos is recent.'}</b> The newest is from ${esc(newest)}; ${inWin} of ${A.length} are from the last ${(D.tiers||{}).window_days||60} days (on or after ${esc(cut)}). ${afterPatch} were uploaded after the last patch (Ver.${esc((M.last_patch||{}).ver||'')}, ${esc(lp)}); the rest may describe an earlier title update. The Steam news feed shows no later patch.</p></div>`;}
+R.videos=()=>{const T=D.topics||{};const names={'topic:start':'Starting out / coming back','topic:wirebug':'Wirebugs','topic:anomaly':'Anomaly Investigations','topic:qurious':'Qurious crafting','topic:buddies':'Buddies','topic:rampage':'Rampage','topic:decorations':'Decorations & melding','topic:tierlist':'Tier lists'};
+ return sec('Videos',`Found by a YouTube search on ${esc(M.videos_searched)}: title must name the topic and the game, longer than 2 minutes, one per channel, newest first. Guides since ${esc((M.guide_min||'').replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3'))} (Sunbreak release); builds since ${esc((M.build_min||'').replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3'))}. Not hand-reviewed. They play here from youtube-nocookie.com when you are online.`)+vidAge(T)+
+ Object.keys(names).filter(k=>T[k]&&T[k].length).map(k=>`<h3 style="margin:18px 0 8px">${names[k]}</h3><div class="grid wide">${T[k].map(vidCard).join('')}</div>`).join('')+
+ sec('Per weapon','Guides and builds are on each weapon page.')+`<div class="chips">${D.weapon_types.map(t=>`<a class="chip" href="#weapon/${t.key}">${esc(t.name)} · ${(t.videos||[]).length+(t.builds||[]).length}</a>`).join('')}</div>`;};
+
+// ---------- sources
+R.sources=()=>{const S=D.sources||{};const F=M.fetch||{};
+ const nW=D.weapon_types.reduce((a,t)=>a+t.count,0);
+ return sec('Sources & method','Every fact comes from a cached pull in data/raw/ (fetch log with URL and date in data/raw/_fetch_log.json).')+
+ `<div class="tablewrap"><table><thead><tr><th>Source</th><th>What it gives</th></tr></thead><tbody>
+ <tr><td><a href="https://mhrise.mhrice.info/" target="_blank" rel="noopener">MHRice</a> data export (mhrice.json) and monster pages, MHRice build ${esc(M.mhrice&&M.mhrice.updated)}</td><td>Weapons, armor, skills, decorations, Rampage skills, items, buddy gear, Petalaces, kinsects, Hunter's Notes text, Switch Skill names; monster hitzones, parts, ailments, rewards, Afflicted levels; bowgun ammo and bow charge shots (read from each bowgun and bow page)</td></tr>
+ <tr><td><a href="https://monsterhunter.fandom.com/" target="_blank" rel="noopener">Monster Hunter Wiki</a> (MediaWiki API)</td><td>Switch Skill descriptions and unlocks, Key/Urgent quest lists, endemic life, Wirebug controls, Afflicted/Risen/Apex/Rampage background, Qurious crafting rules, sharpness and status-effect rules</td></tr>
+ <tr><td><a href="https://store.steampowered.com/news/app/1446780" target="_blank" rel="noopener">Official Steam news feed</a> (Capcom)</td><td>Patch history and the game version in the header (only the publisher's own posts are kept)</td></tr>
+ <tr><td><a href="https://game8.co/games/Monster-Hunter-Rise/archives/325113" target="_blank" rel="noopener">Game8</a> build pages (${Object.keys((D.game8||{}).pages||{}).length})</td><td>Low, High and Master Rank builds per weapon: weapon, armor pieces, decorations, talisman and skills, with each page's publish and update dates. Every name is matched to the game files; builds with a name the game files do not have are left out</td></tr>
+ <tr><td><a href="https://monsterhunterrise.wiki.fextralife.com/Buddies" target="_blank" rel="noopener">Fextralife Monster Hunter Rise wiki</a> (6 buddy pages, ${D.weapon_types.reduce((a,t)=>a+t.switch.filter(x=>x.fx_url).length,0)} Switch Skill entries)</td><td>Palico support types and support moves, buddy skills, Buddy Dojo training, buddy rules (the Monster Hunter Wiki has no Rise buddy pages); the five support types are cross-checked with the game's own request text. Also one page per Sunbreak Switch Skill and the 14 weapon pages: Switch controls, and descriptions the Monster Hunter Wiki leaves blank (each page must name the same weapon)</td></tr>
+ <tr><td><a href="https://monsterhunter.fandom.com/" target="_blank" rel="noopener">Monster Hunter Wiki</a> endemic life tables</td><td>The endemic life icons (the game's icons as the wiki shows them)</td></tr>
+ <tr><td>YouTube (yt-dlp search, captions only)</td><td>Videos and the skill names in build videos</td></tr></tbody></table></div>
+ <div class="grid two" style="margin-top:14px"><div class="card"><h3>Counts</h3><dl class="kv"><dt>Monsters</dt><dd>${D.monsters.length}</dd><dt>Weapons</dt><dd>${n0(nW)} in 14 types</dd><dt>Armor</dt><dd>${D.armor.filter(a=>!a.event).length} sets, ${D.armor.filter(a=>!a.event).reduce((a,s)=>a+s.pieces.length,0)} pieces (+ ${D.armor.filter(a=>a.event).length} event sets with no stats)</dd><dt>Skills</dt><dd>${D.skills.length}</dd><dt>Decorations</dt><dd>${D.decos.length} + ${D.rdecos.length} Rampage</dd><dt>Rampage skills</dt><dd>${D.rampage.length}</dd><dt>Items shown</dt><dd>${Object.keys(D.items).length}</dd><dt>Key/Urgent quests</dt><dd>${D.quests.filter(q=>q.type!=='Optional').length} (+ ${D.quests.filter(q=>q.type==='Optional').length} Optional)</dd><dt>Game8 builds</dt><dd>${D.weapon_types.reduce((a,t)=>a+Object.values(t.g8||{}).reduce((b,l)=>b+l.length,0),0)} (${(D.game8||{}).dropped||0} left out: a piece not in the game files or with no stats there)</dd><dt>Endemic life</dt><dd>${D.endemic.length}</dd><dt>Buddy gear</dt><dd>${Object.values(D.buddies||{}).reduce((a,l)=>a+l.length,0)}</dd><dt>Requests logged</dt><dd>${n0(F.requests)} (${esc(F.first)} to ${esc(F.last)})</dd></dl></div>
+ <div class="card"><h3>Patch history (official)</h3><table><tbody>${(M.patches||[]).map(p=>`<tr><td>${esc(p.date)}</td><td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a></td></tr>`).join('')}</tbody></table></div></div>
+ <div class="card" style="margin-top:14px"><h3>What is not verified or missing</h3><ul class="small">
+ <li>No tier list or "best build" is stated: no source inside the last 60 days exists (see <a href="#tiers">Tier list</a>).</li>
+ <li>Video skill lists come from automatic YouTube captions and keep only skills said at least twice; a misheard skill is missing, and a skill a creator rejects twice is still listed. Full loadouts come from Game8 instead.</li>
+ <li>Game8 builds are one site's picks. Most stages were written for earlier title updates; the page dates are shown. ${(D.game8||{}).dropped||0} builds are left out because a piece on the page is not in the game files, or is an event set with no defense or skills there.</li>
+ <li>The game files hold only Switch Skill names (no description text). ${D.weapon_types.reduce((a,t)=>a+t.switch.filter(x=>x.desc_src==='fextra').length,0)} Sunbreak Switch Skills have no text on the Monster Hunter Wiki or in Hunter's Notes; their descriptions come from the Fextralife wiki alone, and are marked so. No pulled source lists how the Sunbreak Switch Skills unlock.</li>
+ <li>Village 6★ and Master Rank 6★ have no Key quests on the wiki; for Master Rank the game files agree (no Key-quest group at 6★). Their other quests are listed as Optional.</li>
+ <li>The "highest numbers per rank" list on each weapon page uses this guide's own formula (attack x (1 + 0.25 x affinity%)); it is not a build and ignores sharpness, slots and Rampage skills.</li>
+ <li>Every how-to line that cites a source quotes it; the build checks each quote word for word. Lines marked Advice are this guide's own advice.</li>
+ <li>Buddy mechanics come from one fan wiki (Fextralife); only the five support type names are confirmed by the game files.</li>
+ <li>Part names that exist only as internal Japanese names in the data are counted but not shown.</li>
+ <li>Bow coatings are not shown: the data export stores them as unnamed flags.</li>
+ <li>Button prompts are the Nintendo Switch defaults from the game text; PC uses your own bindings.</li>
+ <li>"Rank" of a weapon is derived from its rarity using the rarity bands of the regular armor (event and collab sets carry rarities outside their rank and are left out): rarity 1-3 Low, 4-7 High, 8-10 Master Rank.</li></ul></div>
+ <details class="more"><summary>Every source a how-to line cites (${Object.keys(S).length})</summary><div><ul class="small">${Object.entries(S).map(([k,s])=>`<li><code>${esc(k)}</code>: ${s.url&&s.url[0]!=='#'?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)}</li>`).join('')}</ul></div></details>
+ <p class="small muted">Fan-made guide, not affiliated with Capcom. Pictures come from the game files via MHRice and the official Steam key art; Capcom owns them (list with source URLs in assets/manifest.json).</p>`;};
+
+// ---------- item card
+function itemCard(id){const i=IT[id];if(!i)return '';
+ const usedW=[],usedA=[];
+ D.armor.forEach(a=>a.pieces.forEach(p=>{if(p.mats.some(m=>m.id===i.id))usedA.push(p.name);}));
+ if(WD)Object.entries(WD).forEach(([k,L])=>L.forEach(w=>{if((w.forge||[]).concat(w.upgrade||[]).some(m=>m.id===i.id))usedW.push([k,w]);}));
+ const usedD=D.decos.filter(d=>d.mats.some(m=>m.id===i.id));
+ return `<div class="ic-head">${img(i.img)}<div><h2 style="margin:0">${esc(i.name)}</h2><div class="pills"><span class="pill">Rarity ${esc(i.rare)}</span>${i.sell?`<span class="pill kin">Sells for ${n0(i.sell)}z</span>`:''}</div></div></div>
+ <p class="small muted">${esc(i.desc)}</p>
+ <div class="isec"><h4>Where it drops</h4>${i.from.length?`<p class="small">${i.from.map(([s,r])=>`${monLink(s)} <span class="tiny muted">${r.join('/')}</span>`).join(', ')}</p>`:'<p class="small muted">Not a monster reward in the data (gathered, bought or traded).</p>'}</div>
+ <div class="isec"><h4>Used for</h4><p class="small">${usedA.length?`<b>Armor (${usedA.length}):</b> ${usedA.slice(0,12).map(n=>`<span class="lk" data-piece="${esc(n)}">${esc(n)}</span>`).join(', ')}${usedA.length>12?' …':''}<br>`:''}${usedW.length?`<b>Weapons (${usedW.length}):</b> ${usedW.slice(0,12).map(([k,w])=>`<span class="lk" data-w="${k}:${w.id}">${esc(w.name)}</span>`).join(', ')}${usedW.length>12?' …':''}<br>`:(WD?'':'<span class="muted">Open any weapon page once to include weapon recipes here.</span><br>')}${usedD.length?`<b>Decorations:</b> ${usedD.map(d=>esc(d.name)).join(', ')}`:''}${!usedA.length&&!usedW.length&&!usedD.length&&WD?'<span class="muted">No armor, weapon or decoration recipe uses it.</span>':''}</p></div><p class="src">Game files via MHRice.</p>`;}
+
+// ---------- search
+const IDX=[];
+D.monsters.forEach(m=>IDX.push({t:m.name,k:'Monster',go:'monster/'+m.slug,img:m.icon,x:m.type}));
+D.weapon_types.forEach(t=>IDX.push({t:t.name,k:'Weapon type',go:'weapon/'+t.key,img:t.img,x:(t.switch||[]).map(s=>s.name).join(' ')+' '+t.notes.moves.join(' ')}));
+D.weapon_types.forEach(t=>(t.switch||[]).forEach(s=>IDX.push({t:s.name,k:'Switch Skill · '+t.name,go:'weapon/'+t.key,x:''})));
+D.skills.forEach(s=>IDX.push({t:s.name,k:'Skill',skill:s.id,img:s.img,x:s.desc}));
+D.decos.forEach(d=>IDX.push({t:d.name,k:'Decoration · slot '+d.slot,skill:d.skills[0]&&d.skills[0].id,img:d.img,x:''}));
+D.armor.forEach(a=>{IDX.push({t:a.name+' set',k:'Armor set · '+a.rank,go:'armor',aq:a.name,img:a.pieces[0].img,x:''});a.pieces.forEach(p=>IDX.push({t:p.name,k:'Armor · '+a.rank,piece:p.name,img:p.img,x:''}));});
+Object.values(D.items).forEach(i=>IDX.push({t:i.name,k:'Item',item:i.id,img:i.img,x:''}));
+D.rampage.forEach(r=>r.weapons&&IDX.push({t:r.name,k:'Rampage skill',go:'rampage',x:r.desc}));
+D.quests.forEach(q=>IDX.push({t:q.name,k:q.type+' quest · '+q.rank+' '+q.star+'★',go:'quests',qr:q.rank,x:q.goal}));
+D.endemic.forEach(e=>IDX.push({t:e.name,k:'Endemic life',go:'endemic',img:e.img,x:e.desc}));
+Object.entries(D.buddies||{}).forEach(([k,L])=>L.forEach((x,i)=>IDX.push({t:x.name,k:BKIND[k][0].replace(/s$/,''),buddy:k+':'+i,img:x.img,x:x.series||''})));
+((D.buddy_info||{}).types||[]).forEach(t=>{IDX.push({t:t.name+' Palico',k:'Palico support type',go:'buddies',x:t.moves.join(' ')});t.moves.forEach(m=>IDX.push({t:m,k:'Support move · '+t.name,go:'buddies',x:''}));});
+(D.petalace||[]).forEach(p=>IDX.push({t:p.name,k:'Petalace',go:'endemic',img:p.img,x:''}));
+(D.kinsects||[]).forEach(k=>IDX.push({t:k.name,k:'Kinsect',go:'endemic',img:k.img,x:''}));
+NAV.forEach(([g,l])=>l.forEach(([id,t])=>IDX.push({t,k:'Section',go:id,x:g})));
+howtos.forEach(s=>IDX.push({t:s.title,k:'How-to',go:s.id,x:(s.steps||s.paras||[]).map(p=>p.t+" "+(p.note||"")).join(' ')}));
+let WIDX=false;
+function addWeaponIdx(){if(WIDX||!WD)return;WIDX=true;Object.entries(WD).forEach(([k,L])=>L.forEach(w=>IDX.push({t:w.name,k:WT[k].name+' · '+w.rank,w:k+':'+w.id,img:w.img,x:''})));}
+const norm=s=>String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9+ ]/g,' ').replace(/\s+/g,' ');
+let hits=[],sel=0;
+function doSearch(q){const r=$('#res');q=norm(q).trim();if(!q){r.classList.remove('on');return;}
+ if(!WD&&q.length>=3&&!window.__wl){window.__wl=1;const s=document.createElement('script');s.src='data/weapons.js?v=2026-11-26-4363226';s.onload=()=>{WD=(window.MHW||{}).weapons||{};addWeaponIdx();doSearch($('#q').value);};document.head.appendChild(s);}
+ const words=q.split(' ');
+ hits=IDX.map(e=>{const t=norm(e.t),x=norm(e.x||'');let sc=0;if(t===q)sc=100;else if(t.startsWith(q))sc=60;else if(t.includes(q))sc=40;else if(words.every(w=>t.includes(w)))sc=30;else if(words.every(w=>t.includes(w)||x.includes(w)))sc=8;return [sc,e];}).filter(a=>a[0]>0).sort((a,b)=>b[0]-a[0]||a[1].t.length-b[1].t.length).slice(0,16).map(a=>a[1]);
+ sel=0;r.innerHTML=hits.length?hits.map((e,i)=>`<div class="${i===0?'sel':''}" data-i="${i}" role="option">${e.img?img(e.img):'<span style="width:24px"></span>'}<span>${esc(e.t)}</span><i>${esc(e.k)}</i></div>`).join(''):'<div class="none">No match. Try a monster, weapon, skill or item name.</div>';r.classList.add('on');}
+function goHit(e){if(!e)return;$('#res').classList.remove('on');$('#q').value='';$('#q').blur();$('#side').classList.remove('open');
+ if(e.item!=null)openModal(itemCard(e.item));else if(e.buddy){const [k,i]=e.buddy.split(':');openModal(buddyCard(k,+i));}else if(e.skill!=null)openModal(skillCard(e.skill));else if(e.piece)openModal(pieceCard(e.piece));else if(e.w)openWeapon(e.w);
+ else{if(e.aq){AQ=e.aq.toLowerCase();ARK='all';ASK='';}if(e.qr)QR=e.qr;if(location.hash==='#'+e.go)render();else location.hash=e.go;}}
+$('#q').addEventListener('input',e=>doSearch(e.target.value));
+$('#q').addEventListener('keydown',e=>{const r=$('#res');if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!hits.length)return;sel=(sel+(e.key==='ArrowDown'?1:hits.length-1))%hits.length;[...r.children].forEach((c,i)=>c.classList.toggle('sel',i===sel));}else if(e.key==='Enter'){goHit(hits[sel]);}else if(e.key==='Escape'){r.classList.remove('on');}});
+$('#res').addEventListener('mousedown',e=>{const d=e.target.closest('[data-i]');if(d){e.preventDefault();goHit(hits[+d.dataset.i]);}});
+document.addEventListener('click',e=>{if(!e.target.closest('.search'))$('#res').classList.remove('on');});
+
+// ---------- modal
+let lastFocus=null;
+function openModal(html,wide){lastFocus=document.activeElement;$('#mbody').innerHTML=html;$('#modal .box').classList.toggle('wide',!!wide);$('#modal').classList.add('on');$('#modal .box').scrollTop=0;$('#modal .x').focus();}
+function closeModal(){if(!$('#modal').classList.contains('on'))return;$('#modal').classList.remove('on');$('#mbody').innerHTML='';if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+function openWeapon(kid){const [k,id]=kid.split(':');if(!WD){needWeapons(()=>{});const iv=setInterval(()=>{if(WD){clearInterval(iv);openModal(weaponCard(k,+id));}},50);return;}openModal(weaponCard(k,+id));}
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal'||e.target.closest('.x'))closeModal();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+function playVideo(id,title){openModal(`<h3 style="margin-right:30px">${esc(title)}</h3><div style="position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><p class="small"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(id)}" target="_blank" rel="noopener">Open on YouTube</a> <span class="muted">(needs internet)</span></p>`,true);}
+
+// ---------- clicks + routing
+document.addEventListener('click',e=>{
+ const it=e.target.closest('[data-item]');if(it){e.preventDefault();openModal(itemCard(+it.dataset.item));return;}
+ const sk=e.target.closest('[data-skill]');if(sk&&sk.dataset.skill!==''){e.preventDefault();openModal(skillCard(+sk.dataset.skill));return;}
+ const pc=e.target.closest('[data-piece]');if(pc){e.preventDefault();openModal(pieceCard(pc.dataset.piece));return;}
+ const w=e.target.closest('[data-w]');if(w){e.preventDefault();openWeapon(w.dataset.w);return;}
+ const bd=e.target.closest('[data-buddy]');if(bd){e.preventDefault();const [k,i]=bd.dataset.buddy.split(':');openModal(buddyCard(k,+i));return;}
+ const v=e.target.closest('[data-vid]');if(v){playVideo(v.dataset.vid,v.dataset.title);return;}
+ const as=e.target.closest('[data-armorskill]');if(as){ASK=as.dataset.armorskill;AQ='';ARK='all';AN=40;closeModal();if(location.hash==='#armor'){e.preventDefault();render();}return;}
+ const j=e.target.closest('[data-jump]');if(j){e.preventDefault();const t=document.getElementById(j.dataset.jump);if(t)t.scrollIntoView({behavior:'smooth'});return;}
+ if(e.target.closest('[data-more]')){WN+=60;render(false);return;}
+ if(e.target.closest('[data-amore]')){AN+=40;render(false);return;}
+ if(e.target.closest('[data-smore]')){SN_+=40;render(false);return;}
+ if(e.target.closest('[data-bmore]')){BN+=40;render(false);return;}
+ const b=e.target.closest('.tabs[data-set] button');if(b){if(b.parentNode.dataset.set==='QR')QR=b.dataset.v;if(b.parentNode.dataset.set==='BK'){BK=b.dataset.v;BN=40;}render(false);}
+});
+function keepFocus(id,fn){const el=$('#'+id);const pos=el&&el.selectionStart;fn();render(false);const n=$('#'+id);if(n){n.focus();if(pos!=null&&n.setSelectionRange)n.setSelectionRange(pos,pos);}}
+main.addEventListener('input',e=>{const t=e.target,v=(t.value||'').toLowerCase();
+ if(t.id==='mq')keepFocus('mq',()=>{MQ=v;});else if(t.id==='wq')keepFocus('wq',()=>{WQ=v;WN=60;});else if(t.id==='aq')keepFocus('aq',()=>{AQ=v;AN=40;});else if(t.id==='sq')keepFocus('sq',()=>{SQ=v;SN_=40;});else if(t.id==='bq')keepFocus('bq',()=>{BQ=v;BN=40;});});
+main.addEventListener('change',e=>{const t=e.target;
+ if(t.id==='mtype'){MTYPE=t.value;render(false);}else if(t.id==='mel'){MEL=t.value;render(false);}else if(t.id==='wrk'){WRK=t.value;WN=60;render(false);}else if(t.id==='wel'){WEL=t.value;WN=60;render(false);}
+ else if(t.id==='wfin'){WFIN=t.checked;WN=60;render(false);}else if(t.id==='ark'){ARK=t.value;AN=40;render(false);}else if(t.id==='ask'){ASK=t.value;AN=40;render(false);}});
+$('#menuBtn').addEventListener('click',()=>$('#side').classList.toggle('open'));
+// phone: the home page's own search box hands over to the menu's search (same results list)
+document.addEventListener('input',e=>{if(e.target.id!=='hq')return;const v=e.target.value;e.target.value='';$('#side').classList.add('open');const q=$('#q');q.value=v;q.focus();doSearch(v);});
+$('#nav').addEventListener('click',e=>{if(e.target.closest('a'))$('#side').classList.remove('open');});
+
+let curRoute='';
+function render(top=true){const h=decodeURIComponent(location.hash.slice(1))||'home';const i=h.indexOf('/');const r=i<0?h:h.slice(0,i),arg=i<0?'':h.slice(i+1);
+ if(r!==curRoute&&r==='weapon'){WQ='';WRK='all';WEL='all';WFIN=false;WN=60;}
+ curRoute=r;
+ const own=typeof R[r]==='function';const f=own?R[r]:R.home;const cur=own?r:'home';
+ if(r==='weapon'&&!WD){needWeapons(()=>{});$('#nav').innerHTML=navHtml('weapons');return;}
+ if(WD)addWeaponIdx();
+ try{main.innerHTML=f(arg)+`<div class="notefoot">${$('#checked').innerHTML}<br>Fan-made guide, not affiliated with Capcom · <a href="#sources">Sources &amp; method</a></div>`;}
+ catch(err){main.innerHTML=`<p class="note">This section failed to draw: ${esc(err.message)}. <a href="#home">Home</a></p>`;console.error(err);}
+ const navKey=r==='monster'?'monsters':r==='weapon'?'weapons':cur;
+ $('#nav').innerHTML=navHtml(navKey);
+ if(top)window.scrollTo(0,0);
+ document.title=(r==='monster'&&MB[arg]?MB[arg].name+' · ':r==='weapon'&&WT[arg]?WT[arg].name+' · ':'')+'MH Rise + Sunbreak · Hunter\'s Scroll';}
+window.addEventListener('hashchange',()=>{closeModal();render();});
+render();
+if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js').catch(()=>{});}
+})();
+</script>
+</body>
+</html>

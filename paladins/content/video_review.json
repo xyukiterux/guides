@@ -1,0 +1,328 @@
+{
+ "checked": "2026-11-26",
+ "method": "Each candidate's YouTube chapter list, description, language and channel were read (yt-dlp metadata in data/raw/videos.json). Kept if the chapters or description show that it teaches its topic, not only gameplay, and it is in English and about Paladins. A video with no chapters and no real description is dropped, because there is nothing to check. Not watched in full: transcripts could not be fetched (YouTube answered HTTP 429). Review round 3 (2026-11-26): a second search with YouTube's 'this year' filter and more queries (fetch_videos.py --recent); a topic video must also be made on or after the oldest patch this guide reads (2024-01-24).",
+ "videos": {
+  "CMDmS8BDydw": {
+   "verdict": "drop",
+   "why": "Chapters are about Ranked drafting (meta, counter-picks, draft etiquette, mid-draft bans), not first steps, and it was made before 8.1 changed the Ranked rules, so it cannot go under Ranked either."
+  },
+  "Zs5aqxXLAj8": {
+   "verdict": "keep",
+   "why": "Chapter list is a set of general tips for any role.",
+   "covers": "team play, target priority, playing every champion, staggering damage, when to use abilities and the ultimate"
+  },
+  "Si_z0LRW09o": {
+   "verdict": "keep",
+   "why": "Chapter list walks through the main mode and each role.",
+   "covers": "Siege, map lanes, then one part each on Front Line, Damage, Flank and Support"
+  },
+  "Yx1OVWfOsIk": {
+   "verdict": "keep",
+   "why": "Chapter list is about building decks, using one champion as the example.",
+   "covers": "a standard deck, map-specific and counter decks, decks per Talent (Jenos as the example)"
+  },
+  "YcHNV0rOjIU": {
+   "verdict": "drop",
+   "why": "Chapters are two full gameplay matches with a promo; the tips are only in the commentary."
+  },
+  "R2F8Ya7ssCs": {
+   "verdict": "keep",
+   "why": "Chapter list covers installing a config file and the graphics settings.",
+   "covers": "installing a community config file, the graphics options, technical setup (a file edit, not an in-game setting)"
+  },
+  "aH2NtWCcqUk": {
+   "verdict": "drop",
+   "why": "No chapters, no description beyond hashtags: nothing to check what it rates or why."
+  },
+  "32oJEWIjI3Y": {
+   "verdict": "keep",
+   "why": "Chapter list rates champions by role; the description says it is the creator's own ranking.",
+   "covers": "the creator's own 2026 ranking of every champion, by role (an opinion)"
+  },
+  "2Zem3VayP-8": {
+   "verdict": "keep",
+   "why": "Description says the creator explains the reasoning behind each placement.",
+   "covers": "the creator's own ranking of every champion with the reasons (an opinion; 86 minutes)"
+  },
+  "SgOzVh51sTE": {
+   "verdict": "drop",
+   "why": "Chapters are two matches with short analysis: gameplay, not a guide."
+  },
+  "SvDkWF1yYw8": {
+   "verdict": "drop",
+   "why": "Ranked gameplay with no chapters; description is only hashtags."
+  },
+  "NM7x-bEOCIY": {
+   "verdict": "keep",
+   "why": "Chapter list is a full champion guide.",
+   "covers": "basics, Talents, loadouts, a common mistake, then how to play each map"
+  },
+  "20krfrhwwVI": {
+   "verdict": "drop",
+   "why": "Ranked gameplay with no chapters; description is only hashtags."
+  },
+  "pvZNxWDdx0U": {
+   "verdict": "drop",
+   "why": "Titled a guide, but there are no chapters and the description is one line: nothing to check what it teaches."
+  },
+  "znwpEk5Oy6E": {
+   "verdict": "drop",
+   "why": "Ranked gameplay; description is only hashtags."
+  },
+  "aJrExDVb2is": {
+   "verdict": "drop",
+   "why": "Ranked gameplay with no chapters; description is only hashtags."
+  },
+  "MhUb3gFD2Ok": {
+   "verdict": "drop",
+   "why": "Portuguese, ranked gameplay."
+  },
+  "Y_ZFySw_MU4": {
+   "verdict": "keep",
+   "why": "Chapter list is a full champion guide.",
+   "covers": "balance history, Talents, loadout cards, decks, items, matchups and tips"
+  },
+  "CVTjwo50rDg": {
+   "verdict": "drop",
+   "why": "Chapters are the phases of one ranked match: commentated gameplay, not a guide."
+  },
+  "1TJczHn9jEQ": {
+   "verdict": "keep",
+   "why": "Chapter list is a beginner guide to the champion.",
+   "covers": "movement, abilities, aim, Talents, loadouts and items, playstyle and when to use the ultimate"
+  },
+  "KIXLOM4qj7A": {
+   "verdict": "drop",
+   "why": "Chapters are the phases of one ranked match: commentated gameplay, not a guide."
+  },
+  "qUAhm8lLYyI": {
+   "verdict": "drop",
+   "why": "Ranked gameplay with no chapters; description is only hashtags."
+  },
+  "TuaQLd3TTDg": {
+   "verdict": "keep",
+   "why": "Chapter list covers the Talents and the loadouts for each one.",
+   "covers": "Talents, abilities, loadouts for each of the 3 Talents"
+  },
+  "av0DddQtJFw": {
+   "verdict": "drop",
+   "why": "Ranked gameplay; description is only hashtags."
+  },
+  "R1EmH6KpiZI": {
+   "verdict": "drop",
+   "why": "Gameplay of one match, from a channel named after another game."
+  },
+  "BKVFtsqm5yI": {
+   "verdict": "keep",
+   "why": "Chapter list is a guide to one item: each tier, planning, and when not to buy it.",
+   "covers": "the Hoard item: what its tiers give, when to buy it and when to skip it (Hoard was changed in 7.7 after this video: check the numbers on its item card)"
+  },
+  "gO42xJEqAE8": {
+   "verdict": "keep",
+   "why": "Chapter list is one tip per Damage champion; the description lists them.",
+   "covers": "one tip for each Damage champion (made before 8.1, which changed many of them)"
+  },
+  "1V2Yyc640Lw": {
+   "verdict": "drop",
+   "why": "Was kept in round 2 as an older role guide (2022). Review round 3: made before 7.1 Wild Hoard (2024-01-24), the oldest patch this guide reads, so it is too old to show as the topic's video. Its chapter list did teach the role.",
+   "was": "keep"
+  },
+  "-_jEaFGf1LM": {
+   "verdict": "drop",
+   "why": "Was kept in round 2 as an older role guide (2022). Review round 3: made before 7.1 Wild Hoard (2024-01-24), the oldest patch this guide reads, so it is too old to show as the topic's video. Its chapter list did teach the role.",
+   "was": "keep"
+  },
+  "K3VuVTwZCnw": {
+   "verdict": "drop",
+   "why": "Was kept in round 2 as an older role guide (2020). Review round 3: made before 7.1 Wild Hoard (2024-01-24), the oldest patch this guide reads, so it is too old to show as the topic's video. Its chapter list did teach the role.",
+   "was": "keep"
+  },
+  "P3KENH2urz0": {
+   "verdict": "drop",
+   "why": "Oldest of four Front Line candidates (2019); the three newer ones cover the same ground and only 3 are shown."
+  },
+  "t0PQ2JErn2s": {
+   "verdict": "drop",
+   "why": "Was kept in round 2 as an older role guide (2023). Review round 3: made before 7.1 Wild Hoard (2024-01-24), the oldest patch this guide reads, so it is too old to show as the topic's video. Its chapter list did teach the role.",
+   "was": "keep"
+  },
+  "mzgYMbpTmUM": {
+   "verdict": "drop",
+   "why": "A 2023 'top 5 flanks' ranking: an opinion on balance that later patches changed, not a guide to the role."
+  },
+  "BeZBSM9ps9M": {
+   "verdict": "drop",
+   "why": "A 2022 'top 5 flanks' ranking: an out-of-date opinion, not a guide to the role."
+  },
+  "2jqhjItQU4o": {
+   "verdict": "drop",
+   "why": "A 2020 'top 5 flanks' ranking: an out-of-date opinion, not a guide to the role."
+  },
+  "HvwEYOCf8jM": {
+   "verdict": "drop",
+   "why": "A 2020 'top 5 flanks' ranking: an out-of-date opinion, not a guide to the role."
+  },
+  "Ka9RrZ8sPjY": {
+   "verdict": "drop",
+   "why": "A meta analysis of each flank for patch 2.0 (2019): out of date."
+  },
+  "_mn5Uarts4g": {
+   "verdict": "drop",
+   "why": "One minute per Support champion from 2021: champion advice that many later balance patches changed."
+  },
+  "yXg0xZuZIaM": {
+   "verdict": "drop",
+   "why": "Was kept in round 2 as an older role guide (2019). Review round 3: made before 7.1 Wild Hoard (2024-01-24), the oldest patch this guide reads, so it is too old to show as the topic's video. Its chapter list did teach the role.",
+   "was": "keep"
+  },
+  "Ty_KAQa1cmo": {
+   "verdict": "drop",
+   "why": "Per-champion builds for patch 2.07 (2019): out of date."
+  },
+  "Y3r1tPgJ3ss": {
+   "verdict": "drop",
+   "why": "Was kept in round 2 as an older role guide (2019). Review round 3: made before 7.1 Wild Hoard (2024-01-24), the oldest patch this guide reads, so it is too old to show as the topic's video. Its chapter list did teach the role.",
+   "was": "keep"
+  },
+  "nRcD2NvErPY": {
+   "verdict": "drop",
+   "why": "About the Symmachean Paladins unit in Conqueror's Blade, another game."
+  },
+  "Tah2uRMljhE": {
+   "verdict": "keep",
+   "why": "Chapter list is a full beginner guide: classes, Siege, loadouts and Talents, first steps, modes and items.",
+   "covers": "game mechanics and the four classes, Siege, loadouts and Talents, first steps, game modes, items and in-match strategy"
+  },
+  "omradqk8LKo": {
+   "verdict": "drop",
+   "why": "Chapters are the phases of one ranked match; the description is only hashtags: gameplay, not a Ranked guide."
+  },
+  "s0LD1CyUY2o": {
+   "verdict": "drop",
+   "why": "Chapters are two full gameplay matches with a promo; the tips are only in the commentary (same format as the creator's Gold video)."
+  },
+  "kLN5-DQKdLA": {
+   "verdict": "drop",
+   "why": "No chapters; the description is a Windows power-plan command and generic FPS keywords, nothing specific to Paladins settings to check."
+  },
+  "Oqv2HhmUPC0": {
+   "verdict": "drop",
+   "why": "No chapters; the description is only search keywords: nothing to check what it changes."
+  },
+  "4a2FAY3FGOo": {
+   "verdict": "drop",
+   "why": "A song about a player, not a guide."
+  },
+  "3UN9I6eTnos": {
+   "verdict": "drop",
+   "why": "No chapters and no description: nothing to check what it teaches."
+  },
+  "6nzY5bE8ucQ": {
+   "verdict": "drop",
+   "why": "No chapters; the description is generic promotion with no build named: nothing to check."
+  },
+  "AqqSv1Gy0uk": {
+   "verdict": "drop",
+   "why": "Ranked gameplay of one match with commentary; no chapters."
+  },
+  "zsLHXGglve4": {
+   "verdict": "drop",
+   "why": "The description says it is not a guide: gameplay commentary."
+  },
+  "z_-gC5fiGoM": {
+   "verdict": "drop",
+   "why": "Ranked gameplay from 2024 re-uploaded; no chapters, the description is keywords."
+  },
+  "UyFrc_vywSI": {
+   "verdict": "keep",
+   "why": "Chapter list is a full champion guide: basics, Talents, cards, builds, movement and gameplay with each Talent.",
+   "covers": "basics, Talents, cards and the creator's card builds, movement, then example gameplay with each Talent (90 minutes)"
+  },
+  "78YGUhECvxE": {
+   "verdict": "drop",
+   "why": "Not about Io: the search matched 'io' inside 'champion' in the title (search bug, fixed in round 3). It is a loadout-per-role video plus a ranked match."
+  },
+  "3_AWQQHzCC4": {
+   "verdict": "drop",
+   "why": "Match highlights; no chapters, generic description."
+  },
+  "UO7UYhhxwz8": {
+   "verdict": "drop",
+   "why": "Ranked gameplay; description is only hashtags."
+  },
+  "1Ijo5ix-BEk": {
+   "verdict": "drop",
+   "why": "Chapters are a short build intro then two full matches: gameplay, not a guide."
+  },
+  "cUhzC2YNhbI": {
+   "verdict": "drop",
+   "why": "No chapters and no description: nothing to check what it teaches."
+  },
+  "6oojk9GpT20": {
+   "verdict": "drop",
+   "why": "Gameplay to show the champion is strong; no chapters."
+  },
+  "5-WbGVZ7q9k": {
+   "verdict": "drop",
+   "why": "A highlights clip, not a guide."
+  },
+  "YzqTPtqAXRM": {
+   "verdict": "drop",
+   "why": "Community highlights compilation, not a guide."
+  },
+  "30ULiRFnhrM": {
+   "verdict": "drop",
+   "why": "Ranked gameplay of another player with a build screen; not a guide."
+  },
+  "8NR-ikj-CAA": {
+   "verdict": "keep",
+   "why": "Chapter list and description explain how the creator plays Rei: linking targets, strategy and tips, over a match.",
+   "covers": "Rei's playstyle, who to link, strategy and advanced tips, explained over a ranked match"
+  },
+  "k9x53zaJjRE": {
+   "verdict": "drop",
+   "why": "Six ranked matches on several champions; one Rei loadout is only tried, not taught."
+  },
+  "901enVFCsBo": {
+   "verdict": "drop",
+   "why": "Ranked gameplay; description is only hashtags."
+  },
+  "AgeyTTv1FcM": {
+   "verdict": "drop",
+   "why": "One match of gameplay; generic description."
+  },
+  "oes8dWr97e4": {
+   "verdict": "drop",
+   "why": "Chapters are the phases of one ranked match: commentated gameplay, not a guide."
+  },
+  "s2kGo4sbHis": {
+   "verdict": "drop",
+   "why": "Ranked gameplay of another player with a build screen; not a guide."
+  },
+  "2YvI2I05eVo": {
+   "verdict": "drop",
+   "why": "A build for the Cards to the Max mode, not the normal game."
+  },
+  "8xS2z-rZwi8": {
+   "verdict": "drop",
+   "why": "Gameplay after a 2024 nerf; not a guide."
+  },
+  "EE4Ii_Yghig": {
+   "verdict": "drop",
+   "why": "Variety gameplay episode; no chapters."
+  },
+  "uwdMwEJqwAw": {
+   "verdict": "drop",
+   "why": "A highlights clip."
+  },
+  "bLp6w9TnrUE": {
+   "verdict": "drop",
+   "why": "Chapters are the phases of one ranked match; description is hashtags."
+  },
+  "WKxzLOvJ7H8": {
+   "verdict": "keep",
+   "why": "Chapter list and description explain the creator's Ying loadout card by card, item priority and tactics.",
+   "covers": "why each card in the creator's Ying loadout, item priority, and tactics, over two matches"
+  }
+ }
+}

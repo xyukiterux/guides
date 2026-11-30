@@ -1,0 +1,21 @@
+{
+ "w_great_sword": "016",
+ "w_long_sword": "017",
+ "w_short_sword": "015",
+ "w_dual_blades": "018",
+ "w_hammer": "021",
+ "w_horn": "022",
+ "w_lance": "019",
+ "w_gun_lance": "020",
+ "w_slash_axe": "023",
+ "w_charge_axe": "024",
+ "w_insect_glaive": "025",
+ "w_light_bowgun": "026",
+ "w_heavy_bowgun": "027",
+ "w_bow": "028",
+ "a_Head": "000",
+ "a_Chest": "000",
+ "a_Arm": "001",
+ "a_Waist": "001",
+ "a_Leg": "002"
+}

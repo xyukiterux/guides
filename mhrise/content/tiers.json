@@ -1,0 +1,7 @@
+{
+ "note": "Weapon tier lists. Rule (owner brief): a meta claim needs 2+ agreeing sources dated within the last 60 days. None exist for this game, so the page says 'no recent source' and shows only the dated published lists (from data/raw/videos.json, topic:tierlist) without repeating their ratings as fact.",
+ "status": "no recent source",
+ "window_days": 60,
+ "why": "The video search (see Videos) found no weapon ranking for Rise or Sunbreak published inside the 60-day window, so there is no tier list this guide can state as fact. The published lists it found are shown below with their upload dates; compare them with the patch history (last content update and last patch, from the official Steam news) before trusting them.",
+ "lists_from": "data/raw/videos.json topic:tierlist (filled in by build.py)"
+}
