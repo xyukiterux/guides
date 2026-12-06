@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noai, noimageai, noarchive"><meta name="googlebot" content="noarchive"><meta name="last-updated" content="2026-12-06">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Enshrouded Field Guide</title>
+<meta name="description" content="Enshrouded 1.0 guide: every weapon, armor set, skill, boss, survivor, quest, recipe and Flame Altar level from the wiki's data, builds that recent creators agree on, and how-to steps.">
+<meta name="theme-color" content="#0b1215">
+<meta property="og:title" content="Enshrouded Field Guide">
+<meta property="og:description" content="Weapons and armor by tier, the skill tree, bosses, Flame Altar levels, survivors, recipes, farming and builds for Enshrouded 1.0.">
+<meta property="og:image" content="card.jpg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+@font-face{font-family:"Cinzel";src:url("assets/fonts/cinzel-latin.woff2") format("woff2");font-weight:400 900;font-display:swap}
+:root{
+  --bg:#081115;--bg2:#0c191e;--panel:rgba(14,28,33,.78);--panel2:#12252b;--well:rgba(4,10,12,.6);
+  --line:rgba(110,200,190,.13);--line2:rgba(110,200,190,.25);
+  --text:#ece6da;--muted:#a9b8b5;--dim:#8a9b98;
+  --ember:#ff8a3d;--ember2:#ffb25e;--gold:#ffd27a;--fog:#58c2b6;--fog2:#2d8580;--deadly:#ef6b6b;
+  --melee:#ff9b5e;--ranged:#86d98f;--magic:#9fb4ff;--neutral:#8d9a98;
+  --tS:#ff8a3d;--tA:#ffd27a;--tB:#58c2b6;
+  --head:"Cinzel","Trajan Pro","Palatino Linotype","Book Antiqua",Georgia,serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --r:10px;
+}
+*{box-sizing:border-box}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;color:var(--text);font:17px/1.6 var(--body);overflow-x:hidden;
+  background:
+   radial-gradient(1200px 700px at 10% 115%,rgba(255,120,40,.17),transparent 62%),
+   radial-gradient(900px 600px at 95% -10%,rgba(70,180,170,.16),transparent 60%),
+   radial-gradient(700px 500px at 60% 40%,rgba(40,120,115,.08),transparent 70%),
+   linear-gradient(180deg,#0a161a,#071013 60%,#0a0f10);background-attachment:fixed}
+body::before,body::after{content:"";position:fixed;z-index:-1;pointer-events:none;inset:-20% -30%;opacity:.5;
+  background:radial-gradient(40% 30% at 30% 60%,rgba(88,194,182,.10),transparent 70%),radial-gradient(35% 25% at 70% 30%,rgba(88,194,182,.08),transparent 70%);
+  animation:fog 60s ease-in-out infinite alternate}
+body::after{background:radial-gradient(30% 22% at 20% 90%,rgba(255,138,61,.09),transparent 70%),radial-gradient(25% 20% at 85% 80%,rgba(88,194,182,.07),transparent 70%);animation-duration:85s;animation-direction:alternate-reverse}
+@keyframes fog{from{transform:translate3d(-4%,0,0)}to{transform:translate3d(4%,-2%,0)}}
+a{color:var(--ember2)}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4{font-family:var(--head);font-weight:700;letter-spacing:.02em;margin:0 0 .45em;line-height:1.2}
+h2{font-size:1.7rem;color:#fff4e6}
+h3{font-size:1.15rem}
+img{max-width:100%}
+code{font-size:.9em;background:var(--well);padding:1px 5px;border-radius:4px}
+.shell{display:grid;grid-template-columns:280px minmax(0,1fr);min-height:100vh}
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:18px 14px 40px;border-right:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(10,22,26,.94),rgba(7,15,18,.94));backdrop-filter:blur(12px)}
+.brand{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--text)}
+.brand .mk{width:40px;height:40px;flex:none;border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle at 50% 70%,#ffd27a 0,#ff8a3d 35%,#b43c12 62%,rgba(0,0,0,0) 64%),radial-gradient(circle,rgba(88,194,182,.35),rgba(88,194,182,0) 70%);
+  box-shadow:0 0 18px rgba(255,138,61,.45),inset 0 0 0 2px rgba(88,194,182,.55)}
+.brand b{display:block;font-family:var(--head);font-size:1.2rem;letter-spacing:.08em}
+.brand small{color:var(--fog);letter-spacing:.2em;font-size:.72rem;text-transform:uppercase}
+#checked{font-size:.8rem;color:var(--muted);margin:12px 2px 14px;line-height:1.5}
+#checked a{color:var(--fog)}
+.search{position:relative}
+.search input{width:100%;padding:11px 12px 11px 36px;border-radius:10px;border:1px solid var(--line2);background:var(--well);color:var(--text);font:inherit;font-size:1rem;outline:none}
+.search input:focus{border-color:var(--ember);box-shadow:0 0 0 3px rgba(255,138,61,.18)}
+.search svg{position:absolute;left:12px;top:14px;opacity:.65}
+.results{position:absolute;left:0;right:0;top:48px;background:#10232a;border:1px solid var(--line2);border-radius:10px;max-height:64vh;overflow:auto;z-index:45;display:none;box-shadow:0 18px 40px rgba(0,0,0,.55)}
+.results.on{display:block}
+.results div{padding:8px 12px;cursor:pointer;font-size:.95rem;display:flex;align-items:center;gap:9px;overflow-wrap:anywhere}
+.results div img{width:26px;height:26px;object-fit:contain;flex:none}
+.results div .rt{display:flex;flex-direction:column;min-width:0;line-height:1.3}
+.results div i{font-style:normal;color:var(--dim);font-size:.8rem;overflow-wrap:anywhere}
+.results div:hover,.results div.sel{background:rgba(255,138,61,.12)}
+.results .none{color:var(--muted);cursor:default}
+nav{margin-top:14px;display:flex;flex-direction:column;gap:1px}
+nav .grp{font:700 .74rem var(--head);letter-spacing:.18em;color:var(--fog);margin:16px 8px 4px;text-transform:uppercase}
+nav a{display:flex;gap:10px;align-items:center;padding:7px 10px;border-radius:8px;color:var(--text);text-decoration:none;font-size:.97rem}
+nav a:hover{background:rgba(88,194,182,.08)}
+nav a.on{background:linear-gradient(90deg,rgba(255,138,61,.24),rgba(255,138,61,.04));box-shadow:inset 3px 0 0 var(--ember)}
+nav a .n{margin-left:auto;font-size:.78rem;color:var(--dim)}
+main{min-width:0;padding:26px clamp(16px,2.6vw,46px) 90px}
+.topbar{display:none}
+.card,.tile,.glass{background:linear-gradient(180deg,rgba(88,194,182,.05),rgba(88,194,182,.01)),var(--panel);border:1px solid var(--line2);border-radius:var(--r);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.04),0 10px 26px rgba(0,0,0,.3)}
+.card{padding:16px 18px;min-width:0;position:relative}
+.card p{margin:.35em 0}
+.card.ember{border-color:rgba(255,138,61,.45);background:linear-gradient(180deg,rgba(255,138,61,.10),rgba(255,138,61,.02)),var(--panel)}
+.hero{position:relative;overflow:hidden;border-radius:14px;padding:clamp(22px,4vw,48px);margin-bottom:22px;isolation:isolate;min-height:330px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid rgba(255,138,61,.35)}
+.hero .bgimg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center 30%;filter:saturate(1.05)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(8,17,21,.97) 6%,rgba(8,17,21,.62) 55%,rgba(8,17,21,.25)),linear-gradient(90deg,rgba(8,17,21,.9),rgba(8,17,21,.2) 75%),radial-gradient(60% 60% at 15% 100%,rgba(255,138,61,.28),transparent 70%)}
+.hero .k{color:var(--ember2);font-size:.8rem;letter-spacing:.24em;text-transform:uppercase;font-weight:700}
+.hero h1{font-size:clamp(2rem,8.5vw,5.2rem);overflow-wrap:anywhere;margin:.08em 0 .12em;letter-spacing:.1em;color:#fff3e2;text-shadow:0 0 30px rgba(255,138,61,.5),0 3px 0 rgba(0,0,0,.6)}
+.hero p{max-width:900px;color:#e3ddd0;font-size:1.08rem;margin:0}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:700;border:1px solid var(--line2);background:rgba(8,17,21,.6);color:var(--text);cursor:pointer}
+.btn.pri{background:linear-gradient(180deg,#ffa259,#ff7a2a);color:#1c0d03;border-color:#ff9a4c;box-shadow:0 0 22px rgba(255,138,61,.35)}
+.btn:hover{border-color:var(--ember)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.sec{margin:30px 0 12px}
+.sec>p{margin:.2em 0 0;color:var(--muted);max-width:1100px}
+.sec h2{display:flex;align-items:center;gap:14px}
+.sec h2::after{content:"";flex:1;height:2px;min-width:30px;background:linear-gradient(90deg,var(--ember),rgba(88,194,182,.4) 40%,transparent);opacity:.8}
+.muted{color:var(--muted)}.small{font-size:.92rem}.tiny{font-size:.84rem}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:2px 10px;border-radius:999px;font-size:.82rem;border:1px solid var(--line2);background:var(--well);color:#dcd6ca;white-space:nowrap}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.pill.ember{background:var(--ember);color:#1c0d03;border-color:var(--ember);font-weight:700}
+.pill.ember .lk,.pill.ember a{color:#1c0d03;text-decoration-color:rgba(28,13,3,.55)}
+.pill.melee{color:var(--melee);border-color:rgba(255,155,94,.5)}.pill.ranged{color:var(--ranged);border-color:rgba(134,217,143,.5)}.pill.magic{color:var(--magic);border-color:rgba(159,180,255,.5)}
+.pill.eff{color:#ffcf9e;border-color:rgba(255,138,61,.6);background:rgba(255,138,61,.12)}.pill.res{color:#9fb4c7;border-color:rgba(159,180,199,.35)}.pill.imm{color:var(--deadly);border-color:rgba(239,107,107,.5)}
+.note{border-left:3px solid var(--ember);background:rgba(255,138,61,.08);padding:11px 15px;border-radius:0 8px 8px 0;color:#e8e1d3;margin:12px 0;max-width:1200px}
+.note.fog{border-left-color:var(--fog);background:rgba(88,194,182,.08)}
+.note.warn{border-left-color:var(--deadly);background:rgba(239,107,107,.08)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 12px}
+.tabs button{padding:7px 14px;border-radius:8px;border:1px solid var(--line2);background:var(--panel);cursor:pointer;font-size:.94rem}
+.tabs button.on{background:linear-gradient(180deg,#ffa259,#ff7a2a);color:#1c0d03;border-color:#ff9a4c;font-weight:700;box-shadow:0 0 14px rgba(255,138,61,.3)}
+.tabs button .c{opacity:.7;font-size:.82rem;margin-left:4px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:6px 0 14px}
+.filters input,.filters select{background:var(--well);color:var(--text);border:1px solid var(--line2);border-radius:8px;padding:9px 12px;font:inherit;font-size:.98rem;min-width:0;max-width:100%}
+.filters input{width:min(360px,100%)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line2);border-radius:var(--r);background:rgba(10,22,26,.7);max-width:100%}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+table.mid td{vertical-align:middle}
+table.mid th{white-space:normal}
+th{background:rgba(18,37,43,.95);font:700 .8rem var(--head);letter-spacing:.08em;color:var(--ember2);white-space:nowrap;position:sticky;top:0}
+tr:hover td{background:rgba(88,194,182,.04)}
+.igrid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(132px,1fr))}
+.tile{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 8px 10px;cursor:pointer;text-align:center;font-size:.88rem;line-height:1.25;transition:border-color .15s,box-shadow .15s;position:relative;border-top:3px solid var(--c,var(--line2));min-width:0}
+.tile:hover,.tile:focus-visible{border-color:var(--ember);box-shadow:0 0 18px rgba(255,138,61,.25);outline:none}
+.tile img{width:64px;height:64px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,.6))}
+.tile b{font-weight:600;overflow-wrap:anywhere}
+.tile .lv{position:absolute;top:6px;left:8px;font-size:.74rem;color:var(--gold)}
+.tile .sub{color:var(--muted);font-size:.78rem}
+.c-melee{--c:var(--melee)}.c-ranged{--c:var(--ranged)}.c-magic{--c:var(--magic)}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:4px 10px 4px 4px;border-radius:8px;background:var(--well);border:1px solid var(--line);cursor:pointer;font-size:.92rem;text-decoration:none;color:var(--text);margin:3px 4px 3px 0;max-width:100%;vertical-align:middle}
+.chip:hover{border-color:var(--ember)}
+.chip img{width:30px;height:30px;object-fit:contain;flex:none}
+.chip span{overflow-wrap:anywhere}
+.chip i{font-style:normal;font-size:.82rem;color:var(--gold)}
+.chip.plain{padding-left:10px;cursor:default}
+.lk{color:var(--ember2);cursor:pointer;text-decoration:underline;text-decoration-color:rgba(255,178,94,.4);text-underline-offset:2px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:12px 0;display:flex;flex-direction:column;gap:8px;max-width:1200px}
+.steps li{position:relative;padding:12px 16px 12px 58px}
+.stepnote{display:block;margin-top:4px;color:var(--muted,#a9b4b0);font-size:.9rem}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;
+  background:radial-gradient(circle at 50% 65%,#ffd27a,#ff8a3d 55%,#c2491a);color:#1c0d03;display:grid;place-items:center;font:700 .95rem var(--head);box-shadow:0 0 12px rgba(255,138,61,.4)}
+.src{font-size:.84rem;color:var(--dim);display:block;margin-top:3px}
+.src a{color:var(--fog)}
+.old{color:#ffcf9e;font-weight:700;border-bottom:1px dotted rgba(255,138,61,.7);cursor:help}
+details.srcbox{margin-top:6px}
+details.srcbox summary{cursor:pointer;color:var(--fog);font-size:.88rem;list-style:none;display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line2);border-radius:6px;padding:2px 9px}
+details.srcbox summary::-webkit-details-marker{display:none}
+details.srcbox[open] summary{border-color:var(--fog)}
+.quote{border-left:2px solid var(--fog2);padding:4px 10px;margin:6px 0;color:#d6dcd8;font-size:.9rem;overflow-wrap:anywhere}
+details.more>summary{cursor:pointer;color:var(--ember2);font-weight:600;margin:6px 0}
+.statrow{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.stat{padding:10px 16px;min-width:110px;flex:1 1 110px;max-width:200px}
+.stat b{display:block;font:700 1.55rem var(--head);color:var(--gold)}
+.stat span{font-size:.84rem;color:var(--muted)}
+.bcard{display:flex;flex-direction:column;cursor:pointer;overflow:hidden;padding:0}
+.bcard .pic{height:190px;display:grid;place-items:center;background:radial-gradient(circle at 50% 80%,rgba(255,138,61,.18),transparent 65%),radial-gradient(circle at 50% 30%,rgba(88,194,182,.14),transparent 70%),var(--well)}
+.bcard .pic img{max-height:180px;max-width:92%;object-fit:contain;filter:drop-shadow(0 8px 16px rgba(0,0,0,.6))}
+.bcard .t{padding:12px 14px 14px}
+.bcard:hover{border-color:var(--ember);box-shadow:0 0 22px rgba(255,138,61,.22)}
+.crest{width:110px;height:110px;border-radius:50%;display:grid;place-items:center;text-align:center;font:700 2.2rem var(--head);color:rgba(255,210,122,.75);
+  background:radial-gradient(circle at 50% 60%,rgba(255,138,61,.25),rgba(8,17,21,.2) 70%);border:1px solid rgba(255,138,61,.35)}
+.crest small{display:block;font:400 .62rem var(--body);color:var(--muted);letter-spacing:.04em;margin-top:-8px}
+.weak{display:grid;grid-template-columns:repeat(auto-fit,minmax(max(4.3rem,calc(25% - 4px)),1fr));gap:4px;margin:8px 0}
+.weak span{font-size:.78rem;padding:3px 3px;border-radius:5px;text-align:center;background:var(--well);border:1px solid var(--line);white-space:normal;line-height:1.25}
+.weak span b{white-space:nowrap}
+.weak .Effective{color:#ffcf9e;border-color:rgba(255,138,61,.6);background:rgba(255,138,61,.14)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.weak .Resisted{color:#c3d3e0;border-style:dashed;border-color:#7d93a6}
+.weak .Immune{color:var(--deadly);border-color:rgba(239,107,107,.45)}
+.skill{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:start}
+.skill img{width:52px;height:52px;object-fit:contain;border-radius:50%;background:radial-gradient(circle,rgba(88,194,182,.18),transparent 70%)}
+.cost{display:inline-grid;place-items:center;min-width:26px;height:26px;border-radius:50%;background:rgba(255,138,61,.18);color:var(--gold);font:700 .85rem var(--head);border:1px solid rgba(255,138,61,.45);padding:0 5px}
+.trow{display:grid;grid-template-columns:78px minmax(0,1fr);border-radius:var(--r);overflow:hidden;margin-bottom:10px}
+.trow .lab{display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 2rem var(--head);color:#1c0d03;text-align:center;padding:6px}
+.trow .lab small{font:600 .7rem var(--body);letter-spacing:.02em}
+.trow .its{padding:10px;min-width:0}
+.tS{background:var(--tS)}.tA{background:var(--tA)}.tB{background:var(--tB)}
+.vid{display:flex;gap:12px;align-items:center;padding:12px;cursor:pointer;color:var(--text)}
+.vid .play{flex:none;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 60%,#ffb25e,#e0561c);box-shadow:0 0 16px rgba(255,138,61,.4)}
+.vid b{display:block;font-size:.95rem;line-height:1.3;overflow-wrap:anywhere}
+.vid:hover{border-color:var(--ember)}
+.modal{position:fixed;inset:0;background:rgba(3,8,10,.74);display:none;align-items:center;justify-content:center;z-index:60;padding:14px;backdrop-filter:blur(4px)}
+.modal.on{display:flex}
+.modal .box{background:linear-gradient(180deg,#14282e,#0b171b);border:1px solid rgba(255,138,61,.4);border-radius:12px;max-width:760px;width:100%;max-height:92vh;overflow:auto;padding:22px;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.65),0 0 40px rgba(255,138,61,.12)}
+.modal .box.wide{max-width:1000px}
+.modal .x{position:absolute;right:10px;top:6px;background:none;border:0;font-size:1.9rem;cursor:pointer;color:var(--muted);line-height:1;padding:6px 10px}
+.modal .x:hover{color:var(--ember)}
+.ic-head{display:flex;gap:16px;align-items:center;margin-bottom:8px;padding-right:34px}
+.ic-head img{width:96px;height:96px;object-fit:contain;flex:none;border-radius:12px;background:radial-gradient(circle,rgba(255,138,61,.16),transparent 70%),var(--well);padding:6px;border-bottom:3px solid var(--c,var(--ember))}
+.isec{border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.isec h4{font:700 .82rem var(--head);letter-spacing:.14em;text-transform:uppercase;color:var(--ember2);margin:0 0 6px}
+.kv{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 16px;font-size:.95rem;margin:6px 0}
+.kv dt{color:var(--muted)}.kv dd{margin:0;overflow-wrap:anywhere}
+.recipe{background:var(--well);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:6px 0}
+.route{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0;margin-bottom:10px;overflow:hidden;padding:0}
+.route .lvl{display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 70%,rgba(255,138,61,.35),rgba(255,138,61,.06));border-right:1px solid var(--line2);font:700 1.9rem var(--head);color:var(--gold)}
+.route .lvl small{font:600 .68rem var(--body);color:var(--muted);letter-spacing:.06em}
+.route .bd{padding:12px 14px;min-width:0}
+.more-btn{margin:14px 0}
+footer{margin-top:44px;color:var(--dim);font-size:.85rem;border-top:1px solid var(--line);padding-top:14px}
+:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
+::selection{background:var(--ember);color:#1c0d03}
+*{scrollbar-color:rgba(88,194,182,.4) transparent}
+@media (max-width:960px){
+  .shell{grid-template-columns:1fr}
+  aside{position:fixed;inset:0 auto 0 0;width:min(320px,88vw);z-index:50;transform:translateX(-102%);transition:transform .2s}
+  aside.open{transform:none;box-shadow:20px 0 50px rgba(0,0,0,.6)}
+  .topbar{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:30;padding:10px 14px;background:rgba(8,17,21,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .topbar button{background:var(--panel);border:1px solid var(--line2);border-radius:8px;padding:7px 12px;cursor:pointer}
+  .topbar b{font-family:var(--head);letter-spacing:.06em}
+  .topbar{flex-wrap:wrap;row-gap:4px}
+  #topver{flex:1 0 100%;font-size:.8rem;color:var(--muted);line-height:1.3}
+  table.stack,table.stack tbody{display:block;width:100%}
+  table.stack thead{display:none}
+  table.stack tr{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;padding:10px 12px;border-bottom:1px solid var(--line)}
+  table.stack td{display:block;padding:0;border:0;min-width:0;max-width:100%}
+  table.stack td:first-child{flex:1 0 100%;font-weight:700}
+  table.stack td[data-l]:not(:first-child)::before{content:attr(data-l) ": ";color:var(--muted);font-size:.8rem;font-weight:400}
+  table.stack td.lab::before{content:attr(data-l) " "}
+  table.stack td.full{flex:1 0 100%}
+  table.stack td.full::before{display:block}
+  table.stack td.nil{display:none}
+  table.stack tr[data-allnil] td:first-child::after{content:" (the wiki lists none)";color:var(--muted);font-weight:400;font-size:.85rem}
+  table.stack .chip{padding:2px 8px 2px 2px;margin:2px 3px 2px 0;font-size:.88rem;gap:6px}
+  table.stack .chip img{width:24px;height:24px}
+  main{padding:16px 14px 80px}
+  .igrid{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}
+  .tile img{width:52px;height:52px}
+  table{font-size:.88rem}
+  th,td{padding:7px 8px}
+  .trow{grid-template-columns:52px minmax(0,1fr)}.trow .lab{font-size:1.4rem}.trow .lab small{display:none}
+  .route{grid-template-columns:56px minmax(0,1fr)}.route .lvl{font-size:1.4rem}
+  .hero{min-height:280px}.hero h1{letter-spacing:.04em}.hero .k{letter-spacing:.14em}
+  .kv{grid-template-columns:1fr;gap:0 0}.kv dt{margin-top:6px}
+  .modal{padding:6px}.modal .box{padding:16px;max-height:96vh}
+  .ic-head img{width:72px;height:72px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="topbar"><button id="menuBtn" aria-label="Open sections" aria-controls="side">Sections</button><b>Enshrouded Field Guide</b><span id="topver"></span></div>
+<div class="shell">
+<aside id="side">
+  <a class="brand" href="#home"><span class="mk" aria-hidden="true"></span><span><b>ENSHROUDED</b><small>Field Guide</small></span></a>
+  <div id="checked"></div>
+  <div class="search">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Search the guide" autocomplete="off" aria-label="Search the guide">
+    <div class="results" id="res" role="listbox"></div>
+  </div>
+  <nav id="nav" aria-label="Sections"></nav>
+</aside>
+<main id="main"><p class="muted">Loading the guide...</p></main>
+</div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Details"><div class="box"><button class="x" aria-label="Close">&times;</button><div id="mbody"></div></div></div>
+<noscript><p style="padding:20px">This guide needs JavaScript.</p></noscript>
+<script src="data/core.js?v=2026-11-19-20533-11888"></script>
+<script>
+(function(){
+'use strict';
+const D=window.EN;
+const $=s=>document.querySelector(s), main=$('#main');
+if(!D){main.innerHTML='<p class="note warn">data/core.js did not load. Keep the data folder next to index.html.</p>';return;}
+const VER='2026-11-19-20533-11888';
+// shorten shown text at a sentence end, else at a word with "..." (never mid-word)
+const clip=(s,n)=>{s=String(s||'');if(s.length<=n)return s;const c=s.slice(0,n),m=[...c.matchAll(/[.!?](?=\s)/g)].pop();return m&&m.index>n*.4?c.slice(0,m.index+1):c.replace(/\s+\S*$/,'').replace(/[,;:-]$/,'')+'...';};
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dict=pairs=>Object.assign(Object.create(null),Object.fromEntries(pairs));
+const M=D.meta, C=D.counts;
+const IMG_ERR="this.style.visibility='hidden'";
+const img=(src,cls='',alt='')=>src?`<img class="${cls}" src="${esc(src)}" alt="${esc(alt)}" loading="lazy" onerror="${IMG_ERR}">`:'';
+const crest=(name)=>`<div class="crest" role="img" aria-label="No picture on the wiki">${esc((name||'?').replace(/^(Fell|Scavenger|Hollow|Vukah|Lord) /,'')[0]||'?')}<small>no wiki picture</small></div>`;
+const wl=(url,label)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label||'wiki')}</a>`;
+const fmtDate=d=>d?esc(d):'?';
+const PRE10=ts=>ts&&ts<M.release;
+const edited=ts=>ts?` (edited ${esc(ts)}${PRE10(ts)?', <b class="old" title="This wiki page was last edited before the 1.0 release ('+esc(M.release)+'); it may describe Early Access">before 1.0</b>':''})`:'';
+let REF=null, ITEMS=null, IX=Object.create(null), INAME=Object.create(null), EN=Object.create(null), EBN=Object.create(null), QS=Object.create(null), QBN=Object.create(null);
+const SK=dict(D.skills.map(s=>[s.slug,s])), SKN=dict(D.skills.map(s=>[s.name,s]));
+const NP=dict(D.npcs.map(n=>[n.slug,n])), NPN=dict(D.npcs.map(n=>[n.name,n]));
+const BI=dict(D.biomes.map(b=>[b.name,b]));
+
+// ---------- lazy data
+function loadScript(src){return new Promise((res,rej)=>{const s=document.createElement('script');s.src=src+'?v='+VER;s.onload=()=>res();s.onerror=()=>rej(new Error('Could not load '+src+'. Keep the data folder next to index.html.'));document.head.appendChild(s);});}
+let refP=null,itP=null;
+function needRef(){if(REF)return Promise.resolve();return refP||(refP=loadScript('data/ref.js').then(()=>{REF=window.EN_REF;
+  REF.index.forEach(r=>{const o={name:r[0],slug:r[1],group:r[2],sub:r[3],lv:r[4],img:r[5],cls:r[6],rarity:r[7]};IX[o.slug]=o;INAME[o.name]=o;});
+  REF.enemies.forEach(e=>{EN[e.slug]=e;EBN[e.name]=e;});REF.quests.forEach(q=>{QS[q.slug]=q;QBN[q.name]=q;});buildIndex();}));}
+function needItems(){if(ITEMS)return Promise.resolve();return itP||(itP=loadScript('data/items.js').then(()=>{ITEMS=window.EN_ITEMS;}));}
+
+// ---------- header line
+const VL=M.version?`game version ${esc(M.version)} (<a href="${esc(M.version_url)}" target="_blank" rel="noopener">${esc(M.version_title)}</a>, ${esc(M.version_date)})`:'game version unknown';
+const NEWSD=M.news_pulled||M.pulled;
+$('#topver').textContent=`${M.version?'v'+M.version:'version unknown'} · last checked ${NEWSD}`;
+$('#checked').innerHTML=NEWSD===M.pulled?`Last checked against <a href="https://enshrouded.wiki.gg/" target="_blank" rel="noopener">enshrouded.wiki.gg</a> and the <a href="https://store.steampowered.com/news/app/1203620" target="_blank" rel="noopener">official Steam patch notes</a> on ${esc(M.pulled)}, ${VL}.`
+ :`Last checked against the <a href="https://store.steampowered.com/news/app/1203620" target="_blank" rel="noopener">official Steam patch notes</a> on ${esc(NEWSD)}, ${VL}. Wiki data from <a href="https://enshrouded.wiki.gg/" target="_blank" rel="noopener">enshrouded.wiki.gg</a> pulled ${esc(M.pulled)}.`;
+
+// ---------- links
+const itemLink=(name,slug)=>{const s=slug||(INAME[name]||{}).slug;return s?`<span class="lk" data-item="${esc(s)}" tabindex="0" role="button">${esc(name)}</span>`:esc(name);};
+const enemyLink=name=>{const e=EBN[name];return e?`<span class="lk" data-enemy="${esc(e.slug)}" tabindex="0" role="button">${esc(name)}</span>`:esc(name);};
+const skillLink=name=>{const s=SKN[name];return s?`<span class="lk" data-skill="${esc(s.slug)}" tabindex="0" role="button">${esc(name)}</span>`:esc(name);};
+const questLink=name=>{const q=QBN[name];return q?`<span class="lk" data-quest="${esc(q.slug)}" tabindex="0" role="button">${esc(name)}</span>`:esc(name);};
+const npcLink=name=>{const n=NPN[name];return n?`<span class="lk" data-npc="${esc(n.slug)}" tabindex="0" role="button">${esc(name)}</span>`:esc(name);};
+const biomeLink=name=>BI[name]?`<a class="lk" href="#biomes/${esc(BI[name].slug)}">${esc(name)}</a>`:esc(name);
+function anyLink(n){if(SKN[n])return skillLink(n);if(NPN[n])return npcLink(n);if(BI[n])return biomeLink(n);if(EBN[n])return enemyLink(n);if(INAME[n])return itemLink(n);if(QBN[n])return questLink(n);return esc(n);}
+function prose(t){return esc(t).replace(/\[\[([^\]]+)\]\]/g,(m,n)=>{n=n.replace(/&#39;/g,"'").replace(/&amp;/g,'&');return anyLink(n);});}
+const chipItem=(name,slug,extra)=>{const o=IX[slug||(INAME[name]||{}).slug];return o?`<span class="chip" data-item="${esc(o.slug)}" tabindex="0" role="button">${img(o.img)}<span>${esc(name)}</span>${extra?` <i>${esc(extra)}</i>`:''}</span>`:`<span class="chip plain"><span>${esc(name)}</span>${extra?` <i>${esc(extra)}</i>`:''}</span>`;};
+
+// ---------- navigation
+const HOW=D.howto;
+const NAV=[
+ ['Start',[['home','Home'],['start','Start here'],['comeback','Coming back after a break'],['route','Progression route']]],
+ ['How to play well',HOW.map(s=>[s.id,s.title.replace(/^How to /,'').replace(/^./,c=>c.toUpperCase())])],
+ ['Builds',[['builds','Builds by playstyle'],['priority','Skill priority list'],['skills','Skill tree',C.skills]]],
+ ['Reference',[['gear','Weapons & armor by tier'],['items','All items',C.items],['bosses','Bosses',C.bosses],['enemies','Enemies',C.enemies],['npcs','Survivors',C.npcs],['quests','Quests',C.quests],['stations','Crafting stations'],['flame','Flame Altar & Shroud'],['base','Base & comfort'],['farming','Farming'],['biomes','Biomes',C.biomes]]],
+ ['More',[['videos','Videos'],['updates','Patch notes'],['sources','Sources & method']]],
+];
+function navHtml(cur){return NAV.map(([g,l])=>`<div class="grp">${g}</div>`+l.map(([id,t,n])=>`<a href="#${id}" class="${cur===id?'on':''}"${cur===id?' aria-current="page"':''}>${esc(t)}${n?`<span class="n">${n}</span>`:''}</a>`).join('')).join('');}
+const R=Object.create(null), NEED=Object.create(null);
+
+// ---------- home
+R.home=()=>{const g=C.groups;
+ return `<section class="hero"><img class="bgimg" src="assets/keyart.webp" alt="" onerror="this.remove()">
+ <span class="k">Keen Games' survival action RPG &middot; Field guide</span><h1>ENSHROUDED</h1>
+ <p>Everything for version ${esc(M.version||'1.0')}: ${n(g.Weapons)} weapons, ${n(g.Armor)} armor pieces, ${C.skills} skills, ${C.bosses} bosses, ${C.npcs} survivors, ${C.quests} quests and ${n(C.recipes)} recipes from the wiki's data, the Flame Altar levels and the route through Embervale, plus builds that recent creators agree on.</p>
+ <div class="btns"><a class="btn pri" href="#start">Start here</a><a class="btn" href="#comeback">Coming back after a break</a><a class="btn" href="#builds">Builds</a></div></section>
+ <div class="search" style="max-width:760px;margin:0 0 18px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q2" type="search" placeholder="${innerWidth<960?'Search the guide':'Search: a weapon, a skill, a boss, a recipe...'}" autocomplete="off" aria-label="Search the guide"><div class="results" id="res2" role="listbox"></div></div>
+ <div class="statrow">${[[g.Weapons,'weapons'],[g.Armor,'armor pieces'],[D.sets.filter(s=>s.cls!=='cosmetic').length,'armor sets'],[C.skills,'skills'],[C.bosses,'bosses'],[C.quests,'quests'],[C.recipes,'recipes']].map(([a,b])=>`<div class="stat glass"><b>${n(a)}</b><span>${b}</span></div>`).join('')}</div>
+ <div class="grid">${[
+  ['start','Start here','The order to do things in, from your first Flame Altar to Lord Vorgoth.'],
+  ['comeback','Coming back after a break','What 1.0 and the patches since changed, and where to pick up.'],
+  ['route','Progression route','Each Flame level: the biome, the boss trophy and the survivors it needs.'],
+  ['builds','Builds','Melee, ranged, mage and tank: what 2+ recent creators agree on, with quotes.'],
+  ['gear','Weapons & armor by tier','Every weapon by the first biome it is found in; every armor set by level and class.'],
+  ['bosses','Bosses','Where they live, what they are weak to, what they drop.'],
+  ['flame','Flame Altar & Shroud','All 11 Flame levels, altar sizes, Shroud time.'],
+  ['npcs','Survivors','Where to find each one, their quests and stations.'],
+  ['items','All items',`${n(C.items)} cards with recipe, drop sources and uses.`],
+  ['howto-fight','How to fight well','Elements per enemy family, parry, Merciless Attack.'],
+  ['base','Base & comfort','Building basics, altar area, every building block, the best comfort item per category and how to get it.'],
+  ['farming','Farming','Seedbed, seedlings, animals.']
+ ].map(([r,t,s])=>`<a class="card" href="#${r}" style="text-decoration:none;color:inherit"><h3>${t}</h3><p class="muted small">${s}</p><span class="lk small">Open</span></a>`).join('')}</div>
+ <p class="small muted" style="margin-top:18px">Data pulled ${esc(M.pulled)}. Facts come from the wiki's structured data and official patch notes; opinions and "best" claims appear only where two or more recent creators agree, behind a Source button.</p>`;};
+const n=x=>x==null?'?':Number(x).toLocaleString('en-US');
+
+// ---------- start here
+R.start=()=>{const steps=[
+ ['howto-start','Set up your first base','Flame Altar, Blacksmith, shelter, Glider and Grappling Hook, the first Elixir Well.'],
+ ['howto-fight','Learn the fight basics','Use the element each enemy family is weak to; parry into Merciless Attack.'],
+ ['howto-skills','Spend skill points and pick a playstyle','2 per level, 1 per Shroud Root, 3 per Elixir Well; respec at the Altar for Runes.'],
+ ['builds','Choose a build','Melee, ranged, mage or tank: the skills and gear recent creators agree on.'],
+ ['howto-flame','Strengthen the Flame','The main progression: each level from 2 to 10 opens more Shroud and adds attributes; the wiki lists neither for 11.'],
+ ['route','Follow the route','Biome by biome, the boss whose trophy you need next.'],
+ ['howto-base','Build a base that lasts','Inside the Altar area, blocks, altar limit, maximum Comfort.'],
+ ['howto-rested','Get Rested before every trip','More stamina; comfort makes it last longer.'],
+ ['howto-shroud','Stay longer in the Shroud','Skills, flasks and the Flame add minutes.'],
+ ['howto-gear','Keep your gear upgraded','Salvage for Runes, enhance, Legendary Runes.'],
+ ['howto-farm','Start a farm','Seedbed, seedlings and animals for food buffs.']];
+ return `<div class="sec"><span class="pill">Tutorial path</span><h2 style="margin-top:8px">Start here</h2><p>Do these in order. Each step opens a short how-to or a reference page.</p></div>
+ <ol class="steps">${steps.map(([r,t,s])=>`<li class="card"><a class="lk" href="#${r}"><b>${t}</b></a><br><span class="muted small">${s}</span></li>`).join('')}</ol>
+ <p class="note fog">Coming back to an old character? Read <a href="#comeback">Coming back after a break</a> first: 1.0 raised the level cap, added a biome and two Flame levels.</p>`;};
+
+// ---------- coming back
+NEED.comeback=['ref'];
+R.comeback=()=>{const cc=BI["Cinder's Cradle"]||{};const ar=NPN['Ancient Researcher']||{};const L=D.flame.levels;const top=L[L.length-1]||{};
+ const v=(D.v10||[]).find(x=>/levels of power/i.test(x.h));const pat=D.updates.official.filter(o=>o.is_patch);
+ return `<div class="sec"><span class="pill">Explanation</span><h2 style="margin-top:8px">Coming back after a break</h2><p>What is different if you last played in Early Access (before ${esc(M.release)}).</p></div>
+ <div class="card ember"><h3>The short version</h3><ul>
+  <li>Level cap is now 50 and gear goes to level 55 (official 1.0 changelog, below).</li>
+  <li>A new biome, ${biomeLink("Cinder's Cradle")}: level ${cc.level?cc.level.join('-'):'?'}, Flame level ${cc.flame?cc.flame.join('-'):'?'}, home of ${enemyLink('Lord Vorgoth')}.</li>
+  <li>The Flame now goes to level ${top.level}. Level 10 needs the ${(((L.find(x=>x.level===10)||{}).trophies||[])[0]||{item:'?'}).item}; level 11 needs ${((top.trophies||[]).map(x=>esc(x.item)).join(' and '))||'?'} from ${enemyLink('Lord Vorgoth')} (full list: <a href="#flame">Flame Altar</a>).</li>
+  <li>A new survivor, the ${npcLink('Ancient Researcher')}, found at ${esc(ar.where||'?')} (quest ${questLink(ar.quest||'')}).</li>
+  <li>All spells have eternal versions for the late game: eternal spells never run out of charges. Eternal spells and arrows can be upgraded like weapons.</li>
+ </ul><p class="small muted">Sources: the wiki's copy of the official 1.0 changelog (<a href="https://enshrouded.wiki.gg/wiki/1.0_Update" target="_blank" rel="noopener">1.0 Update</a>), the Flame Altar, Cinder's Cradle and Ancient Researcher pages.</p></div>
+ <div class="sec"><h2>Pick up where you left off</h2><p>Find your current Flame level; the next row is your next goal.</p></div>
+ ${routeRows(D.route)}
+ <div class="sec"><h2>Patches since 1.0</h2><p>Official changelogs from Keen Games on Steam, newest first.</p></div>
+ ${pat.map(o=>`<details class="card more" style="margin-bottom:8px"><summary>${esc(o.title)} <span class="muted small">${esc(o.date)}</span></summary><ul class="small">${o.notes.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><p class="small"><a href="${esc(o.url)}" target="_blank" rel="noopener">Read it on Steam</a></p></details>`).join('')}
+ <div class="sec"><h2>1.0 changelog highlights</h2><p>Section by section, from the official changelog as copied to the wiki.</p></div>
+ ${(D.v10||[]).slice(0,10).map(x=>`<details class="card more" style="margin-bottom:8px"><summary>${esc(x.h)}</summary><p class="small">${esc(x.t)}</p></details>`).join('')}
+ ${vidBlock('comeback')}`;};
+
+// ---------- route
+function routeRows(rt){return rt.map(r=>{const t=r.trophies||[];return `<div class="route card"><div class="lvl">${r.level}<small>FLAME</small></div><div class="bd">
+ <b>While in:</b> ${r.biomes.length?r.biomes.map(biomeLink).join(', '):'<span class="muted">no biome lists this Flame range</span>'}<br>
+ <b>Boss trophy:</b> ${t.length?t.map(x=>`${itemLink(x.item)}${x.bosses.length?' from '+x.bosses.map(enemyLink).join(' or '):' <span class="muted">(no drop source on the wiki)</span>'}`).join('; '):'<span class="muted">none</span>'}<br>
+ <b>Survivors needed:</b> ${r.survivors} &middot; <b>Shroud time after:</b> ${esc(r.time||'-')} &middot; <b>Altars allowed after:</b> ${esc(r.capacity||'-')}</div></div>`;}).join('');}
+NEED.route=['ref'];
+R.route=()=>`<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Progression route</h2><p>The game's progression is the Flame level. Each row shows where you are while you work toward that level, the boss trophy it needs and how many rescued survivors. Built from the wiki's Flame Altar page, biome pages and drop tables. "While in" is worked out by this guide, not stated by the wiki: it is the biome whose required Flame level (biome page) covers the level one below the row's.</p></div>
+ ${routeRows(D.route)}
+ <div class="sec"><h2>Biomes in order</h2></div>${biomeTable()}
+ <div class="sec"><h2>The main questline</h2><p>Quests given by the Flame, in the order the wiki lists them. Tap one for its objectives.</p></div>
+ <div class="card"><ol>${REF.quests.filter(q=>q.line==='The Flame').map(q=>`<li>${questLink(q.name)}${q.reward?` <span class="muted small">reward: ${esc(q.reward)}</span>`:''}</li>`).join('')}</ol></div>
+ ${vidBlock('route')}`;
+function biomeTable(){return `<div class="tablewrap"><table><thead><tr><th>Biome</th><th>Level</th><th>Flame level</th><th>Bosses</th><th>Connects to</th></tr></thead><tbody>${D.biomes.map(b=>`<tr><td>${biomeLink(b.name)}</td><td>${b.level?b.level.join('-'):'-'}</td><td>${b.flame?(b.flame[0]===b.flame[1]?b.flame[0]:b.flame.join('-')):'-'}</td><td>${(b.bosses||[]).map(enemyLink).join(', ')||'-'}</td><td>${(b.connected||[]).map(biomeLink).join(', ')||'-'}</td></tr>`).join('')}</tbody></table></div>`;}
+
+// ---------- how-tos
+function srcLine(src){return `<span class="src">Source: ${src.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.page.replace(/^Quests\//,'Quest: '))}</a>${s.ts?` <span title="last edit on the wiki">(${esc(s.ts)}${s.pre10?', <b class="old" title="This wiki page was last edited before the 1.0 release; it may describe Early Access">before 1.0</b>':''})</span>`:''}`).join(', ')}</span>`;}
+const WHY={route:['route','Progression route'],flame:['flame','Flame Altar & Shroud'],base:['base','Base & comfort'],builds:['builds','Builds'],items:['gear','Weapons & armor by tier'],bosses:['bosses','Bosses'],farming:['farming','Farming']};
+function howtoPage(s){
+ let h=`<div class="sec"><span class="pill">${esc(s.kind)}</span><h2 style="margin-top:8px">${esc(s.title)}</h2></div>`;
+ if(s.need)h+=`<p class="note">${esc(s.need)}</p>`;
+ if(s.note)h+=`<p class="note warn">${esc(s.note)}</p>`;
+ const old=s.steps.filter(p=>p.src.some(x=>x.pre10)).length;
+ if(old)h+=`<p class="small muted">${old} of ${s.steps.length} steps cite a wiki page last edited before 1.0 (${esc(M.release)}), marked "before 1.0". The mechanics they describe may still hold, but any totals or caps on those pages can be out of date.</p>`;
+ h+=`<ol class="steps">${s.steps.map(p=>`<li class="card">${prose(p.t)}${p.note?`<span class="stepnote">${prose(p.note)}</span>`:''}${srcLine(p.src)}</li>`).join('')}</ol>`;
+ if(s.check)h+=`<p class="note fog"><b>Check:</b> ${esc(s.check)}</p>`;
+ if(s.id==='howto-flame')h+=`<div class="sec"><h3>What each Flame level needs</h3></div>`+flameTable();
+ if(s.id==='howto-rested')h+=`<div class="sec"><h3>Best comfort item per category</h3></div>`+comfortTable();
+ if(s.id==='howto-fight')h+=`<div class="sec"><h3>What each boss is weak to</h3></div>`+bossWeakTable();
+ if(s.id==='howto-start')h+=`<div class="sec"><h3>Survivors to rescue</h3></div><div>${D.npcs.filter(x=>x.kind==='Craftsperson').map(x=>`<span class="chip" data-npc="${esc(x.slug)}" tabindex="0" role="button">${img(x.img)}<span>${esc(x.name)}</span> <i>${esc(x.where)}</i></span>`).join('')}</div>`;
+ const w=WHY[s.why];if(w)h+=`<p class="small muted">Why and more detail: <a href="#${w[0]}">${w[1]}</a></p>`;
+ const vt={'howto-base':'base','howto-start':'start','howto-flame':'flame','howto-rested':'base','howto-farm':'farming','howto-gear':'gear','howto-fight':'bosses'}[s.id];
+ if(vt)h+=vidBlock(vt);
+ return h;}
+HOW.forEach(s=>{R[s.id]=()=>howtoPage(s);NEED[s.id]=['ref'];});
+
+// ---------- flame
+function flameTable(){return `<div class="tablewrap"><table><thead><tr><th>Flame</th><th>Shroud level</th><th>Attributes</th><th>Shroud time</th><th>Altars allowed</th><th>Survivors</th><th>Materials</th></tr></thead><tbody>${D.flame.levels.map(l=>`<tr><td class="lab"><b>${l.level}</b></td><td>${esc(l.shroud)}</td><td>${l.attr&&l.attr!=='-'?'+'+esc(l.attr):'-'}</td><td>${esc(l.time)}</td><td>${esc(l.capacity||'-')}</td><td>${l.survivors}</td><td>${l.in.map(x=>chipItem(x[0],x[2],x[1])).join('')}</td></tr>`).join('')}</tbody></table></div><p class="src">Source: <a href="https://enshrouded.wiki.gg/wiki/Flame_Altar" target="_blank" rel="noopener">Flame Altar</a> (wiki${edited(D.flame.ts)}). "-" = not listed on the wiki. "Altars allowed" is the page's Capacity field: how many Flame Altars you can have in the world at that Flame level (the 1.0 patch notes give 15 at level 10 and 16 at level 11).</p>`;}
+NEED.flame=['ref'];
+R.flame=()=>`<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Flame Altar &amp; Shroud</h2><p>Strengthening the Flame is the main progression: each level from 2 to 10 raises all attributes by 1, adds 1 minute of Shroud time and opens one more Shroud passage level (the wiki's table lists none of these for level 11). How-to: <a href="#howto-flame">strengthen the Flame</a>.</p></div>
+ ${flameTable()}
+ <div class="sec"><h2>Altar area upgrades</h2></div>
+ <div class="tablewrap"><table><thead><tr><th>Altar level</th><th>Max size</th><th>Cost</th><th>Needs Flame level</th></tr></thead><tbody>${D.flame.sizes.map(s=>`<tr><td>${esc(s.level)}</td><td>${esc(s.size)}</td><td>${esc(s.cost)}</td><td>${esc(s.flame)}</td></tr>`).join('')}</tbody></table></div>
+ <div class="sec"><h2>Shroud basics</h2></div>
+ <div class="grid two"><div class="card"><h3>Time in the Shroud</h3><p class="small">Five minutes to start, plus one per Flame level, plus ${skillLink('Inner Fires')} (+2 min), ${itemLink('Shroud Survival Flask')} (+2 min) and ${itemLink("Alchemist's Ring")} (+30 s). Glowing hourglasses in the Shroud refill it.</p><a class="lk small" href="#howto-shroud">How to stay longer</a></div>
+ <div class="card"><h3>Deadly (red) Shroud</h3><p class="small">Red fog is above your passage level: time drains much faster. It becomes normal fog once your Flame level is high enough.</p><p class="src">Source: wiki Attributes and Shroud pages.</p></div></div>
+ ${vidBlock('flame')}`;
+
+// ---------- base & comfort
+function comfortHow(r){if(r.recipes&&r.recipes.length)return r.recipes.map(x=>`<div>${[x.by?(NPN[x.by]?npcLink(x.by):esc(x.by)):'',...x.at.map(w=>esc(w))].filter(Boolean).join(' at ')}${x.in.length?': '+x.in.map(i=>`${esc(i[1])} ${i[2]?itemLink(i[0],i[2]):esc(i[0])}`).join(', '):''}</div>`).join('');return r.src?esc(r.src):'<span class="muted">not on the wiki page</span>';}
+function comfortTable(how){return `<div class="tablewrap"><table class="mid"><thead><tr><th>${how?'Category, comfort':'Category'}</th><th>Best item${how?', how to get it':''}</th>${how?'':'<th>Comfort</th>'}</tr></thead><tbody>${D.comfort.best.map(r=>`<tr><td>${esc(r.cat)}${how?`<br><b style="color:var(--gold);white-space:nowrap">${esc(r.v)}</b>`:''}</td><td>${chipItem(r.item)}${how?`<div class="small" style="margin-top:4px">${comfortHow(r)}</div>`:''}</td>${how?'':`<td style="white-space:nowrap">${esc(r.v)}</td>`}</tr>`).join('')}</tbody></table></div><p class="src">Source: <a href="https://enshrouded.wiki.gg/wiki/Comfort" target="_blank" rel="noopener">Comfort</a> (wiki${edited(D.comfort.ts)}). The wiki notes some categories do not match the in-game text.</p>`;}
+NEED.base=['ref'];
+R.base=()=>{const cm=REF.index.filter(r=>r[2]==='Comfort').length;const hb=HOW.find(x=>x.id==='howto-base');const BK=D.blocks||[];
+ const kinds=[...new Set(BK.map(b=>b.kind))];
+ return `<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Base &amp; comfort</h2><p>Build inside a Flame Altar's area so it stays; furnish it for Comfort, which makes the Rested buff last longer. How-tos: <a href="#howto-base">build a base that lasts</a>, <a href="#howto-rested">get Rested</a>.</p></div>
+ ${hb?`<div class="sec"><h3>Building basics</h3></div><ol class="steps">${hb.steps.map(p=>`<li class="card">${prose(p.t)}${p.note?`<span class="stepnote">${prose(p.note)}</span>`:''}${srcLine(p.src)}</li>`).join('')}</ol>`:''}
+ <div class="sec"><h3>Altar area by level</h3><p>Only changes inside the area are permanent. Upgrade it at the Altar.</p></div>
+ <div class="tablewrap"><table class="mid"><thead><tr><th>Altar level</th><th>Max size</th><th>Cost</th><th>Needs Flame level</th></tr></thead><tbody>${D.flame.sizes.map(s=>`<tr><td>${esc(s.level)}</td><td>${esc(s.size)}</td><td>${esc(s.cost)}</td><td>${esc(s.flame)}</td></tr>`).join('')}</tbody></table></div><p class="src">Source: <a href="https://enshrouded.wiki.gg/wiki/Flame_Altar" target="_blank" rel="noopener">Flame Altar</a> (wiki${edited(D.flame.ts)}).</p>
+ <div class="sec"><h3>Best comfort item per category</h3><p>Under each item is its recipe from the wiki's recipe table (crafter, station, materials); tap the item for its full card.</p></div>
+ ${comfortTable(true)}
+ <div class="sec"><h3>Building blocks (${BK.length})</h3><p>Every block with a recipe on the wiki: what one craft makes and how the block is unlocked. ${BK.filter(b=>/unlocked (?:by|after) (?:acquiring|obtaining)/i.test(b.how)).length} of them unlock the first time you get their material; ${BK.filter(b=>/loot|chest|found in|can be found|obtained (?:in|by)/i.test(b.how)&&!/unlocked (?:by|after) (?:acquiring|obtaining)/i.test(b.how)).length} are found or looted in the world (the "How to unlock" text is the wiki's).</p></div>
+ <details class="card more"><summary>Show all ${BK.length} blocks</summary>${kinds.map(k=>`<h4 style="margin:12px 0 6px">${esc(k)} blocks (${BK.filter(b=>b.kind===k).length})</h4><div class="tablewrap"><table class="mid"><thead><tr><th>Block</th><th>One craft</th><th>How to unlock</th></tr></thead><tbody>${BK.filter(b=>b.kind===k).map(b=>`<tr><td><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.name)}</a></td><td>${b.recipes.map(r=>`<div>${esc(r.qty)} blocks${r.at.length?' at '+r.at.map(w=>esc(w)).join(' + '):''} from ${r.in.map(x=>`${esc(x[1])} ${x[2]?itemLink(x[0],x[2]):esc(x[0])}`).join(', ')}</div>`).join('')}</td><td class="small">${esc(b.how)||'<span class="muted">not on the wiki page</span>'}</td></tr>`).join('')}</tbody></table></div>`).join('')}<p class="src">Source: each block's wiki page and the wiki's recipe table.</p></details>
+ <p style="margin-top:14px"><a class="btn" href="#items/Comfort">All ${cm} comfort items</a> <a class="btn" href="#stations">Crafting stations</a></p>
+ ${vidBlock('base')}`;};
+
+// ---------- farming
+NEED.farming=['ref'];
+R.farming=()=>{const seeds=REF.index.filter(r=>r[2]==='Seedlings');const baits=REF.index.filter(r=>/Bait$/.test(r[0]));
+ return `<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Farming</h2><p>The ${npcLink('Farmer')} unlocks farming. How-to: <a href="#howto-farm">start farming</a>. Tap a seedling for its recipe and which soils it grows in.</p></div>
+ <div class="sec"><h3>Seedlings (${seeds.length})</h3></div><div class="igrid">${seeds.map(tile).join('')}</div>
+ <div class="sec"><h3>Animal baits (${baits.length})</h3><p>Craft at the Farmer; throw near the animal and pet it while it eats.</p></div><div class="igrid">${baits.map(tile).join('')}</div>
+ ${vidBlock('farming')}`;};
+
+// ---------- skills
+let STREE='All',SARCH='',SQ='';
+R.skills=(arg)=>{if(arg&&SK[arg]){setTimeout(()=>openSkill(arg),0);}
+ const trees=['All','Core','Warrior','Ranger','Mage'];
+ const archs=[...new Set(D.skills.flatMap(s=>s.arch))].filter(a=>a!=='Core').sort();
+ const L=D.skills.filter(s=>(STREE==='All'||s.tree===STREE)&&(!SARCH||s.arch.includes(SARCH))&&(!SQ||(s.name+' '+s.desc).toLowerCase().includes(SQ)));
+ return `<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Skill tree</h2><p>All ${D.skills.length} skills from the wiki's Skills page, by tree and sub-tree. Cost = skill points. Any node that connects to one you own can be taken, whatever your class.</p></div>
+ <div class="tabs" data-set="STREE">${trees.map(t=>`<button data-v="${t}" class="${STREE===t?'on':''}">${t}<span class="c">${t==='All'?D.skills.length:D.skills.filter(s=>s.tree===t).length}</span></button>`).join('')}</div>
+ <div class="filters"><select id="sarch" aria-label="Sub-tree"><option value="">Any sub-tree</option>${archs.map(a=>`<option ${SARCH===a?'selected':''}>${a}</option>`).join('')}</select><input id="sq" type="search" placeholder="Filter by name or effect" value="${esc(SQ)}" aria-label="Filter skills"><span class="small muted">${L.length} shown</span></div>
+ <div class="grid wide">${L.map(skillCard).join('')}</div>`;};
+function skillCard(s){return `<div class="card skill" id="sk-${esc(s.slug)}">${img(s.img,'','')}<div><h3 style="margin:0 0 4px">${esc(s.name)} <span class="cost" title="skill points">${s.cost}</span></h3><div class="pills"><span class="pill ${s.tree==='Warrior'?'melee':s.tree==='Ranger'?'ranged':s.tree==='Mage'?'magic':''}">${esc(s.tree)}</span>${s.arch.filter(a=>a!=='Core').map(a=>`<span class="pill">${esc(a)}</span>`).join('')}</div><p class="small">${esc(s.desc)}</p><span class="src"><a href="${esc(s.url)}" target="_blank" rel="noopener">wiki: ${esc(s.page)}</a></span></div></div>`;}
+function openSkill(slug){const s=SK[slug];if(s){setDeep('skills',slug,'skills');openModal(skillCard(s));}}
+
+// ---------- builds
+let BARCH=D.builds[0]&&D.builds[0].id;
+// `against`: hand-read quotes where a creator names the thing to say skip it; shown apart and never counted
+function srcBox(by,against){const q=x=>`<div class="quote"><b>${esc(x.channel)}</b>, ${esc(x.date)}, ${esc(x.where)}: <span class="lk" data-vid="${esc(x.vid)}" data-title="${esc(x.title)}">${esc(x.title)}</span><br>"${esc(x.quote)}"${x.why?`<br><span class="muted small">Read by hand: ${esc(x.why)}</span>`:''}</div>`;
+ const ag=against||[];return `<details class="srcbox"><summary>Source (${by.length}${ag.length?`, ${ag.length} advised against`:''})</summary>${by.map(q).join('')}${ag.length?`<p class="small" style="margin:8px 0 2px"><b>Named but advised against</b> (not counted):</p>${ag.map(q).join('')}`:''}</details>`;}
+NEED.builds=['ref'];
+R.builds=(arg)=>{if(arg&&D.builds.some(b=>b.id===arg))BARCH=arg;const B=D.builds.find(b=>b.id===BARCH)||D.builds[0];
+ const pc=matchMedia('(min-width:960px)').matches;  // on a phone the long lists below open on a tap
+ const path=D.skills.filter(s=>B.trees.includes(s.tree)&&s.arch.some(a=>B.arch.includes(a)&&a!=='Core'));
+ const sets=D.sets.filter(s=>s.cls===({melee:'melee',tank:'melee',ranged:'ranged',mage:'magic'}[B.id])&&s.lv!=null).sort((a,b)=>a.lv-b.lv);
+ const top=B.skills.slice(0,6), own=B.own_arch.join(' / '), CS=D.common_skills||[];
+ const tag=r=>r.movement?' <span class="pill tiny">movement / dodge</span>':!r.own?' <span class="pill tiny">other sub-tree</span>':'';
+ const agree=`<div class="sec"><h3>Skills named by 2+ recent creators</h3><p>${own} sub-tree skills first; movement and dodge skills and skills from other sub-trees after, and tagged.</p></div>
+ ${B.skills.length?`<div class="grid wide">${B.skills.map(r=>{const s=SKN[r.skill]||{};return `<div class="card skill">${img(s.img)}<div><h3 style="margin:0 0 4px">${skillLink(r.skill)} <span class="cost">${r.cost}</span></h3>${tag(r)?`<div class="pills">${tag(r)}</div>`:''}<p class="small">${esc(s.desc||'')}</p><p class="small"><b>${r.by.length}</b> creators: ${r.by.map(x=>esc(x.channel)).join(', ')}</p>${srcBox(r.by,r.against)}</div></div>`;}).join('')}</div>`:'<p class="note">No recent source: fewer than 2 creators name any one skill for this playstyle, apart from the every-playstyle skills above. Use the creators\' builds and the skill path below.</p>'}
+ ${topAttr(B)?`<div class="sec"><h3>Attributes named</h3><p>Which attribute nodes the creators talk about. Counts, not a ranking of value. Each creator's own picks are in their card.</p></div><div class="grid">${B.attrs.map(a=>`<div class="card"><b>${esc(a.attr)}</b> <span class="muted small">${a.by.length} creator${a.by.length>1?'s':''}</span>${srcBox(a.by,a.against)}</div>`).join('')}</div>`:''}
+ <div class="sec"><h3>Gear named by 2+ recent creators</h3></div>
+ ${B.gear.length||B.sets.length?`<div class="grid">${B.gear.map(g=>`<div class="card">${chipItem(g.item,g.slug)}<p class="small">${g.by.length} creators</p>${srcBox(g.by,g.against)}</div>`).join('')}${B.sets.map(g=>`<div class="card"><b>${esc(g.set)}</b><p class="small">${g.by.length} creators</p>${srcBox(g.by,g.against)}</div>`).join('')}</div>`:'<p class="note">No recent source: no single weapon or armor set is named by 2+ creators. Pick by level from the armor list below and <a href="#gear">Weapons &amp; armor by tier</a>.</p>'}`;
+ const cards=`<div class="sec"><h3>Each creator's build (one source each)</h3><p>What each recent ${esc(B.title.split(' (')[0].toLowerCase())} video names, in the order it names it, fullest build first. <b>One creator per card: this is that creator's build, not an agreement between creators</b> and not checked against the others.</p></div>
+ ${B.creators.length?`<div class="grid two">${B.creators.slice(0,pc?99:2).map(creatorCard).join('')}</div>${!pc&&B.creators.length>2?`<details class="card more"><summary>Show ${B.creators.length-2} more creators' builds</summary><div class="grid two" style="margin-top:10px">${B.creators.slice(2).map(creatorCard).join('')}</div></details>`:''}`:'<p class="note">No recent build video for this playstyle.</p>'}`;
+ const ownTop=top.filter(r=>r.own&&!r.movement), restTop=top.filter(r=>!(r.own&&!r.movement));
+ return `<div class="sec"><span class="pill">Builds</span><h2 style="margin-top:8px">Builds by playstyle</h2><p>Lines here come from recent YouTube build videos (uploaded since ${esc(B.min_date.slice(0,4)+'-'+B.min_date.slice(4,6)+'-'+B.min_date.slice(6))}, within 60 days). A skill, weapon or set is listed only when 2 or more different creators name it; open <b>Source</b> to read each quote. "Named" is not the same as "recommended": read the quote.</p></div>
+ <div class="tabs" data-set="BARCH">${D.builds.map(b=>`<button data-v="${b.id}" class="${b.id===B.id?'on':''}">${esc(b.title.split(' (')[0])}</button>`).join('')}</div>
+ <div class="card ember"><h3>${esc(B.title)}</h3>
+ ${ownTop.length?`<p><b>Recent creators agree on:</b> ${ownTop.map(r=>skillLink(r.skill)+` <span class="muted small">(${r.by.length} creators)</span>`).join(', ')}.</p>`:`<p><b>No recent source agreement</b> on any ${esc(own)} sub-tree skill: no skill from it is named by 2 or more recent creators.</p>`}
+ ${restTop.length?`<p class="small">Also named by 2+ creators: ${restTop.map(r=>skillLink(r.skill)+` <span class="muted">(${r.by.length}, ${r.movement?'movement / dodge':'other sub-tree'})</span>`).join(', ')}.</p>`:''}
+ ${CS.length?`<p class="small">Every playstyle takes: ${CS.map(r=>skillLink(r.skill)+` <span class="muted">(${r.by.length} creators, agreed on in ${r.playstyles.length} of ${D.builds.length} playstyles)</span>`).join(', ')}, so it is not listed per playstyle.</p>${srcBox(CS.flatMap(r=>r.by))}`:''}
+ ${B.creators_first&&B.creators.length?`<p class="small"><b>Agreement is thin here, so the creators' own builds come first.</b> The fullest is ${esc(B.creators[0].channel)}'s (${B.creators[0].skills.length} skills named); it is one creator's build, not an agreement.</p>`:''}
+ <p class="small muted">${B.n_videos} recent ${esc(B.id)} videos from ${B.n_channels} creators were counted (${B.n_subs} with captions; YouTube refused the rest with "too many requests", so they count on title and description only). ${B.n_general} ${B.n_elsewhere?'other':'general build'} videos are listed below but do not count toward this playstyle's lines${B.n_elsewhere?` (${B.n_general-B.n_elsewhere} general build videos, and ${B.n_elsewhere} also found by another playstyle's search and counted there: each video counts for one playstyle only)`:''}.${topAttr(B)?' Attribute most named: <b>'+esc(B.attrs[0].attr)+'</b> ('+B.attrs[0].by.length+' creators).':' No attribute is named by more creators than the others; see each creator\'s card.'}</p></div>
+ ${B.creators_first?cards+agree:agree+cards}
+ <div class="sec"><h3>The skill path in the game data</h3><p>Every skill in the ${esc(B.arch.filter(a=>a!=='Core').join(', '))} sub-trees (wiki Skills page). This is a fact list, not a recommendation.</p></div>
+ <details class="card more"><summary>Show ${path.length} skills</summary><div class="grid wide" style="margin-top:10px">${path.map(skillCard).join('')}</div></details>
+ <div class="sec"><h3>Armor sets for this playstyle, by level</h3><p>${esc({melee:'Melee',tank:'Melee',ranged:'Ranged',mage:'Magic'}[B.id])} armor class from the wiki, lowest level first. Tap a piece for its stats and how to get it.</p></div>
+ <details class="card more"${pc?' open':''}><summary>Show ${sets.length} armor sets</summary>${setTable(sets)}</details>
+ <div class="sec"><h3>Videos read for this page</h3></div><details class="card more"${pc?' open':''}><summary>Show ${B.videos.length} videos</summary><div class="grid wide" style="margin-top:10px">${B.videos.map(v=>vidCard(v,(v.own?B.id+' video':v.counted_in?'also found by the '+v.counted_in+' search; counted there, not here':'general build video, not counted')+' · '+(v.has_subs?'captions read':'title + description'))).join('')}</div></details>`;};
+// attribute counts only say something when one attribute is named by more creators than every other
+const topAttr=B=>B.attrs.length>0&&B.attrs[0].by.length>=2&&(B.attrs.length===1||B.attrs[0].by.length>B.attrs[1].by.length);
+function creatorCard(c){const sk=c.skills,gr=c.gear,at=c.attrs,all=sk.concat(gr,at),ag=c.advised_against||[];
+ return `<div class="card"><div class="pills"><span class="pill">one creator</span><span class="pill">${esc(c.date)}</span><span class="pill">${c.has_subs?'captions read':'title + description only'}</span></div>
+ <h3 style="margin:6px 0 2px">${esc(c.channel)}</h3><p class="small"><span class="lk" data-vid="${esc(c.vid)}" data-title="${esc(c.title)}" tabindex="0" role="button">${esc(c.title)}</span></p>
+ ${sk.length?`<p class="small"><b>Skills named (${sk.length}, in order):</b> ${sk.map(f=>skillLink(f.name)).join(', ')}</p>`:'<p class="small muted">Names no skill of this playstyle in its '+(c.has_subs?'captions or description':'title or description')+'. Watch the video for the build.</p>'}
+ ${gr.length?`<p class="small"><b>Gear named:</b> ${gr.map(f=>f.slug?itemLink(f.name,f.slug):esc(f.name)).join(', ')}</p>`:''}
+ ${at.length?`<p class="small"><b>Attributes named:</b> ${at.map(f=>esc(f.name)).join(', ')}</p>`:''}
+ ${ag.length?`<p class="small"><b>Named but advised against or optional:</b> ${ag.map(f=>f.kind==='skill'?skillLink(f.name):esc(f.name)).join(', ')}</p>`:''}
+ ${all.length||ag.length?`<details class="srcbox"><summary>Quotes (${all.length+ag.length})</summary>${all.map(f=>`<div class="quote"><b>${esc(f.name)}</b> (${esc(f.where)}): "${esc(f.quote)}"</div>`).join('')}${ag.map(f=>`<div class="quote"><b>${esc(f.name)}</b>, advised against (${esc(f.where)}): "${esc(f.quote)}"<br><span class="muted small">Read by hand: ${esc(f.why)}</span></div>`).join('')}</details>`:''}</div>`;}
+function setTable(sets){return `<div class="tablewrap"><table><thead><tr><th>Set</th><th>Level</th><th>Phys / Magic armor</th><th>Pieces</th><th>How to get</th></tr></thead><tbody>${sets.map(s=>`<tr><td><b>${esc(s.name)}</b></td><td>${s.lv}</td><td>${s.phys} / ${s.mag}</td><td>${s.pieces.map(p=>{const o=IX[p];return o?`<span class="chip" data-item="${esc(p)}" tabindex="0" role="button" title="${esc(o.name)}" style="padding:2px">${img(o.img,'',o.name)}</span>`:'';}).join('')}</td><td class="small">${esc(clip(s.src,160))}</td></tr>`).join('')}</tbody></table></div>`;}
+
+// ---------- priority list
+R.priority=()=>{const P=D.priority;const T=[['S','4+'],['A','3'],['B','2']];
+ return `<div class="sec"><span class="pill">Priority list</span><h2 style="margin-top:8px">Skill priority list</h2><p><b>Whose rating:</b> nobody's opinion. Each row is how many different YouTube creators name the skill in recent build videos; a higher count does not mean a stronger skill.</p><details class="card more" style="margin-top:8px"><summary>How this is counted</summary><p class="small">${M.n_build_videos} build videos uploaded since ${esc(M.build_min.slice(0,4)+'-'+M.build_min.slice(4,6)+'-'+M.build_min.slice(6))}, ${M.n_with_captions} with captions. Rows: named by 4 or more creators, by 3, by 2. More creators naming a skill does not make it stronger; it only means more of them build around it. Skills named by fewer than 2 are not listed. Skill names that are also class names (Ranger, Wizard, Healer, Barbarian, Necromancer...) are left out because creators use the word for the class. A word only counts when it is the skill: not part of a longer word or name (runner-up, Emergency Blink, Eternal Frost Arrow), not followed by an item or stat word (frost wand, frost resistance), not a plain noun (a blink).${M.mixed&&M.mixed.length?' Not counted, because being named there can mean "worst": '+M.mixed.map(v=>esc(v.channel)+', "'+esc(v.title)+'"').join('; ')+'.':''}${M.n_rejected?` ${M.n_rejected} ${M.n_rejected>1?'quotes were':'quote was'} dropped by hand as not about the skill.`:''} A creator can name a skill to say skip it. Every counted quote with wording such as "hold off", "go without" or "don't really need" near the skill was read by hand (${M.n_against+M.n_read_ok} creator-and-skill pairs): ${M.n_against} say to skip the thing or call it optional, and they are not counted; they show under <b>Source</b> as "named but advised against". In the other ${M.n_read_ok} the creator does take it.</p></details></div>
+ ${T.map(([t,lab])=>{const L=P.filter(p=>p.tier===t);return `<div class="trow glass"><div class="lab t${t}">${lab}<small>creators</small></div><div class="its">${L.map(p=>{const s=SKN[p.skill]||{};return `<span class="chip" data-skill="${esc(p.slug)}" tabindex="0" role="button">${img(s.img)}<span>${esc(p.skill)}</span> <i>${esc(p.tree)} &middot; ${p.n}</i></span>`;}).join('')||'<span class="muted small">none</span>'}</div></div>`;}).join('')}
+ <div class="sec"><h3>Who named what</h3></div>
+ <div class="tablewrap"><table><thead><tr><th>Skill</th><th>Tree</th><th>Cost</th><th>Creators</th><th>Source</th></tr></thead><tbody>${P.map(p=>`<tr><td>${skillLink(p.skill)}</td><td>${esc(p.tree)}</td><td>${p.cost}</td><td>${p.n}</td><td>${srcBox(p.by,p.against)}</td></tr>`).join('')}</tbody></table></div>
+ ${(M.pri_out||[]).length?`<div class="sec"><h3>Named, but advised against</h3><p>These would have 2 or more creators, but some of them name the skill only to say skip it or that it is optional, so fewer than 2 count and they are not on the list.</p></div>
+ <div class="tablewrap"><table><thead><tr><th>Skill</th><th>Tree</th><th>Counted</th><th>Advised against</th><th>Source</th></tr></thead><tbody>${M.pri_out.map(p=>`<tr><td>${skillLink(p.skill)}</td><td>${esc(p.tree)}</td><td>${p.n}</td><td>${p.against.length}</td><td>${srcBox(p.by,p.against)}</td></tr>`).join('')}</tbody></table></div>`:''}`;};
+
+// ---------- items
+let IGROUP='Weapons',ISUB='',IQ='',ILIM=240;
+const GROUPS=['Weapons','Armor','Shields','Rings','Gems','Spells','Arrows','Consumables','Materials','Seedlings','Tools','Stations','Comfort','Cosmetics'];
+function tile(r){const o=Array.isArray(r)?{name:r[0],slug:r[1],group:r[2],sub:r[3],lv:r[4],img:r[5],cls:r[6]}:r;return `<div class="tile ${o.cls?'c-'+esc(o.cls):''}" data-item="${esc(o.slug)}" tabindex="0" role="button">${o.lv!=null&&o.group==='Armor'?`<span class="lv">Lv ${o.lv}</span>`:''}${img(o.img,'',o.name)}<b>${esc(o.name)}</b><span class="sub">${esc(o.sub||'')}</span></div>`;}
+NEED.items=['ref'];
+R.items=(arg)=>{if(arg&&IX[arg]){if(IX[arg].group!==IGROUP){IGROUP=IX[arg].group;ISUB='';}if(!$('#modal').classList.contains('on'))setTimeout(()=>openItem(arg),0);}
+ if(arg&&GROUPS.includes(arg)&&arg!==IGROUP){IGROUP=arg;ISUB='';}
+ const all=REF.index.filter(r=>r[2]===IGROUP);const subs=[...new Set(all.map(r=>r[3]).filter(Boolean))].sort();
+ const L=all.filter(r=>(!ISUB||r[3]===ISUB)&&(!IQ||r[0].toLowerCase().includes(IQ)));
+ return `<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">All items</h2><p>${n(C.items)} item cards built from the wiki's item pages and recipe table. Tap any item for its stats, recipe, where it drops and what it is used in. Furniture, building blocks and dyes are left out except comfort items; cosmetic armor has its own tab.</p></div>
+ <div class="tabs" data-set="IGROUP">${GROUPS.map(g=>`<button data-v="${g}" class="${IGROUP===g?'on':''}">${g}<span class="c">${C.groups[g]||0}</span></button>`).join('')}</div>
+ <div class="filters"><select id="isub" aria-label="Type"><option value="">Any type</option>${subs.map(s=>`<option ${ISUB===s?'selected':''}>${esc(s)}</option>`).join('')}</select><input id="iq" type="search" placeholder="Filter by name" value="${esc(IQ)}" aria-label="Filter items by name"><span class="small muted">${L.length} shown</span></div>
+ <div class="igrid">${L.slice(0,ILIM).map(tile).join('')}</div>${L.length>ILIM?`<button class="btn more-btn" id="imore">Show all ${L.length}</button>`:''}`;};
+
+// ---------- gear by tier
+let GTAB='weapons',GCLS='melee';
+NEED.gear=['ref'];
+R.gear=()=>{const bands=[[1,9],[10,19],[20,29],[30,39],[40,49],[50,99]];
+ const cls=[['melee','Melee'],['ranged','Ranged'],['magic','Magic']];
+ let body='';
+ if(GTAB==='weapons'){const W=REF.index.filter(r=>r[2]==='Weapons'&&r[6]===GCLS);
+  const order=[...new Set(W.map(r=>[r[9]==null?99:r[9],r[8]]).sort((a,b)=>a[0]-b[0]||String(a[1]).localeCompare(b[1])).map(x=>x[1]))];
+  body=`<p class="small muted">Tier = the first biome where the wiki's Weapons table says the weapon can be found (biomes in progression order). When that table gives no biome (crafted weapons, Hollow Halls or Shroud Lair loot, enemy drops), this guide places the weapon itself and marks it "derived": the biome whose level range holds the highest-level material in its recipe, or else the first biome of a boss that drops it. Weapons with neither come last. The wiki's own weapon "level" field is not used: it reads 40 for most weapons, including the starter Bow.</p>`+order.map(t=>{const L=W.filter(r=>r[8]===t).sort((x,y)=>x[0].localeCompare(y[0]));const A=L.filter(r=>!r[10]),B=L.filter(r=>r[10]);return `<div class="sec"><h3>${BI[t]?biomeLink(t):esc(t)} <span class="muted small">${L.length}</span></h3></div>${A.length?`<div class="igrid">${A.map(tile).join('')}</div>`:''}${B.length?`<p class="small muted">Derived by this guide (${B.length}): no biome in the wiki's Weapons table; placed by recipe material or boss drop. Open a card for the reason.</p><div class="igrid">${B.map(tile).join('')}</div>`:''}`;}).join('');}
+ else{const S=D.sets.filter(s=>s.cls===GCLS&&s.lv!=null).sort((a,b)=>a.lv-b.lv);body=`<p class="small muted">Set level = the lowest piece level on the wiki; armor totals add the pieces' base Physical / Magical armor (before upgrades).</p>`+setTable(S);}
+ return `<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Weapons &amp; armor by tier</h2><p>From the wiki's Weapons and Armor tables. For what recent creators actually use, see <a href="#builds">Builds</a>.</p></div>
+ <div class="tabs" data-set="GTAB"><button data-v="weapons" class="${GTAB==='weapons'?'on':''}">Weapons</button><button data-v="armor" class="${GTAB==='armor'?'on':''}">Armor sets</button></div>
+ <div class="tabs" data-set="GCLS">${cls.map(([k,l])=>`<button data-v="${k}" class="${GCLS===k?'on':''}">${l}</button>`).join('')}</div>${body}${vidBlock('gear')}`;};
+
+// ---------- item card
+function itemCard(slug){const i=ITEMS[slug];const o=IX[slug];if(!i||!o)return '<p>Item not found.</p>';
+ const kv=[];if(i.level)kv.push(['Level',i.level]);if(i.rarity)kv.push(['Rarity',i.rarity]);if(i.stack)kv.push(['Stack',i.stack]);
+ if(i.phys)kv.push(['Physical armor',i.phys]);if(i.mag)kv.push(['Magical armor',i.mag]);if(i.comfort)kv.push(['Comfort',i.comfort+(i.comfort_cat?' ('+i.comfort_cat+')':'')]);
+ (i.stats||[]).forEach(s=>kv.push([s.k,s.v]));
+ const recs=(i.recipes||[]).map(r=>`<div class="recipe"><div class="pills">${r.by?`<span class="pill ember">${r.by_slug?itemLink(r.by):NPN[r.by]?npcLink(r.by):esc(r.by)}</span>`:''}${r.at.map(w=>`<span class="pill">${w[1]?itemLink(w[0],w[1]):esc(w[0])}</span>`).join('')}<span class="pill">makes ${r.qty}</span>${r.time?`<span class="pill">${esc(r.time)}</span>`:''}</div>${r.in.map(x=>chipItem(x[0],x[2],'x'+x[1])).join('')}</div>`).join('');
+ return `<div class="${o.cls?'c-'+esc(o.cls):''}"><div class="ic-head">${img(o.img,'',i.name)}<div><h2 style="margin:0">${esc(i.name)}</h2><div class="pills"><span class="pill ember">${esc(i.group)}</span>${i.sub?`<span class="pill">${esc(i.sub)}</span>`:''}${i.cls&&i.cls!=='cosmetic'?`<span class="pill ${esc(i.cls)}">${esc(i.cls)}</span>`:''}${i.set?`<span class="pill">${esc(i.set)}</span>`:''}</div></div></div>
+ ${i.desc?`<p class="small"><i>${esc(i.desc)}</i></p>`:''}
+ ${kv.length?`<div class="isec"><h4>Stats</h4><dl class="kv">${kv.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div>`:''}
+ ${i.perks&&i.perks.length?`<div class="isec"><h4>Perks (by slot)</h4><ol class="small">${i.perks.map(p=>`<li><b>${esc(p)}</b>${(D.perks||{})[p]?` <span class="muted">${esc(D.perks[p])}</span>`:''}</li>`).join('')}</ol><p class="tiny muted">Perk slots unlock as the weapon's rarity rises; descriptions from the wiki's Perks table.</p></div>`:''}
+ ${i.effects&&i.effects.length?`<div class="isec"><h4>Effects</h4><ul class="small">${i.effects.map(e=>`<li>${esc(e)}</li>`).join('')}</ul></div>`:''}
+ ${i.ups&&i.ups.length?`<div class="isec"><h4>Upgrade bonus by rarity</h4><dl class="kv">${i.ups.map(u=>`<dt>${esc(u.r)}</dt><dd>${esc(u.v)}</dd>`).join('')}</dl></div>`:''}
+ <div class="isec"><h4>How to get it</h4>${i.src?`<p class="small">${esc(i.src)}</p>`:''}${i.where&&i.where.length?`<p class="small">Found in: ${i.where.map(biomeLink).join(', ')}${i.tier&&BI[i.tier]&&!i.tier_how?` (first found in ${esc(i.tier)})`:''}</p>`:''}${i.tier_how?`<p class="small">Tier on the <a href="#gear">by-tier page</a>: ${esc(i.tier)} (${esc(i.tier_how)}).</p>`:''}
+  ${recs||''}${i.drops&&i.drops.length?`<p class="small"><b>Dropped by:</b> ${i.drops.map(d=>`${d.eslug?enemyLink(d.from):esc(d.from)} <span class="muted tiny">${esc(d.qty)}${d.how&&d.how!=='Drop'?' &middot; '+esc(d.how):''}</span>`).join(', ')}</p>`:''}
+  ${!i.src&&!recs&&!(i.drops||[]).length&&!(i.where||[]).length?'<p class="small muted">The wiki does not list a source for this item.</p>':''}</div>
+ ${i.used_in&&i.used_in.length?`<div class="isec"><h4>Used to make (${i.used_in.length}${i.used_in.length>=60?'+':''})</h4>${i.used_in.map(u=>chipItem(u[0],u[1])).join('')}</div>`:''}
+ ${i.makes&&i.makes.length?`<div class="isec"><h4>Recipes made here (${i.n_makes})</h4>${i.makes.map(s=>IX[s]?chipItem(IX[s].name,s):'').join('')}${i.n_makes>i.makes.length?'<span class="muted small">and more</span>':''}</div>`:''}
+ <p class="src">Source: ${wl(i.url,'wiki: '+i.page)}${edited(i.ts)}.</p></div>`;}
+function openItem(slug){const o=IX[slug];setDeep('items',slug,'items'+(o?'/'+o.group:''));openModal('<p class="muted">Loading item...</p>');Promise.all([needRef(),needItems()]).then(()=>openModal(itemCard(slug))).catch(e=>openModal(`<p class="note warn">${esc(e.message)}</p>`));}
+
+// ---------- enemies and bosses
+const ELEM=['Cutting','Piercing','Blunt','Poison','Fire','Ice','Shroud','Shock'];
+const ESHORT={Cutting:'Cut',Piercing:'Pierce'};
+// each mark is shown as a sign too, not by colour alone: + Effective, - Resisted, x Immune
+const WMARK={Effective:'+',Resisted:'-',Immune:'x'};
+function weakGrid(e){return `<div class="weak">${ELEM.map(k=>{const v=e.weak[k];return `<span class="${esc(v||'')}" title="${k}: ${esc(v||'not listed')}">${ESHORT[k]||k}${WMARK[v]?`<b aria-hidden="true"> ${WMARK[v]}</b><i class="sr"> (${esc(v)})</i>`:''}</span>`;}).join('')}</div>`;}
+function trophyOf(name){const out=[];D.flame.levels.forEach(l=>(l.trophies||[]).forEach(t=>{if(t.bosses.includes(name))out.push({lvl:l.level,item:t.item});}));return out;}
+function enemyCard(e){const tr=trophyOf(e.name);
+ return `<div class="ic-head">${e.img?img(e.img,'',e.name):crest(e.name)}<div><h2 style="margin:0">${esc(e.name)}</h2><div class="pills">${e.boss?'<span class="pill ember">Boss</span>':''}${e.faction?`<span class="pill">${esc(e.faction)}</span>`:''}${e.region.map(r=>`<span class="pill">${biomeLink(r)}</span>`).join('')}</div></div></div>
+ ${e.desc?`<p class="small">${esc(e.desc)}</p>`:''}
+ ${fightBlock(e)}
+ ${Object.keys(e.weak).length?`<div class="isec"><h4>Damage types (wiki)</h4>${weakGrid(e)}<p class="tiny muted">+ Effective (orange), - Resisted (dashed border), x Immune (red); no mark = Neutral or not listed.</p></div>`:''}
+ ${tr.length?`<div class="isec"><h4>Flame Altar</h4><p class="small">${tr.map(t=>`Its ${itemLink(t.item)} is needed for Flame level ${t.lvl}.`).join(' ')}</p></div>`:''}
+ ${e.boss?bossVideos(e):''}
+ ${e.drops.length?`<div class="isec"><h4>Drops (${e.drops.length})</h4>${e.drops.map(d=>chipItem(d.item,d.slug,d.qty&&d.qty!=='Varies'?d.qty:'')).join('')}<p class="tiny muted">Most drops are conditional or vary by variant (wiki drop table).</p></div>`:''}
+ <p class="src">Source: ${wl(e.url,'wiki: '+e.page)}${edited(e.ts)}.</p>`;}
+function bossVideos(e){const n=e.name.toLowerCase(),seen=new Set(),L=[];Object.values(D.videos||{}).forEach(a=>(a||[]).forEach(v=>{if(!seen.has(v.videoId)&&v.title.toLowerCase().includes(n)){seen.add(v.videoId);L.push(v);}}));
+ const all=(D.videos.bosses||[]).length;
+ return `<div class="isec"><h4>Videos</h4>${L.length?L.map(v=>`<p class="small"><span class="lk" data-vid="${esc(v.videoId)}" data-title="${esc(v.title)}" tabindex="0" role="button">${esc(v.title)}</span> <span class="muted">${esc(v.channel)}, ${esc(v.date)}</span></p>`).join(''):`<p class="small muted">No video in this guide names ${esc(e.name)} in its title.</p>`}${all?`<p class="small"><a href="#videos">All ${all} boss videos</a> <span class="muted">(Videos page, ${esc(VT.bosses||"Bosses")})</span></p>`:''}</div>`;}
+const FIGHT_H={'Boss encounter':'Boss encounter','Abilities':'Abilities','Attacks':'Attacks','Behavior':'Behaviour','Strategy':'Strategy (wiki editors)'};
+function fightBlock(e){const F=e.fight||[],W=e.where||[];let h='';
+ if(F.length)h+=`<div class="isec"><h4>How it fights</h4>${F.map(f=>`<p class="tiny muted" style="margin:6px 0 2px">${esc(FIGHT_H[f.h]||f.h)}</p><ul class="small fight">${f.lines.map(l=>`<li>${l.name?`<b>${esc(l.name)}</b>${l.t?': ':''}`:''}${esc(l.t)}</li>`).join('')}</ul>`).join('')}<p class="tiny muted">From the wiki page's ${F.map(f=>esc(f.h)).join(' and ')} section${F.length>1?'s':''}${edited(e.ts)}.</p></div>`;
+ else if(e.boss)h+=`<div class="isec"><h4>How it fights</h4><p class="small muted">No abilities or strategy on the wiki page yet. Use the damage types and the videos below.</p></div>`;
+ if(W.length)h+=`<div class="isec"><h4>Where to find it (${W.length})</h4><ul class="small">${W.map(r=>`<li>${biomeLink(r[0])}: <b>${esc(r[1])}</b>${r[2]?` <span class="muted">${esc(r[2])}</span>`:''}</li>`).join('')}</ul></div>`;
+ return h;}
+function openEnemy(slug){needRef().then(()=>{const e=EN[slug];if(e){const r=e.boss?'bosses':'enemies';setDeep(r,slug,r);openModal(enemyCard(e));}});}
+function bossWeakTable(){const B=REF.enemies.filter(e=>e.boss);return `<div class="tablewrap"><table data-nil="hide"><thead><tr><th>Boss</th>${ELEM.map(k=>`<th>${k}</th>`).join('')}</tr></thead><tbody>${B.map(e=>`<tr><td>${enemyLink(e.name)}</td>${ELEM.map(k=>{const v=e.weak[k]||'';return `<td class="${v==='Effective'?'':'muted'}" style="${v==='Effective'?'color:#ffcf9e;font-weight:700':v==='Immune'?'color:var(--deadly)':''}">${esc(v||'-')}</td>`;}).join('')}</tr>`).join('')}</tbody></table></div><p class="src">Source: each boss's wiki page (NPC infobox). On a phone, elements the wiki does not list for a boss are left out.</p>`;}
+NEED.bosses=['ref'];
+R.bosses=(arg)=>{if(arg&&EN[arg]&&!$('#modal').classList.contains('on'))setTimeout(()=>openEnemy(arg),0);const B=REF.enemies.filter(e=>e.boss).sort((a,b)=>(lvlOf(a)-lvlOf(b))||a.name.localeCompare(b.name));
+ return `<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Bosses</h2><p>${B.length} bosses from the wiki's Bosses category (plus Lord Vorgoth, the 1.0 final boss, which has its own page). Sorted by the first biome they appear in. Tap one for how it fights (where the wiki has it), where to find it and its drops.</p></div>
+ <div class="grid">${B.map(e=>{const tr=trophyOf(e.name);return `<div class="card bcard" data-enemy="${esc(e.slug)}" tabindex="0" role="button"><div class="pic">${e.img?img(e.img,'',e.name):crest(e.name)}</div><div class="t"><h3 style="margin:0">${esc(e.name)}</h3><div class="small muted">${e.region.slice(0,3).map(esc).join(', ')}${e.region.length>3?' +'+(e.region.length-3):''}</div>${weakGrid(e)}<div class="pills">${tr.length?`<span class="pill ember">Flame ${tr.map(t=>t.lvl).join(', ')} trophy</span>`:''}${(e.fight||[]).length?'<span class="pill">fight notes</span>':''}</div></div></div>`;}).join('')}</div>
+ <div class="sec"><h3>Weakness table</h3></div>${bossWeakTable()}${vidBlock('bosses')}`;};
+const BORDER=D.biomes.map(b=>b.name);
+function lvlOf(e){const i=Math.min(...e.region.map(r=>{const k=BORDER.indexOf(r);return k<0?99:k;}));return i;}
+let EFAC='All';
+// family patterns counted from every enemy's own page (no hand-written family rule that the cards could contradict)
+function famTable(){const F=['Fell','Scavenger','Vukah','Wildlife','Hollow','Drak','Ancients'],EL=['Fire','Ice','Shroud'];
+ const cell=(f,el)=>{const c={};REF.enemies.filter(e=>e.faction===f&&e.weak[el]).forEach(e=>{const g=e.weak[el]==='Weak'?'Effective':e.weak[el];c[g]=(c[g]||0)+1;});return Object.entries(c).sort((a,b)=>b[1]-a[1]).map(([g,n])=>esc(g)+' '+n).join(', ')||'-';};
+ return `<details class="card more"><summary>Damage types by family, counted from each enemy's page</summary><div class="tablewrap"><table><thead><tr><th>Family</th>${EL.map(e=>`<th>${e}</th>`).join('')}</tr></thead><tbody>${F.filter(f=>REF.enemies.some(e=>e.faction===f)).map(f=>`<tr><td><b>${esc(f)}</b></td>${EL.map(el=>`<td class="small">${cell(f,el)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="small muted">Number of enemies whose wiki page lists each value. Enemies whose page lists no value are not counted. The older Combat Mechanics page gives simpler family rules; where it differs, the enemy pages are newer.</p></details>`;}
+NEED.enemies=['ref'];
+R.enemies=(arg)=>{if(arg&&EN[arg]&&!$('#modal').classList.contains('on'))setTimeout(()=>openEnemy(arg),0);const facs=['All',...new Set(REF.enemies.map(e=>e.faction).filter(Boolean))];const L=REF.enemies.filter(e=>EFAC==='All'||e.faction===EFAC);
+ return `<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Enemies</h2><p>All ${REF.enemies.length} creatures in the wiki's NPC table. Pick a family to see its cards; each card has that enemy's own weakness grid.</p>${famTable()}</div>
+ <div class="tabs" data-set="EFAC">${facs.map(f=>`<button data-v="${esc(f)}" class="${EFAC===f?'on':''}">${esc(f)}<span class="c">${f==='All'?REF.enemies.length:REF.enemies.filter(e=>e.faction===f).length}</span></button>`).join('')}</div>
+ <div class="igrid">${L.map(e=>`<div class="tile" data-enemy="${esc(e.slug)}" tabindex="0" role="button">${e.boss?'<span class="lv">BOSS</span>':''}${e.img?img(e.img,'',e.name):'<div class="crest" style="width:64px;height:64px;font-size:1.4rem">'+esc(e.name.replace(/^(Fell|Scavenger|Hollow|Vukah) /,'')[0])+'</div>'}<b>${esc(e.name)}</b><span class="sub">${esc(e.faction)}</span></div>`).join('')}</div>`;};
+
+// ---------- survivors, quests, stations
+function npcCard(x){return `<div class="ic-head">${x.img?img(x.img,'',x.name):crest(x.name)}<div><h2 style="margin:0">${esc(x.name)}</h2><div class="pills"><span class="pill ember">${esc(x.kind)}</span>${x.where?`<span class="pill">${esc(x.where)}</span>`:''}</div></div></div>
+ ${x.desc?`<p class="small"><i>${esc(x.desc)}</i></p>`:''}${x.lead?`<p class="small">${esc(x.lead)}</p>`:''}
+ ${x.quest?`<div class="isec"><h4>How to get them</h4><p class="small">Rescue them at <b>${esc(x.where||'?')}</b> during the quest ${questLink(x.quest)}.</p></div>`:''}
+ ${x.stations.length?`<div class="isec"><h4>Workstations</h4>${x.stations.map(s=>`<div class="small">${itemLink(s)}${x.unlocks[s]?` <span class="muted">unlocked by ${questLink(x.unlocks[s])}</span>`:''}</div>`).join('')}</div>`:''}
+ ${x.recipes?`<div class="isec"><h4>Crafts</h4><p class="small">${x.recipes} of the items in this guide (furniture and cosmetics not counted). Each item card names who crafts it.</p></div>`:''}
+ ${x.quests&&x.quests.length?`<div class="isec"><h4>Their quests (${x.quests.length}, in order)</h4><ol class="small">${x.quests.map(q=>`<li>${questLink(q)}</li>`).join('')}</ol></div>`:''}
+ <p class="src">Source: ${wl(x.url,'wiki: '+x.page)}${edited(x.ts)}.</p>`;}
+function openNpc(slug){needRef().then(()=>{const x=NP[slug];if(x){setDeep('npcs',slug,'npcs');openModal(npcCard(x));}});}
+NEED.npcs=['ref'];
+R.npcs=(arg)=>{if(arg&&NP[arg]&&!$('#modal').classList.contains('on'))setTimeout(()=>openNpc(arg),0);const K=['Craftsperson','Assistant','Villager'];
+ return `<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Survivors</h2><p>Rescued survivors are placed in your base with the Summoning Staff. Craftspeople craft gear and give quests; assistants and villagers count toward the survivors each Flame level needs.</p></div>
+ ${K.map(k=>{const L=D.npcs.filter(x=>x.kind===k);return `<div class="sec"><h3>${k==='Craftsperson'?'Craftspeople':k+'s'} (${L.length})</h3></div><div class="grid wide">${L.map(x=>`<div class="card" style="display:flex;gap:14px;cursor:pointer" data-npc="${esc(x.slug)}" tabindex="0" role="button">${x.img?img(x.img,'','').replace('<img','<img style="width:84px;height:84px;object-fit:contain;flex:none"'):crest(x.name)}<div style="min-width:0"><h3 style="margin:0">${esc(x.name)}</h3><p class="small muted" style="margin:2px 0">${esc(x.where||'')}</p>${x.quest?`<p class="small">Quest: ${questLink(x.quest)}</p>`:''}${x.stations.length||x.recipes?`<p class="tiny muted">${x.stations.length?x.stations.length+' workstation'+(x.stations.length>1?'s':''):''}${x.stations.length&&x.recipes?' &middot; ':''}${x.recipes?'crafts '+x.recipes+' of the items in this guide':''}</p>`:''}</div></div>`).join('')}</div>`;}).join('')}${vidBlock('npcs')}`;};
+function questCard(q){return `<h2 style="margin:0 34px 6px 0">${esc(q.name)}</h2><div class="pills">${q.line?`<span class="pill ember">${esc(q.line)}</span>`:''}${q.region?`<span class="pill">${esc(q.region)}</span>`:''}</div>
+ ${q.giver?`<p class="small">Given by ${anyLink(q.giver)}.</p>`:q.start?`<p class="small">${esc(q.start.replace(/^./,c=>c.toUpperCase()))}.</p>`:''}
+ ${q.reward?`<p class="small"><b>Reward:</b> ${esc(q.reward)}</p>`:''}
+ ${q.steps.length?`<ol class="steps">${q.steps.map(s=>`<li class="card"><b>${esc(s.t)}</b>${s.where&&s.where!=='-'?` <span class="muted small">at ${esc(s.where)}</span>`:''}${s.d?`<br><span class="small">${esc(s.d)}</span>`:''}</li>`).join('')}</ol>`:'<p class="small muted">The wiki has no objective list for this quest yet.</p>'}
+ <p class="src">Source: ${wl(q.url,'wiki: '+q.page)}${edited(q.ts)}.</p>`;}
+function openQuest(slug){needRef().then(()=>{const q=QS[slug];if(q){setDeep('quests',slug,'quests');openModal(questCard(q),true);}});}
+let QQ='';
+NEED.quests=['ref'];
+R.quests=(arg)=>{if(arg&&QS[arg]&&!$('#modal').classList.contains('on'))setTimeout(()=>openQuest(arg),0);const lines=[...new Set(REF.quests.map(q=>q.line||'Other'))];
+ return `<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Quests</h2><p>${REF.quests.length} quests, grouped by who gives them, in the order the wiki's Quests page lists them. Tap a quest for its objectives and reward.</p></div>
+ <div class="filters"><input id="qq" type="search" placeholder="Filter quests" value="${esc(QQ)}" aria-label="Filter quests"></div>
+ ${lines.map(l=>{const L=REF.quests.filter(q=>(q.line||'Other')===l&&(!QQ||q.name.toLowerCase().includes(QQ)));return L.length?`<details class="card more" style="margin-bottom:8px" ${QQ||l==='The Flame'?'open':''}><summary>${esc(l)} <span class="muted small">${L.length}</span></summary><ol class="small">${L.map(q=>`<li>${questLink(q.name)}${q.reward?` <span class="muted">reward: ${esc(clip(q.reward,90))}</span>`:''}</li>`).join('')}</ol></details>`:'';}).join('')}`;};
+NEED.stations=['ref'];
+R.stations=()=>{const S=REF.index.filter(r=>r[2]==='Stations');
+ return `<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Crafting stations</h2><p>Workstations unlock more recipes for a craftsperson. Each one is unlocked by a quest (below) and then crafted by that craftsperson. Tap a station for its recipe and what it makes.</p></div>
+ <div class="tablewrap"><table><thead><tr><th>Craftsperson</th><th>Station</th><th>Unlocked by</th></tr></thead><tbody>${D.npcs.filter(x=>x.stations.length).flatMap(x=>x.stations.map(s=>`<tr><td>${npcLink(x.name)}</td><td>${itemLink(s)}</td><td>${x.unlocks[s]?questLink(x.unlocks[s]):'<span class="muted">-</span>'}</td></tr>`)).join('')}</tbody></table></div>
+ <div class="sec"><h3>All station items (${S.length})</h3></div><div class="igrid">${S.map(tile).join('')}</div>`;};
+
+// ---------- biomes
+R.biomes=(arg)=>{if(arg)setTimeout(()=>{const el=document.getElementById('bi-'+arg);if(el)el.scrollIntoView({block:'start'});},0);
+ return `<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Biomes</h2><p>The regions of Embervale in progression order, with their level range and the Flame level they expect.</p></div>
+ <div class="grid two">${D.biomes.map(b=>`<div class="card" id="bi-${esc(b.slug)}" style="padding:0;overflow:hidden">${b.img?`<img src="${esc(b.img)}" alt="" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block" onerror="this.remove()">`:`<div style="height:200px;display:grid;place-items:center;background:radial-gradient(60% 70% at 50% 100%,rgba(255,138,61,.18),transparent 70%),radial-gradient(70% 60% at 50% 20%,rgba(88,194,182,.2),transparent 70%),var(--well)"><span style="font:700 1.6rem var(--head);letter-spacing:.1em;color:rgba(255,210,122,.8);text-align:center">${esc(b.name)}</span></div>`}<div style="padding:14px 16px"><h3>${esc(b.name)}</h3><div class="pills">${b.level?`<span class="pill ember">Level ${b.level.join('-')}</span>`:`<span class="pill">Sub-biome in the east of the ${biomeLink('Springlands')}</span>`}${b.flame?`<span class="pill">Flame ${b.flame[0]===b.flame[1]?b.flame[0]:b.flame.join('-')}</span>`:''}</div>
+  ${b.bosses.length?`<p class="small"><b>Bosses:</b> ${b.bosses.map(enemyLinkLazy).join(', ')}</p>`:''}${b.connected.length?`<p class="small"><b>Connects to:</b> ${b.connected.map(biomeLink).join(', ')}</p>`:''}
+  ${Object.keys(b.poi).length?`<p class="small muted">${Object.entries(b.poi).map(([k,v])=>`${v} ${esc(k)}${v>1?'s':''}`).join(' &middot; ')}</p>`:''}
+  <details class="more"><summary>About</summary><p class="small">${esc(b.lead)}</p></details><span class="src">${wl(b.url,'wiki: '+b.page)}${edited(b.ts)}</span></div></div>`).join('')}</div>`;};
+const enemyLinkLazy=name=>`<span class="lk" data-enemyname="${esc(name)}" tabindex="0" role="button">${esc(name)}</span>`;
+
+// ---------- videos
+function vidCard(v,tag){return `<div class="vid card" data-vid="${esc(v.videoId)}" data-title="${esc(v.title)}" tabindex="0" role="button"><span class="play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1c0d03"><path d="M8 5v14l11-7z"/></svg></span><span style="min-width:0"><b>${esc(v.title)}</b><span class="tiny muted">${esc(v.channel)} &middot; ${esc(v.date)}${v.duration?' &middot; '+Math.round(v.duration/60)+' min':''}${tag?' &middot; '+esc(tag):''}</span></span></div>`;}
+const VT={start:'Getting started',comeback:'Coming back / what changed in 1.0',route:'Progression order',flame:'Flame Altar',bosses:'Bosses',base:'Base building and comfort',farming:'Farming',gear:'Gear upgrades',npcs:'Survivors','build-melee':'Melee builds','build-ranged':'Ranged builds','build-mage':'Mage builds','build-tank':'Tank builds','build-general':'Builds (general)'};
+function vidBlock(t){const L=(D.videos[t]||[]).slice(0,3);return L.length?`<div class="sec"><h3>Videos</h3><p>Recent YouTube guides found by search (uploaded since 1.0). They play here when you are online.</p></div><div class="grid wide">${L.map(v=>vidCard(v)).join('')}</div>`:'';}
+R.videos=()=>`<div class="sec"><span class="pill">Videos</span><h2 style="margin-top:8px">Videos</h2><p>${C.videos} videos found by a YouTube search on ${esc(M.videos_searched||'?')}: the title must name Enshrouded and read like a guide, longer than 3 minutes, one per creator per topic, uploaded since the 1.0 release (build videos: within 60 days). Not hand-reviewed for quality. They play from youtube-nocookie.com; nothing is downloaded.</p></div>
+ ${Object.keys(VT).filter(k=>(D.videos[k]||[]).length).map(k=>`<div class="sec"><h3>${esc(VT[k])}</h3></div><div class="grid wide">${D.videos[k].map(v=>vidCard(v)).join('')}</div>`).join('')}`;
+function playVideo(id,title){openModal(`<h3 style="margin-right:34px">${esc(title)}</h3><div style="position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><p class="small"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(id)}" target="_blank" rel="noopener">Open on YouTube</a> <span class="muted">(needs internet)</span></p>`,true);}
+
+// ---------- updates
+R.updates=()=>`<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Patch notes</h2><p>Official announcements by Keen Games on Steam since October 2026, newest first. Patch notes pulled ${esc(M.news_pulled||M.pulled)}; the newest patch is version ${esc(M.version)}. Wiki data pulled ${esc(M.pulled)}.</p></div>
+ ${D.updates.official.map(o=>`<details class="card more" style="margin-bottom:8px"><summary>${esc(o.title)} <span class="muted small">${esc(o.date)}${o.is_patch?' &middot; patch':''}</span></summary>${o.notes.length?`<ul class="small">${o.notes.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}<p class="small"><a href="${esc(o.url)}" target="_blank" rel="noopener">Read it on Steam</a></p></details>`).join('')}
+ <div class="sec"><h3>Earlier updates (wiki)</h3></div><div class="tablewrap"><table><thead><tr><th>Update</th><th>Date</th><th>Version</th></tr></thead><tbody>${D.updates.wiki_updates.map(u=>`<tr><td>${esc(u.name)}</td><td>${esc(u.date)}</td><td>${esc(u.version)}</td></tr>`).join('')}</tbody></table></div>`;
+
+// ---------- sources
+R.sources=()=>`<div class="sec"><span class="pill">Method</span><h2 style="margin-top:8px">Sources &amp; method</h2><p>Every fact on these pages comes from the pulls below, cached in <code>data/raw/</code> next to the build script (request log in <code>data/raw/_fetch_log.json</code>).</p></div>
+ <div class="tablewrap"><table><thead><tr><th>Source</th><th>Pulled</th></tr></thead><tbody>${D.sources.map(s=>`<tr><td><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td style="white-space:nowrap">${esc(s.date)}</td></tr>`).join('')}</tbody></table></div>
+ <div class="sec"><h3>Counts</h3></div>
+ <div class="tablewrap"><table><tbody>${[['Item cards',C.items],...Object.entries(C.groups).map(([k,v])=>['&nbsp;&nbsp;'+k,v]),['Recipes',C.recipes],['Skills',C.skills],['Bosses',C.bosses],['Enemies (all)',C.enemies],['Survivors',C.npcs],['Quests',C.quests],['Biomes',C.biomes],['Wiki pages read',C.pages],['Pictures',C.images],['Videos',C.videos]].map(([k,v])=>`<tr><td>${k}</td><td>${n(v)}</td></tr>`).join('')}</tbody></table></div>
+ <div class="grid two" style="margin-top:14px">
+ <div class="card"><h3>How it was checked</h3><ul class="small">
+  <li>Every <b>[[name]]</b> in the how-to steps must be a card in the pulled data, and every number in a step must appear in the wiki page the step cites. The build stops (exit 1) on a miss.</li>
+  <li>Each how-to step holds one action, and most of its words must appear in the wiki page it cites (catches a step labelled with a page that does not say it). The build stops on a miss.</li>
+  <li>A skill counts as "named" only where the word is the skill (see the <a href="#priority">priority list</a> rules); quotes were read by hand for whether they are about the skill, and every counted quote with skip-it wording near the skill ("hold off", "go without", "don't really need") was read for whether the creator takes it. Where the creator says skip it, the quote is not counted and shows apart as "named but advised against".</li>
+  <li>A build line appears only when 2+ different creators name it in videos from the last 60 days; the build stops if a listed line has fewer.</li>
+  <li>Every item card must have a picture on disk; items without a wiki picture are left out (listed below).</li>
+  <li>Game version = the newest official patch title in the Steam news feed.</li></ul></div>
+ <div class="card"><h3>Not verified or missing</h3><ul class="small">
+  <li><b>Weapon damage and boss health</b> are not in the wiki's tables, so cards show the wiki's speed, parry, draw, arrow speed, mana and overcharge stats, plus perks.</li>
+  <li><b>Build lines</b> count what creators <i>name</i>; a creator can name a skill to warn against it. Quotes like that were read by hand and are not counted (they show apart under Source), but read the quotes. Captions were available for ${M.n_with_captions} of ${M.n_build_videos} build videos (YouTube rate-limited the rest), so those count on title and description only.</li>
+  <li><b>Well Rested</b>: the wiki's Skills page says +5 minutes, its Comfort page +2 minutes per level. Both are shown.</li>
+  ${(()=>{const L=D.flame.levels.filter(l=>[l.shroud,l.attr,l.time].some(v=>!v||v==='-'));return L.length?`<li><b>Flame level ${L.map(l=>l.level).join(', ')}</b>: the wiki lists no ${[...new Set(L.flatMap(l=>[(!l.shroud||l.shroud==='-')&&'Shroud level',(!l.attr||l.attr==='-')&&'attribute bonus',(!l.time||l.time==='-')&&'Shroud time'].filter(Boolean)))].join(', ')} yet ("-").</li>`:'';})()}
+  ${(D.stale_src||[]).length?`<li><b>How-to sources last edited before 1.0</b> (${esc(M.release)}): the steps that cite them are marked "before 1.0" and may describe Early Access. ${D.stale_src.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.page.replace(/^Quests\//,'Quest: '))}</a> (${esc(x.ts)}; used in: ${x.used.map(esc).join(', ')})`).join('; ')}.</li>`:''}
+  <li><b>Wiki pages flagged "needs update"</b> by editors: ${D.stale.map(esc).join(', ')}.</li>
+  <li><b>Items left out (no wiki picture):</b> ${C.no_pic.map(esc).join(', ')}.</li>
+  <li><b>Enemies without a wiki picture</b> (shown with a crest): ${C.enemies_no_pic.map(esc).join(', ')}.</li>
+  ${(C.skills_node_icon||[]).length?`<li><b>Skills with the plain node icon</b>: ${C.skills_node_icon.length} of ${C.skills} skills have no picture of their own on the wiki (their wiki page uses the tree's plain "Attribute Node" icon), so the guide shows that same coloured circle. Tell them apart by name.</li>`:''}
+  <li>Quest pages that the wiki's quest index lists but that have no page yet show their name only.</li></ul></div></div>
+ <p class="small muted" style="margin-top:14px">Fan-made, not affiliated with Keen Games. Game art belongs to Keen Games; pictures come from enshrouded.wiki.gg (file list in <code>assets/manifest.json</code>). Wiki text is CC BY-SA. Heading font: Cinzel (SIL Open Font License, <code>assets/fonts/OFL.txt</code>).</p>`;
+
+// ---------- search
+let IDX=[];
+const sameWord=(a,b)=>{a=String(a).toLowerCase();b=String(b).toLowerCase();return a===b||a+'s'===b||a===b+'s';};
+function buildIndex(){IDX=[];
+ NAV.forEach(([g,l])=>l.forEach(([id,t])=>IDX.push({t,k:'Section',go:id,x:g})));
+ HOW.forEach(s=>IDX.push({t:s.title,k:'How-to',go:s.id,x:s.steps.map(p=>p.t).join(' ')}));
+ D.skills.forEach(s=>IDX.push({t:s.name,k:'Skill · '+s.tree+' · '+s.cost+' pt',skill:s.slug,img:s.img,x:s.desc}));
+ D.npcs.forEach(x=>IDX.push({t:x.name,k:'Survivor',npc:x.slug,img:x.img,x:x.where}));
+ D.biomes.forEach(b=>IDX.push({t:b.name,k:'Biome',go:'biomes/'+b.slug,img:b.img,x:''}));
+ D.builds.forEach(b=>IDX.push({t:b.title,k:'Build',go:'builds/'+b.id,x:'build'}));
+ D.flame.levels.forEach(l=>IDX.push({t:'Flame level '+l.level,k:'Flame Altar',go:'flame',x:l.in.map(x=>x[0]).join(' ')}));
+ if(REF){REF.index.forEach(r=>IDX.push({t:r[0],k:r[2]+(r[3]&&!sameWord(r[3],r[2])?' · '+r[3]:'')+(r[4]!=null&&r[2]==='Armor'?' · Lv '+r[4]:'')+(r[2]==='Weapons'&&r[8]?' · '+r[8]:''),item:r[1],img:r[5],x:''}));
+  REF.enemies.forEach(e=>IDX.push({t:e.name,k:e.boss?'Boss':'Enemy · '+e.faction,enemy:e.slug,img:e.img,x:e.region.join(' ')}));
+  REF.quests.forEach(q=>IDX.push({t:q.name,k:'Quest · '+(q.line||''),quest:q.slug,x:q.reward}));}
+}
+buildIndex();
+const norm=s=>String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9 ]/g,'');
+function attachSearch(inp,res){let hits=[],sel=0;
+ function run(q){q=norm(q).trim();if(!q){res.classList.remove('on');return;}const words=q.split(/\s+/);
+  hits=IDX.map(e=>{const t=norm(e.t),x=norm(e.x||'');let sc=0;if(t===q)sc=100;else if(t.startsWith(q))sc=60;else if(t.includes(q))sc=40;else if(words.every(w=>t.includes(w)||x.includes(w)))sc=10;if(sc&&e.k==='Section')sc+=5;return [sc,e];}).filter(a=>a[0]>0).sort((a,b)=>b[0]-a[0]||a[1].t.length-b[1].t.length).slice(0,16).map(a=>a[1]);
+  sel=0;res.innerHTML=hits.length?hits.map((e,i)=>`<div class="${i===0?'sel':''}" data-i="${i}" role="option">${e.img?`<img src="${esc(e.img)}" alt="" onerror="${IMG_ERR}">`:''}<span class="rt"><span>${esc(e.t)}</span><i>${esc(e.k)}</i></span></div>`).join(''):`<div class="none">${REF?'No match. Try an item, skill, boss or quest name.':'Loading the full index...'}</div>`;res.classList.add('on');}
+ function go(e){if(!e)return;res.classList.remove('on');inp.value='';inp.blur();$('#side').classList.remove('open');
+  if(e.item)openItem(e.item);else if(e.enemy)openEnemy(e.enemy);else if(e.skill)openSkill(e.skill);else if(e.npc)openNpc(e.npc);else if(e.quest)openQuest(e.quest);else location.hash=e.go;}
+ inp.addEventListener('focus',()=>{if(!REF)needRef().then(()=>{if(inp.value)run(inp.value);});});
+ inp.addEventListener('input',e=>{if(!REF)needRef().then(()=>run(inp.value));run(e.target.value);});
+ inp.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!hits.length)return;sel=(sel+(e.key==='ArrowDown'?1:hits.length-1))%hits.length;[...res.children].forEach((c,i)=>c.classList.toggle('sel',i===sel));}else if(e.key==='Enter'){e.preventDefault();go(hits[sel]);}else if(e.key==='Escape'){res.classList.remove('on');}});
+ res.addEventListener('mousedown',e=>{const d=e.target.closest('[data-i]');if(d){e.preventDefault();go(hits[+d.dataset.i]);}});}
+attachSearch($('#q'),$('#res'));
+document.addEventListener('click',e=>{if(!e.target.closest('.search'))document.querySelectorAll('.results').forEach(r=>r.classList.remove('on'));});
+
+// ---------- modal
+let lastFocus=null,backHash=null;
+// a card writes its own address into the URL (#items/amber-bow) so it can be shared or bookmarked; closing it goes back
+function setDeep(route,slug,base){const want='#'+route+'/'+slug;if(!$('#modal').classList.contains('on'))backHash=location.hash&&location.hash!==want?location.hash:'#'+base;if(location.hash!==want)history.replaceState(null,'',want);}
+function openModal(html,wide){if(!$('#modal').classList.contains('on'))lastFocus=document.activeElement;$('#mbody').innerHTML=html;stackTables($('#mbody'));$('#modal .box').classList.toggle('wide',!!wide);$('#modal').classList.add('on');$('#modal .box').scrollTop=0;$('#modal .x').focus();}
+function closeModal(nav){if(!$('#modal').classList.contains('on'))return;if(!nav&&backHash)history.replaceState(null,'',backHash);backHash=null;$('#modal').classList.remove('on');$('#mbody').innerHTML='';if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal'||e.target.closest('.x'))closeModal();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();
+ if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[role=button][tabindex]')){e.preventDefault();e.target.click();}});
+
+// ---------- clicks + routing
+const SETTERS={STREE:v=>STREE=v,BARCH:v=>{BARCH=v;history.replaceState(null,'','#builds/'+v);},IGROUP:v=>{IGROUP=v;ISUB='';ILIM=240;},GTAB:v=>GTAB=v,GCLS:v=>GCLS=v,EFAC:v=>EFAC=v};
+document.addEventListener('click',e=>{
+ const t=e.target.closest('[data-item],[data-enemy],[data-enemyname],[data-skill],[data-npc],[data-quest],[data-vid]');
+ if(t){e.preventDefault();const d=t.dataset;
+  if(d.item)return openItem(d.item);if(d.enemy)return openEnemy(d.enemy);if(d.enemyname)return needRef().then(()=>{const x=EBN[d.enemyname];if(x)openModal(enemyCard(x));});
+  if(d.skill)return openSkill(d.skill);if(d.npc)return openNpc(d.npc);if(d.quest)return openQuest(d.quest);if(d.vid)return playVideo(d.vid,d.title);}
+ const b=e.target.closest('.tabs[data-set] button');if(b){const f=SETTERS[b.parentNode.dataset.set];if(f){f(b.dataset.v);render(false);}return;}
+ if(e.target.id==='imore'){ILIM=99999;render(false);}
+});
+function refocus(id,val){const n=document.getElementById(id);if(n){n.focus();try{n.setSelectionRange(val.length,val.length);}catch(_){}}}
+main.addEventListener('input',e=>{const id=e.target.id,v=e.target.value;
+ if(id==='iq'){IQ=v.toLowerCase();ILIM=240;render(false);refocus(id,v);}
+ else if(id==='sq'){SQ=v.toLowerCase();render(false);refocus(id,v);}
+ else if(id==='qq'){QQ=v.toLowerCase();render(false);refocus(id,v);}});
+main.addEventListener('change',e=>{if(e.target.id==='isub'){ISUB=e.target.value;ILIM=240;render(false);}else if(e.target.id==='sarch'){SARCH=e.target.value;render(false);}});
+$('#menuBtn').addEventListener('click',()=>$('#side').classList.toggle('open'));
+$('#nav').addEventListener('click',e=>{if(e.target.closest('a'))$('#side').classList.remove('open');});
+
+// phone: every table with a header becomes one card per row (CSS under 960px); each cell gets its column name
+function stackTables(root){root.querySelectorAll('table').forEach(t=>{const h=[...t.querySelectorAll('thead th')].map(th=>th.textContent.trim());if(!h.length)return;t.classList.add('stack');
+ t.querySelectorAll('tbody tr').forEach(tr=>{[...tr.children].forEach((td,i)=>{if(h[i]&&!td.querySelector('.srcbox'))td.dataset.l=h[i];const x=td.textContent.trim();
+  if(i&&(x.length>40||td.querySelector('.chip,details,.srcbox')))td.classList.add('full');
+  if(i&&t.dataset.nil==='hide'&&(x===''||x==='-'))td.classList.add('nil');});
+  if(tr.children.length>1&&[...tr.children].slice(1).every(td=>td.classList.contains('nil')))tr.dataset.allnil='1';});});}
+function render(top=true){const h=decodeURIComponent(location.hash.slice(1))||'home';const i=h.indexOf('/');const r=i<0?h:h.slice(0,i),arg=i<0?'':h.slice(i+1);
+ const own=typeof R[r]==='function';const cur=own?r:'home';const f=own?R[r]:R.home;
+ $('#nav').innerHTML=navHtml(cur);
+ const needs=(NEED[cur]||[]);
+ if(needs.includes('ref')&&!REF){main.innerHTML='<p class="muted">Loading...</p>';needRef().then(()=>render(top)).catch(err=>{main.innerHTML=`<p class="note warn">${esc(err.message)}</p>`;});return;}
+ try{main.innerHTML=f(arg)+`<footer>${$('#checked').innerHTML}<br>Fan-made guide &middot; not affiliated with Keen Games &middot; <a href="#sources">sources &amp; method</a></footer>`;}
+ catch(err){main.innerHTML=`<p class="note warn">This section failed to draw: ${esc(err.message)}. <a href="#home">Home</a></p>`;console.error(err);}
+ stackTables(main);
+ if(cur==='home'&&$('#q2'))attachSearch($('#q2'),$('#res2'));
+ if(top)window.scrollTo(0,0);
+ const t=(NAV.flatMap(g=>g[1]).find(x=>x[0]===cur)||[])[1];document.title=(t&&cur!=='home'?t+' · ':'')+'Enshrouded Field Guide';}
+window.addEventListener('hashchange',()=>{closeModal(true);render();});
+render();
+if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js').catch(()=>{});}
+})();
+</script>
+</body>
+</html>

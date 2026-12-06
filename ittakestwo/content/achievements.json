@@ -1,0 +1,890 @@
+{
+ "achievements": [
+  {
+   "name": "It Took Two",
+   "chapter": null,
+   "level": null,
+   "each_player": null,
+   "answer": {
+    "t": "Finish the story; you cannot miss it.",
+    "src": [
+     "pp",
+     "ign:Achievements_and_Trophies"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Play through all seven chapters together.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Complete the final section to unlock it.",
+     "src": [
+      "pp",
+      "ign:Achievements_and_Trophies"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Minigame Megalomania",
+   "chapter": null,
+   "level": null,
+   "each_player": null,
+   "answer": {
+    "t": "Find and play all 25 minigames, marked by purple floating tambourines.",
+    "src": [
+     "pp",
+     "ign:Achievements_and_Trophies"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Look for purple floating tambourines together as you play each chapter.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Play each minigame as soon as you find it.",
+     "src": [
+      "ign:Achievements_and_Trophies"
+     ]
+    },
+    {
+     "t": "Check Chapter Select to see which minigames you have found and which are missing.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Replay the sections with missing minigames through Chapter Select.",
+     "src": [
+      "pp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Fried Friendship",
+   "chapter": "tree",
+   "level": "Captured",
+   "each_player": false,
+   "answer": {
+    "t": "Press the red Start button you are told not to press, on a side path before the platform with 8 red latches.",
+    "src": [
+     "pp"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Stop when you reach the circular platform with 8 red latches, before you blow any of them up.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Take the side path on the right to the red Start button.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Press the button even though you are warned not to.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Let the torture chamber pull one player in; the trophy unlocks for both at once.",
+     "src": [
+      "pp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Struck A Pose",
+   "chapter": "tree",
+   "level": "Deeply Rooted",
+   "each_player": true,
+   "answer": {
+    "t": "After the Mortar Wasp fight, have your partner photograph you on the stage in the camera room.",
+    "src": [
+     "pp"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Beat the Mortar Wasp boss and enter the room with the camera setup.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Player being photographed: stand on the stage with the squirrels and trees behind you.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Other player: take the photo with the camera.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Swap places with your partner.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Take a second photo so the other player gets it too.",
+     "src": [
+      "pp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Plastic Prison Breakers",
+   "chapter": "rose",
+   "level": "Pillow Fort",
+   "each_player": false,
+   "answer": {
+    "t": "Ground slam the two buttons in front of the two caged figurines at the same time.",
+    "src": [
+     "pp"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Walk past the star lamp and the flashlight near the start of the section.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Jump up the pillows to the right of the flashlight to reach the plastic prison.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Both: ground slam the two buttons by the figurines together.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Listen to the figurines talk; the trophy unlocks for both.",
+     "src": [
+      "pp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Faraway Frequencies",
+   "chapter": "rose",
+   "level": "Spaced Out",
+   "each_player": false,
+   "answer": {
+    "t": "Climb the pillow tower inside the portal and tune the antenna until you have heard all 4 frequencies.",
+    "src": [
+     "pp"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Enter the yellow portal (IGN calls it the Orange portal, in the second set of three).",
+     "src": [
+      "pp",
+      "ign:Achievements_and_Trophies"
+     ]
+    },
+    {
+     "t": "Use the first bouncy pad on the right to get on top of the pillow tower.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Interact with the antenna at the very top.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Move it around to scan for each of the 4 frequencies.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Listen to all 4; the trophy unlocks for both.",
+     "src": [
+      "pp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Look At Him Go",
+   "chapter": "rose",
+   "level": "Spaced Out",
+   "each_player": false,
+   "answer": {
+    "t": "In the same portal, use the seesaw ramp to launch a shrunken Cody into the stars.",
+    "src": [
+     "pp",
+     "ign:Achievements_and_Trophies"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Find the blue ramp near the start of the same portal as the antenna.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Cody: catapult May up the ramp.",
+     "src": [
+      "pp",
+      "ign:Achievements_and_Trophies"
+     ]
+    },
+    {
+     "t": "Cody: shrink to the smallest size.",
+     "src": [
+      "pp",
+      "ign:Achievements_and_Trophies"
+     ]
+    },
+    {
+     "t": "Cody: stand on the low end of the ramp.",
+     "src": [
+      "pp",
+      "ign:Achievements_and_Trophies"
+     ]
+    },
+    {
+     "t": "May: ground slam the high end from above to fling Cody up to the stars.",
+     "src": [
+      "pp",
+      "ign:Achievements_and_Trophies"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Break the Bank",
+   "chapter": "rose",
+   "level": "Hopscotch",
+   "each_player": true,
+   "answer": {
+    "t": "Put the 4 gold coins on the pig next to Batting Team, then jump on its belly to break it.",
+    "src": [
+     "pp"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Find the pig to the left of the Batting Team minigame.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Pick up the 4 golden coins in front of it.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Place the coins on the back of the pig until it rolls over.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Jump on its belly to break it; only the player who breaks it gets the trophy.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Restart the checkpoint from the pause menu so the second player can break it too.",
+     "src": [
+      "pp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A Daring Devil",
+   "chapter": "rose",
+   "level": "Hopscotch",
+   "each_player": "disagree",
+   "answer": {
+    "t": "At the very start of the section, launch the toy car up the red ramp and through the hanging ring.",
+    "src": [
+     "pp"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Go straight ahead from the start instead of taking the story path to the right.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "One player: get in the toy car parked in front of the red ramp.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Other player: grab the car from behind.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Other player: pull it back about halfway, aimed at the ramp.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Release the car so it jumps through the ring; if you pull it all the way back it flies over.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Swap roles with your partner.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Do the jump again, since PowerPyx got it only for the driver while others got it for both.",
+     "src": [
+      "pp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Snackosaurus",
+   "chapter": "rose",
+   "level": "Dino Land",
+   "each_player": false,
+   "answer": {
+    "t": "Ride the tall dinosaur and eat your partner right after you raise their first platform.",
+    "src": [
+     "pp"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Dinosaur player: jump on the tall dinosaur toy to control it.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Other player: stand on the platform the dinosaur can raise.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Dinosaur player: raise that first platform to lift your partner.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Dinosaur player: align the head right away and use the eat prompt on your partner.",
+     "src": [
+      "pp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Realize Your Art",
+   "chapter": "rose",
+   "level": "Once Upon a Time",
+   "each_player": true,
+   "answer": {
+    "t": "Jump into the rollers on the back of the printer to get flattened.",
+    "src": [
+     "pp"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Walk straight ahead from the start to the end of the castle courtyard.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Take the path on the right to the printer and paint.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Each player: jump into the rollers at the back of the printer.",
+     "src": [
+      "pp",
+      "ign:Achievements_and_Trophies"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "On Rails Experience",
+   "chapter": "rose",
+   "level": "Once Upon a Time",
+   "each_player": true,
+   "answer": {
+    "t": "Wait by the train tracks at the end of the courtyard and hop on the passing train.",
+    "src": [
+     "pp"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Walk to the end of the courtyard where the train tracks are, near the Birdstar minigame.",
+     "src": [
+      "pp",
+      "ign:Achievements_and_Trophies"
+     ]
+    },
+    {
+     "t": "Wait by the tracks for a train to come past.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Each player: jump on board the train.",
+     "src": [
+      "pp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Platforming Prodigy",
+   "chapter": "clock",
+   "level": "Gates of Time",
+   "each_player": true,
+   "answer": {
+    "t": "Climb to the top of the Helltower at the end of the funfair in the town square.",
+    "src": [
+     "pp"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Both: jump on the two buttons in front of the HELLTOWER sign at once to raise the tower.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Each player: time your jumps from platform to platform up the lower part.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "At the moving side walls, wall jump only when they come close together.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "While the walls move apart, keep holding on to your wall.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Press nothing else until the walls close in again.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Finish the moving platforms at the top; if you fall, you start over from the bottom.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "If a jump falls short, double jump and air dash to grab the edge of a platform.",
+     "src": [
+      "pp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Force Triangulated",
+   "chapter": "clock",
+   "level": "Gates of Time",
+   "each_player": true,
+   "answer": {
+    "t": "Ride the boat down the river in the town square and go into the little house on the right.",
+    "src": [
+     "pp"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Find the river in the town square area.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Both: get in the boat at the end of the river.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Both: drive forward until you see a little house on the right side.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Each player: enter the house.",
+     "src": [
+      "pp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lost And Found",
+   "chapter": "snow",
+   "level": "Winter Village",
+   "each_player": false,
+   "answer": {
+    "t": "Push the 4 baby turtles back to their mother on the frozen lake with your magnets.",
+    "src": [
+     "pp"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Find the mother turtle and her 4 empty nests at the back of the frozen lake.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Activate the towers around the village so the babies appear.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Find the 2 red babies: one out on the lake behind the pavilion and one right in front of the mother.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Find the 2 blue babies: one out on the lake in front of the pavilion and one right in front of the mother.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Push each baby with your magnet into an empty nest in front of the mother.",
+     "src": [
+      "pp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mood Swing",
+   "chapter": "snow",
+   "level": "Winter Village",
+   "each_player": false,
+   "answer": {
+    "t": "Spin the villager on the red swing under the left tower until it goes too far.",
+    "src": [
+     "pp",
+     "ign:Achievements_and_Trophies"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Ring the bell of the left tower to unfreeze the left part of town.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Go to the swingset on the cliffside under that tower at the far end of the village.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Use your magnet powers to spin the one on the red swing very fast.",
+     "src": [
+      "pp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Something Fishy",
+   "chapter": "snow",
+   "level": "Beneath the Ice",
+   "each_player": true,
+   "answer": {
+    "t": "Use the harpoons on the little boat by Ice Race to catch fish and feed the seals.",
+    "src": [
+     "pp"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Leave the underwater station.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Swim up out of the water.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Find the little boat next to the Ice Race minigame.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Each player: catch a fish with one of the two harpoons.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Each player: feed the fish to a seal.",
+     "src": [
+      "pp",
+      "ign:Achievements_and_Trophies"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Terror Of The Seven Seas",
+   "chapter": "snow",
+   "level": "Beneath the Ice",
+   "each_player": true,
+   "answer": {
+    "t": "Open the chest on the pirate ship and put on a pirate hat.",
+    "src": [
+     "pp"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Leave the underwater station.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Look for the pirate ship in the distance.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Climb up onto the ship.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Open the treasure chest behind the steering wheel.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Each player: interact with the chest to wear a pirate hat.",
+     "src": [
+      "pp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bug Sized Relaxation",
+   "chapter": "garden",
+   "level": "Green Fingers",
+   "each_player": true,
+   "answer": {
+    "t": "After the Burrower fight, sit in the pool in the bug spa.",
+    "src": [
+     "pp",
+     "ign:Achievements_and_Trophies"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Beat the Burrower boss.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Go through the small curtains by a snail, to the right of the wooden stairs, into the spa.",
+     "src": [
+      "ign:Achievements_and_Trophies"
+     ]
+    },
+    {
+     "t": "Each player: sit in the spa pool.",
+     "src": [
+      "pp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Meditation Maestro",
+   "chapter": "attic",
+   "level": "Symphony",
+   "each_player": true,
+   "answer": {
+    "t": "Sit on a stool inside the big tambourine in the cloud area to meditate.",
+    "src": [
+     "pp"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Reach the outdoor cloud area where you first get the jetpack.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Enter the big tambourine straight ahead, in front of the big golden dome.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Each player: sit on one of the two stools to meditate.",
+     "src": [
+      "pp"
+     ]
+    }
+   ]
+  }
+ ],
+ "roadmap": [
+  {
+   "t": "Nothing is missable, so one playthrough of the story is enough.",
+   "src": [
+    "pp"
+   ]
+  },
+  {
+   "t": "Work through the achievements in the order this guide lists them: that order follows the story, except that A Daring Devil comes before Break the Bank.",
+   "src": [
+    "pp"
+   ]
+  },
+  {
+   "t": "Pick up every minigame tambourine as you go, so you do not need to come back for them.",
+   "src": [
+    "pp"
+   ]
+  },
+  {
+   "t": "Check chapter select whenever you like: it shows which minigames you have found and which are still missing.",
+   "src": [
+    "pp"
+   ]
+  },
+  {
+   "t": "Make sure both players do every task marked each player before moving on, swapping roles where only one gets it.",
+   "src": [
+    "pp"
+   ]
+  },
+  {
+   "t": "If you miss anything, replay that section from Chapter Select after the story; some sections take up to 1 hour.",
+   "src": [
+    "pp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "t": "PowerPyx rates the trophy difficulty 3/10 and the time to platinum at 11-15 hours.",
+   "src": [
+    "pp"
+   ]
+  },
+  {
+   "t": "PowerPyx lists 0 missable trophies, 0 glitched trophies and a minimum of 1 playthrough.",
+   "src": [
+    "pp"
+   ]
+  },
+  {
+   "t": "PowerPyx names Platforming Prodigy as the hardest trophy.",
+   "src": [
+    "pp"
+   ]
+  },
+  {
+   "t": "PowerPyx counts 21 PlayStation trophies, including the Platinum (Power Couple), which has no matching achievement on this list.",
+   "src": [
+    "pp"
+   ]
+  },
+  {
+   "t": "PowerPyx says players on the free Friend's Pass trial cannot earn trophies; only the owner of the full game can.",
+   "src": [
+    "pp"
+   ]
+  },
+  {
+   "t": "PowerPyx notes all trophies need a second player, in local splitscreen or online co-op.",
+   "src": [
+    "pp"
+   ]
+  }
+ ]
+}

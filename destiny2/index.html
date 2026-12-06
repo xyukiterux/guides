@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noai, noimageai, noarchive"><meta name="googlebot" content="noarchive"><meta name="last-updated" content="2026-12-06">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Destiny 2 Guardian Guide</title>
+<meta name="description" content="Destiny 2 guide for returning players: every subclass, Exotic and legendary weapon, raids and dungeons, builds from recent creator loadouts, dated tier lists and the weekly loop.">
+<meta name="theme-color" content="#0e1218">
+<meta property="og:title" content="Destiny 2 Guardian Guide">
+<meta property="og:description" content="Subclasses, every Exotic, raids and dungeons, dated builds and tier lists, and how to get back to 550 Power. Works offline.">
+<meta property="og:image" content="card.jpg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+@font-face{font-family:"Barlow Semi Condensed";src:url("assets/fonts/BarlowSemiCondensed-SemiBold.ttf") format("truetype");font-weight:600;font-display:swap}
+:root{
+  --bg:#0e1218;--panel:#161c25;--panel2:#1c2430;--well:#0b0f14;--line:rgba(220,230,240,.09);--line2:rgba(220,230,240,.17);
+  --paper:#e9edf2;--muted:#a3afbd;--dim:#7d8896;--steel:#8fa9c1;--steel2:#5f7890;--gold:#c9a24a;--gold2:#e2c27a;
+  --arc:#7cc8f2;--solar:#f2a443;--void:#b98ee8;--stasis:#7d9bf5;--strand:#4fd08c;--prism:#f0a6d6;--kinetic:#e9edf2;
+  --tS:#e2c27a;--tA:#8fd0a0;--tB:#8fb6dc;--tC:#b2a6d8;--tD:#9aa3ad;--tE:#7f8790;--tF:#6b7178;
+  --head:"Barlow Semi Condensed","Arial Narrow","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --r:3px;
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;min-height:100vh;color:var(--paper);font:16px/1.6 var(--body);
+  background:radial-gradient(900px 520px at 92% -8%,rgba(233,237,242,.10),transparent 62%),radial-gradient(800px 600px at -10% 110%,rgba(143,169,193,.10),transparent 60%),var(--bg);background-attachment:fixed}
+a{color:var(--steel)}
+a:hover{color:var(--paper)}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4{font-family:var(--head);font-weight:600;letter-spacing:.04em;margin:0 0 .45em;line-height:1.15}
+h2{font-size:1.85rem;text-transform:uppercase}
+h3{font-size:1.2rem}
+.shell{display:grid;grid-template-columns:270px minmax(0,1fr);min-height:100vh}
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:18px 14px 40px;border-right:1px solid var(--line);background:linear-gradient(180deg,rgba(22,28,37,.94),rgba(14,18,24,.94))}
+aside::after{content:"";position:absolute;top:0;right:-1px;width:1px;height:120px;background:linear-gradient(var(--gold),transparent)}
+.brand{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--paper)}
+.brand .mk{width:30px;height:30px;margin:4px;border-radius:50%;background:radial-gradient(circle at 36% 32%,#fff,#e4e9ef 45%,#9fadbb 100%);position:relative;flex:none;box-shadow:0 0 16px rgba(233,237,242,.35)}
+.brand .mk::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px solid var(--gold);border-left-color:transparent;transform:rotate(-30deg)}
+.brand b{display:block;font:600 1.25rem var(--head);letter-spacing:.08em;text-transform:uppercase}
+.brand small{color:var(--gold);letter-spacing:.22em;font-size:.68rem;text-transform:uppercase}
+#checked{font-size:.875rem;color:var(--muted);margin:12px 2px 12px;line-height:1.45;border-left:1px solid var(--gold);padding-left:8px}
+#checked a{color:var(--steel)}
+.search{position:relative}
+.search input{width:100%;padding:10px 12px 10px 34px;border-radius:var(--r);border:1px solid var(--line2);background:rgba(8,11,15,.7);color:var(--paper);font:inherit;outline:none}
+.search input:focus{border-color:var(--steel);box-shadow:0 0 0 2px rgba(143,169,193,.2)}
+.search svg{position:absolute;left:11px;top:14px;opacity:.6}
+.results{position:absolute;left:0;right:0;top:48px;background:var(--panel2);border:1px solid var(--line2);border-radius:var(--r);max-height:62vh;overflow:auto;z-index:40;display:none;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.results.on{display:block}
+.results div{padding:8px 12px;cursor:pointer;font-size:.92rem;display:flex;align-items:center;gap:8px}
+.results div img{width:24px;height:24px;object-fit:contain}
+.results div i{margin-left:auto;font-style:normal;color:var(--dim);font-size:.76rem;text-align:right}
+.results div:hover,.results div.sel{background:rgba(143,169,193,.12)}
+.results .none{color:var(--muted);cursor:default}
+nav{margin-top:12px;display:flex;flex-direction:column;gap:1px}
+nav .grp{font:600 .74rem var(--head);letter-spacing:.2em;color:var(--gold);margin:14px 8px 4px;text-transform:uppercase}
+nav a{display:flex;gap:10px;align-items:center;padding:6px 10px;border-radius:var(--r);color:var(--paper);text-decoration:none;font-size:.95rem}
+nav a:hover{background:rgba(143,169,193,.08)}
+nav a.on{background:linear-gradient(90deg,rgba(143,169,193,.2),rgba(143,169,193,.04));box-shadow:inset 2px 0 0 var(--gold)}
+nav a .n{margin-left:auto;font-size:.74rem;color:var(--dim)}
+main{min-width:0;padding:26px clamp(16px,2.6vw,40px) 90px}
+.topbar{display:none}
+.card,.tile{background:linear-gradient(180deg,rgba(233,237,242,.035),rgba(233,237,242,.01)),var(--panel);border:1px solid var(--line2);border-radius:var(--r);min-width:0}
+.card{padding:16px 18px;position:relative}
+.card::before{content:"";position:absolute;left:-1px;top:-1px;width:22px;height:1px;background:var(--gold)}
+.card p{margin:.35em 0}
+a.card{display:block;text-decoration:none;color:inherit}
+a.card:hover{border-color:var(--steel)}
+.hero{position:relative;overflow:hidden;border:1px solid var(--line2);border-radius:var(--r);padding:clamp(20px,4vw,44px);margin-bottom:20px;isolation:isolate;min-height:260px;display:flex;flex-direction:column;justify-content:flex-end;background:#0b0f14}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.62}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(14,18,24,.97) 6%,rgba(14,18,24,.55) 55%,rgba(14,18,24,.2)),linear-gradient(90deg,rgba(14,18,24,.9),transparent 70%)}
+.hero::before{content:"";position:absolute;left:clamp(20px,4vw,44px);right:clamp(20px,4vw,44px);bottom:14px;height:1px;background:linear-gradient(90deg,var(--gold),rgba(201,162,74,.15) 60%,transparent)}
+.hero .k{color:var(--gold2);font:600 .82rem var(--head);letter-spacing:.26em;text-transform:uppercase}
+.hero h1{font-size:clamp(2.3rem,6vw,4.3rem);margin:.1em 0 .15em;text-transform:uppercase;letter-spacing:.08em;text-shadow:0 3px 18px rgba(0,0,0,.6)}
+.hero p{max-width:820px;color:#d5dce4;font-size:1.06rem;margin:0}
+.hsearch{max-width:620px;margin-top:16px;z-index:5}
+.hero{overflow:visible}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.sec{margin:28px 0 12px}
+.sec h2{display:flex;align-items:center;gap:14px}
+.sec h2::after{content:"";flex:1;height:1px;min-width:30px;background:linear-gradient(90deg,var(--gold),rgba(201,162,74,.08) 70%,transparent)}
+@media (max-width:600px){.sec h2{display:block}.sec h2::after{display:block;width:100%;margin-top:6px}}
+.nowrap{white-space:nowrap}
+.sec p{margin:.25em 0 0;color:var(--muted);max-width:1100px}
+.muted{color:var(--muted)}.small{font-size:1rem}.tiny{font-size:.875rem}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:1px 9px;border-radius:2px;font-size:.875rem;border:1px solid var(--line2);background:rgba(8,11,15,.5);color:#d5dce4;white-space:nowrap}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.pill.gold{background:var(--gold);color:#16120a;border-color:var(--gold);font-weight:700}
+.el-Arc{--c:var(--arc)}.el-Solar{--c:var(--solar)}.el-Void{--c:var(--void)}.el-Stasis{--c:var(--stasis)}.el-Strand{--c:var(--strand)}.el-Prismatic{--c:var(--prism)}.el-Kinetic{--c:var(--kinetic)}
+.pill.el{color:var(--c);border-color:color-mix(in srgb,var(--c) 50%,transparent)}
+.note{border-left:2px solid var(--gold);background:rgba(201,162,74,.07);padding:10px 14px;border-radius:0 var(--r) var(--r) 0;color:#d5dce4;margin:12px 0}
+.note.warn{border-left-color:#e07a68;background:rgba(224,122,104,.08)}
+.note.info{border-left-color:var(--steel);background:rgba(143,169,193,.08)}
+.tier{display:inline-grid;place-items:center;min-width:28px;height:28px;border-radius:2px;font:600 1rem var(--head);color:#10141a;flex:none;padding:0 6px}
+.tS{background:var(--tS)}.tA{background:var(--tA)}.tB{background:var(--tB)}.tC{background:var(--tC)}.tD{background:var(--tD)}.tE{background:var(--tE)}.tF{background:var(--tF)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 12px}
+.tabs button{padding:6px 13px;border-radius:2px;border:1px solid var(--line2);background:var(--panel);cursor:pointer;font-size:.95rem}
+.tabs button.on{background:var(--paper);color:#10141a;border-color:var(--paper);font-weight:700;box-shadow:inset 0 -2px 0 var(--gold)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0 14px}
+.filters input,.filters select{background:rgba(8,11,15,.7);color:var(--paper);border:1px solid var(--line2);border-radius:var(--r);padding:8px 11px;font:inherit;min-width:0}
+.filters input{flex:1 1 220px;max-width:420px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line2);border-radius:var(--r);background:rgba(16,21,28,.7)}
+table{width:100%;border-collapse:collapse;font-size:1rem}
+th,td{padding:8px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:rgba(28,36,48,.95);font:600 .82rem var(--head);letter-spacing:.1em;text-transform:uppercase;color:var(--gold2);white-space:nowrap;position:sticky;top:0}
+td.l{cursor:pointer;color:var(--paper)}td.l:hover{color:var(--gold2)}
+tr:hover td{background:rgba(255,255,255,.02)}
+.igrid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.tile{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 8px 10px;cursor:pointer;text-align:center;font-size:1rem;line-height:1.3;border-top:2px solid var(--c,var(--line2));transition:border-color .15s,background .15s}
+.tile:hover{border-color:var(--c,var(--steel));background:var(--panel2)}
+.tile img{width:64px;height:64px;object-fit:contain;border:1px solid var(--line2);background:var(--well)}
+.tile b{font-weight:600}
+.tile .sub{color:var(--muted);font-size:.875rem}
+.lk{color:var(--steel);cursor:pointer;text-decoration:underline;text-decoration-color:rgba(143,169,193,.4)}
+.lk:hover{color:var(--paper)}
+.row{display:flex;gap:12px;align-items:flex-start}
+.row img.ic{width:48px;height:48px;flex:none;border:1px solid var(--line2);background:var(--well);object-fit:contain}
+.plist{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
+.plug{display:flex;gap:10px;padding:10px;border:1px solid var(--line);border-radius:var(--r);background:rgba(8,11,15,.35);cursor:pointer}
+.plug:hover{border-color:var(--steel)}
+.plug img{width:44px;height:44px;flex:none;object-fit:contain}
+.plug b{display:block;font-size:1rem}
+.plug>div>span{font-size:1rem;color:var(--muted)}
+.plug .tier{color:#10141a;font-size:1rem}
+.steps{counter-reset:s;list-style:none;padding:0;margin:10px 0;display:flex;flex-direction:column;gap:8px;max-width:1100px}
+.steps li{position:relative;padding:12px 14px 12px 56px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:12px;width:28px;height:28px;border:1px solid var(--gold);color:var(--gold2);display:grid;place-items:center;font:600 1rem var(--head);background:rgba(201,162,74,.1)}
+.src{font-size:.875rem;color:var(--dim)}
+.src a{color:var(--dim)}
+details.srcbox{margin-top:6px}
+details.srcbox summary{cursor:pointer;font-size:.9rem;color:var(--steel);list-style:none;display:inline-block;border:1px solid var(--line2);padding:1px 8px;border-radius:2px}
+details.srcbox summary::-webkit-details-marker{display:none}
+details.srcbox[open] summary{border-color:var(--gold);color:var(--gold2)}
+details.srcbox ul{margin:8px 0 0;padding-left:1.2em;font-size:1rem}
+details.more summary{cursor:pointer;color:var(--steel);font-size:1rem}
+.stat{padding:10px 14px;min-width:120px}
+.stat b{display:block;font:600 1.6rem var(--head);color:var(--paper)}
+.stat span{font-size:.8rem;color:var(--muted)}
+.statrow{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.modal{position:fixed;inset:0;background:rgba(5,8,12,.72);display:none;align-items:center;justify-content:center;z-index:60;padding:14px}
+.modal.on{display:flex}
+.modal .box{background:linear-gradient(180deg,#1c2430,#141a22);border:1px solid var(--line2);border-top:1px solid var(--gold);border-radius:var(--r);max-width:680px;width:100%;max-height:90vh;overflow:auto;padding:22px;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.modal .box.wide{max-width:980px}
+.modal .x{position:absolute;right:12px;top:6px;background:none;border:0;font-size:1.8rem;cursor:pointer;color:var(--muted);line-height:1;padding:4px 8px}
+.ic-head{display:flex;gap:14px;align-items:center;margin-bottom:8px;padding-right:34px}
+.ic-head img{width:80px;height:80px;object-fit:contain;border:1px solid var(--line2);background:var(--well);flex:none}
+.isec{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
+.isec h4{font:600 .82rem var(--head);letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);margin:0 0 4px}
+.kv{display:grid;grid-template-columns:max-content 1fr;gap:3px 14px;font-size:1rem;margin:8px 0}
+.kv dt{color:var(--muted)}.kv dd{margin:0}
+.vid{display:flex;gap:12px;align-items:center;padding:12px;cursor:pointer;text-decoration:none;color:var(--paper)}
+.vid .play{flex:none;width:52px;height:52px;border:1px solid var(--line2);display:grid;place-items:center;background:radial-gradient(circle at 40% 35%,rgba(233,237,242,.25),rgba(8,11,15,.6))}
+.vid b{display:block;font-size:1rem;line-height:1.3}
+.act{display:grid;grid-template-rows:auto 1fr;cursor:pointer;padding:0;overflow:hidden}
+.act img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block;border-bottom:1px solid var(--line2)}
+.act .t{padding:12px 14px}
+.tier.old{box-shadow:inset 0 0 0 2px rgba(14,18,24,.55);opacity:.72}
+.stepnote{display:block;margin-top:4px;color:var(--muted);font-size:1rem}
+abbr.gl{text-decoration:underline dotted rgba(143,169,193,.6);cursor:help}
+#glossary{scroll-margin-top:64px}
+.gloss{display:grid;gap:4px 18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));margin-top:8px;font-size:1rem}
+.gloss div b{display:inline-block;min-width:52px;color:var(--gold2)}
+.access{margin:6px 0 0;font-size:1rem}
+.access dt{color:var(--muted)}
+.status-playable{color:var(--strand)}.status-vaulted{color:var(--dim)}.status-returning{color:var(--gold2)}
+.bcard .chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 9px 3px 3px;border:1px solid var(--line2);border-radius:2px;background:rgba(8,11,15,.45);font-size:.95rem;cursor:pointer;color:var(--paper);text-decoration:none;max-width:100%}
+.chip img{width:28px;height:28px;object-fit:contain;flex:none}
+.chip:hover{border-color:var(--steel)}
+.chip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mrow{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:start;padding:10px 12px;border-bottom:1px solid var(--line)}
+.mrow img{width:48px;height:48px;object-fit:contain;border:1px solid var(--line2);background:var(--well)}
+.badge{display:inline-block;font:600 .8rem var(--head);letter-spacing:.06em;padding:1px 8px;border:1px solid var(--gold);color:var(--gold2);border-radius:2px;white-space:nowrap}
+.badge.grey{border-color:var(--line2);color:var(--muted)}
+footer{margin-top:40px;color:var(--dim);font-size:.82rem;border-top:1px solid var(--line);padding-top:12px}
+::selection{background:var(--paper);color:#10141a}
+*{scrollbar-color:rgba(143,169,193,.4) transparent}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+@media (max-width:900px){
+  .shell{grid-template-columns:1fr}
+  aside{position:fixed;inset:0 auto 0 0;width:min(300px,86vw);z-index:50;transform:translateX(-102%);transition:transform .2s}
+  aside.open{transform:none;box-shadow:20px 0 50px rgba(0,0,0,.5)}
+  .topbar{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:30;padding:10px 14px;background:rgba(14,18,24,.95);border-bottom:1px solid var(--line)}
+  .topbar button{background:var(--panel);border:1px solid var(--line2);border-radius:var(--r);padding:6px 12px;cursor:pointer}
+  .topbar b{font:600 1.05rem var(--head);letter-spacing:.08em;text-transform:uppercase}
+  main{padding:14px 14px 80px}
+  h2{font-size:1.5rem}
+  .igrid{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+  .tile img{width:54px;height:54px}
+  .kv{grid-template-columns:1fr;gap:0}.kv dd{margin-bottom:6px}
+  .mrow{grid-template-columns:44px minmax(0,1fr)}
+  .mrow img{width:40px;height:40px}
+  .mrow>div:last-child{grid-column:2}
+  .steps li{padding-left:50px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="topbar"><button id="menuBtn" aria-label="Open sections" aria-expanded="false">Sections</button><b>Destiny 2 Guide</b></div>
+<div class="shell">
+<aside id="side">
+  <a class="brand" href="#home"><span class="mk" aria-hidden="true"></span><span><b>Destiny 2</b><small>Guardian Guide</small></span></a>
+  <div id="checked"></div>
+  <div class="search">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Search exotics, aspects, raids..." autocomplete="off" aria-label="Search the guide">
+    <div class="results" id="res" role="listbox"></div>
+  </div>
+  <nav id="nav" aria-label="Sections"></nav>
+</aside>
+<main id="main"><p class="muted">Loading the guide...</p></main>
+</div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Details"><div class="box"><button class="x" aria-label="Close">&times;</button><div id="mbody"></div></div></div>
+<noscript><p style="padding:20px">This guide needs JavaScript.</p></noscript>
+<script src="data/d2.js?v=2026-12-01-1278687"></script>
+<script>
+(function(){
+'use strict';
+const D=window.D2||{meta:{counts:{}},subclasses:[],plugs:{},exotic_weapons:[],exotic_armor:[],sets:[],mods:[],activities:[],builds:[],howto:{sections:[],tables:[]},src:{},weapon_index:[],archetypes:[],armor_stats:[]};
+Object.assign(D,{aegis:{tabs:{}},meta_claims:{pve:{agreed:[],single:[]},pvp:{agreed:[],single:[]}},videos:[],glossary:[]});
+const $=s=>document.querySelector(s), main=$('#main');
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const M=D.meta||{};
+const dict=pairs=>Object.assign(Object.create(null),Object.fromEntries(pairs));
+const EW=dict(D.exotic_weapons.map(x=>[x.id,x])), EA=dict(D.exotic_armor.map(x=>[x.id,x])), PL=dict(Object.entries(D.plugs||{}));
+const SETS=dict(D.sets.map(x=>[x.id,x])), MODS=dict(D.mods.map(x=>[x.id,x])), ACT=dict(D.activities.map(x=>[x.slug,x]));
+const SUB=dict(D.subclasses.map(s=>[s.slug,s])), SUBID=dict(D.subclasses.map(s=>[s.id,s])), BLD=dict(D.builds.map(b=>[b.id,b]));
+let LW=null; const LWI=dict(D.weapon_index.map(w=>[w[0],w]));
+Object.values(PL).forEach(p=>{if(p.d==null)p.d='';});D.mods.forEach(m=>{if(m.d==null)m.d='';});
+const IMG_ERR="this.style.visibility='hidden'";
+const img=(src,cls='')=>`<img class="${cls}" src="${esc(src)}" alt="" loading="lazy" onerror="${IMG_ERR}">`;
+const ELS=['Arc','Solar','Void','Stasis','Strand','Prismatic'];
+const tierB=t=>t?`<span class="tier t${esc(t)}" title="Aegis tier ${esc(t)}">${esc(t)}</span>`:'';
+// a tier letter with how many recent (60-day) sources back it: the Aegis tab itself if dated inside the window, plus creators who use or name it
+function recentN(r,t){return (r.rc||0)+(t.date&&t.date>=M.recent_min?1:0);}
+function tierLbl(r,t){const n=recentN(r,t);return n===0?'no recent source':n===1?'only 1 recent source':n+' recent sources';}
+function tierT(r,t){if(!r||!t)return '';const n=recentN(r,t);return `<span class="tier t${esc(r.t)}${n<2?' old':''}" title="Aegis tier ${esc(r.t)} (${esc(t.label)}, ${esc(t.date||'no date')}): ${tierLbl(r,t)}">${esc(r.t)}</span>`;}
+const md=t=>esc(t).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');
+
+// ---------- lazy extra data (tier lists, meta, videos, glossary): data/d2x.js
+let XL=false,XQ=[];
+function needX(cb){if(XL){cb();return;}XQ.push(cb);if(XQ.length>1)return;const s=document.createElement('script');s.src='data/d2x.js?v=2026-12-01-1278687';const done=()=>{if(window.D2X)Object.assign(D,window.D2X);mergeText();XL=true;GL=dict((D.glossary||[]).map(g=>[g.abbr,g]));const q=XQ;XQ=[];q.forEach(f=>f());};s.onload=done;s.onerror=done;document.head.appendChild(s);}
+const NEEDX=new Set(['tiers','meta','videos','subclass','exotic-weapons','exotic-armor','weapons','armor']);
+// descriptions arrive with d2x.js: put them on the startup objects and into the search index
+function mergeText(){const T=D.plug_text||{},I=D.item_text||{},MT=D.mod_text||{};
+ for(const k in T)if(PL[k])PL[k].d=T[k];
+ for(const k in I){const x=EW[k]||EA[k];if(x){x.fl=I[k].fl;x.perks=I[k].perks;}}
+ for(const k in MT)if(MODS[k])MODS[k].d=MT[k];
+ IDX.forEach(e=>{if(e.open&&e.open.startsWith('p:')&&PL[e.open.slice(2)]){e.x=PL[e.open.slice(2)].d;e.nx=norm(e.x||'');}});}
+let GL=Object.create(null);
+// shorthand in Aegis notes: dotted underline with the expansion (see the glossary on Tier lists)
+const glNote=t=>esc(t).replace(/(^|[^\w'])([A-Za-z]{2,7})(?=$|[^\w'])/g,(m,pre,w)=>{const k=GL[w]?w:(/s$/.test(w)&&GL[w.slice(0,-1)]?w.slice(0,-1):null);if(!k)return m;const g=GL[k];return pre+`<abbr class="gl" title="${esc(g.status==='unverified'?'Aegis shorthand, meaning not verified':g.means)}">${w}</abbr>`;});
+
+// ---------- lazy legendary weapons
+function needWeapons(cb){if(LW){cb();return;}const s=document.createElement('script');s.src='data/weapons.js?v=2026-12-01-1278687';s.onload=()=>{LW=dict((window.D2W||[]).map(w=>[w.id,w]));cb();};s.onerror=()=>{LW=Object.create(null);cb();};document.head.appendChild(s);}
+
+// ---------- header line
+const st=(M.status||[]);
+$('#checked').innerHTML=`Last checked against the <a href="https://www.bungie.net/Platform/Destiny2/Manifest/" target="_blank" rel="noopener">Bungie manifest</a> and <a href="https://store.steampowered.com/news/app/1085660" target="_blank" rel="noopener">announcements</a> on ${esc(M.pulled)}. Game version: Update ${esc(M.last_patch)} (Monument of Triumph; newest patch named in Bungie's feed).`;
+const FOOT=`Last checked against the Bungie manifest and Bungie's announcements on ${esc(M.pulled)}. Game version: Update ${esc(M.last_patch)} (Monument of Triumph, the final content update, ${esc(M.final_update)}); manifest ${esc(M.manifest_version)}. Videos searched ${esc(M.videos_searched)}.`;
+
+// ---------- navigation
+const H=(D.howto&&D.howto.sections)||[];
+const NAV=[
+ ['Start',[['home','Home'],['start','Coming back after a break'],['status','Destiny 2 right now']]],
+ ['How to play well',H.filter(s=>s.id!=='start').map(s=>[s.id,s.title.replace(/^How to /,'').replace(/^./,c=>c.toUpperCase())]).concat([['ref','Numbers and tables']])],
+ ['Builds and meta',[['builds','Builds',D.builds.length],['meta','What creators use'],['tiers','Tier lists']]],
+ ['Reference',[['subclasses','Subclasses',D.subclasses.length],['exotic-weapons','Exotic weapons',D.exotic_weapons.length],['exotic-armor','Exotic armor',D.exotic_armor.length],['weapons','Legendary weapons',D.weapon_index.length],['armor','Armor, sets and mods'],['raids','Raids and dungeons',D.activities.length]]],
+ ['More',[['terms','Game terms',(D.terms||[]).length],['videos','Videos'],['sources','Sources and method']]],
+];
+function navHtml(cur){return NAV.map(([g,l])=>`<div class="grp">${g}</div>`+l.map(([id,t,n])=>`<a href="#${id}" class="${cur===id?'on':''}"${cur===id?' aria-current="page"':''}>${esc(t)}${n?`<span class="n">${n}</span>`:''}</a>`).join('')).join('');}
+
+// ---------- shared bits
+function srcLink(k){const s=D.src[k];return s?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(k);}
+function nameLink(n){const r=findName(n);return r?`<span class="lk" data-open="${esc(r)}">${esc(n)}</span>`:esc(n);}
+function findName(n){for(const x of D.exotic_weapons)if(x.n===n)return 'ew:'+x.id;for(const x of D.exotic_armor)if(x.n===n)return 'ea:'+x.id;for(const k in PL)if(PL[k].n===n)return 'p:'+k;for(const w of D.weapon_index)if(w[1]===n)return 'lw:'+w[0];for(const a of D.activities)if(a.name===n)return 'act:'+a.slug;for(const s of D.sets)if(s.n===n)return 'set:'+s.id;return null;}
+function prose(t){return md(t).replace(/\[\[([^\]]+)\]\]/g,(m,n)=>nameLink(n.replace(/&#39;/g,"'")));}
+function chip(ref,name,icon){return `<span class="chip" data-open="${esc(ref)}" role="button" tabindex="0">${icon?img(icon):''}<span>${esc(name)}</span></span>`;}
+function refChip(id){if(EW[id])return chip('ew:'+id,EW[id].n,EW[id].i);if(EA[id])return chip('ea:'+id,EA[id].n,EA[id].i);if(PL[id])return chip('p:'+id,PL[id].n,PL[id].i);if(LWI[id])return chip('lw:'+id,LWI[id][1],'assets/icons/'+id+'.webp');return '';}
+function vidCard(v){return `<div class="vid card" data-vid="${esc(v.videoId)}" data-title="${esc(v.title)}" role="button" tabindex="0"><span class="play"><svg width="20" height="20" viewBox="0 0 24 24" fill="#e9edf2" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span><b>${esc(v.title)}</b><span class="tiny muted">${esc(v.channel||'')} &middot; ${esc(v.date)}${v.duration?' &middot; '+Math.round(v.duration/60)+' min':''}</span>${M.recent_min&&v.date<M.recent_min?'<span class="badge grey" style="margin-top:4px">older than 60 days</span>':''}</span></div>`;}
+function sourcesBox(list,label){return `<details class="srcbox"><summary>${esc(label||'Sources')} (${list.length})</summary><ul>${list.map(s=>`<li><b>${esc(s.who)}</b>, ${esc(s.date)}: ${esc(s.how)}. <a href="${esc(s.url)}" target="_blank" rel="noopener">${s.url.includes('dim.gg')?'DIM loadout':'link'}</a>${s.video?` &middot; <a href="${esc(s.video)}" target="_blank" rel="noopener">video</a>`:''}${s.title?` <span class="tiny muted">(${esc(s.title)})</span>`:''}${s.line?`<br><span class="muted">"${esc(s.line)}"</span>`:''}</li>`).join('')}</ul></details>`;}
+
+// ---------- pages
+const R=Object.create(null);
+R.home=()=>{const c=M.counts||{};
+ return `<section class="hero">${img('assets/banner.webp','bg')}<span class="k">Field guide &middot; checked ${esc(M.pulled)}</span><h1>Destiny 2</h1>
+ <p>Everything a returning Guardian needs: how to get back to 550 Power and Tier 5 gear, every subclass, Exotic and legendary weapon from the game data, raids and dungeons, builds that creators posted in the last 60 days, and dated tier lists.</p>
+ <div class="search hsearch"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="hq" type="search" placeholder="Search the guide: an Exotic, Aspect, raid, how-to..." autocomplete="off" aria-label="Search the guide"><div class="results" id="hres" role="listbox"></div></div></section>
+ <div class="note info"><b>Status:</b> Monument of Triumph (${esc(M.final_update)}) was Destiny 2's last live-service content update; the newest patch Bungie's Steam feed names is Update ${esc(M.last_patch)}. In October 2026 Bungie said vaulted campaigns, strikes and raids will come back, with full production expected to take about 12 months. <a href="#status">What this means</a></div>
+ <div class="grid">
+ ${[['start','Coming back?',`${((H.find(x=>x.id==='start')||{}).steps||[]).length} steps for your first session back.`],['howto-power','Power to 550','What raises Power now and what does not.'],['howto-gear','Tier 5 gear','Grades, Feats, attunement and focusing.'],['builds','Builds',`${c.builds} creator loadouts from the last 60 days, decoded.`],['meta','What creators use','Weapons, Exotics and Aspects that 2+ recent creators use or name.'],['tiers','Tier lists','Aegis endgame tiers, each with its date.'],['subclasses','Subclasses',`${c.subclasses} subclasses, ${c.aspects} Aspect choices, ${c.fragments} Fragments.`],['exotic-weapons','Exotics',`${c.exotic_weapons} weapons and ${c.exotic_armor} armor pieces with sources.`],['raids','Raids and dungeons',`${c.activities} with status and bosses.`],['howto-weekly','Weekly loop','What to do after each Tuesday reset.']].map(([r,t,s])=>`<a class="card" href="#${r}"><h3>${esc(t)}</h3><p class="muted small">${esc(s)}</p><span class="lk small">Open</span></a>`).join('')}
+ </div>
+ <div class="sec"><h2>What is in this guide</h2></div>
+ <div class="tablewrap"><table><tbody>
+ <tr><td>Subclasses</td><td>${c.subclasses}</td><td class="muted">every Super, ability, Aspect and Fragment with its game text</td></tr>
+ <tr><td>Exotic weapons / armor</td><td>${c.exotic_weapons} / ${c.exotic_armor}</td><td class="muted">intrinsic perks and where each one drops</td></tr>
+ <tr><td>Legendary weapons</td><td>${c.legendary_weapons}</td><td class="muted">type, element, frame, source, Aegis tier where rated</td></tr>
+ <tr><td>Armor sets / mods</td><td>${c.sets} / ${c.mods}</td><td class="muted">set bonuses (2 and 4 pieces), every armor mod</td></tr>
+ <tr><td>Raids and dungeons</td><td>${c.activities}</td><td class="muted">status, release, location and bosses</td></tr>
+ <tr><td>Builds / videos</td><td>${c.builds} / ${c.videos}</td><td class="muted">dated creator loadouts and guides</td></tr>
+ </tbody></table></div>`;};
+
+R.status=()=>`<div class="sec"><span class="pill">Explanation</span><h2 style="margin-top:8px">Destiny 2 right now</h2><p>From Bungie's own announcements, newest last. Read this once; the rest of the guide is how-to and reference.</p></div>
+ <div class="grid two">${(M.status||[]).map(s=>`<div class="card"><h3>${esc(s.title)}</h3><p class="muted small">${esc(s.date)}</p><p><a href="${esc(s.url)}" target="_blank" rel="noopener">Read the announcement</a></p></div>`).join('')}</div>
+ <div class="card" style="margin-top:14px"><ul>${(D.howto.status||[]).map(p=>`<li>${prose(p.t)} <span class="src">(${p.src.map(srcLink).join(', ')})</span>${p.quote&&p.quote.length?`<details class="srcbox"><summary>What the source says (${p.quote.length})</summary><ul>${p.quote.map(q=>`<li>"${esc(q)}"</li>`).join('')}</ul></details>`:''}</li>`).join('')}</ul></div>`;
+
+function howtoPage(s){
+ let h=`<div class="sec"><span class="pill">${esc(s.kind)}</span><h2 style="margin-top:8px">${esc(s.title)}</h2></div>`;
+ if(s.need)h+=`<p class="note">${md(s.need)}</p>`;
+ h+=`<ol class="steps">${s.steps.map(p=>`<li class="card">${prose(p.t)}${p.note?`<span class="stepnote">${prose(p.note)}</span>`:''}<span class="src" style="display:block;margin-top:2px">Source: ${p.src.map(srcLink).join(', ')}</span>${p.quote&&p.quote.length?`<details class="srcbox"><summary>What the source says</summary><ul>${p.quote.map(q=>`<li>"${esc(q)}"</li>`).join('')}</ul></details>`:''}</li>`).join('')}</ol>`;
+ if(s.check)h+=`<p class="note info"><b>Check:</b> ${esc(s.check)}</p>`;
+ const why={status:['status','Destiny 2 right now'],ref:['ref','Numbers and tables'],builds:['builds','Builds'],exotics:['exotic-weapons','Exotic weapons'],raids:['raids','Raids and dungeons'],meta:['meta','What creators use']}[s.why];
+ if(why)h+=`<p class="small muted">Why and more: <a href="#${why[0]}">${why[1]}</a> &middot; New words (Feats, Deepsight, Adept, Spoils...): <a href="#terms">Game terms</a></p>`;
+ return h;}
+H.forEach(s=>{R[s.id]=()=>howtoPage(s);});
+R.ref=()=>`<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Numbers and tables</h2><p>Values from the sources named under each table. Update 9.7.0 is Bungie's patch notes for Monument of Triumph.</p></div>`+
+ (D.howto.tables||[]).map(t=>`<div class="sec" id="${esc(t.id)}"><h3>${esc(t.title)}</h3></div><div class="tablewrap"><table><thead><tr>${t.cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="src">Source: ${srcLink(t.src)}</p>${t.quotes&&t.quotes.length?`<details class="srcbox"><summary>What the source says, row by row</summary><ul>${t.rows.map((r,i)=>`<li><b>${esc(r[0])}:</b> ${(t.quotes[i]||[]).map(q=>'"'+esc(q)+'"').join(' ')}</li>`).join('')}</ul></details>`:''}`).join('')+
+ `<div class="sec"><h3>Armor stats</h3></div><div class="tablewrap"><table><thead><tr><th>Stat</th><th>What it does (game text)</th></tr></thead><tbody>${D.armor_stats.map(s=>`<tr><td><b>${esc(s.n)}</b></td><td>${esc(s.d)}</td></tr>`).join('')}</tbody></table></div><p class="src">Source: ${srcLink('manifest')}</p>`;
+
+// ---------- subclasses
+let SCLS='all';
+R.subclasses=()=>{const L=D.subclasses.filter(s=>SCLS==='all'||s.cls===SCLS);
+ return `<div class="sec"><h2>Subclasses</h2><p>${D.subclasses.length} subclasses from the game data: each class has Arc, Solar, Void, Stasis, Strand and Prismatic. Open one for every Super, ability, Aspect and Fragment.</p></div>
+ <div class="tabs" data-set="SCLS">${['all','Titan','Hunter','Warlock'].map(c=>`<button data-v="${c}" class="${SCLS===c?'on':''}">${c==='all'?'All classes':c}</button>`).join('')}</div>
+ <div class="igrid">${L.map(s=>`<a class="tile el-${esc(s.el)}" href="#subclass/${esc(s.slug)}" style="text-decoration:none;color:inherit">${img(s.i)}<b>${esc(s.n)}</b><span class="sub">${esc(s.cls)} &middot; ${esc(s.el)}</span></a>`).join('')}</div>`;};
+R.subclass=(sl)=>{const s=SUB[sl];if(!s)return `<p>Subclass not found. <a href="#subclasses">All subclasses</a></p>`;
+ const ag=dict(Object.values(D.aegis.tabs).filter(t=>t.label==='Aspects'||t.label==='Fragments').flatMap(t=>t.rows.map(r=>[r.n,{r,t}])));
+ const grp=(g,title)=>{const L=s.groups[g]||[];return L.length?`<div class="sec"><h3>${esc(title)} <span class="tiny muted">${L.length}</span></h3></div><div class="plist">${L.map(id=>{const p=PL[id];if(!p)return '';const a=ag[p.n];return `<div class="plug" data-open="p:${esc(id)}" role="button" tabindex="0">${img(p.i)}<div><b>${esc(p.n)} ${a?tierT(a.r,a.t):''}</b><span>${p.slots?esc(p.slots)+' fragment slots &middot; ':''}${p.st&&p.st.length?esc(p.st.join(', '))+' &middot; ':''}${esc(p.d.length>150?p.d.slice(0,147)+'...':p.d)}</span></div></div>`;}).join('')}</div>`:'';};
+ return `<div class="row" style="align-items:center">${img(s.i,'ic')}<div><h2 style="margin:0">${esc(s.n)}</h2><div class="pills"><span class="pill">${esc(s.cls)}</span><span class="pill el el-${esc(s.el)}">${esc(s.el)}</span></div></div></div>
+ <p class="note small">Letters next to Aspects and Fragments are Aegis's tiers (Aspects tab dated ${esc((D.aegis.tabs.Aspects||{}).date)}, Fragments ${esc((D.aegis.tabs.Fragments||{}).date)}); faded letters have fewer than 2 recent sources (hover or open the card for the count). See <a href="#tiers">Tier lists</a> for what they mean. Builds that use this subclass: ${D.builds.filter(b=>b.subclass===s.id).map(b=>`<a href="#build/${esc(b.id)}">${esc(b.title)}</a>`).join(', ')||'none in the last 60 days'}.</p>
+ ${grp('Super','Supers')}${grp('Abilities','Abilities')}${grp('Aspects','Aspects')}${grp('Fragments','Fragments')}${grp('Transcendence','Transcendence')}
+ <p class="src">Source: ${srcLink('manifest')}</p>`;};
+
+// ---------- exotics
+let EWF={q:'',slot:'all',dmg:'all'};
+R['exotic-weapons']=()=>{const q=EWF.q.toLowerCase();const L=D.exotic_weapons.filter(x=>(EWF.slot==='all'||x.slot===EWF.slot)&&(EWF.dmg==='all'||x.dmg===EWF.dmg)&&(!q||(x.n+' '+x.type+' '+x.src).toLowerCase().includes(q)));
+ const ag=aegisMap('Exotic_Weapons');
+ return `<div class="sec"><h2>Exotic weapons</h2><p>${D.exotic_weapons.length} Exotic weapons from the game data. Tap one for its perks and where it drops. Letters are Aegis's PvE tier (dated ${esc((D.aegis.tabs.Exotic_Weapons||{}).date)}${(D.aegis.tabs.Exotic_Weapons||{}).date<M.recent_min?', older than the 60-day window':''}); faded letters have fewer than 2 recent sources, and each card says how many.</p></div>
+ <div class="tabs" data-set="EWS">${['all','Kinetic','Energy','Power'].map(c=>`<button data-v="${c}" class="${EWF.slot===c?'on':''}">${c==='all'?'All slots':c}</button>`).join('')}</div>
+ <div class="tabs" data-set="EWD">${['all','Kinetic','Arc','Solar','Void','Stasis','Strand'].map(c=>`<button data-v="${c}" class="${EWF.dmg===c?'on':''}">${c==='all'?'All elements':c}</button>`).join('')}</div>
+ <div class="filters"><input id="fq" type="search" placeholder="Filter by name, type or source" value="${esc(EWF.q)}" aria-label="Filter exotic weapons"><span class="small muted">${L.length} shown</span></div>
+ <div class="igrid">${L.map(x=>`<div class="tile el-${esc(x.dmg)}" data-open="ew:${esc(x.id)}" role="button" tabindex="0">${img(x.i)}<b>${esc(x.n)} ${ag[x.n]?tierT(ag[x.n],D.aegis.tabs.Exotic_Weapons):''}</b><span class="sub">${esc(x.type)} &middot; ${esc(x.dmg)}</span></div>`).join('')}</div>`;};
+let EAF={q:'',cls:'all'};
+R['exotic-armor']=()=>{const q=EAF.q.toLowerCase();const L=D.exotic_armor.filter(x=>(EAF.cls==='all'||x.cls===EAF.cls)&&(!q||(x.n+' '+x.type+' '+x.src+' '+(x.perks||[]).map(p=>p.n+' '+p.d).join(' ')).toLowerCase().includes(q)));
+ return `<div class="sec"><h2>Exotic armor</h2><p>${D.exotic_armor.length} Exotic armor pieces. You can wear one at a time. Tap one for its perk and source.</p></div>
+ <div class="tabs" data-set="EAC">${['all','Titan','Hunter','Warlock'].map(c=>`<button data-v="${c}" class="${EAF.cls===c?'on':''}">${c==='all'?'All classes':c}</button>`).join('')}</div>
+ <div class="filters"><input id="fq" type="search" placeholder="Filter by name, perk or source" value="${esc(EAF.q)}" aria-label="Filter exotic armor"><span class="small muted">${L.length} shown</span></div>
+ <div class="igrid">${L.map(x=>`<div class="tile" data-open="ea:${esc(x.id)}" role="button" tabindex="0">${img(x.i)}<b>${esc(x.n)}</b><span class="sub">${esc(x.cls)} &middot; ${esc(x.type)}</span></div>`).join('')}</div>`;};
+function aegisMap(tab){const t=D.aegis.tabs[tab];return dict(t?t.rows.map(r=>[r.n,r]):[]);}
+function aegisAny(n){for(const k in D.aegis.tabs){const t=D.aegis.tabs[k];const r=t.rows.find(r=>r.n===n);if(r)return {r,t};}return null;}
+
+// ---------- legendary weapons (lazy)
+let LWF={q:'',type:'all',dmg:'all'};
+R.weapons=()=>{if(!LW){needWeapons(()=>render(false));return '<p class="muted">Loading weapons...</p>';}
+ const all=Object.values(LW);const types=[...new Set(all.map(w=>w.type))].sort();const q=LWF.q.toLowerCase();
+ const L=all.filter(w=>(LWF.type==='all'||w.type===LWF.type)&&(LWF.dmg==='all'||w.dmg===LWF.dmg)&&(!q||(w.n+' '+w.src+' '+w.frame).toLowerCase().includes(q)));
+ const shown=L.slice(0,240);
+ return `<div class="sec"><h2>Legendary weapons</h2><p>${all.length} legendary weapons in the game data (newest version of each name). Many older ones no longer drop: a card with an old source line says whether the game data lists a place to get it now. Letters are Aegis's tiers; faded ones have fewer than 2 recent sources. Tap a weapon for its card.</p></div>
+ <div class="filters"><input id="fq" type="search" placeholder="Filter by name, source or frame" value="${esc(LWF.q)}" aria-label="Filter legendary weapons">
+ <select id="lwt" aria-label="Weapon type"><option value="all">All types</option>${types.map(t=>`<option ${LWF.type===t?'selected':''}>${esc(t)}</option>`).join('')}</select>
+ <select id="lwd" aria-label="Element"><option value="all">All elements</option>${['Kinetic','Arc','Solar','Void','Stasis','Strand'].map(t=>`<option ${LWF.dmg===t?'selected':''}>${t}</option>`).join('')}</select>
+ <span class="small muted">${L.length} match${L.length>shown.length?`, first ${shown.length} shown; filter to narrow`:''}</span></div>
+ <div class="igrid">${shown.map(w=>{const a=aegisAny(w.n);return `<div class="tile el-${esc(w.dmg)}" data-open="lw:${esc(w.id)}" role="button" tabindex="0">${img(w.i)}<b>${esc(w.n)} ${a&&a.t.weapon?tierT(a.r,a.t):''}</b><span class="sub">${esc(w.type)} &middot; ${esc(w.dmg)}</span></div>`;}).join('')}</div>`;};
+
+// ---------- armor, sets, mods
+let MSLOT='all';
+R.armor=()=>{const slots=[...new Set(D.mods.map(m=>m.slot))].sort();const L=D.mods.filter(m=>MSLOT==='all'||m.slot===MSLOT);
+ const sb=aegisMap('Set_Bonuses');
+ return `<div class="sec"><h2>Armor stats and archetypes</h2><p>Armor has six stats. Each piece has an archetype that decides its primary and secondary stat (game text below).</p></div>
+ <div class="tablewrap"><table><thead><tr><th>Stat</th><th>What it does</th></tr></thead><tbody>${D.armor_stats.map(s=>`<tr><td><b>${esc(s.n)}</b></td><td>${esc(s.d)}</td></tr>`).join('')}</tbody></table></div>
+ <div class="plist" style="margin-top:12px">${D.archetypes.map(a=>`<div class="plug" data-open="arch:${esc(a.id)}" role="button" tabindex="0">${img(a.i)}<div><b>${esc(a.n)}</b><span>Primary ${esc(a.p)}, secondary ${esc(a.s)}. ${esc(a.d)}</span></div></div>`).join('')}</div>
+ <div class="sec"><h2>Armor sets</h2><p>${D.sets.length} sets. Wear 2 or 4 pieces of one set to switch on its bonus. Letters are Aegis's set-bonus tiers (tab dated ${esc((D.aegis.tabs.Set_Bonuses||{}).date)}).</p></div>
+ <div class="grid wide">${D.sets.map(s=>{const a=sb[s.n];return `<div class="card" data-open="set:${esc(s.id)}" role="button" tabindex="0" style="cursor:pointer"><div class="row">${img(s.i,'ic')}<div><h3 style="margin:0">${esc(s.n)} ${a?tierT(a,D.aegis.tabs.Set_Bonuses):''}</h3><p class="tiny muted">${esc(s.src.join('; '))}</p></div></div>${s.perks.map(p=>`<p class="small"><b>${p.pcs} pieces: ${esc(p.n)}.</b> ${esc(p.d)}</p>`).join('')}</div>`;}).join('')}</div>
+ <div class="sec"><h2>Armor mods</h2><p>${D.mods.length} armor mods with their energy cost.</p></div>
+ <div class="tabs" data-set="MSLOT"><button data-v="all" class="${MSLOT==='all'?'on':''}">All</button>${slots.map(s=>`<button data-v="${esc(s)}" class="${MSLOT===s?'on':''}">${esc(s)}</button>`).join('')}</div>
+ <div class="plist">${L.map(m=>`<div class="plug" data-open="mod:${esc(m.id)}" role="button" tabindex="0">${img(m.i)}<div><b>${esc(m.n)} <span class="tiny muted">${m.c!=null?esc(m.c)+' energy':''}</span></b><span>${esc(m.d.length>150?m.d.slice(0,147)+'...':m.d)}</span></div></div>`).join('')}</div>
+ <p class="src">Source: ${srcLink('manifest')}</p>`;};
+
+// ---------- raids
+let RK='all';
+R.raids=()=>{const L=D.activities.filter(a=>RK==='all'||(RK==='raid'?a.kind.startsWith('raid'):a.kind===RK));
+ return `<div class="sec"><h2>Raids and dungeons</h2><p>Raids are for six players, dungeons for up to three. Each week two raids and two dungeons are featured with better, farmable loot (see <a href="#howto-raids">How to start raids and dungeons</a>). <b>Access</b> is what the Destiny Wiki page of each activity says you must own; "not verified" means the page does not say. Destiny 2: The Collection (Update 9.7.0) includes every expansion's Standard Edition and the Witch Queen, Lightfall and Final Shape Dungeon Keys. Fireteam sizes come from the game data.</p></div>
+ <div class="tabs" data-set="RK">${[['all','All'],['raid','Raids'],['dungeon','Dungeons'],['pantheon','Pantheon']].map(([v,t])=>`<button data-v="${v}" class="${RK===v?'on':''}">${t}</button>`).join('')}</div>
+ <div class="grid wide">${L.map(a=>`<div class="card act" data-open="act:${esc(a.slug)}" role="button" tabindex="0">${img(a.img)}<div class="t"><h3 style="margin:0 0 4px">${esc(a.name)}</h3><p class="small"><b class="status-${esc(a.status)}">${esc(a.status_text)}</b></p><p class="small muted">${esc(a.kind.replace(/^./,c=>c.toUpperCase()))} &middot; released with ${esc(a.released)} &middot; ${esc(a.location)}</p>${a.status==='playable'?`<p class="small" style="margin:4px 0 0"><b>Access:</b> ${esc(a.access.own)}${a.access.collection?' Included in Destiny 2: The Collection.':''}${a.access.fireteam?` &middot; ${esc(a.access.fireteam)}`:''}</p>`:''}${a.videos&&a.videos.length?`<p class="tiny muted" style="margin:2px 0 0">${a.videos.length} guide video${a.videos.length>1?'s':''}</p>`:''}</div></div>`).join('')}</div>`;};
+
+// ---------- builds
+let BCLS='all';
+function buildCard(b,full){const s=SUBID[b.subclass]||{};
+ const items=[...b.weapons.filter(Boolean),b.exotic].filter(Boolean);
+ return `<div class="card bcard"><div class="row">${img(s.i||'','ic')}<div style="min-width:0"><h3 style="margin:0">${full?esc(b.title):`<a href="#build/${esc(b.id)}" style="color:inherit">${esc(b.title)}</a>`}</h3>${b.name?`<p class="tiny muted" style="margin:0">Creator's loadout name: ${esc(b.name)}</p>`:''}
+ <div class="pills"><span class="pill">${esc(b.cls)}</span><span class="pill el el-${esc(s.el||'')}">${esc(b.sub_name)}</span><span class="pill">${esc(b.mode)}</span><span class="pill">${esc(b.video.date)}</span></div></div></div>
+ <p class="small" style="margin:6px 0 0"><b>Use it for:</b> ${esc(b.mode)}${b.use&&b.use.length?', '+b.use.map(esc).join(', '):''} <span class="tiny muted">(read from the video title)</span></p>
+ <p class="small">From <a href="${esc(b.video.url)}" target="_blank" rel="noopener">${esc(b.video.title)}</a> by <b>${esc(b.video.channel||'unknown')}</b> (${esc(b.video.date)}). <a href="${esc(b.dim)}" target="_blank" rel="noopener">Open in DIM</a></p>
+ ${b.variants&&b.variants.length?`<details class="srcbox"><summary>${b.variants.length} more loadout${b.variants.length>1?'s':''} of this build in the same video</summary><ul>${b.variants.map(v=>`<li>${v.name?`<b>${esc(v.name)}</b>: `:''}${v.adds.length?'adds '+v.adds.map(esc).join(', '):''}${v.adds.length&&v.drops.length?'; ':''}${v.drops.length?'drops '+v.drops.map(esc).join(', '):''}${!v.adds.length&&!v.drops.length?'same subclass setup, different armor or mods':''}. <a href="${esc(v.dim)}" target="_blank" rel="noopener">Open in DIM</a></li>`).join('')}</ul></details>`:''}
+ ${b.super?`<div class="isec"><h4>Super</h4><div class="chips">${refChip(b.super)}</div></div>`:''}
+ <div class="isec"><h4>Aspects</h4><div class="chips">${b.aspects.map(refChip).join('')}</div></div>
+ <div class="isec"><h4>Exotic and weapons</h4><div class="chips">${items.map(refChip).join('')}</div></div>
+ ${full?`<div class="isec"><h4>Abilities</h4><div class="chips">${b.abilities.map(refChip).join('')}</div></div>
+ <div class="isec"><h4>Fragments</h4><div class="chips">${b.fragments.map(refChip).join('')}</div></div>
+ ${b.set.length?`<div class="isec"><h4>Armor set</h4><div class="chips">${b.set.map(x=>chip('set:'+x.id,x.n+' ('+x.pcs+' pieces)',SETS[x.id]&&SETS[x.id].i)).join('')}</div></div>`:''}
+ ${b.artifact?`<div class="isec"><h4>Artifact: ${esc(b.artifact.n)}</h4><div class="chips">${b.aperks.map(refChip).join('')}</div></div>`:''}
+ <div class="isec"><h4>Armor mods</h4><div class="chips">${[...new Set(b.mods)].map(id=>{const n=b.mods.filter(x=>x===id).length;const p=PL[id];return p?chip('p:'+id,p.n+(n>1?' x'+n:''),p.i):'';}).join('')}</div></div>`:`<p style="margin-top:8px"><a class="lk" href="#build/${esc(b.id)}">Full build: fragments, set, artifact and mods</a></p>`}
+ </div>`;}
+R.builds=()=>{const L=D.builds.filter(b=>BCLS==='all'||b.cls===BCLS);
+ return `<div class="sec"><h2>Builds</h2><p>${D.builds.length} complete loadouts that creators linked (as DIM loadouts) under YouTube videos uploaded on or after ${esc(M.recent_min)}. Every piece comes from the creator's own loadout file, decoded with the game data. These are what recent creators run, not a ranking; titles that say "best" are the creator's words.</p></div>
+ <div class="tabs" data-set="BCLS">${['all','Titan','Hunter','Warlock'].map(c=>`<button data-v="${c}" class="${BCLS===c?'on':''}">${c==='all'?'All classes':c}</button>`).join('')}</div>
+ <div class="grid two">${L.map(b=>buildCard(b,false)).join('')||'<p class="muted">No build for this class in the last 60 days.</p>'}</div>`;};
+R.build=(id)=>{const b=BLD[id];if(!b)return `<p>Build not found. <a href="#builds">All builds</a></p>`;return `<p><a href="#builds">All builds</a></p>`+buildCard(b,true)+`<p class="note small">Copy it in game with the <b>Open in DIM</b> link (needs a Bungie login in DIM), or slot the same Aspects, Fragments and mods by hand. Stats and tuning are not part of a shared loadout.</p>`;};
+
+// ---------- meta
+function metaRows(L){return L.map(c=>{const ref=c.kind==='Exotic weapon'?'ew:'+c.ref:c.kind==='Exotic armor'?'ea:'+c.ref:c.kind==='Legendary weapon'?'lw:'+c.ref:'p:'+c.ref;
+ const ic=c.kind==='Exotic weapon'?(EW[c.ref]||{}).i:c.kind==='Exotic armor'?(EA[c.ref]||{}).i:c.kind==='Legendary weapon'?'assets/icons/'+c.ref+'.webp':(PL[c.ref]||{}).i;
+ return `<div class="mrow">${img(ic)}<div><b class="lk" data-open="${esc(ref)}">${esc(c.n)}</b> <span class="tiny muted">${esc(c.kind)}</span>${c.aegis?` <span class="tiny muted">&middot; Aegis ${esc(c.aegis.t)} (${esc(c.aegis.tab)}, ${esc(c.aegis.date)})</span>`:''}${sourcesBox(c.sources,'Sources')}</div><div><span class="badge${c.n_recent>=2?'':' grey'}">${c.n_recent} recent source${c.n_recent===1?'':'s'}</span></div></div>`;}).join('');}
+let MMODE='pve';
+const PVPTHIN=()=>D.meta_claims.pvp.agreed.filter(c=>/weapon/.test(c.kind)).length<5;
+R.meta=()=>{const m=D.meta_claims[MMODE];
+ return `<div class="sec"><h2>What recent creators use</h2><p>Items that at least 2 different creators or sources used or named since ${esc(M.recent_min)}. Open <b>Sources</b> on a line to see who and when.</p></div>
+ <details class="srcbox" style="margin:0 0 10px"><summary>How this is counted</summary><p class="small" style="margin:8px 0 0">This is not usage statistics and not a ranking. A source is a creator's DIM loadout, a video's title, chapters or description, or an Aegis tab updated in the window (the 60 days before ${esc(M.videos_searched)}). Description lines with a link, and text a channel repeats under its other videos, do not count. One vote per creator.</p></details>
+ <div class="tabs" data-set="MMODE"><button data-v="pve" class="${MMODE==='pve'?'on':''}">PvE</button><button data-v="pvp" class="${MMODE==='pvp'?'on':''}">${PVPTHIN()?'PvP: not enough recent sources':'PvP'}</button></div>
+ ${MMODE==='pvp'?`<p class="note warn small">${PVPTHIN()?'<b>Not enough recent sources for a PvP weapon meta.</b> ':''}PvP: ${m.agreed.length} item${m.agreed.length===1?'':'s'} reached 2 recent sources (${m.agreed.filter(c=>/weapon/.test(c.kind)).length} weapon${m.agreed.filter(c=>/weapon/.test(c.kind)).length===1?'':'s'}), from ${new Set([].concat(...m.agreed.map(c=>c.sources.map(s=>s.who)),...m.single.map(c=>c.sources.map(s=>s.who)))).size} PvP creators in the window. PvP videos name fewer items in their text than PvE videos, and the stats sites that track Crucible usage block automated reading, so they are not used here. Treat this tab as "what PvP creators are running", not a full PvP meta.</p>`:''}
+ ${MMODE==='pvp'?`<div class="card" style="padding:0">${metaRows(m.agreed.filter(c=>/weapon/.test(c.kind)))||'<p style="padding:14px" class="muted">No weapon reached 2 recent PvP sources.</p>'}</div>${m.agreed.some(c=>!/weapon/.test(c.kind))?`<div class="sec"><h3>PvP subclass picks and Exotic armor</h3></div><div class="card" style="padding:0">${metaRows(m.agreed.filter(c=>!/weapon/.test(c.kind)))}</div>`:''}`:`<div class="card" style="padding:0">${metaRows(m.agreed)||'<p style="padding:14px" class="muted">No item reached 2 recent sources.</p>'}</div>`}
+ <div class="sec"><h3>Only one recent source</h3><p>Named or used by a single source in the window. Not a meta claim: one creator's pick.</p></div>
+ <details class="card more"><summary>${m.single.length} items with one recent source</summary><div style="margin-top:8px">${metaRows(m.single)}</div></details>
+ <p class="note small">Destiny 2 has had no balance patch notes in the official feed since Update ${esc(M.last_patch)}, so older lists may still be right; this page only counts recent ones. Older ratings are on <a href="#tiers">Tier lists</a> with their dates.</p>`;};
+
+// ---------- tier lists
+let TTAB='Exotic_Weapons';
+R.tiers=()=>{const tabs=D.aegis.tabs;const t=tabs[TTAB]||tabs.Exotic_Weapons;const old=t.date&&t.date<M.recent_min;
+ const groups=['S','A','B','C','D','E','F'].map(x=>[x,t.rows.filter(r=>r.t===x)]).filter(g=>g[1].length);
+ const keys=Object.keys(tabs);
+ return `<div class="sec"><h2>Tier lists</h2><p>PvE endgame ratings by <b>Aegis</b> (<a href="${esc(D.aegis.url)}" target="_blank" rel="noopener">Destiny 2 Endgame Analysis sheet</a>, read ${esc(M.aegis_checked)}). Each tab has its own date.</p></div>
+ <div class="filters"><select id="ttab" aria-label="Tier list">${keys.map(k=>`<option value="${esc(k)}" ${k===TTAB?'selected':''}>${esc(tabs[k].label)} (${esc(tabs[k].date||'no date')})</option>`).join('')}</select><span class="badge${old?' grey':''}">${old?'older than 60 days':'updated in the last 60 days'}</span></div>
+ <details class="srcbox" style="margin:0 0 6px"><summary>What the letters mean and how recent this tab is</summary><div class="small" style="margin-top:8px"><p style="margin:0 0 6px"><b>${esc(t.label)}</b>: tab updated ${esc(t.date||'(no date)')}. ${old?`That is older than the 60-day window (${esc(M.recent_min)} or later), so each line says how many recent creator sources also use it; lines with 0 are <b>no recent source</b>: Aegis's rating only.`:'Inside the 60-day window, so the tab counts as one recent source; each line also counts recent creators who use it.'} A letter backed by fewer than 2 recent sources is shown faded here and on every card.</p>
+ <p style="margin:0">${t.key&&t.key.length?t.key.map(k=>`<span class="tier t${esc(k.t)}">${esc(k.t)}</span> ${esc(k.d)}`).join(' &nbsp; '):'S is the strongest and F the weakest in this list. The sheet gives no wording per letter for this tab, and notes that tiers are separate per list (an S glaive is not equal to an S sniper) and that there is no ordering within a tier.'}</p>
+ <p style="margin:6px 0 0">Shorthand in the notes: see <a href="#tiers/glossary">the glossary under the table</a>. Game words: <a href="#terms">Game terms</a>.</p></div></details>
+ ${groups.map(([x,rows])=>`<div class="sec"><h3><span class="tier t${x}">${x}</span> <span class="tiny muted">${rows.length}</span></h3></div><div class="tablewrap"><table><thead><tr><th>Name</th>${t.weapon?'<th>Frame</th><th>Source</th>':''}${TTAB==='Set_Bonuses'?'<th>Bonus</th>':''}<th>Aegis's note</th><th>Recent</th></tr></thead><tbody>
+  ${rows.map(r=>`<tr><td>${r.ref?`<span class="lk" data-open="${esc(refKey(r.ref))}">${esc(r.n)}</span>`:esc(r.n)}${r.note?` <span class="small muted">(${glNote(r.note)})</span>`:''}</td>${t.weapon?`<td>${esc(r.frame||'')}</td><td>${esc(r.src||'')}</td>`:''}${TTAB==='Set_Bonuses'?`<td>${esc(r.bonus||'')} (${esc(r.pcs||'')})</td>`:''}<td class="small">${glNote(r.u||'')}</td><td>${(n=>`<span class="badge${n<2?' grey':''}">${tierLbl(r,t)}</span>`)(recentN(r,t))}</td></tr>`).join('')}</tbody></table></div>`).join('')}
+ <div class="card small" id="glossary" style="margin-top:18px"><b>Shorthand in Aegis's notes.</b> The notes are Aegis's own words. Dotted words show their meaning when you hover or tap them. <i>Checked</i> means the full name was found in the Aegis sheet or the game data; terms the sheet never spells out are marked as not verified. Game words such as Feats or Adept are under <a href="#terms">Game terms</a>.
+ <div class="gloss">${(D.glossary||[]).filter(g=>g.status!=='unverified').map(g=>`<div><b>${esc(g.abbr)}</b> ${esc(g.means)} <span class="small muted">(${esc(g.what)}${g.status==='verified'?'; checked in '+(g.src==='aegis'?'the Aegis sheet':'the game data'):''})</span></div>`).join('')}</div>
+ <p class="small muted" style="margin:8px 0 0">Used without being spelled out by the sheet (meaning not verified, so not guessed here): ${(D.glossary||[]).filter(g=>g.status==='unverified').map(g=>`<b>${esc(g.abbr)}</b>`).join(', ')}.</p></div>`;};
+function refKey(r){const [k,id]=r;return (k==='exotic-weapon'?'ew:':k==='exotic-armor'?'ea:':k==='weapon'?'lw:':k==='plug'?'p:':k==='set'?'set:':'act:')+id;}
+
+// ---------- videos
+R.videos=()=>{const acts=D.activities.filter(a=>a.videos&&a.videos.length);return `<div class="sec"><h2>Videos</h2><p>Found by a YouTube search on ${esc(M.videos_searched)}, newest first per topic (meta and build topics only keep uploads from ${esc(M.recent_min)} on; how-to and raid topics from the final update ${esc(M.final_update)} on). One video per channel per topic, and each video is listed once. Picked by search rules, not hand-reviewed: the title must name Destiny (or the raid or dungeon for those topics). They play here (youtube-nocookie.com) when you are online.</p></div>
+ ${D.videos.map(t=>`<div class="sec"><h3>${esc(t.title)}</h3></div><div class="grid wide">${t.list.slice(0,3).map(vidCard).join('')}</div>${t.list.length>3?`<details class="more" style="margin-top:8px"><summary>${t.list.length-3} more</summary><div class="grid wide" style="margin-top:8px">${t.list.slice(3).map(vidCard).join('')}</div></details>`:''}`).join('')}
+ <div class="sec"><h2>Raid and dungeon guides</h2><p>${acts.length} of ${D.activities.filter(a=>a.status==='playable'&&a.kind!=='pantheon').length} playable raids and dungeons have a guide video whose title names them. The rest had none in the search.</p></div>
+ ${acts.map(a=>`<div class="sec"><h3><span class="lk" data-open="act:${esc(a.slug)}">${esc(a.name)}</span> <span class="tiny muted">${esc(a.kind)}</span></h3></div><div class="grid wide">${a.videos.map(vidCard).join('')}</div>`).join('')}`;};
+
+R.terms=()=>`<div class="sec"><h2>Game terms</h2><p>Words the how-tos and tier notes use that changed or arrived with The Edge of Fate and Monument of Triumph. Each meaning is written from the quoted lines of its source (open "What the source says").</p></div>
+ <div class="grid two">${(D.terms||[]).map(t=>`<div class="card" id="term-${esc(t.term.replace(/[^A-Za-z0-9]+/g,'-').toLowerCase())}"><h3>${esc(t.term)}</h3><p>${esc(t.means)}</p>${t.unknown?`<p class="small muted">${esc(t.unknown)}</p>`:''}<p class="src">Source: ${t.src.map(srcLink).join(', ')}</p><details class="srcbox"><summary>What the source says (${t.quote.length})</summary><ul>${t.quote.map(q=>`<li>"${esc(q)}"</li>`).join('')}</ul></details></div>`).join('')}</div>
+ <p class="small muted">Shorthand in Aegis's tier notes (StL, DR, HC...) is explained under <a href="#tiers/glossary">Tier lists</a>.</p>`;
+R.sources=()=>{const c=M.counts||{};return `<div class="sec"><h2>Sources and method</h2><p>Everything here comes from these pulls, cached in data/raw/ next to the build script, with a fetch log of every URL and date.</p></div>
+ <div class="tablewrap"><table><thead><tr><th>Source</th><th>Pulled</th></tr></thead><tbody>${(D.sources||[]).map(s=>`<tr><td><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td class="nowrap">${esc(s.date)}</td></tr>`).join('')}</tbody></table></div>
+ <div class="card" style="margin-top:14px"><h3>Counts</h3><p class="small">${Object.entries(c).map(([k,v])=>`${esc(k.replace(/_/g,' '))}: <b>${esc(v)}</b>`).join(' &middot; ')}</p>
+ <h3>How it is checked</h3><ul class="small">
+ <li>Every number in a how-to step or table must appear in the cached page it cites; every linked name must exist in the game data. The build stops if not.</li>
+ <li>Builds are decoded from the creators' own DIM loadout files; every item must resolve in the manifest.</li>
+ <li>Meta lines need 2+ different sources dated in the last 60 days; the build stops if one does not.</li>
+ <li>Tier letters are Aegis's, shown with the date of each tab and, on every card, how many recent sources back them.</li>
+ <li>Every how-to step is one action; every status line carries the exact words from its source; every shorthand in Aegis's notes is in the glossary. The build stops if not.</li></ul>
+ <h3>Not covered or not verified</h3><ul class="small">
+ <li>Exact drop rates, weapon perk pools of legendaries, and armor stat numbers per piece (not in the shared data in a reliable form).</li>
+ <li>Weekly rotations (which raid is featured this week): they change every Tuesday; check the Raids and Dungeons node in game.</li>
+ <li>PvP usage statistics: the sites that track them block automated reading.</li>
+ <li>Patch level: Update ${esc(M.last_patch)} is the newest patch number named in Bungie's Steam feed, which carries This Week in Destiny posts rather than every hotfix's notes. The game data (manifest ${esc(M.manifest_version)}) may include later hotfixes whose notes are not cached here.</li>
+ <li>Meta lines count a video as naming an item only in its title, chapters, or description lines without a link that the channel does not repeat under its other videos (cross-promotion and boilerplate are skipped).</li>
+ <li>What you must own for a raid or dungeon comes from each activity's Destiny Wiki page; where the page lists nothing, the card says "not verified". No raid or dungeon Power requirement is given in the 9.7.0 notes, so none is stated.</li>
+ <li>Where to get an Exotic now comes from the vendor definitions in the game data (Exotic Archive and Seasonal Archive kiosks, named vendors). Items no kiosk or vendor lists say "not verified".</li></ul></div>
+ <p class="small muted">Fan-made. Not affiliated with Bungie. Game icons and images belong to Bungie (from bungie.net); key art is from the Steam store page; sources of every picture are in assets/manifest.json.</p>`;};
+
+// ---------- item cards (modal)
+function getIt(x){return `<div class="isec"><h4>How to get it</h4><p class="small">${x.now?`<b>Where the game data lists it now:</b> ${esc(x.now)}<br><span class="muted">Source line in the game data (from release): ${esc(x.src||'not given in the game data')}</span>`:esc(x.src||'Source: not given in the game data.')}</p>${x.src_note?`<p class="small muted">${esc(x.src_note)}</p>`:''}${x.now&&!/^Not verified/.test(x.now)?'<p class="small muted">From the kiosk and vendor definitions in the game data. A vendor list is possible stock, not proof the vendor sells the item this week. See <a href="#howto-exotics">How to get Exotics</a>.</p>':''}</div>`;}
+function perksHtml(P){return (P||[]).map(p=>`<div class="isec"><h4>${p.intr?'Intrinsic':'Perk'}: ${esc(p.n)}</h4><p class="small">${esc(p.d)}</p></div>`).join('');}
+function usedIn(id){const L=D.builds.filter(b=>b.weapons.includes(id)||b.exotic===id||b.aspects.includes(id)||b.fragments.includes(id)||b.super===id);return L.length?`<div class="isec"><h4>In recent builds</h4><p class="small">${L.map(b=>`<a href="#build/${esc(b.id)}">${esc(b.title)}</a> <span class="tiny muted">(${esc(b.video.channel||'')}, ${esc(b.video.date)})</span>`).join(', ')}</p></div>`:'';}
+function aegisBlock(r,t){const n=recentN(r,t);return `<div class="isec"><h4>Aegis tier (${esc(t.label)}, ${esc(t.date||'no date')})</h4><p class="small">${tierT(r,t)} <span class="badge${n<2?' grey':''}">${tierLbl(r,t)}</span> ${glNote(r.u||'')}</p><p class="small muted">${t.date&&t.date<M.recent_min?`This tab is older than the 60-day window (${esc(M.recent_min)} or later), so the letter is Aegis's rating only unless recent creators also use it. `:''}<a href="#tiers/glossary">What the letters and shorthand mean</a></p></div>`;}
+function aegisHtml(n){const a=aegisAny(n);return a?aegisBlock(a.r,a.t):'';}
+function head(i,n,pills){return `<div class="ic-head">${img(i)}<div><h2 style="margin:0;font-size:1.6rem">${esc(n)}</h2><div class="pills">${pills}</div></div></div>`;}
+function card(ref){const [k,id]=ref.split(/:(.+)/);
+ if(k==='ew'){const x=EW[id];if(!x)return '';return head(x.i,x.n,`<span class="pill gold">Exotic</span><span class="pill">${esc(x.type)}</span><span class="pill el el-${esc(x.dmg)}">${esc(x.dmg)}</span><span class="pill">${esc(x.slot)} slot</span><span class="pill">${esc(x.ammo)} ammo</span>`)+(x.fl?`<p class="small muted"><i>${esc(x.fl)}</i></p>`:'')+perksHtml(x.perks)+getIt(x)+aegisHtml(x.n)+usedIn(x.id)+`<p class="src">Game data: Bungie manifest.</p>`;}
+ if(k==='ea'){const x=EA[id];if(!x)return '';return head(x.i,x.n,`<span class="pill gold">Exotic</span><span class="pill">${esc(x.cls)}</span><span class="pill">${esc(x.type)}</span>`)+(x.fl?`<p class="small muted"><i>${esc(x.fl)}</i></p>`:'')+perksHtml(x.perks)+getIt(x)+usedIn(x.id)+`<p class="src">Game data: Bungie manifest.</p>`;}
+ if(k==='lw'){const x=LW&&LW[id];if(!x){needWeapons(()=>openRef(ref));return '<p class="muted">Loading...</p>';}return head(x.i,x.n,`<span class="pill">Legendary</span><span class="pill">${esc(x.type)}</span><span class="pill el el-${esc(x.dmg)}">${esc(x.dmg)}</span><span class="pill">${esc(x.slot)} slot</span><span class="pill">${esc(x.ammo)} ammo</span>`)+(x.frame?`<div class="isec"><h4>Frame</h4><p class="small">${esc(x.frame)}</p></div>`:'')+getIt(x)+aegisHtml(x.n)+usedIn(x.id)+`<p class="src">Game data: Bungie manifest.</p>`;}
+ if(k==='p'){const p=PL[id];if(!p)return '';const subs=D.subclasses.filter(s=>Object.values(s.groups).some(L=>L.includes(id)));return head(p.i,p.n,`<span class="pill">${esc(p.t)}</span>${p.slots?`<span class="pill">${esc(p.slots)} fragment slots</span>`:''}`)+`<p>${esc(p.d)}</p>`+(p.st&&p.st.length?`<div class="isec"><h4>Stat change</h4><p class="small">${esc(p.st.join(', '))}</p></div>`:'')+(subs.length?`<div class="isec"><h4>Available on</h4><p class="small">${subs.map(s=>`<a href="#subclass/${esc(s.slug)}">${esc(s.n)} (${esc(s.cls)})</a>`).join(', ')}</p></div>`:'')+aegisHtml(p.n)+usedIn(id)+`<p class="src">Game data: Bungie manifest.</p>`;}
+ if(k==='set'){const s=SETS[id];if(!s)return '';const a=aegisMap('Set_Bonuses')[s.n];return head(s.i,s.n,`<span class="pill">Armor set</span><span class="pill">${s.pieces} pieces in the game data</span>`)+s.perks.map(p=>`<div class="isec"><h4>${p.pcs} pieces: ${esc(p.n)}</h4><p class="small">${esc(p.d)}</p></div>`).join('')+`<div class="isec"><h4>Where it drops</h4><p class="small">${esc(s.src.join('; ')||'No source line in the game data.')}</p></div>`+(a?aegisBlock(a,D.aegis.tabs.Set_Bonuses):'');}
+ if(k==='mod'){const m=MODS[id];if(!m)return '';return head(m.i,m.n,`<span class="pill">${esc(m.slot)} mod</span>${m.c!=null?`<span class="pill">${esc(m.c)} energy</span>`:''}`)+`<p>${esc(m.d)}</p><p class="src">Game data: Bungie manifest.</p>`;}
+ if(k==='arch'){const a=D.archetypes.find(x=>x.id===id);if(!a)return '';return head(a.i,a.n,`<span class="pill">Armor archetype</span>`)+`<p>${esc(a.d)}</p><dl class="kv"><dt>Primary stat</dt><dd>${esc(a.p)}</dd><dt>Secondary stat</dt><dd>${esc(a.s)}</dd></dl><p class="src">Game data: Bungie manifest.</p>`;}
+ if(k==='act'){const a=ACT[id];if(!a)return '';return `${a.img?`<img src="${esc(a.img)}" alt="" style="width:100%;border:1px solid var(--line2);margin-bottom:10px">`:''}<h2 style="margin:0">${esc(a.name)}</h2><div class="pills"><span class="pill">${esc(a.kind)}</span><span class="pill status-${esc(a.status)}">${esc(a.status_text)}</span></div>${a.d?`<p class="small muted"><i>${esc(a.d)}</i></p>`:''}
+  <dl class="kv"><dt>Released with</dt><dd>${esc(a.released)}</dd><dt>Location</dt><dd>${esc(a.location)}</dd>${a.bosses.length?`<dt>Bosses</dt><dd>${a.bosses.map(esc).join(', ')}</dd>`:''}</dl>${a.note?`<p class="small">${esc(a.note)}</p>`:''}
+  ${a.status==='playable'?`<div class="isec"><h4>Access</h4><dl class="kv access"><dt>You must own</dt><dd>${esc(a.access.own)}${a.access.collection?' Destiny 2: The Collection includes it (Update 9.7.0).':''}</dd>${a.access.fireteam?`<dt>Fireteam</dt><dd>${esc(a.access.fireteam)} (game data)</dd>`:''}<dt>Launch from</dt><dd>${esc(a.access.launch)}</dd></dl></div>`:''}
+  ${a.videos&&a.videos.length?`<div class="isec"><h4>Guide videos</h4>${a.videos.map(vidCard).join('')}</div>`:''}
+  <p class="src">Sources: ${a.src.map(srcLink).join(', ')}; picture and description: Bungie manifest.</p>`;}
+ return '';}
+function openRef(ref){if(!XL){needX(()=>openRef(ref));return;}const h=card(ref);if(h)openModal(h);}
+
+// ---------- search
+const IDX=[];
+D.subclasses.forEach(s=>IDX.push({t:s.n,k:s.cls+' subclass',go:'subclass/'+s.slug,img:s.i,x:s.el}));
+const seenP=new Set();D.subclasses.forEach(s=>Object.entries(s.groups).forEach(([g,L])=>L.forEach(id=>{const p=PL[id];if(!p||seenP.has(p.n+g))return;seenP.add(p.n+g);IDX.push({t:p.n,k:p.t||g,open:'p:'+id,img:p.i,x:p.d});})));
+D.exotic_weapons.forEach(x=>IDX.push({t:x.n,k:'Exotic '+x.type,open:'ew:'+x.id,img:x.i,x:x.src}));
+D.exotic_armor.forEach(x=>IDX.push({t:x.n,k:'Exotic '+x.cls+' '+x.type,open:'ea:'+x.id,img:x.i,x:x.src}));
+D.weapon_index.forEach(w=>IDX.push({t:w[1],k:'Legendary '+w[2],open:'lw:'+w[0],img:'assets/icons/'+w[0]+'.webp',x:''}));
+D.sets.forEach(s=>IDX.push({t:s.n,k:'Armor set',open:'set:'+s.id,img:s.i,x:s.perks.map(p=>p.n).join(' ')}));
+D.mods.forEach(m=>IDX.push({t:m.n,k:m.slot+' mod',open:'mod:'+m.id,img:m.i,x:''}));
+D.activities.forEach(a=>IDX.push({t:a.name,k:a.kind,open:'act:'+a.slug,img:a.img,x:a.bosses.join(' ')}));
+D.builds.forEach(b=>IDX.push({t:b.title,k:'Build · '+b.cls,go:'build/'+b.id,x:b.name+' '+(b.video.channel||'')}));
+NAV.forEach(([g,l])=>l.forEach(([id,t])=>IDX.push({t,k:'Section',go:id,x:g})));
+H.forEach(s=>IDX.push({t:s.title,k:'How-to',go:s.id,x:s.steps.map(p=>p.t).join(' ')}));
+(D.terms||[]).forEach(t=>IDX.push({t:t.term,k:'Game term',go:'terms',x:t.means}));
+(D.howto.tables||[]).forEach(t=>IDX.push({t:t.title,k:'Table',go:'ref',x:t.rows.map(r=>r.join(' ')).join(' ')}));
+const norm=s=>String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9 ]/g,'');
+IDX.forEach(e=>{e.nt=norm(e.t);e.nx=norm(e.x||'');});
+let hits=[],sel=0,resEl=null,inEl=null;
+function doSearch(q,input,res){resEl=res;inEl=input;q=norm(q).trim();if(!q){res.classList.remove('on');return;}
+ const words=q.split(/\s+/);
+ hits=IDX.map(e=>{let sc=0;if(e.nt===q)sc=100;else if(e.nt.startsWith(q))sc=60;else if(e.nt.includes(q))sc=40;else if(words.every(w=>e.nt.includes(w)||e.nx.includes(w)))sc=10;if(sc&&e.k==='Section')sc+=5;return [sc,e];}).filter(a=>a[0]>0).sort((a,b)=>b[0]-a[0]||a[1].t.localeCompare(b[1].t)).slice(0,16).map(a=>a[1]);
+ sel=0;res.innerHTML=hits.length?hits.map((e,i)=>`<div class="${i===0?'sel':''}" data-i="${i}" role="option">${e.img?img(e.img):''}<span>${esc(e.t)}</span><i>${esc(e.k)}</i></div>`).join(''):'<div class="none">No match. Try an Exotic, Aspect, raid or section name.</div>';res.classList.add('on');}
+function goHit(e){if(!e)return;if(resEl)resEl.classList.remove('on');if(inEl){inEl.value='';inEl.blur();}$('#side').classList.remove('open');if(e.open){openRef(e.open);}else location.hash=e.go;}
+function wireSearch(input,res){input.addEventListener('input',e=>doSearch(e.target.value,input,res));
+ input.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!hits.length)return;sel=(sel+(e.key==='ArrowDown'?1:hits.length-1))%hits.length;[...res.children].forEach((c,i)=>c.classList.toggle('sel',i===sel));}else if(e.key==='Enter'){e.preventDefault();goHit(hits[sel]);}else if(e.key==='Escape'){res.classList.remove('on');}});
+ res.addEventListener('mousedown',e=>{const d=e.target.closest('[data-i]');if(d){e.preventDefault();goHit(hits[+d.dataset.i]);}});}
+wireSearch($('#q'),$('#res'));
+document.addEventListener('click',e=>{if(!e.target.closest('.search'))document.querySelectorAll('.results').forEach(r=>r.classList.remove('on'));});
+
+// ---------- modal
+let lastFocus=null;
+function openModal(h,wide){lastFocus=document.activeElement;$('#mbody').innerHTML=h;$('#modal .box').classList.toggle('wide',!!wide);$('#modal').classList.add('on');$('#modal .box').scrollTop=0;$('#modal .x').focus();}
+function closeModal(){if(!$('#modal').classList.contains('on'))return;$('#modal').classList.remove('on');$('#mbody').innerHTML='';if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal'||e.target.closest('.x'))closeModal();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[role=button][data-open],[role=button][data-vid]')){e.preventDefault();e.target.click();}});
+function playVideo(id,title){openModal(`<h3 style="margin-right:34px">${esc(title)}</h3><div style="position:relative;aspect-ratio:16/9;overflow:hidden;background:#000;border:1px solid var(--line2)"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><p class="small"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(id)}" target="_blank" rel="noopener">Open on YouTube</a> <span class="muted">(needs internet)</span></p>`,true);}
+
+// ---------- clicks + routing
+document.addEventListener('click',e=>{
+ const o=e.target.closest('[data-open]');if(o){e.preventDefault();openRef(o.dataset.open);return;}
+ const v=e.target.closest('[data-vid]');if(v){playVideo(v.dataset.vid,v.dataset.title);return;}
+ const g=e.target.closest('[data-go]');if(g){location.hash=g.dataset.go;return;}
+ const b=e.target.closest('.tabs[data-set] button');if(b){const set=b.parentNode.dataset.set,val=b.dataset.v;
+  if(set==='SCLS')SCLS=val;else if(set==='EWS')EWF.slot=val;else if(set==='EWD')EWF.dmg=val;else if(set==='EAC')EAF.cls=val;else if(set==='MSLOT')MSLOT=val;else if(set==='RK')RK=val;else if(set==='BCLS')BCLS=val;else if(set==='MMODE')MMODE=val;
+  render(false);}
+});
+main.addEventListener('input',e=>{if(e.target.id==='fq'){const r=curRoute();const v=e.target.value;if(r==='exotic-weapons')EWF.q=v;else if(r==='exotic-armor')EAF.q=v;else if(r==='weapons')LWF.q=v;const pos=e.target.selectionStart;render(false);const n=$('#fq');if(n){n.focus();n.setSelectionRange(pos,pos);}}});
+main.addEventListener('change',e=>{if(e.target.id==='lwt'){LWF.type=e.target.value;render(false);}else if(e.target.id==='lwd'){LWF.dmg=e.target.value;render(false);}else if(e.target.id==='ttab'){TTAB=e.target.value;render(false);}});
+$('#menuBtn').addEventListener('click',()=>{const o=$('#side').classList.toggle('open');$('#menuBtn').setAttribute('aria-expanded',o);});
+$('#nav').addEventListener('click',e=>{if(e.target.closest('a'))$('#side').classList.remove('open');});
+function curRoute(){return (decodeURIComponent(location.hash.slice(1))||'home').split('/')[0];}
+function render(top=true){const h=decodeURIComponent(location.hash.slice(1))||'home';const i=h.indexOf('/');const r=i<0?h:h.slice(0,i),arg=i<0?'':h.slice(i+1);
+ if(!XL&&NEEDX.has(r)){main.innerHTML='<p class="muted">Loading...</p>';needX(()=>render(top));return;}
+ const own=typeof R[r]==='function';const f=own?R[r]:R.home;const cur=own?r:'home';
+ try{main.innerHTML=f(arg)+`<footer>${FOOT}<br>Fan-made guide, not affiliated with Bungie &middot; <a href="#sources">Sources and method</a></footer>`;}
+ catch(err){main.innerHTML=`<p class="note warn">This section failed to draw: ${esc(err.message)}. <a href="#home">Home</a></p>`;console.error(err);}
+ const hq=$('#hq');if(hq)wireSearch(hq,$('#hres'));
+ const navCur=r==='subclass'?'subclasses':r==='build'?'builds':cur;$('#nav').innerHTML=navHtml(navCur);
+ if(top)window.scrollTo(0,0);
+ if(r==='tiers'&&arg==='glossary'){const g=document.getElementById('glossary');if(g)g.scrollIntoView();}
+ const t=r==='subclass'&&SUB[arg]?SUB[arg].n+' · ':r==='build'&&BLD[arg]?BLD[arg].title+' · ':'';document.title=t+'Destiny 2 Guardian Guide';}
+window.addEventListener('hashchange',()=>{closeModal();render();});
+render();
+setTimeout(()=>needX(()=>{}),300);  // fetch the rest in the background once the first page is up
+if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js').catch(()=>{});}
+})();
+</script>
+</body>
+</html>

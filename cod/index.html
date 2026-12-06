@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noai, noimageai, noarchive"><meta name="googlebot" content="noarchive"><meta name="last-updated" content="2026-12-06">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Call of Duty Field Manual · MW4 + Warzone Season 1</title>
+<meta name="description" content="Modern Warfare 4 and Warzone Season 1 guide: agreed weapon meta from dated sources, builds, every weapon, perk, killstreak, map and mode card, movement, settings, Warzone economy, camo grind and Prestige.">
+<meta name="theme-color" content="#0a0c09">
+<meta property="og:title" content="Call of Duty Field Manual: MW4 + Warzone Season 1">
+<meta property="og:description" content="Weapon meta where 2+ dated sources agree, builds, every card with a picture, Warzone economy, camos and Prestige. Works offline.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{
+  --bg:#0a0c09;--panel:#12160f;--panel2:#192012;--well:#070906;--line:rgba(190,214,140,.10);--line2:rgba(190,214,140,.20);
+  --text:#e4e9d7;--muted:#a9b298;--dim:#838b76;--olive:#6f7d3c;--olive2:#3d4720;--sig:#9be23b;--sig2:#c6f57f;--amber:#e3a63c;--red:#e5604f;--khaki:#cbb67f;
+  --tM:#9be23b;--tA:#c9d86a;--tB:#cbb67f;--tC:#e3a63c;--tD:#8d9384;
+  --head:"Bahnschrift","DIN Alternate","DIN Condensed","Barlow Condensed","Roboto Condensed","Arial Narrow","Helvetica Neue",Arial,sans-serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:"Cascadia Mono","Consolas","SFMono-Regular","DejaVu Sans Mono","Liberation Mono",monospace;
+  --r:4px;
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;min-height:100vh;color:var(--text);font:16px/1.6 var(--body);
+  background:
+   radial-gradient(1100px 520px at 90% -8%,rgba(155,226,59,.10),transparent 60%),
+   radial-gradient(900px 600px at -10% 110%,rgba(111,125,60,.16),transparent 62%),
+   linear-gradient(rgba(190,214,140,.028) 1px,transparent 1px) 0 0/100% 48px,
+   linear-gradient(90deg,rgba(190,214,140,.028) 1px,transparent 1px) 0 0/48px 100%,
+   var(--bg);background-attachment:fixed}
+a{color:var(--sig)}
+a:hover{color:var(--sig2)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--sig);outline-offset:2px}
+h1,h2,h3,h4{font-family:var(--head);font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin:0 0 .45em;line-height:1.15}
+h2{font-size:1.7rem}
+h3{font-size:1.12rem;letter-spacing:.06em}
+.shell{display:grid;grid-template-columns:280px minmax(0,1fr);min-height:100vh}
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:18px 14px 40px;border-right:1px solid var(--line2);background:linear-gradient(180deg,rgba(18,22,15,.96),rgba(10,12,9,.96))}
+.brand{display:flex;gap:11px;align-items:center;text-decoration:none;color:var(--text)}
+.brand .mk{width:40px;height:40px;flex:none;position:relative;border:2px solid var(--olive);display:grid;place-items:center}
+.brand .mk::before,.brand .mk::after{content:"";position:absolute;background:var(--sig)}
+.brand .mk::before{width:2px;height:24px}.brand .mk::after{width:24px;height:2px}
+.brand .mk i{width:14px;height:14px;border:2px solid var(--sig);border-radius:50%;position:relative;z-index:1}
+.brand b{display:block;font:700 1.18rem var(--head);letter-spacing:.08em;text-transform:uppercase}
+.brand small{color:var(--sig);letter-spacing:.22em;font:600 .7rem var(--head);text-transform:uppercase}
+#checked{font-size:.875rem;color:var(--muted);margin:12px 2px;line-height:1.5;border-left:2px solid var(--olive);padding-left:9px}
+#checked a{color:var(--sig)}
+.search{position:relative}
+.search input{width:100%;padding:10px 12px 10px 36px;border-radius:var(--r);border:1px solid var(--line2);background:var(--well);color:var(--text);font:inherit;outline:none}
+.search input:focus{border-color:var(--sig);box-shadow:0 0 0 3px rgba(155,226,59,.15)}
+.search svg{position:absolute;left:12px;top:13px;opacity:.7;color:var(--sig)}
+.results{position:absolute;left:0;right:0;top:48px;background:var(--panel);border:1px solid var(--line2);border-radius:var(--r);max-height:62vh;overflow:auto;z-index:40;display:none;box-shadow:0 18px 40px rgba(0,0,0,.6)}
+.results.on{display:block}
+.results div{padding:8px 12px;cursor:pointer;font-size:.92rem;display:flex;align-items:center;gap:9px}
+.results div img{width:30px;height:22px;object-fit:contain}
+.results div i{margin-left:auto;font-style:normal;color:var(--dim);font-size:.875rem;white-space:nowrap}
+.results div:hover,.results div.sel{background:rgba(155,226,59,.09)}
+.results .none{color:var(--muted);cursor:default}
+nav{margin-top:12px;display:flex;flex-direction:column;gap:1px}
+nav .grp{font:700 .7rem var(--head);letter-spacing:.24em;color:var(--olive);margin:14px 8px 4px;text-transform:uppercase}
+nav a{display:flex;gap:10px;align-items:center;padding:6px 10px;border-radius:2px;color:var(--text);text-decoration:none;font-size:.95rem}
+nav a:hover{background:rgba(155,226,59,.06);color:var(--text)}
+nav a.on{background:linear-gradient(90deg,rgba(155,226,59,.16),rgba(155,226,59,.02));box-shadow:inset 3px 0 0 var(--sig)}
+nav a .n{margin-left:auto;font:600 .74rem var(--mono);color:var(--dim)}
+main{min-width:0;padding:24px clamp(16px,2.6vw,48px) 90px}
+.topbar{display:none}
+.card,.tile,.wcard{background:linear-gradient(180deg,rgba(25,32,18,.88),rgba(16,20,13,.88));border:1px solid var(--line2);border-radius:var(--r);position:relative}
+.card{padding:16px 18px;min-width:0}
+.card p{margin:.35em 0}
+.card::before,.card::after,.hud::before,.hud::after{content:"";position:absolute;width:12px;height:12px;pointer-events:none;opacity:.85}
+.card::before,.hud::before{left:0;top:0;border-left:2px solid var(--sig);border-top:2px solid var(--sig)}
+.card::after,.hud::after{right:0;bottom:0;border-right:2px solid var(--sig);border-bottom:2px solid var(--sig)}
+.banner{position:relative;overflow:hidden;border:1px solid var(--line2);padding:clamp(22px,4vw,46px);margin-bottom:20px;min-height:280px;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate}
+.banner img.bg{position:absolute;top:0;right:0;width:58%;height:100%;object-fit:cover;object-position:center 30%;z-index:-2;filter:saturate(.8) contrast(1.05)}
+.banner::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0d110a 42%,rgba(13,17,10,.75) 52%,rgba(13,17,10,.1) 78%),linear-gradient(0deg,rgba(10,12,9,.85),transparent 45%)}
+.banner .k{color:var(--sig);font:700 .8rem var(--head);letter-spacing:.3em;text-transform:uppercase}
+.banner h1{font-size:clamp(2.2rem,5.6vw,4.4rem);margin:.12em 0 .18em;letter-spacing:.06em;text-shadow:0 3px 18px rgba(0,0,0,.7)}
+.banner p{max-width:min(600px,38%);color:#d6dcc6;font-size:1.06rem;margin:0;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.grid.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.sec{margin:30px 0 12px}
+.sec p{margin:.25em 0 0;color:var(--muted);max-width:1100px}
+.sec h2{display:flex;align-items:center;gap:14px}
+.sec h2::after{content:"";flex:1;height:1px;min-width:30px;background:linear-gradient(90deg,var(--olive),transparent)}
+.muted{color:var(--muted)}.small{font-size:.92rem}.tiny{font-size:.875rem}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:1px 8px;border-radius:2px;font:600 .76rem var(--head);letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line2);background:rgba(7,9,6,.6);color:#d6dcc6;white-space:nowrap}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.pill.sig{background:var(--sig);color:#0b1004;border-color:var(--sig)}
+.pill.amber{color:var(--amber);border-color:rgba(227,166,60,.5)}
+.pill.red{color:var(--red);border-color:rgba(229,96,79,.5)}
+.note{border-left:3px solid var(--sig);background:rgba(155,226,59,.06);padding:10px 14px;color:#d6dcc6;margin:12px 0}
+.note.warn{border-left-color:var(--amber);background:rgba(227,166,60,.07)}
+.tier{display:inline-grid;place-items:center;min-width:44px;height:26px;padding:0 6px;font:700 .82rem var(--head);letter-spacing:.06em;color:#0b1004;flex:none;border-radius:2px}
+.tMeta{background:var(--tM)}.tA{background:var(--tA)}.tB{background:var(--tB)}.tC{background:var(--tC)}.tD{background:var(--tD)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+.tabs button{padding:7px 14px;border-radius:2px;border:1px solid var(--line2);background:rgba(25,32,18,.8);cursor:pointer;font:600 .86rem var(--head);letter-spacing:.08em;text-transform:uppercase}
+.tabs button.on{background:var(--sig);color:#0b1004;border-color:var(--sig)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0 14px}
+.filters input{background:var(--well);color:var(--text);border:1px solid var(--line2);border-radius:var(--r);padding:8px 11px;font:inherit;min-width:min(100%,260px)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line2);border-radius:var(--r);background:rgba(10,13,8,.75)}
+table{width:100%;border-collapse:collapse;font-size:.94rem}
+th,td{padding:8px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:rgba(25,32,18,.95);font:700 .76rem var(--head);letter-spacing:.12em;text-transform:uppercase;color:var(--sig);white-space:nowrap;position:sticky;top:0}
+td.l{cursor:pointer}td.l:hover{color:var(--sig)}
+td.num,.mono{font-family:var(--mono);font-size:.9rem}
+tr:hover td{background:rgba(155,226,59,.03)}
+.wgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.wcard{display:flex;flex-direction:column;cursor:pointer;text-decoration:none;color:var(--text);overflow:hidden;transition:border-color .15s,box-shadow .15s}
+.wcard:hover{border-color:var(--sig);box-shadow:0 0 18px rgba(155,226,59,.14);color:var(--text)}
+.wcard .pic{aspect-ratio:16/9;background:radial-gradient(circle at 50% 60%,rgba(111,125,60,.25),transparent 70%),var(--well);display:grid;place-items:center;border-bottom:1px solid var(--line)}
+.wcard .pic img{width:92%;height:92%;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(0,0,0,.6))}
+.wcard.map .pic img{width:100%;height:100%;object-fit:cover}
+.wcard .t{padding:9px 11px 11px}
+.wcard b{font:700 1.02rem var(--head);letter-spacing:.06em;text-transform:uppercase;display:block}
+.wcard .tier{position:absolute;top:8px;right:8px;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.6)}
+.igrid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr))}
+.tile{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 10px 12px;cursor:pointer;text-align:center;font-size:.92rem;line-height:1.25;border-top:3px solid var(--olive)}
+.tile:hover{border-color:var(--sig)}
+.tile img{width:64px;height:64px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,.6))}
+.tile b{font:700 .95rem var(--head);letter-spacing:.05em;text-transform:uppercase}
+.tile .c{color:var(--muted);font-size:.875rem}
+.ph{display:grid;place-items:center;color:var(--dim);font:600 .74rem var(--head);letter-spacing:.14em;text-transform:uppercase;text-align:center}
+.ph svg{width:70%;max-height:70%;color:var(--olive)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:10px 0;display:flex;flex-direction:column;gap:8px;max-width:1100px}
+.steps li{position:relative;padding:12px 14px 12px 58px}
+.stepnote{margin:6px 0 4px;border-left:2px solid var(--line2);padding-left:10px}
+.steps li::before{counter-increment:s;content:counter(s,decimal-leading-zero);position:absolute;left:14px;top:12px;width:32px;height:28px;background:var(--sig);color:#0b1004;display:grid;place-items:center;font:700 .9rem var(--mono);border-radius:2px}
+.src{font-size:.875rem;color:var(--dim)}
+.src a{color:var(--dim)}
+.srcbox{margin:10px 0;border:1px dashed var(--line2);border-radius:var(--r);padding:6px 12px;background:rgba(7,9,6,.5);max-width:1100px}
+.srcbox summary{cursor:pointer;font:700 .8rem var(--head);letter-spacing:.14em;text-transform:uppercase;color:var(--sig)}
+.srcbox ul{margin:6px 0;padding-left:1.2em;font-size:.9rem}
+.statrow{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.stat{padding:10px 14px;min-width:120px}
+.stat b{display:block;font:700 1.4rem var(--mono);color:var(--sig)}
+.stat span{font-size:.875rem;color:var(--muted)}
+.kv{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;font-size:.94rem;margin:8px 0}
+.kv dt{color:var(--muted)}.kv dd{margin:0}
+.whead{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:22px;align-items:start}
+.whead .pic{background:radial-gradient(circle at 50% 60%,rgba(111,125,60,.3),transparent 70%),var(--well);border:1px solid var(--line2);aspect-ratio:16/9;display:grid;place-items:center}
+.whead .pic img{width:94%;height:94%;object-fit:contain}
+.build{display:flex;flex-direction:column;gap:4px;margin:8px 0}
+.att{display:grid;grid-template-columns:110px 1fr;gap:8px;font-size:.94rem;padding:3px 0;border-bottom:1px dashed var(--line)}
+.att span{color:var(--muted);font:600 .78rem var(--head);letter-spacing:.08em;text-transform:uppercase;padding-top:2px}
+.att.shared b{color:var(--sig)}
+.att.shared b::after{content:" (both)";font-weight:400;color:var(--muted);font-size:.875rem}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:8px}
+.chip{display:flex;align-items:center;gap:8px;padding:5px 10px 5px 5px;border-radius:2px;background:rgba(7,9,6,.7);border:1px solid var(--line2);cursor:pointer;font-size:.92rem;text-decoration:none;color:var(--text)}
+.chip:hover{border-color:var(--sig);color:var(--text)}
+.chip img{width:64px;height:36px;object-fit:contain;flex:none;padding:2px;box-sizing:border-box;border-radius:2px;background:radial-gradient(circle at 50% 60%,rgba(155,170,95,.45),rgba(111,125,60,.18) 75%),#26301c}
+.chip i{font-style:normal;font-size:.875rem;color:var(--muted)}
+.vid{display:flex;gap:12px;align-items:center;padding:12px;cursor:pointer;color:var(--text)}
+.vid .play{flex:none;width:52px;height:52px;display:grid;place-items:center;background:var(--olive2);border:1px solid var(--sig)}
+.vid b{display:block;font-size:.95rem;line-height:1.3;font-weight:600}
+.modal{position:fixed;inset:0;background:rgba(4,6,3,.78);display:none;align-items:center;justify-content:center;z-index:60;padding:14px}
+.modal.on{display:flex}
+.modal .box{background:linear-gradient(180deg,#1a2113,#0f130c);border:1px solid var(--line2);border-radius:var(--r);max-width:720px;width:100%;max-height:90vh;overflow:auto;padding:22px;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.7)}
+.modal .box.wide{max-width:980px}
+.modal .x{position:absolute;right:10px;top:6px;background:none;border:0;font-size:1.8rem;cursor:pointer;color:var(--muted);line-height:1}
+.ic-head{display:flex;gap:16px;align-items:center;margin-bottom:8px;padding-right:30px}
+.ic-head .pic{width:150px;height:96px;flex:none;background:var(--well);border:1px solid var(--line2);display:grid;place-items:center}
+.ic-head .pic{overflow:hidden;position:relative}
+.ic-head .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8px;box-sizing:border-box}
+.ic-head .pic.wide img{object-fit:cover;padding:0}
+.isec{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
+.isec h4{font-size:.76rem;letter-spacing:.18em;color:var(--sig);margin:0 0 4px}
+.lk{color:var(--sig);cursor:pointer;text-decoration:underline;text-decoration-color:rgba(155,226,59,.35)}
+.ok{color:var(--sig)}.bad{color:var(--red)}.warnc{color:var(--amber)}
+footer{margin-top:40px;color:var(--dim);font-size:.875rem;border-top:1px solid var(--line);padding-top:12px}
+details.more{margin:8px 0}
+details.q{display:inline;font-size:.875rem;color:var(--dim)}
+details.q summary{display:inline;cursor:pointer;color:var(--sig);list-style:none;margin-left:6px}
+details.q summary::-webkit-details-marker{display:none}
+details.q blockquote{margin:6px 0 2px;padding:6px 10px;border-left:2px solid var(--olive);background:rgba(7,9,6,.6);color:var(--muted);font-size:.86rem}
+details.fold>summary{cursor:pointer;list-style:none}
+details.fold>summary h2{display:inline-flex}
+details.fold>summary::after{content:"Show";margin-left:10px;font:700 .78rem var(--head);letter-spacing:.12em;color:var(--sig);text-transform:uppercase}
+details.fold[open]>summary::after{content:"Hide"}
+.gl dt{font:700 1rem var(--head);letter-spacing:.06em;text-transform:uppercase;color:var(--sig);margin-top:10px}
+.gl dd{margin:2px 0 0}
+details.more summary{cursor:pointer;color:var(--sig);font:700 .82rem var(--head);letter-spacing:.12em;text-transform:uppercase}
+::selection{background:var(--sig);color:#0b1004}
+*{scrollbar-color:rgba(111,125,60,.7) transparent}
+@media (max-width:900px){
+  .shell{grid-template-columns:1fr}
+  aside{position:fixed;inset:0 auto 0 0;width:min(310px,88vw);z-index:50;transform:translateX(-102%);transition:transform .2s}
+  aside.open{transform:none;box-shadow:20px 0 50px rgba(0,0,0,.6)}
+  .topbar{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:30;padding:10px 14px;background:rgba(10,12,9,.95);border-bottom:1px solid var(--line2)}
+  .topbar button{background:var(--panel2);border:1px solid var(--line2);border-radius:2px;padding:6px 12px;cursor:pointer;font:600 .86rem var(--head);letter-spacing:.1em;text-transform:uppercase}
+  .topbar b{font:700 1rem var(--head);letter-spacing:.08em;text-transform:uppercase}
+  main{padding:14px 14px 80px}
+  .banner{padding-top:190px;min-height:0}
+  .banner p{max-width:none}
+  .banner img.bg{width:100%;height:190px;object-position:center 30%}
+  .banner::after{background:linear-gradient(0deg,#0d110a 0,#0d110a calc(100% - 200px),rgba(13,17,10,.15) calc(100% - 60px))}
+  .whead{grid-template-columns:1fr}
+  .wgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr))}
+  .igrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,140px),1fr))}
+  table{font-size:.86rem}
+  th,td{padding:7px 8px}
+  th{white-space:normal}
+  .att{grid-template-columns:112px 1fr}
+  .att span{letter-spacing:.03em}
+  .ic-head{flex-direction:column;align-items:flex-start}
+  .ic-head .pic{width:100%;height:150px}
+  .hide-s{display:none}
+}
+.srctab td:nth-child(2),.srctab td:nth-child(3){white-space:nowrap}
+@media (max-width:600px){.sec h2::after{display:none}}
+@media (max-width:440px){.hide-xs{display:none}th{letter-spacing:.04em}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="topbar"><button id="menuBtn" aria-label="Open sections" aria-controls="side">Menu</button><b>CoD Field Manual</b></div>
+<div class="shell">
+<aside id="side">
+  <a class="brand" href="#home"><span class="mk"><i></i></span><span><b>Field Manual</b><small>MW4 + Warzone S1</small></span></a>
+  <div id="checked"></div>
+  <div class="search">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Search guns, perks, maps, steps..." autocomplete="off" aria-label="Search the guide">
+    <div class="results" id="res" role="listbox"></div>
+  </div>
+  <nav id="nav" aria-label="Sections"></nav>
+</aside>
+<main id="main"><p class="muted">Loading the guide...</p></main>
+</div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Card"><div class="box"><button class="x" aria-label="Close">&times;</button><div id="mbody"></div></div></div>
+<noscript><p style="padding:20px">This guide needs JavaScript.</p></noscript>
+<script src="data/cod.js?v=2026-11-19-729931"></script>
+<script>
+(function(){
+'use strict';
+const D=window.COD||{weapons:[],items:[],meta:{counts:{}},howto:{sections:[],tables:[]},meta_lists:{},builds:[],videos:{},sources:{meta:{},web:[]}};
+const $=s=>document.querySelector(s), main=$('#main');
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const M=D.meta||{counts:{}};
+const dict=pairs=>Object.assign(Object.create(null),Object.fromEntries(pairs));
+const WS=dict(D.weapons.map(w=>[w.slug,w])), IS=dict(D.items.map(i=>[i.slug,i]));
+const BYNAME=dict(D.weapons.map(w=>[w.name,w]).concat(D.items.map(i=>[i.name,i])));
+const SRC=(D.sources&&D.sources.meta)||{};
+const KINDNAME={weapon:'Weapon',perk:'Perk',equipment:'Equipment',streak:'Killstreak',map:'Map',mode:'Mode'};
+const CLS=['Assault Rifle','SMG','Shotgun','LMG','Marksman Rifle','Sniper Rifle','Pistol','Launcher','Melee'];
+const HOW=(D.howto&&D.howto.sections)||[];
+const HOWB=dict(HOW.map(s=>[s.id,s]));
+const TB=dict(((D.howto&&D.howto.tables)||[]).map(t=>[t.id,t]));
+const ERR="this.style.visibility='hidden'";
+const PH_GUN='<svg viewBox="0 0 120 40" fill="currentColor" aria-hidden="true"><path d="M4 16h58l6-6h22v6h26v6H92l-4 4H70l-6 12H50l4-12H30l-4 4H10l-6-6z"/></svg>';
+const PH_MAP='<svg viewBox="0 0 60 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 6l18-4 20 4 18-4v32l-18 4-20-4-18 4z"/><path d="M20 2v32M40 6v32"/></svg>';
+function pic(x,cls){if(x.img)return `<img src="${esc(x.img)}" alt="${esc(x.name)}" loading="lazy" onerror="${ERR}">`;
+ return `<span class="ph">${x.kind==='map'?PH_MAP:PH_GUN}<span>No picture on the wiki yet</span></span>`;}
+const tierB=t=>t?`<span class="tier t${esc(t)}" title="wzstats.gg tier">${t==='Meta'?'META':esc(t)}</span>`:'';
+const fmtPct=x=>x==null?'n/a':x.toFixed(1)+'%';
+const cap=s=>s?s[0].toUpperCase()+s.slice(1):'';
+
+// header line
+$('#checked').innerHTML=`<b>Game:</b> ${esc(M.game)} &middot; ${esc(M.season)} &middot; ${esc(M.warzone)}.<br>Last checked against <a href="https://callofduty.fandom.com/" target="_blank" rel="noopener">the Call of Duty Wiki</a>, <a href="https://www.callofduty.com/patchnotes" target="_blank" rel="noopener">official Season 1 notes</a>, <a href="https://codmunity.gg/mw4" target="_blank" rel="noopener">codmunity.gg</a> and <a href="https://wzstats.gg/" target="_blank" rel="noopener">wzstats.gg</a> on ${esc(M.pulled)}.`;
+
+// prose: [[Card|label]] links to a card, {{Name}} is a named thing from the source
+function prose(t){return esc(t).replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g,(m,n,l)=>{const x=BYNAME[n.replace(/&#39;/g,"'")];const lab=l||n;return x?`<span class="lk" data-card="${x.slug}">${lab}</span>`:lab;}).replace(/\{\{([^}]+)\}\}/g,'<b>$1</b>');}
+function srcLine(src,q){return `<span class="src">Source: ${src.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>${s.date?' ('+esc(s.date)+')':''}`).join(' &middot; ')}</span>${q&&q.length?`<details class="q"><summary>What the source says</summary>${q.map(x=>`<blockquote>${esc(x)}</blockquote>`).join('')}</details>`:''}`;}
+function srcBox(keys,extra){const L=keys.map(k=>SRC[k]).filter(Boolean);return `<details class="srcbox"><summary>Sources (${L.length+(extra?1:0)})</summary><ul>${L.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a> &middot; dated ${esc(s.date||'?')}</li>`).join('')}${extra||''}</ul></details>`;}
+
+// ---------- navigation
+const NAV=[
+ ['Start',[['home','Home'],['start','Start here / back from a break']]],
+ ['How to play',[['about-combat','About MW4 combat'],['howto-settings','Controller settings'],['howto-pc-settings','Mouse & view settings'],['howto-move','Movement'],['howto-class','Build a class']]],
+ ['Meta & builds',[['meta','Tier lists (agreed meta)'],['builds','Loadouts by source',D.builds.length]]],
+ ['Reference',[['weapons','Weapons',D.weapons.length],['perks','Perks',M.counts.perks],['equipment','Equipment',M.counts.equipment],['streaks','Killstreaks',M.counts.streaks],['maps','Maps',M.counts.maps],['modes','Modes',M.counts.modes]]],
+ ['Competitive',[['ranked','Ranked Play status']]],
+ ['Warzone',[['howto-wz-drop','Land and loot on Hajin'],['howto-wz-cash','Cash and Buy Stations'],['howto-resurgence','Resurgence on Zodiac'],['wz-ref','Warzone tables']]],
+ ['Grind',[['howto-prestige','Level up and Prestige'],['howto-camos','Camo grind'],['dmz','DMZ (no Zombies)']]],
+ ['More',[['videos','Videos',M.counts.videos],['glossary','Glossary',(D.glossary||[]).length],['sources','Sources & method']]],
+];
+function navHtml(cur){return NAV.map(([g,l])=>`<div class="grp">${g}</div>`+l.map(([id,t,n])=>`<a href="#${id}" class="${cur===id?'on':''}">${esc(t)}${n!=null?`<span class="n">${n}</span>`:''}</a>`).join('')).join('');}
+
+const R=Object.create(null);
+const ML=D.meta_lists||{};
+function agreed(key){return ((ML[key]||{}).rows||[]).filter(r=>r.agreed);}
+
+R.home=()=>{const mp=agreed('mp'),br=agreed('br');const c=M.counts;
+ return `<section class="banner hud"><img class="bg" src="card.jpg" alt="" onerror="${ERR}">
+ <span class="k">Modern Warfare 4 &middot; Warzone &middot; Season 1</span><h1>Field Manual</h1>
+ <p>The guns two or more dated sources agree on, how to build them, and how to play MW4 and Warzone well. Every meta line shows its sources and their dates.</p></section>
+ <div class="note"><b>Updated ${esc(M.pulled)}.</b> Covers ${esc(M.game)} (out ${esc(M.release)}), ${esc(M.season)} and ${esc(M.warzone)}. Meta lines only count sources dated after ${esc(M.oldest_ok)} (${M.window_days} days).</div>
+ <div class="sec"><h2>Agreed meta right now</h2><p>Guns that 2 or more dated sources put at the top. Tap one for stats, builds and camos.</p></div>
+ <div class="grid two"><div class="card"><h3>Multiplayer</h3><div class="chips">${mp.map(chip).join('')}</div>${srcBox(['wzstats_mw4','codmunity','gamerant_mp'])}</div>
+ <div class="card"><h3>Warzone Battle Royale</h3><div class="chips">${br.map(chip).join('')}</div>${srcBox(['wzstats_warzone','codmunity','gamerant_wz'])}</div></div>
+ <div class="sec"><h2>What is in here</h2></div>
+ <div class="grid">${[['start','Back after a break','Ten steps: what changed, a class, a Warzone warm-up, a grind plan.'],['meta','Tier lists','Multiplayer, Battle Royale and Resurgence, with whose rating each letter is.'],['builds','Loadouts',`${D.builds.length} source builds compared attachment by attachment.`],['weapons','Weapons',`${c.weapons} guns: stats, unlock level, builds, camo challenges.`],['perks','Perks & equipment',`${c.perks} perks, ${c.equipment} equipment, ${c.streaks} killstreaks.`],['maps','Maps & modes',`${c.maps} maps and ${c.modes} modes.`],['howto-wz-drop','Warzone','Hajin landing, Cash, Buy Station prices, circle timings, Resurgence.'],['howto-camos','Camos & Prestige','The full camo ladder and both Prestige paths.'],['videos','Videos',`${c.videos} recent guides by topic.`]].map(([r,t,s])=>`<a class="card" href="#${r}" style="text-decoration:none;color:inherit"><h3>${t}</h3><p class="muted small">${s}</p><span class="lk small">Open</span></a>`).join('')}</div>`;};
+const pxy=r=>r.proxy&&r.proxy.length?` (${r.proxy.length} proxy-dated)`:'';
+function chip(r){const w=WS[r.w];return `<a class="chip" href="#weapon/${r.w}">${w&&w.img?`<img src="${esc(w.img)}" alt="" loading="lazy" onerror="${ERR}">`:''}<span>${esc(r.name)}<br><i>${esc(r.cls)} &middot; ${r.votes.length} of ${r.of} sources${pxy(r)}</i></span></a>`;}
+
+// ---------- how-to pages
+function howtoPage(s){
+ let h=`<div class="sec"><span class="pill">${esc(s.kind)}</span><h2 style="margin-top:8px">${esc(s.title)}</h2>${s.intro?`<p>${prose(s.intro)}</p>`:''}</div>`;
+ if(s.need) h+=`<p class="note">${prose(s.need)}</p>`;
+ if(s.paras) h+=s.paras.map(p=>`<div class="card" style="margin-bottom:10px;max-width:1100px"><p>${prose(p.t)}${p.tag?` <span class="pill">${esc(p.tag)}</span>`:''}</p>${srcLine(p.src,p.q)}</div>`).join('');
+ if(s.steps) h+=`<ol class="steps">${s.steps.map(p=>`<li class="card">${prose(p.t)}${p.tag?` <span class="pill">${esc(p.tag)}</span>`:''}${p.link?` <a class="small" href="#${esc(p.link)}">Details</a>`:''}${p.note?`<p class="small muted stepnote">${prose(p.note)}</p>`:'<br>'}${srcLine(p.src,p.q)}</li>`).join('')}</ol>`;
+ if(s.check) h+=`<p class="note"><b>Check:</b> ${prose(s.check)}</p>`;
+ h+=extraFor(s.id)+videoBlock(s.id);
+ return h;}
+const VIDMAP={start:['start'],'howto-settings':['settings'],'howto-pc-settings':['settings'],'howto-move':['movement'],meta:['mp-meta','wz-meta'],'howto-wz-drop':['wz-landing','wz-basics'],'howto-resurgence':['resurgence','wz-basics'],'howto-camos':['camos'],'howto-prestige':['leveling','prestige'],perks:['perks'],dmz:['dmz'],ranked:['ranked'],maps:['maps']};
+const VIDNAME={start:'Getting back in',settings:'Settings',movement:'Movement','mp-meta':'Multiplayer meta','wz-meta':'Warzone meta','wz-landing':'Hajin landing spots','wz-basics':'Warzone tips',resurgence:'Zodiac Resurgence',camos:'Camo grind',leveling:'Leveling up',perks:'Perks',dmz:'DMZ',ranked:'Ranked',prestige:'Prestige',maps:'Maps'};
+function videoBlock(id){const seen=new Set();const t=(VIDMAP[id]||[]).flatMap(k=>(D.videos[k]||[])).filter(v=>!seen.has(v.videoId)&&seen.add(v.videoId));if(!t.length)return '';
+ return `<div class="sec"><h3>Watch</h3><p class="small">Recent YouTube videos found by search (uploaded since ${esc(M.videos_min)}, ${esc(VR.min_views)}+ views), each checked by title, description and chapters (not watched). Opinions in videos are the creator's; this guide's numbers come from the sources above.</p></div><div class="grid three">${t.map(vidCard).join('')}</div>`;}
+const VR=((D.sources||{}).video_rules)||{};
+function vidCard(v){return `<div class="vid card" data-vid="${esc(v.videoId)}" data-title="${esc(v.title)}" tabindex="0" role="button"><span class="play"><svg width="18" height="18" viewBox="0 0 24 24" fill="#9be23b" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span><b>${esc(v.title)}</b><span class="tiny muted">${esc(v.channel)} &middot; ${esc(v.date)}${v.duration?' &middot; '+Math.round(v.duration/60)+' min':''}${v.views?' &middot; '+esc(Number(v.views).toLocaleString('en-US'))+' views':''}</span>${v.why?`<span class="tiny muted" style="display:block">${esc(v.why)}</span>`:''}</span></div>`;}
+function extraFor(id){
+ if(id==='howto-class') return `<div class="sec"><h3>Killstreak costs</h3></div>`+streakTable();
+ if(id==='howto-wz-cash') return tableHtml(TB['wz-buy'])+tableHtml(TB['wz-buy-up']);
+ if(id==='howto-resurgence') return tableHtml(TB['wz-dropkits'])+tableHtml(TB['wz-circle-res']);
+ if(id==='howto-wz-drop') return tableHtml(TB['wz-circle-br']);
+ if(id==='howto-camos') return tableHtml(TB['camo-ladder'])+`<p class="note small">Each weapon's own Military levels and Special camo challenges are on its card: open <a href="#weapons">Weapons</a>, pick a gun, scroll to <b>Camo challenges</b>.</p>`;
+ return '';}
+function tableHtml(t){if(!t)return '';return `<div class="sec"><h3>${esc(t.title)}</h3></div><div class="tablewrap"><table><thead><tr>${t.cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r=>`<tr>${r.map(c=>`<td>${prose(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p>${srcLine([t.src])}</p>`;}
+HOW.forEach(s=>{R[s.id]=()=>howtoPage(s);});
+R['wz-ref']=()=>`<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Warzone tables (Season 1)</h2><p>Copied from the official Season 1 blog and patch notes; the build checks every number against the cached pages.</p></div>`+['wz-modes','wz-circle-br','wz-circle-res','wz-buy','wz-buy-up','wz-perks','wz-dropkits','wz-augments'].map(k=>tableHtml(TB[k])).join('');
+
+// ---------- meta / tier lists
+let MKEY='mp';
+const MLAB={mp:'Multiplayer',br:'Warzone Battle Royale',res:'Warzone Resurgence'};
+R.meta=()=>{const L=ML[MKEY]||{rows:[],legacy:[]};const S=SRC[L.src]||{},G=SRC[L.gr]||{};
+ const ag=L.rows.filter(r=>r.agreed);const res=MKEY==='res';
+ const lab=k=>({wzstats_mw4:'wzstats.gg',wzstats_warzone:'wzstats.gg',wzstats_resurgence:'wzstats.gg',codmunity:'codmunity.gg',gamerant_mp:'GameRant',gamerant_wz:'GameRant'}[k]||k);
+ const top=res?L.rows.filter(r=>r.tier==='Meta'):[];
+ return `<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Tier lists</h2><p>The "Agreed" guns are the ones at least 2 dated sources that rate that list put at the top. Letters are <b>wzstats.gg's</b> rating, not this guide's.</p></div>
+ <div class="tabs" data-set="MKEY">${Object.keys(MLAB).map(k=>`<button data-v="${k}" class="${MKEY===k?'on':''}">${MLAB[k]}</button>`).join('')}</div>
+ ${res?`<div class="card"><h3>Resurgence: one Resurgence source, so no "Agreed" picks</h3>
+ <p class="small">Only wzstats.gg rates Resurgence on its own. codmunity.gg's status and GameRant's article rate <b>Warzone in general</b> (Battle Royale), so they do not count as Resurgence votes. These are the guns wzstats.gg puts in its Resurgence META tier; "also top in Warzone" shows which general ratings agree.</p>
+ <div class="chips">${top.map(r=>{const w=WS[r.w];return `<a class="chip" href="#weapon/${r.w}">${w&&w.img?`<img src="${esc(w.img)}" alt="" loading="lazy" onerror="${ERR}">`:''}<span>${esc(r.name)}<br><i>wzstats.gg Resurgence META${r.general.length?' &middot; also top in Warzone: '+esc(r.general.map(lab).join(', ')):''}</i></span></a>`;}).join('')}</div>
+ ${srcBox([L.src,'codmunity',L.gr])}</div>`
+ :`<div class="card"><h3>Agreed ${esc(MLAB[MKEY])} picks (${ag.length})</h3><div class="chips">${ag.map(chip).join('')||'<span class="muted">No gun has 2 agreeing sources.</span>'}</div>
+ ${srcBox([L.src,'codmunity',L.gr],`<li>codmunity.gg date per gun = the date of codmunity.gg's newest ${MKEY==='mp'?'Multiplayer':'Warzone'} build on that gun's page (shown in the table). The status itself is undated, so this date stands in for it.</li>`)}</div>`}
+ <details class="more"><summary>What the letters and columns mean</summary><ul class="small">
+ <li><b>META / A / B / C / D</b>: the tier wzstats.gg gives the gun (META is its top group). Updated ${esc(S.date)}.</li>
+ <li><b>codmunity</b>: the best status codmunity.gg gives the gun in ${MKEY==='mp'?'MW4 Multiplayer':'Warzone'} (Absolute Meta, Meta, Above Average...).${res?' It rates Warzone in general, not Resurgence.':''}</li>
+ <li><b>GameRant</b>: listed in GameRant's ${esc(G.date)} "best meta loadouts" article.${res?' The article covers Warzone in general, not Resurgence.':''}</li>
+ <li><b>Agreed</b>: ${res?'not used on this tab (only one source rates Resurgence).':`2 or 3 of those sources rate it top (META tier / Absolute Meta or Meta / listed) and each source is dated after ${esc(M.oldest_ok)}. "Proxy-dated" marks a codmunity.gg vote: its status has no date, so the date of its newest build on that gun's page stands in. Every Agreed gun also has at least one source that carries its own date.`}</li>
+ <li><b>Pick rate</b> (wider screens): codmunity.gg's share of tracked loadouts using the gun. ${res?'Resurgence uses the Warzone pick rate.':''}</li>
+ <li>The small line under a name is wzstats.gg's main role and rank for the gun.</li></ul></details>
+ <div class="tablewrap"><table><thead><tr><th class="hide-xs">#</th><th>Weapon</th><th class="hide-s">Class</th><th>Tier</th><th>${res?'codmunity (WZ)':'codmunity'}</th><th class="hide-s">${res?'GameRant (WZ)':'GameRant'}</th><th class="hide-s">Pick rate</th><th>${res?'WZ top':'Agreed'}</th></tr></thead><tbody>
+ ${L.rows.map((r,i)=>`<tr><td class="num hide-xs">${i+1}</td><td class="l" data-go="weapon/${r.w}">${esc(r.name)}<div class="tiny muted">${esc(r.cat||'')} #${r.rank||'?'}</div></td><td class="hide-s">${esc(r.cls)}</td><td>${tierB(r.tier)}</td><td class="small">${esc(r.cm||'not rated')}<div class="tiny muted">${esc(r.cm_date)}</div></td><td class="hide-s">${r.gr?'<span class="ok">listed</span>':'<span class="muted">no</span>'}</td><td class="num hide-s">${fmtPct(r.pick)}</td><td>${res?`<span class="muted small">${r.general.length}/2</span>`:r.agreed?`<span class="pill sig">${r.votes.length}/${r.of}</span>`:`<span class="muted small">${r.votes.length}/${r.of}</span>`}${!res&&r.proxy&&r.proxy.length&&r.votes.length?`<div class="tiny muted">${r.proxy.length} proxy-dated</div>`:''}</td></tr>`).join('')}
+ </tbody></table></div>
+ ${L.legacy&&L.legacy.length?`<details class="more"><summary>Older (legacy) guns wzstats.gg also rates META or A in Warzone (${L.legacy.length})</summary><p class="small muted">Weapons from Modern Warfare II to Black Ops 7 stay usable in Warzone as fixed five-attachment "Legacy" builds. They have no card here.</p><p class="small">${L.legacy.map(x=>`${esc(x.name)} <span class="tiny muted">(${x.tier==='Meta'?'META':esc(x.tier)}, ${esc(x.cat||'')} #${x.rank||'?'})</span>`).join(', ')}</p></details>`:''}
+ ${videoBlock('meta')}`;};
+
+// ---------- builds
+let BMODE='Multiplayer';
+R.builds=()=>{const L=D.builds.filter(b=>b.mode===BMODE);
+ return `<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Loadouts by source</h2><p>Each gun GameRant built for Season 1, next to codmunity.gg's closest dated build for the same mode. Attachments both picked are marked "(both)". These are the sources' builds, not this guide's opinion; more builds per gun are on each weapon card.</p></div>
+ <div class="tabs" data-set="BMODE">${['Multiplayer','Warzone'].map(k=>`<button data-v="${k}" class="${BMODE===k?'on':''}">${k}</button>`).join('')}</div>
+ <div class="grid two">${L.map(b=>{const w=WS[b.w];const sh=new Set(b.shared.map(n=>n.toLowerCase().replace(/[^a-z0-9]/g,'')));const isSh=n=>sh.has(String(n).toLowerCase().replace(/[^a-z0-9]/g,'').replace(/\(.*?\)/g,''));
+  return `<div class="card"><div class="ic-head"><span class="pic">${pic(w)}</span><div><h3 style="margin:0"><a href="#weapon/${b.w}">${esc(b.name)}</a></h3><div class="pills"><span class="pill">${esc(w.cls)}</span>${b.cm?`<span class="pill ${b.shared.length>=3?'sig':''}">${b.shared.length} shared</span>`:''}</div></div></div>
+  <div class="grid two" style="gap:10px"><div><h4 class="tiny" style="color:var(--sig)">GameRant &middot; ${esc(b.gr_date)}</h4><div class="build">${b.gr.map(a=>`<div class="att ${b.cm&&b.cm.atts.some(x=>x.name.toLowerCase().replace(/[^a-z0-9]/g,'')===a.name.toLowerCase().replace(/[^a-z0-9]/g,'').replace(/''/g,''))?'shared':''}"><span>${esc(a.slot)}</span><b>${esc(a.name)}</b></div>`).join('')}</div></div>
+  <div><h4 class="tiny" style="color:var(--sig)">codmunity.gg ${b.cm?`&middot; ${esc(b.cm.style)} &middot; ${esc(b.cm.date)}`:''}</h4>${b.cm?`<div class="build">${b.cm.atts.map(a=>`<div class="att ${isSh(a.name)?'shared':''}"><span>${esc(a.slot)}</span><b>${esc(a.name)}</b></div>`).join('')}</div>${b.cm.ttk&&b.cm.ttk['0–10 m']?`<p class="tiny muted">TTK ${esc(b.cm.ttk['0–10 m'])} ms at 0-10 m (codmunity)</p>`:''}`:'<p class="small muted">No dated codmunity build for this mode.</p>'}</div></div>
+  ${srcBox([b.gr_key,'codmunity'])}</div>`;}).join('')}</div>`;};
+
+// ---------- weapons
+let WCLS='all',WQ='';
+R.weapons=()=>{const L=D.weapons.filter(w=>(WCLS==='all'||w.cls===WCLS)&&(!WQ||(w.name+' '+w.cls).toLowerCase().includes(WQ)));
+ const mpT=dict(((ML.mp||{}).rows||[]).map(r=>[r.w,r.tier]));
+ return `<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Weapons</h2><p>All ${D.weapons.length} MW4 weapons (33 launch guns plus Season 1). Badge = wzstats.gg multiplayer tier. Tap a gun for stats, builds, camo challenges and patch history.</p></div>
+ <div class="tabs" data-set="WCLS"><button data-v="all" class="${WCLS==='all'?'on':''}">All</button>${CLS.filter(c=>D.weapons.some(w=>w.cls===c)).map(c=>`<button data-v="${c}" class="${WCLS===c?'on':''}">${c}</button>`).join('')}</div>
+ <div class="filters"><input id="wq" type="search" placeholder="Filter weapons by name" value="${esc(WQ)}" aria-label="Filter weapons"><span class="small muted">${L.length} shown</span></div>
+ <div class="wgrid">${L.map(w=>`<a class="wcard hud" href="#weapon/${w.slug}">${tierB(mpT[w.slug])}<span class="pic">${pic(w)}</span><span class="t"><b>${esc(w.name)}</b><span class="tiny muted">${esc(w.cls)} &middot; ${esc(w.unlock?w.unlock.v:'')}${w.added?' &middot; '+esc(w.added):''}</span></span></a>`).join('')}</div>`;};
+
+function needDetail(cb){if(window.COD_DETAIL)return cb();const s=document.createElement('script');s.src='data/detail.js?v=2026-11-19-729931';s.onload=cb;s.onerror=()=>{window.COD_DETAIL={};cb();};document.head.appendChild(s);}
+const STATLAB={'Fire Rate':'Fire rate','TTK (0-10m)':'TTK 0-10 m','TTK (10-40m)':'TTK 10-40 m','TTK (40-80m)':'TTK 40-80 m','Bullet Velocity':'Bullet velocity','ADS Speed':'ADS time','Sprint To Fire':'Sprint to fire','Reload Speed':'Reload','Magazine Size':'Magazine','Head Damage Multiplier':'Headshot x','Sprint':'Sprint speed','Tactical Sprint Speed':'Tac sprint speed','Movement':'Move speed'};
+R.weapon=(sl)=>{const w=WS[sl];if(!w)return `<p>Weapon not found. <a href="#weapons">All weapons</a></p>`;
+ const cm=w.cm;const rows=k=>((ML[k]||{}).rows||[]).find(r=>r.w===sl);const mp=rows('mp'),br=rows('br'),rs=rows('res');
+ const st=cm?cm.stats:[];
+ setTimeout(()=>needDetail(()=>fillDetail(sl)),0);
+ const loads=cm?cm.loadouts:[];
+ const lmodes=[['MW4 Multiplayer','Multiplayer'],['Warzone','Warzone'],['Warzone Resurgence','Resurgence'],['MW4 DMZ','DMZ']];
+ return `<p class="small"><a href="#weapons">Weapons</a> / ${esc(w.cls)}</p>
+ <div class="whead"><div class="pic hud">${pic(w)}</div><div>
+ <div class="pills"><span class="pill sig">${esc(w.cls)}</span>${w.added?`<span class="pill amber">${esc(w.added)}</span>`:''}${w.unlock?`<span class="pill">Unlock: ${esc(w.unlock.v)}</span>`:''}</div>${w.unlock?`<p class="tiny muted">Unlock level from the ${esc(w.unlock.src)}${w.unlock.cm_differs?` (codmunity.gg lists ${esc(w.unlock.cm_differs)}, which disagrees)`:''}.</p>`:''}
+ <h2 style="font-size:2.3rem;margin:.15em 0">${esc(w.name)}</h2>
+ ${w.desc?`<p style="font-size:1.06rem">${esc(w.desc)}</p>`:''}
+ <dl class="kv">${Object.entries(w.info).map(([k,v])=>`<dt>${esc({manufacturer:'Maker',level:'Unlock (wiki)',fire:'Fire mode',caliber:'Caliber',magazine:'Magazine',ammobr:'Warzone ammo'}[k]||k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
+ ${w.img_note?`<p class="tiny muted">${esc(w.img_note)}</p>`:''}
+ </div></div>
+ <div class="sec"><h2>Meta status</h2><p>Whose rating: wzstats.gg letter tiers, codmunity.gg status, GameRant article listing. "Agreed" needs 2 sources that rate that list; only wzstats.gg rates Resurgence on its own.</p></div>
+ <div class="grid three">${[['Multiplayer',mp,0],['Battle Royale',br,0],['Resurgence',rs,1]].map(([t,r,isRes])=>`<div class="card"><h3>${t}</h3>${r?`<p>${tierB(r.tier)} <span class="small muted">wzstats ${esc(r.cat||'')} #${r.rank||'?'}</span></p><p class="small">codmunity${isRes?' (Warzone)':''}: <b>${esc(r.cm||'not rated')}</b> &middot; GameRant${isRes?' (Warzone)':''}: ${r.gr?'listed':'not listed'}</p><p>${isRes?`<span class="pill">One Resurgence source (wzstats.gg)</span>`:r.agreed?`<span class="pill sig">Agreed ${r.votes.length}/${r.of}${pxy(r)}</span>`:`<span class="pill">${r.votes.length}/${r.of} sources</span>`}</p>`:'<p class="small muted">Not on this list.</p>'}</div>`).join('')}</div>
+ ${srcBox(['wzstats_mw4','wzstats_warzone','codmunity','gamerant_mp','gamerant_wz'])}
+ ${cm?`<div class="sec"><h2>Stats</h2><p>From codmunity.gg (${esc(cm.stats_basis||'base weapon')}, no attachments; pulled ${esc(cm.fetched)}). TTK = time to kill, in milliseconds. Pick rate: ${fmtPct(cm.pick.mp)} of tracked MW4 loadouts, ${fmtPct(cm.pick.wz)} in Warzone.</p></div>
+ <div class="statrow">${st.map(s=>`<div class="stat card"><b>${esc(s.v)}<small style="font-size:.875rem;color:var(--muted)"> ${esc(s.u)}</small></b><span>${esc(STATLAB[s.k]||s.k)}</span></div>`).join('')}</div>`:'<p class="note warn">No stats page for this weapon on codmunity.gg yet.</p>'}
+ <div class="sec"><h2>Builds</h2><p>codmunity.gg builds with their "last updated" date, then GameRant's dated article builds. A codmunity.gg build without a date from the last ${esc(M.window_days)} days is marked "no recent source", folded away, and never counts toward a meta claim. Builds marked Premium on the source are not copied.</p></div>
+ <div class="buildsec">${(()=>{const GB=D.builds.filter(b=>b.w===sl);
+  const GR=GB.length?`<div class="sec"><h3>Article builds (GameRant, dated)</h3><p class="small">GameRant's Season 1 "best meta loadouts" articles, with the article date.</p></div><div class="grid two">${GB.map(b=>`<div class="card grbuild"><h4 style="color:var(--sig)">GameRant ${esc(b.mode)} build &middot; ${esc(b.gr_date)}</h4><div class="build">${b.gr.map(a=>`<div class="att"><span>${esc(a.slot)}</span><b>${esc(a.name)}</b></div>`).join('')}</div>${srcBox([b.gr_key])}</div>`).join('')}</div>`:'';
+  if(!loads.length)return '<p class="muted">No builds on codmunity.gg.</p>'+GR;
+  const rec=l=>l.date&&l.date>=M.oldest_ok;const RL=loads.filter(rec),OL=loads.filter(l=>!rec(l));
+  const bcard=l=>`<div class="card"><h4 style="color:var(--sig)">${esc(l.style)} <span class="tiny muted" style="text-transform:none;letter-spacing:0">${rec(l)?'updated '+esc(l.date):l.date?'no recent source (updated '+esc(l.date)+')':'no recent source (no date on the page)'}</span></h4><div class="build">${l.atts.map(a=>`<div class="att"><span>${esc(a.slot)}</span><b>${esc(a.name)} <span class="tiny muted">Lv ${esc(a.level)}</span></b></div>`).join('')}</div>${l.ttk&&l.ttk['0–10 m']?`<p class="tiny muted">Avg TTK: ${Object.entries(l.ttk).map(([r,v])=>esc(r)+' '+esc(v)+' ms').join(' &middot; ')}</p>`:''}${l.weapon_level?`<p class="tiny muted">Needs weapon level ${esc(l.weapon_level)}</p>`:''}</div>`;
+  const byMode=L=>lmodes.filter(([k])=>L.some(l=>l.mode===k)).map(([k,lab])=>`<h3 style="margin:16px 0 8px">${lab}</h3><div class="grid three">${L.filter(l=>l.mode===k).map(bcard).join('')}</div>`).join('');
+  return (RL.length?byMode(RL):'<p class="muted">No dated build from the last '+esc(M.window_days)+' days on codmunity.gg.</p>')+GR+(OL.length?`<details class="fold undated"><summary><div class="sec"><h3>Older or undated builds: no recent source (${OL.length})</h3><p class="small">codmunity.gg shows these without a date (or with one older than ${esc(M.window_days)} days), so they may be from before Season 1. Shown for reference only.</p></div></summary>${byMode(OL)}</details>`:'');})()}</div>
+ <div id="wdetail"><p class="muted small">Loading camo challenges and attachments...</p></div>
+ ${w.blueprints&&w.blueprints.length?`<details class="fold"><summary><div class="sec"><h2>Blueprints</h2><p>${w.blueprints.length} blueprints from the Call of Duty Wiki, with how each is unlocked (BlackCell = the paid Battle Pass upgrade, see <a href="#glossary">Glossary</a>).</p></div></summary><div class="tablewrap"><table><thead><tr><th>Blueprint</th><th>Rarity</th><th>How to get it</th></tr></thead><tbody>${w.blueprints.map(b=>`<tr><td>${esc(b.name)}</td><td>${esc(b.rarity)}</td><td class="small">${esc(b.how)}</td></tr>`).join('')}</tbody></table></div></details>`:''}
+ <p class="src" style="margin-top:14px">Sources: <a href="https://callofduty.fandom.com/wiki/${encodeURIComponent(w.wiki_title.replace(/ /g,'_'))}" target="_blank" rel="noopener">${esc(w.wiki_title)} (Call of Duty Wiki)</a>${cm?` &middot; <a href="${esc(cm.url)}" target="_blank" rel="noopener">codmunity.gg weapon page</a>`:''}</p>`;};
+function fillDetail(sl){const box=$('#wdetail');if(!box)return;const d=(window.COD_DETAIL||{})[sl];if(!d){box.innerHTML='';return;}
+ let h='';
+ const tbd=x=>!x||/^TBD$/i.test(String(x).trim());
+ const cam=(d.camos||[]).filter(c=>!(tbd(c.mp)&&tbd(c.wz)&&tbd(c.dmz)));
+ if(cam.length){const sw=cam.some(c=>!tbd(c.wz)),sd=cam.some(c=>!tbd(c.dmz));
+  h+=`<details class="fold"><summary><div class="sec"><h2>Camo challenges</h2><p>${cam.length} challenges. Multiplayer requirement first${sw||sd?'; '+[sw?'Warzone':'',sd?'DMZ':''].filter(Boolean).join(' and ')+' versions in the next columns':''} (codmunity.gg${!sw?'; the Warzone versions are not listed yet':''}). The ladder is explained in <a href="#howto-camos">Camo grind</a>.</p></div></summary><div class="tablewrap"><table><thead><tr><th>Group</th><th>Camo</th><th>Multiplayer</th>${sw?'<th class="hide-s">Warzone</th>':''}${sd?'<th class="hide-s">DMZ</th>':''}</tr></thead><tbody>${cam.map(c=>`<tr><td class="small">${esc(c.group)}</td><td>${esc(c.name)}</td><td class="small">${tbd(c.mp)?'<span class="muted">not listed yet</span>':esc(c.mp)}</td>${sw?`<td class="small hide-s">${tbd(c.wz)?'<span class="muted">not listed yet</span>':esc(c.wz)}</td>`:''}${sd?`<td class="small hide-s">${tbd(c.dmz)?'<span class="muted">not listed yet</span>':esc(c.dmz)}</td>`:''}</tr>`).join('')}</tbody></table></div></details>`;}
+ if(d.patches&&d.patches.length){h+=`<div class="sec"><h2>Patch history</h2></div><div class="grid three">${d.patches.map(p=>`<div class="card"><h4>${esc(p.date)} &middot; ${esc(p.season)} <span class="pill ${p.type==='Buff'?'sig':p.type==='Nerf'?'red':''}">${esc(p.type)}</span></h4>${p.lines.length?`<ul class="small" style="margin:4px 0;padding-left:1.1em">${p.lines.map(l=>`<li>${esc(l.replace(/^- /,''))}</li>`).join('')}</ul>`:'<p class="small muted">Change listed without patch-note text.</p>'}</div>`).join('')}</div>`;}
+ if(d.att&&d.att.length){h+=`<details class="fold"><summary><div class="sec"><h2>Attachments</h2><p>${d.att.length} attachments with unlock level and effect (codmunity.gg, Warzone values)${d.att_hidden?`; the source page hides ${d.att_hidden} more behind "show more", so this list is partial`:''}.</p></div></summary><div class="tablewrap"><table><thead><tr><th>Attachment</th><th>Slot</th><th>Unlock</th><th class="hide-s">Effect</th></tr></thead><tbody>${d.att.map(a=>`<tr><td>${esc(a.name)}${a.label?`<div class="tiny muted">${esc(a.label)}</div>`:''}</td><td class="small">${esc(a.slot)}</td><td class="num">${a.level!=null?'Lv '+a.level:''}</td><td class="tiny hide-s">${esc(a.fx.join(', '))}</td></tr>`).join('')}</tbody></table></div></details>`;}
+ box.innerHTML=h;}
+
+// ---------- item cards (perks, equipment, killstreaks, maps, modes)
+function itemGrid(kind,title,intro,groupKey){const L=D.items.filter(i=>i.kind===kind);const groups=[...new Set(L.map(i=>i[groupKey||'cls']))];
+ return `<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">${title}</h2><p>${intro}</p></div>`+groups.map(g=>`<h3 style="margin:18px 0 8px">${esc(g)}</h3><div class="${kind==='map'?'wgrid':'igrid'}">${L.filter(i=>i[groupKey||'cls']===g).map(kind==='map'?mapTile:itemTile).join('')}</div>`).join('');}
+function itemTile(i){return `<div class="tile card" data-card="${i.slug}" tabindex="0" role="button">${i.img?`<img src="${esc(i.img)}" alt="" loading="lazy" onerror="${ERR}">`:pic(i)}<b>${esc(i.name)}</b><span class="c">${esc(i.kills?i.kills+' kills':(i.info.unlocked||i.info.level||i.cls||''))}</span></div>`;}
+function mapTile(i){return `<div class="wcard map hud" data-card="${i.slug}" tabindex="0" role="button"><span class="pic">${pic(i)}</span><span class="t"><b>${esc(i.name)}</b><span class="tiny muted">${esc(i.cls)}${i.info.place?' &middot; '+esc(i.info.place):''}</span></span></div>`;}
+R.perks=()=>itemGrid('perk','Perks','Multiplayer perks by tier, from the Call of Duty Wiki. Tap a perk for its in-game description and unlock level. Warzone uses its own perk list: see <a href="#wz-ref">Warzone tables</a>.')+`<p class="note warn small">No "best perks" list here: no two recent sources were found that agree on a Multiplayer perk ranking.</p>`+videoBlock('perks');
+R.equipment=()=>itemGrid('equipment','Equipment','Lethals, Tacticals and Field Upgrades in MW4. Tap one for what it does and when it unlocks.');
+R.streaks=()=>`<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Killstreaks</h2><p>MW4 killstreaks by kill cost, from the <a href="https://callofduty.fandom.com/wiki/Template:CoD23_Perks" target="_blank" rel="noopener">Call of Duty Wiki navbox</a>, which lists the Tactical Nuke as "30 kills (hidden)".</p></div>`+streakTable()+itemGrid('streak','All killstreak cards','Tap a card for its description.').replace('<div class="sec"><span class="pill">Reference</span>','<div class="sec">');
+function streakTable(){const L=D.items.filter(i=>i.kind==='streak').sort((a,b)=>(a.kills||99)-(b.kills||99));const ks=[...new Set(L.map(i=>i.kills))];
+ return `<div class="tablewrap"><table><thead><tr><th>Kills</th><th>Killstreaks</th></tr></thead><tbody>${ks.map(k=>`<tr><td class="num">${k||'?'}</td><td>${L.filter(i=>i.kills===k).map(i=>`<span class="lk" data-card="${i.slug}">${esc(i.name)}</span>`).join(', ')}</td></tr>`).join('')}</tbody></table></div>`;}
+R.maps=()=>itemGrid('map','Maps','Every MW4 map by type, plus the two Warzone maps. Tap a map for its overview, location and modes. These are reference cards: no source pulled for this guide gives lanes, spawns or how to play each map, so the cards give none.')+videoBlock('maps');
+R.modes=()=>itemGrid('mode','Modes','Multiplayer modes and playlists in MW4. Tap one for its rules (match time, score limit, party size) from the official maps and modes blog, and the wiki\'s description.')+`<div class="card" style="margin-top:14px"><h3>Playlists</h3><p class="small">${D.playlists.map(esc).join(' &middot; ')}</p><p class="tiny muted">Playlist names from the wiki's MW4 gametype list. Ranked Play has its own page: <a href="#ranked">Ranked Play status</a>.</p></div>`;
+function itemCard(sl){const i=IS[sl];if(!i)return '';const wide=i.kind==='map';
+ const info=Object.entries(i.info||{}).filter(([k,v])=>v);
+ const hasUnlock=info.some(([k])=>k==='unlocked'||k==='level'||k==='kills')||i.kills;
+ const wikiUrl=`https://callofduty.fandom.com/wiki/${encodeURIComponent(i.wiki_title.replace(/ /g,'_'))}`;
+ const os=i.official_src;
+ return `<div class="ic-head"><span class="pic ${wide?'wide':''}">${pic(i)}</span><div><h2 style="margin:0">${esc(i.name)}</h2><div class="pills"><span class="pill sig">${esc(KINDNAME[i.kind])}</span>${i.cls&&i.cls!==KINDNAME[i.kind]?`<span class="pill">${esc(i.cls)}</span>`:''}${i.kills?`<span class="pill amber">${i.kills} kills</span>`:''}${i.upcoming?'<span class="pill amber">Not out yet</span>':''}${i.season&&i.season!=='Launch'?`<span class="pill">${esc(i.season)}</span>`:''}${i.added?`<span class="pill">${esc(i.added)}</span>`:''}</div></div></div>
+ ${i.rules?`<div class="isec"><h4>Rules</h4><p class="mono small">${esc(i.rules)}</p></div>`:''}
+ ${i.desc?`<div class="isec"><h4>${i.kind==='map'?'Overview':'What it does'}</h4><p>${esc(i.desc)}</p><p class="tiny muted">${esc(i.desc_src||'Description')} (Call of Duty Wiki)</p></div>`
+  :i.official?`<div class="isec"><h4>${i.kind==='map'?'Overview':'How it plays'}</h4><p>${esc(i.official)}</p><p class="tiny muted">${os?`<a href="${esc(os.url)}" target="_blank" rel="noopener">${esc(os.label)}</a>${os.date?' ('+esc(os.date)+')':''}`:''}</p></div>`:''}
+ ${i.note?`<div class="isec"><h4>${i.kind==='map'?'Overview':'What it is'}</h4><p>${prose(i.note.t)}</p>${srcLine(i.note.src,i.note.q)}</div>`:''}
+ ${i.desc&&i.official&&i.kind==='mode'?`<div class="isec"><h4>Official description</h4><p class="small">${esc(i.official)}</p><p class="tiny muted">${os?`<a href="${esc(os.url)}" target="_blank" rel="noopener">${esc(os.label)}</a>`:''}</p></div>`:''}
+ ${i.about?`<div class="isec"><h4>About</h4><p class="small">${esc(i.about)}</p></div>`:''}
+ ${info.length||['perk','equipment','streak'].includes(i.kind)?`<div class="isec"><h4>${i.kind==='map'?'Map facts':'How to get it'}</h4><dl class="kv">${info.map(([k,v])=>`<dt>${esc({unlocked:'Unlocks at',level:'Unlocks at',category:'Category',type:'Type',kills:'Kills needed',place:'Location',terrain:'Terrain',modes:'Modes',teams:'Teams',game:'Game'}[k]||k)}</dt><dd>${esc(v)}</dd>`).join('')}${!hasUnlock&&['perk','equipment','streak'].includes(i.kind)?'<dt>Unlocks at</dt><dd class="muted">not listed on the wiki yet</dd>':''}</dl></div>`:''}
+ ${i.img_note?`<p class="tiny muted">${esc(i.img_note)}</p>`:''}
+ <p class="src">Source: <a href="${wikiUrl}" target="_blank" rel="noopener">${esc(i.wiki_title)} (Call of Duty Wiki)</a></p>`;}
+
+R.glossary=()=>`<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Glossary</h2><p>Words this guide uses that a returning player may not know. Each line quotes its source.</p></div>
+ <div class="card" style="max-width:1100px"><dl class="gl">${(D.glossary||[]).map(g=>`<dt id="g-${esc(g.term.toLowerCase().replace(/[^a-z0-9]+/g,'-'))}">${esc(g.term)}</dt><dd>${prose(g.t)}<br>${srcLine(g.src,g.q)}</dd>`).join('')}</dl></div>`;
+
+// ---------- videos, sources
+R.videos=()=>{const keys=Object.keys(D.videos);return `<div class="sec"><h2>Videos</h2><p>${M.counts.videos} videos on ${keys.filter(k=>D.videos[k].length).length} topics, found by a YouTube search on ${esc(M.videos_searched)}. Rules: the title names the topic, uploaded since ${esc(M.videos_min)}, 2 to ${esc(VR.max_minutes)} minutes long, at least ${esc(Number(VR.min_views||0).toLocaleString('en-US'))} views, no live streams, glitches or exploits, one per channel. Each pick was then checked by its title, description and chapter list (not watched); ${(D.sources.videos_dropped||[]).length} were dropped (list on <a href="#sources">Sources</a>). They play here when you are online (youtube-nocookie.com).</p></div>`+
+ keys.map(k=>`<div class="sec"><h3>${esc(VIDNAME[k]||k)}</h3></div>${D.videos[k].length?`<div class="grid three">${D.videos[k].map(vidCard).join('')}</div>`:`<p class="muted small">No recent video passed the rules${k==='ranked'?' (the ones found were about third-party ladders, and MW4 has no in-game Ranked Play yet)':k==='wz-landing'?' (the search found only live streams and very low-view uploads); see the Warzone tips videos instead':k==='resurgence'?' (the search found only secrets/easter-egg and match-gameplay videos); see the Warzone tips videos instead':''}.</p>`}`).join('');};
+R.sources=()=>{const S=D.sources||{};
+ return `<div class="sec"><h2>Sources &amp; method</h2><p>Everything comes from pages cached in <code>data/raw/</code> by <code>fetch.py</code> (request log with URL and date in <code>data/raw/_fetch_log.json</code>); <code>build.py</code> rebuilds the guide with no network and fails if a check misses.</p></div>
+ <div class="statrow">${[['Wiki pages',S.wiki_pages],['codmunity weapon pages',S.codmunity_pages],['Requests logged',S.requests],['Weapons',M.counts.weapons],['Cards in total',D.weapons.length+D.items.length],['Source loadouts',M.counts.loadouts]].map(([a,b])=>`<div class="stat card"><b>${esc(b)}</b><span>${a}</span></div>`).join('')}</div>
+ <div class="tablewrap"><table><thead><tr><th>Source</th><th>Published / updated</th><th>Pulled</th></tr></thead><tbody class="srctab">
+ <tr><td><a href="https://callofduty.fandom.com/api.php" target="_blank" rel="noopener">Call of Duty Wiki, MediaWiki api.php</a>: ${esc(S.wiki_pages)} pages (MW4 weapon, perk, equipment, killstreak, map, mode navboxes and each linked page; Season One, DMZ, Warzone, Ranked Play pages); pictures via imageinfo</td><td>live wiki</td><td>${esc(M.pulled)}</td></tr>
+ ${(S.web||[]).filter(w=>!w.key.startsWith('codmunity_weapon')).map(w=>`<tr><td><a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.name)}</a></td><td>${esc(w.published||(SRC[w.key]||{}).date||'not stated')}</td><td>${esc(w.pulled)}</td></tr>`).join('')}
+ <tr><td><a href="https://codmunity.gg/mw4" target="_blank" rel="noopener">codmunity.gg weapon pages</a> (${esc(S.codmunity_pages)}): stats, pick rate, meta ranking, dated loadouts, camo challenges, patch history</td><td>per build</td><td>${esc(M.pulled)}</td></tr>
+ <tr><td>YouTube search (yt-dlp), nothing downloaded</td><td>since ${esc(M.videos_min)}</td><td>${esc(M.videos_searched)}</td></tr></tbody></table></div>
+ <div class="card" style="margin-top:14px"><h3>Rules this guide follows</h3><ul class="small">
+ <li><b>Facts from data:</b> every how-to step, paragraph, card note and glossary line quotes the cached page it cites ("What the source says" under each step). The build checks that each quote is really on that page, that every number in the line is inside the quote (not borrowed from elsewhere on the page), that every card name exists, and that "not mentioned" claims are really absent. A miss stops the build.</li>
+ <li><b>Meta claims:</b> a gun is "Agreed" only when 2+ of wzstats.gg, codmunity.gg and GameRant rate it top <i>on that list</i> and each is dated within ${M.window_days} days of ${esc(M.pulled)}. A source only counts on a list it rates: GameRant's Warzone article and codmunity.gg's Warzone status are about Warzone in general (Battle Royale), so they do not count for Resurgence, which has one source (wzstats.gg) and therefore no "Agreed" picks. The letters are wzstats.gg's, not this guide's.</li>
+ <li><b>Builds:</b> copied from codmunity.gg (with its "last updated" date) and GameRant (article date). No build is invented here.</li>
+ <li><b>Settings:</b> one source only (wzstats.gg "Best Modern Warfare 4 settings", updated 2026-10-27, controller). The build refuses a settings source dated before MW4's release (2026-10-23) and any step naming a Black Ops 7 movement option (Wall Jump, Combat Roll, Slide/Dive, Omnimovement). The earlier Warzone settings page (updated 2026-10-19, before Warzone's MW4 integration) is no longer used.</li>
+ <li><b>Videos:</b> ${esc(Number(VR.min_views||0).toLocaleString('en-US'))}+ views, 2 to ${esc(VR.max_minutes)} minutes, no live/glitch/exploit titles, then checked by title, description and chapters (not watched). Dropped after that check: ${(S.videos_dropped||[]).map(v=>`<i>${esc(v.title)}</i> (${esc(v.why)})`).join('; ')||'none'}.</li>
+ <li><b>Names:</b> the wiki files today's Warzone under the page name "Call of Duty: Warzone 2.0"; cards show it as "Call of Duty: Warzone". Card rows that list older games are trimmed to the MW4 part.</li></ul></div>
+ <div class="card" style="margin-top:14px"><h3>What is unverified or missing</h3><ul class="small">
+ <li><b>Ranked Play</b> for MW4 has no official date or rules yet: the Season 1 blog and notes do not mention it, and the wiki's "Ranked Play/Call of Duty: Modern Warfare 4" page was requested and does not exist (fetch log). The page shows the last known rules (Black Ops 7), labelled.</li>
+ <li><b>Resurgence meta:</b> only one Resurgence-specific source (wzstats.gg), so no Resurgence gun is marked "Agreed".</li>
+ <li><b>Loadout Marker price:</b> the Season 1 notes list "$6,000 | $10,000" without saying which applies when; the guide says so.</li>
+ <li><b>No Zombies:</b> MW4 has no Zombies mode; DMZ is covered instead.</li>
+ <li><b>Damage numbers:</b> the wiki has no MW4 damage tables yet; stats come from codmunity.gg (Warzone base weapon, TTK in ms), not from the game files.</li>
+ <li><b>Attachment lists</b> on weapon cards are partial where the source page hides rows ("show more").</li>
+ <li><b>Pictures:</b> ${(S.no_picture||[]).length} cards have no picture on the wiki yet and show a drawn placeholder (${esc((S.no_picture||[]).join(', '))}); a few cards use an older game's picture of the same item, labelled on the card.</li>
+ <li><b>Map strategy:</b> the official maps blog and the wiki's MW4 map pages give each map's setting and modes, but no lanes, spawns or tactics, so the map cards are reference only.</li>
+ <li><b>Settings:</b> one source (wzstats.gg). Controller, Mouse and View values are covered; Display, Graphics quality, Audio and Interface are not.</li>
+ <li><b>Perks:</b> no "best perks" ranking (no two recent sources agree).</li>
+ <li><b>Warzone legacy guns</b> (Modern Warfare II to Black Ops 7) are named in the tier lists but have no cards.</li>
+ <li><b>Verdansk and Rebirth Island</b> return later in Season 1 per the official blog; not covered as cards yet.</li></ul></div>
+ <p class="small muted">Fan-made. Not affiliated with Activision or Infinity Ward. Pictures are Activision's, from the Call of Duty Wiki (list with source URLs in assets/manifest.json).</p>`;};
+
+// ---------- search
+const IDX=[];
+D.weapons.forEach(w=>IDX.push({t:w.name,k:'Weapon · '+w.cls,go:'weapon/'+w.slug,img:w.img,x:w.cls}));
+D.items.forEach(i=>IDX.push({t:i.name,k:KINDNAME[i.kind]+' · '+(i.cls||''),card:i.slug,img:i.img,x:(i.desc||'')}));
+NAV.forEach(([g,l])=>l.forEach(([id,t])=>IDX.push({t,k:'Section',go:id,x:g})));
+HOW.forEach(s=>IDX.push({t:s.title,k:'How to',go:s.id,x:(s.steps||s.paras||[]).map(p=>p.t).join(' ')}));
+(D.glossary||[]).forEach(g=>IDX.push({t:g.term,k:'Glossary',go:'glossary',x:g.t}));
+Object.values(TB).forEach(t=>IDX.push({t:t.title,k:'Table',go:'wz-ref',x:t.rows.map(r=>r.join(' ')).join(' ')}));
+const norm=s=>String(s).toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]/g,'');
+let hits=[],sel=0;
+function doSearch(q){const r=$('#res');q=norm(q).trim();if(!q){r.classList.remove('on');return;}
+ const words=q.split(/\s+/);
+ const stem=w=>w.length>3?w.replace(/(es|s)$/,''):w;
+ hits=IDX.map(e=>{const t=norm(e.t),x=norm(e.x);let sc=0;if(t===q)sc=100;else if(t.startsWith(q))sc=60;else if(t.includes(q))sc=40;else if(words.every(w=>t.includes(stem(w))))sc=25;else if(words.every(w=>t.includes(stem(w))||x.includes(stem(w))))sc=10;return [sc,e];}).filter(a=>a[0]>0).sort((a,b)=>b[0]-a[0]||a[1].t.localeCompare(b[1].t)).slice(0,14).map(a=>a[1]);
+ sel=0;r.innerHTML=hits.length?hits.map((e,i)=>`<div class="${i===0?'sel':''}" data-i="${i}" role="option">${e.img?`<img src="${esc(e.img)}" alt="" onerror="${ERR}">`:''}<span>${esc(e.t)}</span><i>${esc(e.k)}</i></div>`).join(''):'<div class="none">No match. Try a gun, perk, map or "plates".</div>';r.classList.add('on');}
+function goHit(e){if(!e)return;$('#res').classList.remove('on');$('#q').value='';$('#q').blur();$('#side').classList.remove('open');if(e.card)openCard(e.card);else location.hash=e.go;}
+$('#q').addEventListener('input',e=>doSearch(e.target.value));
+$('#q').addEventListener('keydown',e=>{const r=$('#res');if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!hits.length)return;sel=(sel+(e.key==='ArrowDown'?1:hits.length-1))%hits.length;[...r.children].forEach((c,i)=>c.classList.toggle('sel',i===sel));}else if(e.key==='Enter'){goHit(hits[sel]);}else if(e.key==='Escape'){r.classList.remove('on');}});
+$('#res').addEventListener('mousedown',e=>{const d=e.target.closest('[data-i]');if(d){e.preventDefault();goHit(hits[+d.dataset.i]);}});
+document.addEventListener('click',e=>{if(!e.target.closest('.search'))$('#res').classList.remove('on');});
+
+// ---------- modal
+let lastFocus=null;
+function openModal(html,wide){lastFocus=document.activeElement;$('#mbody').innerHTML=html;$('#modal .box').classList.toggle('wide',!!wide);$('#modal').classList.add('on');$('#modal .box').scrollTop=0;$('#modal .x').focus();}
+function closeModal(){if(!$('#modal').classList.contains('on'))return;$('#modal').classList.remove('on');$('#mbody').innerHTML='';if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+function openCard(sl){if(WS[sl]){location.hash='weapon/'+sl;return;}openModal(itemCard(sl));}
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal'||e.target.closest('.x'))closeModal();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[data-card],[data-vid]')){e.preventDefault();e.target.click();}});
+function playVideo(id,title){openModal(`<h3 style="margin-right:30px;text-transform:none;letter-spacing:0">${esc(title)}</h3><div style="position:relative;aspect-ratio:16/9;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><p class="small"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(id)}" target="_blank" rel="noopener">Open on YouTube</a> <span class="muted">(needs internet)</span></p>`,true);}
+
+// ---------- clicks + routing
+document.addEventListener('click',e=>{
+ const c=e.target.closest('[data-card]');if(c){e.preventDefault();openCard(c.dataset.card);return;}
+ const v=e.target.closest('[data-vid]');if(v){playVideo(v.dataset.vid,v.dataset.title);return;}
+ const g=e.target.closest('[data-go]');if(g){location.hash=g.dataset.go;return;}
+ const b=e.target.closest('.tabs[data-set] button');if(b){const set=b.parentNode.dataset.set,val=b.dataset.v;
+  if(set==='MKEY')MKEY=val;else if(set==='BMODE')BMODE=val;else if(set==='WCLS')WCLS=val;render(false);}
+});
+main.addEventListener('input',e=>{if(e.target.id==='wq'){WQ=e.target.value.toLowerCase();const pos=e.target.selectionStart;render(false);const n=$('#wq');if(n){n.focus();n.setSelectionRange(pos,pos);}}});
+$('#menuBtn').addEventListener('click',()=>$('#side').classList.toggle('open'));
+$('#nav').addEventListener('click',e=>{if(e.target.closest('a'))$('#side').classList.remove('open');});
+const NAVOF={weapon:'weapons'};
+function render(top=true){let h='';try{h=decodeURIComponent(location.hash.slice(1));}catch(err){h='';}h=h||'home';const [r,arg]=h.split('/');
+ const own=typeof R[r]==='function';const f=own?R[r]:R.home;const cur=own?(NAVOF[r]||r):'home';
+ try{main.innerHTML=f(arg)+`<footer>${$('#checked').innerHTML}<br>Fan-made guide &middot; not affiliated with Activision &middot; <a href="#sources">sources &amp; method</a></footer>`;}
+ catch(err){main.innerHTML=`<p class="note warn">This section failed to draw: ${esc(err.message)}. <a href="#home">Home</a></p>`;console.error(err);}
+ $('#nav').innerHTML=navHtml(cur);
+ if(top)window.scrollTo(0,0);
+ document.title=(r==='weapon'&&WS[arg]?WS[arg].name+' · ':'')+'Call of Duty Field Manual';}
+window.addEventListener('hashchange',()=>{closeModal();render();});
+render();
+if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js').catch(()=>{});}
+})();
+</script>
+</body>
+</html>

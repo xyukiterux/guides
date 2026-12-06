@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noai, noimageai, noarchive"><meta name="googlebot" content="noarchive"><meta name="last-updated" content="2026-12-06">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>It Takes Two Guide</title>
+<meta name="description" content="It Takes Two co-op guide: every chapter and level with the tricky puzzles and boss fights solved step by step, all 25 minigames, all achievements, Cody and May abilities, Friend's Pass.">
+<meta name="theme-color" content="#1c1511">
+<meta property="og:title" content="It Takes Two Guide">
+<meta property="og:description" content="Every level's tricky puzzles and every boss solved step by step, all 25 minigames, all achievements and Friend's Pass. Opens offline on any phone.">
+<meta property="og:image" content="card.jpg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+@font-face{font-family:"Grandstander";src:url("assets/fonts/Grandstander.ttf") format("truetype");font-weight:100 900;font-display:swap}
+:root{
+  --bg:#1c1511;--card:#2a211b;--card2:#33281f;--well:#16110d;--line:rgba(241,228,204,.13);--line2:rgba(241,228,204,.22);
+  --paper:#f3e7d1;--muted:#cdbda3;--dim:#a8977e;--red:#e0533f;--red2:#f07a63;--teal:#2fb5a5;--teal2:#5fd3c3;--gold:#f2c14e;
+  --cody:#5fd3c3;--may:#f07a63;
+  --head:"Grandstander","Comic Sans MS","Trebuchet MS",system-ui,sans-serif;
+  --hand:"Grandstander","Comic Sans MS",system-ui,sans-serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --r:14px;
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;min-height:100vh;color:var(--paper);font:17px/1.6 var(--body);
+  background:
+   radial-gradient(1200px 700px at 90% -10%,rgba(224,83,63,.13),transparent 60%),
+   radial-gradient(1000px 700px at -10% 110%,rgba(47,181,165,.12),transparent 60%),
+   repeating-radial-gradient(circle at 17% 23%,rgba(255,240,210,.018) 0 1px,transparent 1px 7px),
+   repeating-linear-gradient(103deg,rgba(255,240,210,.012) 0 2px,transparent 2px 11px),
+   var(--bg);background-attachment:fixed}
+a{color:var(--teal2)}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4{font-family:var(--head);font-weight:700;margin:0 0 .4em;line-height:1.18;letter-spacing:.005em}
+h2{font-size:1.9rem}
+h3{font-size:1.22rem}
+::selection{background:var(--gold);color:#241b12}
+*{scrollbar-color:rgba(242,193,78,.4) transparent}
+.shell{display:grid;grid-template-columns:280px minmax(0,1fr);min-height:100vh}
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:18px 14px 40px;border-right:2px dashed rgba(241,228,204,.14);background:rgba(22,17,13,.88)}
+.brand{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--paper)}
+.brand .mk{width:44px;height:44px;flex:none;position:relative}
+.brand .mk i{position:absolute;width:26px;height:26px;border-radius:50%;top:9px}
+.brand .mk i:first-child{left:2px;background:var(--red)}
+.brand .mk i:last-child{left:16px;background:var(--teal);mix-blend-mode:screen}
+.brand b{display:block;font-family:var(--head);font-size:1.35rem;line-height:1.05}
+.brand small{color:var(--gold);font-family:var(--hand);font-weight:500;font-style:italic;font-size:.92rem}
+#checked{font-size:.82rem;color:var(--muted);margin:12px 2px;line-height:1.45}
+#checked a{color:var(--teal2)}
+.search{position:relative}
+.search input{width:100%;padding:11px 12px 11px 36px;border-radius:12px;border:2px solid var(--line2);background:var(--well);color:var(--paper);font:inherit;font-size:1rem;outline:none}
+.search input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(242,193,78,.18)}
+.search svg{position:absolute;left:12px;top:14px;opacity:.7}
+.results{position:absolute;left:0;right:0;top:50px;background:var(--card2);border:2px solid var(--line2);border-radius:12px;max-height:64vh;overflow:auto;z-index:40;display:none;box-shadow:0 18px 40px rgba(0,0,0,.55)}
+.results.on{display:block}
+.results div{padding:9px 12px;cursor:pointer;font-size:.95rem;display:flex;align-items:center;gap:9px}
+.results div img{width:30px;height:30px;object-fit:cover;border-radius:6px;flex:none}
+.results div i{margin-left:auto;font-style:normal;color:var(--dim);font-size:.8rem;white-space:nowrap}
+.results div:hover,.results div.sel{background:rgba(242,193,78,.12)}
+.results .none{color:var(--muted);cursor:default}
+nav{margin-top:12px;display:flex;flex-direction:column;gap:2px}
+nav .grp{font-family:var(--hand);font-weight:500;font-style:italic;font-size:1rem;color:var(--gold);margin:14px 8px 2px}
+nav a{display:flex;gap:10px;align-items:center;padding:7px 10px;border-radius:10px;color:var(--paper);text-decoration:none;font-size:.97rem}
+nav a:hover{background:rgba(241,228,204,.06)}
+nav a.on{background:rgba(224,83,63,.18);box-shadow:inset 3px 0 0 var(--red)}
+nav a .n{margin-left:auto;font-size:.78rem;color:var(--dim)}
+main{min-width:0;padding:26px clamp(16px,3vw,48px) 90px}
+.topbar{display:none}
+/* craft cards: cardboard with a stitched seam and a strip of washi tape */
+.card{position:relative;background:linear-gradient(180deg,rgba(255,240,210,.035),rgba(0,0,0,.05)),var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;min-width:0;
+  box-shadow:0 2px 0 rgba(0,0,0,.35),0 12px 26px rgba(0,0,0,.28)}
+.card::after{content:"";position:absolute;inset:6px;border:2px dashed rgba(241,228,204,.13);border-radius:calc(var(--r) - 5px);pointer-events:none}
+.tape::before{content:"";position:absolute;top:-9px;left:22px;width:74px;height:20px;background:rgba(47,181,165,.55);transform:rotate(-4deg);border-radius:2px;
+  box-shadow:0 1px 2px rgba(0,0,0,.3);z-index:2;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.1) 0 4px,transparent 4px 9px)}
+.tape.r::before{background-color:rgba(224,83,63,.6);left:auto;right:22px;transform:rotate(5deg)}
+.card p{margin:.35em 0}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr))}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))}
+.grid.counts{grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr))}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.sec{margin:30px 0 14px}
+.sec>p{margin:.25em 0 0;color:var(--muted);max-width:1100px}
+.sec h2{display:flex;align-items:center;gap:14px}
+.sec h2::after{content:"";flex:1;min-width:30px;height:0;border-top:3px dotted rgba(242,193,78,.45)}
+.muted{color:var(--muted)}.small{font-size:.92rem}.tiny{font-size:.82rem}
+.hand{font-family:var(--hand);font-size:1.05em}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:2px 10px;border-radius:999px;font-size:.84rem;border:1px solid var(--line2);background:rgba(0,0,0,.25);color:var(--paper);white-space:nowrap}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.pill.cody{border-color:rgba(95,211,195,.55);color:var(--cody)}
+.pill.may{border-color:rgba(240,122,99,.6);color:var(--may)}
+.pill.gold{background:var(--gold);color:#241b12;border-color:var(--gold);font-weight:700}
+.pill.basic{color:var(--muted);border-style:dashed}
+.note{border-left:4px solid var(--gold);background:rgba(242,193,78,.08);padding:11px 15px;border-radius:0 12px 12px 0;margin:12px 0;max-width:1100px}
+.note.red{border-left-color:var(--red);background:rgba(224,83,63,.09)}
+.note.teal{border-left-color:var(--teal);background:rgba(47,181,165,.09)}
+/* home */
+.hero{position:relative;overflow:hidden;border-radius:20px;min-height:330px;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(20px,4vw,44px);margin-bottom:24px;isolation:isolate;border:2px solid rgba(242,193,78,.3)}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(28,21,17,.97) 6%,rgba(28,21,17,.6) 55%,rgba(28,21,17,.15)),linear-gradient(90deg,rgba(28,21,17,.8),transparent 70%)}
+.hero::before{content:"";position:absolute;inset:10px;border:2px dashed rgba(243,231,209,.25);border-radius:14px;pointer-events:none}
+.hero .k{font-family:var(--hand);font-weight:500;font-style:italic;color:var(--gold);font-size:1.15rem}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);margin:.05em 0 .12em;color:#fff4de;text-shadow:3px 3px 0 var(--red),6px 6px 0 rgba(0,0,0,.45)}
+.hero p{max-width:820px;font-size:1.1rem;margin:0}
+.path{counter-reset:p;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.path a{counter-increment:p;text-decoration:none;color:inherit}
+.path a h3::before{content:counter(p);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;margin-right:8px;font-size:1rem;vertical-align:2px}
+.go{color:var(--gold);font-family:var(--hand);font-weight:600;font-size:1rem}
+/* picture cards */
+.pc{display:flex;flex-direction:column;padding:0;overflow:hidden;cursor:pointer;text-decoration:none;color:var(--paper);transition:transform .15s,box-shadow .15s}
+.pc:hover,.pc:focus-visible{transform:translateY(-2px) rotate(-.3deg);box-shadow:0 16px 30px rgba(0,0,0,.45);outline:none}
+.pc img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--well);border-bottom:3px solid var(--red)}
+.pc.t img{border-bottom-color:var(--teal)}
+.pc .tx{padding:12px 16px 16px}
+.pc .tx p{margin:.3em 0;font-size:.95rem}
+.pc .ch{font-family:var(--hand);font-weight:500;font-style:italic;color:var(--gold);font-size:.95rem}
+.pc .tick{position:absolute;top:10px;right:10px;z-index:3}
+/* tabs / filters */
+.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 14px}
+.tabs button{padding:7px 14px;border-radius:999px;border:2px solid var(--line2);background:var(--card);cursor:pointer;font-size:.92rem}
+.tabs button.on{background:var(--teal);color:#0f2724;border-color:var(--teal);font-weight:700}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:6px 0 14px}
+.filters input[type=search]{background:var(--well);color:var(--paper);border:2px solid var(--line2);border-radius:10px;padding:8px 12px;font:inherit;min-width:min(100%,260px)}
+.prog{height:10px;border-radius:6px;background:rgba(241,228,204,.1);overflow:hidden;max-width:420px;margin:6px 0}
+.prog span{display:block;height:100%;background:repeating-linear-gradient(45deg,var(--teal) 0 8px,var(--teal2) 8px 16px)}
+/* chapter page */
+.chead{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:24px;align-items:start}
+.chead img{width:100%;border-radius:14px;border:3px solid #f3e7d1;box-shadow:0 14px 30px rgba(0,0,0,.5);transform:rotate(-1deg)}
+.abtab{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.abcol h3{display:flex;gap:10px;align-items:center}
+.abcol h3 img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid currentColor}
+.abcol.cody h3{color:var(--cody)}.abcol.may h3{color:var(--may)}
+.ab{border-top:1px dashed var(--line2);padding-top:9px;margin-top:9px}
+.ab b{font-family:var(--head);font-weight:600}
+.ab ul{margin:4px 0 0;padding-left:1.2em}
+.lvl{margin-bottom:18px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:18px;align-items:start}
+.lvl>img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:2px solid var(--line2)}
+.lvl .ans{font-size:1.05rem}
+.lvl .num{font-family:var(--hand);font-weight:500;font-style:italic;color:var(--gold);font-size:.98rem}
+details.pz{margin:10px 0 0;border:1px solid var(--line2);border-radius:12px;background:rgba(0,0,0,.16)}
+details.pz>summary{cursor:pointer;padding:10px 14px;font-weight:600;list-style:none;display:flex;gap:10px;align-items:center}
+details.pz>summary::-webkit-details-marker{display:none}
+details.pz>summary::before{content:"+";display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--teal);color:#0f2724;font-weight:800;flex:none}
+details.pz[open]>summary::before{content:"\2212";background:var(--red);color:#fff}
+details.pz>summary span.c{margin-left:auto;font-weight:400;color:var(--dim);font-size:.85rem;white-space:nowrap}
+.steps{counter-reset:s;list-style:none;padding:0 14px 12px;margin:0;display:flex;flex-direction:column;gap:7px}
+.steps li{position:relative;padding:8px 10px 8px 46px;background:rgba(255,240,210,.035);border-radius:10px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:9px;top:8px;width:27px;height:27px;border-radius:50%;background:var(--gold);color:#241b12;display:grid;place-items:center;font:700 .9rem var(--head)}
+.who{font-family:var(--hand);font-weight:600;padding:0 2px}
+.who.cody{color:var(--cody)}.who.may{color:var(--may)}.who.both{color:var(--gold)}
+.tips{margin:10px 0 0;padding-left:1.2em}.tips li{margin:4px 0}
+.src{font-size:.8rem;color:var(--dim);margin-top:8px}
+.src a{color:var(--dim)}
+.lk{color:var(--teal2);cursor:pointer;text-decoration:underline;text-decoration-color:rgba(95,211,195,.45);text-underline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:4px 10px 4px 4px;border-radius:10px;background:rgba(0,0,0,.25);border:1px solid var(--line2);cursor:pointer;font-size:.9rem;text-decoration:none;color:var(--paper)}
+.chip:hover{border-color:var(--gold)}
+.chip img{width:38px;height:26px;border-radius:6px;object-fit:cover}
+.chip.sq img{width:30px;height:30px}
+/* achievements + tiers */
+.ach{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:start;margin-bottom:12px}
+.ach>img{width:64px;height:64px;border-radius:10px;border:2px solid var(--line2)}
+.ach .pct{text-align:right;white-space:nowrap}
+.ach .pct b{font:700 1.4rem var(--head);color:var(--gold);display:block}
+.band{display:inline-grid;place-items:center;min-width:30px;height:30px;border-radius:8px;font:700 1rem var(--head);color:#241b12;padding:0 6px}
+.bA{background:#7fcf7a}.bB{background:var(--teal2)}.bC{background:var(--gold)}.bD{background:var(--red2)}
+.trow{display:grid;grid-template-columns:92px minmax(0,1fr);border-radius:var(--r);overflow:hidden;margin-bottom:12px;padding:0}
+.trow .lab{display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 2.2rem var(--head);color:#241b12;padding:8px;text-align:center}
+.trow .lab small{font:600 .72rem var(--body);line-height:1.2}
+.trow .its{display:flex;flex-wrap:wrap;gap:8px;padding:12px}
+.check{display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:.9rem;user-select:none}
+.check input{width:20px;height:20px;accent-color:var(--teal)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line2);border-radius:12px;background:rgba(0,0,0,.18)}
+table{width:100%;border-collapse:collapse;font-size:.94rem}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--card2);font-family:var(--hand);font-size:.98rem;font-weight:600;color:var(--gold);white-space:nowrap}
+.vid{display:flex;gap:12px;align-items:center;cursor:pointer;color:var(--paper)}
+.ytbtn{display:inline-block;padding:9px 18px;border-radius:999px;background:var(--red);color:#fff;font-weight:600;text-decoration:none}
+.vid .play{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--red);box-shadow:0 0 0 4px rgba(224,83,63,.25)}
+.vid b{display:block;font-size:.98rem;line-height:1.3}
+.modal{position:fixed;inset:0;background:rgba(10,7,5,.72);display:none;align-items:center;justify-content:center;z-index:60;padding:14px}
+.modal.on{display:flex}
+.modal .box{background:var(--card);border:2px solid rgba(242,193,78,.35);border-radius:18px;max-width:760px;width:100%;max-height:92vh;overflow:auto;padding:22px;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.modal .box.wide{max-width:1000px}
+.modal .x{position:absolute;right:10px;top:6px;background:none;border:0;font-size:2rem;cursor:pointer;color:var(--muted);line-height:1;padding:4px 8px}
+.mimg{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;border:2px solid var(--line2);margin:6px 0 10px}
+footer{margin-top:44px;color:var(--dim);font-size:.85rem;border-top:2px dashed var(--line);padding-top:12px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (max-width:1000px){.lvl{grid-template-columns:1fr}.lvl>img{max-width:420px}.chead{grid-template-columns:1fr}.chead img{max-width:460px}}
+@media (max-width:900px){
+  .shell{grid-template-columns:1fr}
+  aside{position:fixed;inset:0 auto 0 0;width:min(310px,88vw);z-index:50;transform:translateX(-102%);transition:transform .2s;background:#16110d}
+  aside.open{transform:none;box-shadow:20px 0 50px rgba(0,0,0,.55)}
+  .topbar{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:30;padding:10px 14px;background:rgba(22,17,13,.96);border-bottom:2px dashed var(--line)}
+  .topbar button{background:var(--card);border:2px solid var(--line2);border-radius:10px;padding:6px 12px;cursor:pointer}
+  .topbar b{font-family:var(--head);font-size:1.1rem}
+  main{padding:16px 14px 80px}
+  .abtab{grid-template-columns:1fr}
+  .ach{grid-template-columns:52px minmax(0,1fr)}.ach>img{width:52px;height:52px}.ach .pct{grid-column:2;text-align:left}
+  .trow{grid-template-columns:62px minmax(0,1fr)}.trow .lab{font-size:1.6rem}.trow .lab small{display:none}
+  h2{font-size:1.6rem}
+  .card{padding:15px 15px}
+  .steps{padding:0 8px 10px}.steps li{padding-left:42px}
+  table{font-size:.86rem}
+}
+@media (max-width:640px){
+  .grid.counts{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .grid.counts .card{padding:10px 12px}
+  table.stack thead{display:none}
+  table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+  table.stack tr{padding:8px 4px;border-bottom:1px dashed var(--line2)}
+  table.stack td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;border:0;padding:3px 10px}
+  table.stack td::before{content:attr(data-l);color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="topbar"><button id="menuBtn" aria-label="Open sections" aria-expanded="false">Sections</button><b>It Takes Two Guide</b></div>
+<div class="shell">
+<aside id="side">
+  <a class="brand" href="#home"><span class="mk" aria-hidden="true"><i></i><i></i></span><span><b>It Takes Two</b><small>a co-op guide for two</small></span></a>
+  <div id="checked"></div>
+  <div class="search">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Search the guide" autocomplete="off" aria-label="Search the guide">
+    <div class="results" id="res" role="listbox"></div>
+  </div>
+  <nav id="nav"></nav>
+</aside>
+<main id="main"><p class="muted">Loading the guide...</p></main>
+</div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Card"><div class="box"><button class="x" aria-label="Close">&times;</button><div id="mbody"></div></div></div>
+<noscript><p style="padding:20px">This guide needs JavaScript.</p></noscript>
+<script src="data/itt.js?v=2026-11-20-226469"></script>
+<script>
+(function(){
+'use strict';
+const D=window.ITT||{chapters:[],bosses:[],minigames:[],achievements:[],howto:[],videos:{},sources:{},names:{},meta:{}};
+const $=s=>document.querySelector(s), main=$('#main');
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dict=pairs=>Object.assign(Object.create(null),Object.fromEntries(pairs)); // no prototype: URL text can never hit 'constructor'
+const M=D.meta||{};
+const CH=dict(D.chapters.map(c=>[c.id,c])), BO=dict(D.bosses.map(b=>[b.id,b])), MG=dict(D.minigames.map(m=>[m.id,m])), AC=dict(D.achievements.map(a=>[a.api,a]));
+const NAMES=dict(Object.entries(D.names||{})), SRC=dict(Object.entries(D.sources||{})), HT=dict(D.howto.map(h=>[h.id,h]));
+const LV=dict(D.chapters.flatMap(c=>c.levels.map(l=>[c.id+'/'+l.id,Object.assign({chapter:c.id},l)])));
+const ABI=dict(D.chapters.flatMap(c=>c.abilities.map(a=>[c.id+'/'+a.id,a])));
+const IMGERR="this.style.visibility='hidden'";
+const store={get(k){try{return localStorage.getItem('itt.'+k)==='1';}catch(e){return false;}},set(k,v){try{v?localStorage.setItem('itt.'+k,'1'):localStorage.removeItem('itt.'+k);}catch(e){}}};
+
+$('#checked').innerHTML=`Last checked against the <a href="https://www.ign.com/wikis/it-takes-two/Walkthrough" target="_blank" rel="noopener">IGN wiki</a>, <a href="https://store.steampowered.com/news/app/1426210" target="_blank" rel="noopener">Steam</a>, PowerPyx and EA on ${esc(M.pulled)}. Game version: the latest update on Steam, "${esc(M.version&&M.version.title)}" (${esc(M.version&&M.version.date)}).`;
+
+// ---------- text helpers
+function linkFor(name){const n=NAMES[name];if(!n)return null;const [k,id]=n;
+ return k==='chapter'?'#chapter/'+id:k==='level'?'#level/'+id:k==='boss'?'#boss/'+id:k==='minigame'?'#minigame/'+id:'#achievement/'+id;}
+// role label at the start of a step ("Cody:", "May (red dinosaur):", "Bridge player:", "Catcher:" ...), coloured by character
+function who(t){return t.replace(/^((?:Cody|May)(?: \([a-z ]+\))?|Both|Each player|Either|One player|One of you|Other player|Partner|Cody or May|Player [12]|Player being photographed|[A-Z][a-z]+ (?:player|rider)|Rider|Catcher|Ball holder|Friend|Owner):\s/,(m,w)=>`<span class="who ${/^Cody(?! or)/.test(w)?'cody':/^May/.test(w)?'may':'both'}">${w}:</span> `);}
+function tx(line){if(!line)return '';const t=typeof line==='string'?line:line.t;
+ return who(esc(t)).replace(/\[\[([^\]|]+?)(?:\|([^\]]+))?\]\]/g,(m,n,shown)=>{const raw=n.replace(/&#39;/g,"'").replace(/&amp;/g,'&');const h=linkFor(raw);return h?`<a class="lk" href="${h}">${shown||n}</a>`:(shown||n);});}
+function srcKeys(lines){const s=new Set();(lines||[]).forEach(l=>l&&(l.s||[]).forEach(k=>s.add(k)));return [...s];}
+function srcLine(lines){const ks=srcKeys(lines);if(!ks.length)return '';
+ return `<div class="src">Source: ${ks.map(k=>{const s=SRC[k];return s?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>${s.date?' ('+esc(s.date)+')':''}`:esc(k);}).join(' · ')}</div>`;}
+function steps(lines){return `<ol class="steps">${(lines||[]).map(l=>`<li>${tx(l)}</li>`).join('')}</ol>`;}
+function allLines(o){const out=[];(function w(x){if(!x)return;if(Array.isArray(x))return x.forEach(w);if(typeof x==='object'){if('t' in x&&'s' in x){out.push(x);return;}Object.values(x).forEach(w);}})(o);return out;}
+const chName=id=>(CH[id]||{}).name||'';
+const lvName=(c,l)=>(LV[c+'/'+l]||{}).name||'';
+const img=(src,cls='')=>`<img class="${cls}" src="${esc(src)}" alt="" loading="lazy" onerror="${IMGERR}">`;
+
+// ---------- navigation
+const NAV=[
+ ['Start',[['home','Home'],['start','Start again after a break'],['basics','Moves and teamwork'],['route','Chapter order and 100% route']]],
+ ['Walkthrough',D.chapters.map(c=>['chapter/'+c.id,c.n+'. '+c.name,c.levels.length])],
+ ['Reference',[['abilities','Cody and May abilities'],['bosses','All bosses',D.bosses.length],['minigames','All minigames',D.minigames.length],['achievements','All achievements',D.achievements.length],['rarity','Achievement rarity list']]],
+ ['Playing together',[['friends-pass',"Friend's Pass"],['crossplay','Cross-play']]],
+ ['More',[['videos','Videos'],['sources','Sources and method']]],
+];
+function navHtml(cur){return NAV.map(([g,l])=>`<div class="grp">${g}</div>`+l.map(([id,t,n])=>`<a href="#${id}" class="${cur===id?'on':''}">${esc(t)}${n!=null?`<span class="n">${n}</span>`:''}</a>`).join('')).join('');}
+
+const R=Object.create(null);
+// ---------- home
+R.home=()=>{const nl=D.chapters.reduce((a,c)=>a+c.levels.length,0);
+ return `<section class="hero"><img class="bg" src="${esc(D.keyart)}" alt="">
+ <span class="k">Hazelight's co-op adventure, for two players</span><h1>It Takes Two</h1>
+ <p>All ${D.chapters.length} chapters and ${nl} walkthrough levels (IGN's grouping) with the tricky puzzles and ${D.bosses.length} boss fights solved step by step, all ${D.minigames.length} minigames, all ${D.achievements.length} Steam achievements, and what Cody and May can do in every level.</p></section>
+ <div class="sec"><h2>Start here</h2><p>Coming back after a break? Follow these four in order.</p></div>
+ <div class="path">${[['start','Start again','Partner, Friend\'s Pass, continue or chapter select.'],['basics','Warm up','The moves both of you need in every chapter.'],['abilities','Learn your powers','What Cody and May get in each chapter and level.'],['chapter/'+(D.chapters[0]||{}).id,'Play the chapter','Open the chapter you are on; solutions sit behind a button.']].map(([r,t,s],i)=>`<a class="card ${i%2?'tape r':'tape'}" href="#${r}"><h3>${t}</h3><p class="muted small">${s}</p><span class="go">Open</span></a>`).join('')}</div>
+ <div class="sec"><h2>Chapters</h2><p>Tap a chapter for its levels, bosses and minigames.</p></div>
+ <div class="grid">${D.chapters.map(chapterCard).join('')}</div>
+ <div class="sec"><h2>Also in this guide</h2></div>
+ <div class="grid">${[['minigames','All 25 minigames',`Where each tambourine is, the rules and how to win. Tick them off as you go.`],['achievements','All achievements',`${D.achievements.length} Steam achievements with steps, who has to do each one, and how rare it is.`],['bosses','Every boss fight',`${D.bosses.length} bosses, phase by phase.`],['friends-pass',"Friend's Pass and cross-play",'Play with someone who does not own the game, on any platform.'],['videos','Videos','Recent walkthroughs for each chapter and topic.']].map(([r,t,s])=>`<a class="card" href="#${r}" style="text-decoration:none;color:inherit"><h3>${t}</h3><p class="muted small">${esc(s)}</p><span class="go">Open</span></a>`).join('')}</div>`;};
+function chapterCard(c){const nb=D.bosses.filter(b=>b.chapter===c.id).length,nm=D.minigames.filter(m=>m.chapter===c.id).length;
+ const sp=c.abilities.filter(a=>!a.basic);
+ return `<a class="card pc ${c.n%2?'':'t'}" href="#chapter/${c.id}">${img(c.img)}<span class="tx"><span class="ch">Chapter ${c.n}</span><h3>${esc(c.name)}</h3>
+ <p class="muted">${[[c.levels.length,'levels'],[nb,'bosses'],[nm,'minigames']].filter(x=>x[0]).map(x=>x[0]+' '+(x[0]===1?({levels:'level',bosses:'boss',minigames:'minigame',achievements:'achievement'}[x[1]]||x[1]):x[1])).join(' · ')}</p>
+ <span class="pills">${sp.filter(a=>a.who==='cody').slice(0,2).map(a=>`<span class="pill cody">Cody: ${esc(a.name)}</span>`).join('')}${sp.filter(a=>a.who==='may').slice(0,2).map(a=>`<span class="pill may">May: ${esc(a.name)}</span>`).join('')}</span></span></a>`;}
+
+// ---------- how-to pages
+function howtoPage(h){return `<div class="sec"><span class="pill gold">${esc(h.kind)}</span><h2 style="margin-top:10px">${esc(h.title)}</h2></div>
+ ${h.need?`<p class="note">${tx(h.need)}</p>`:''}<div class="card" style="max-width:1100px">${steps(h.steps)}${srcLine([h.need,h.check].concat(h.steps))}</div>
+ ${h.check?`<p class="note teal"><b>Check:</b> ${tx(h.check)}</p>`:''}`;}
+D.howto.forEach(h=>{R[h.id]=()=>howtoPage(h)+(h.id==='basics'?basicMoves():'')+(h.id==='friends-pass'||h.id==='crossplay'?vids(['friends-pass']):'');});
+function basicMoves(){const seen=new Set(),out=[];D.chapters.forEach(c=>c.abilities.filter(a=>a.basic).forEach(a=>{if(!seen.has(a.name)){seen.add(a.name);out.push(a);}}));
+ return out.length?`<div class="sec"><h2>Basic moves, both characters</h2></div><div class="grid">${out.map(a=>`<div class="card"><h3>${esc(a.name)}</h3><p>${tx(a.does)}</p>${a.tips.length?`<ul class="tips small">${a.tips.map(t=>`<li>${tx(t)}</li>`).join('')}</ul>`:''}${srcLine([a.does].concat(a.tips))}</div>`).join('')}</div>`:'';}
+
+// ---------- chapter page
+function abilityCol(c,whoId,label){const L=c.abilities.filter(a=>a.who===whoId&&!a.basic),ch=(D.chars||[]).find(x=>x.id===whoId)||{};
+ return `<div class="card abcol ${whoId}"><h3>${ch.img?img(ch.img):''}${label}</h3>${L.map(a=>`<div class="ab" id="ab-${esc(c.id)}-${esc(a.id)}"><b>${esc(a.name)}</b><p class="small">${tx(a.does)}</p>${a.tips.length?`<ul class="small">${a.tips.map(t=>`<li>${tx(t)}</li>`).join('')}</ul>`:''}</div>`).join('')||'<p class="muted small">Only the basic moves in this chapter.</p>'}</div>`;}
+function abChips(c,l){const A=l.abilities||{};return ['cody','may'].map(w=>(A[w]||[]).map(id=>ABI[c.id+'/'+id]).filter(Boolean).filter(a=>!a.basic).map(a=>`<span class="pill ${w}">${w==='cody'?'Cody':'May'}: ${esc(a.name)}</span>`).join('')||`<span class="pill basic">${w==='cody'?'Cody':'May'}: basic moves</span>`).join('');}
+function levelCard(c,l,i){const lines=allLines(l);
+ return `<div class="card lvl ${i%2?'tape r':'tape'}" id="lv-${esc(l.id)}">${img(l.img)}<div><span class="num">Level ${i+1} of ${c.levels.length}</span><h3>${esc(l.name)}</h3>
+ <p class="ans">${tx(l.answer)}</p>${l.select?`<p class="note small"><b>Wiki section names: ${[l.name].concat(l.aka||[]).map(esc).join(' · ')}.</b> ${tx(l.select)}</p>`:''}<div class="pills">${abChips(c,l)}</div>
+ ${l.puzzles.map(p=>`<details class="pz"><summary>${esc(p.title)}<span class="c">${p.steps.length} steps</span></summary>${steps(p.steps)}</details>`).join('')}
+ ${l.tips.length?`<details class="pz"><summary>Co-op tips for this level<span class="c">${l.tips.length}</span></summary><ul class="tips" style="padding:0 14px 12px 34px">${l.tips.map(t=>`<li>${tx(t)}</li>`).join('')}</ul></details>`:''}
+ ${(l.bosses.length||l.minigames.length)?`<div class="chips">${l.bosses.map(id=>BO[id]).filter(Boolean).map(b=>`<a class="chip" href="#boss/${b.id}">${img(b.img)}Boss: ${esc(b.name)}</a>`).join('')}${l.minigames.map(id=>MG[id]).filter(Boolean).map(m=>`<a class="chip" href="#minigame/${m.id}">${img(m.img)}Minigame: ${esc(m.name)}</a>`).join('')}</div>`:''}
+ ${srcLine(lines)}</div></div>`;}
+R.chapter=(id)=>{const c=CH[id];if(!c)return `<p>Chapter not found. <a href="#home">Home</a></p>`;
+ const B=D.bosses.filter(b=>b.chapter===c.id),Mg=D.minigames.filter(m=>m.chapter===c.id),Ac=D.achievements.filter(a=>a.chapter===c.id);
+ const prev=D.chapters[D.chapters.indexOf(c)-1],next=D.chapters[D.chapters.indexOf(c)+1];
+ return `<div class="chead">${img(c.img)}<div><span class="pill gold">Chapter ${c.n} of ${D.chapters.length}</span><h2 style="font-size:2.4rem;margin:.25em 0">${esc(c.name)}</h2>
+ <p style="font-size:1.08rem">${tx(c.intro)}</p><p class="muted small">${[[c.levels.length,'levels'],[B.length,'bosses'],[Mg.length,'minigames'],[Ac.length,'achievements']].filter(x=>x[0]).map(x=>x[0]+' '+(x[0]===1?({levels:'level',bosses:'boss',minigames:'minigame',achievements:'achievement'}[x[1]]||x[1]):x[1])).join(' · ')}</p>
+ <div class="chips">${c.levels.map((l,i)=>`<a class="chip" style="padding-left:10px" href="#level/${c.id}/${l.id}">${i+1}. ${esc(l.name)}</a>`).join('')}</div></div></div>
+ <div class="sec"><h2>Who can do what</h2><p>The special abilities in this chapter. Each level below shows which ones it uses.</p></div>
+ <div class="abtab">${abilityCol(c,'cody','Cody')}${abilityCol(c,'may','May')}</div>
+ <div class="sec"><h2>Levels</h2><p>The first line is the answer. Open a step list only when you are stuck.</p></div>
+ ${c.levels.map((l,i)=>levelCard(c,l,i)).join('')}
+ ${B.length?`<div class="sec"><h2>Bosses in this chapter</h2></div><div class="grid">${B.map(bossCard).join('')}</div>`:''}
+ ${Mg.length?`<div class="sec"><h2>Minigames in this chapter</h2></div><div class="grid">${Mg.map(mgCard).join('')}</div>`:''}
+ ${Ac.length?`<div class="sec"><h2>Achievements in this chapter</h2></div><div class="chips">${Ac.map(a=>`<a class="chip sq" href="#achievement/${a.api}">${img(a.img)}${esc(a.name)}</a>`).join('')}</div>`:''}
+ ${vids([c.id])}
+ <p style="margin-top:22px">${prev?`<a class="lk" href="#chapter/${prev.id}">Previous: ${esc(prev.name)}</a>`:''}${prev&&next?' · ':''}${next?`<a class="lk" href="#chapter/${next.id}">Next: ${esc(next.name)}</a>`:''}</p>`;};
+
+// ---------- bosses
+let BCH='all';
+function bossCard(b){return `<a class="card pc" href="#boss/${b.id}">${img(b.img)}<span class="tx"><span class="ch">${esc(chName(b.chapter))} · ${esc(lvName(b.chapter,b.level))}</span><h3>${esc(b.name)}</h3><p>${tx(b.answer)}</p><span class="go">Phase by phase</span></span></a>`;}
+function chTabs(set,cur,list){return `<div class="tabs" data-set="${set}"><button data-v="all" class="${cur==='all'?'on':''}">All</button>${D.chapters.filter(c=>list.some(x=>x.chapter===c.id)).map(c=>`<button data-v="${c.id}" class="${cur===c.id?'on':''}">${esc(c.name)}</button>`).join('')}</div>`;}
+R.bosses=()=>`<div class="sec"><h2>All bosses</h2><p>${D.bosses.length} boss fights in story order. The line under each name is the trick; tap for the phase-by-phase steps.</p></div>
+ ${chTabs('BCH',BCH,D.bosses)}<div class="grid">${D.bosses.filter(b=>BCH==='all'||b.chapter===BCH).map(bossCard).join('')}</div>${vids(['bosses'])}`;
+function bossModal(b){return `<span class="pill gold">Boss · ${esc(chName(b.chapter))}</span><h2 style="margin:.3em 0">${esc(b.name)}</h2>${img(b.img,'mimg')}
+ <p class="note">${tx(b.answer)}</p>${b.phases.map(p=>`<h3>${esc(p.title)}</h3>${steps(p.steps)}`).join('')}
+ ${b.tips.length?`<h3>Tips</h3><ul class="tips">${b.tips.map(t=>`<li>${tx(t)}</li>`).join('')}</ul>`:''}
+ <p class="small">Found in <a class="lk" href="#level/${b.chapter}/${b.level}">${esc(lvName(b.chapter,b.level))}</a>, <a class="lk" href="#chapter/${b.chapter}">${esc(chName(b.chapter))}</a>.</p>${srcLine(allLines(b))}`;}
+
+// ---------- minigames
+let MCH='all';
+function mgCard(m){const done=store.get('mg.'+m.id);return `<div class="card pc t" data-mg="${m.id}" tabindex="0" role="button" aria-label="${esc(m.name)}">${done?'<span class="pill gold tick">Played</span>':''}${img(m.img)}<span class="tx"><span class="ch">${esc(chName(m.chapter))} · ${esc(lvName(m.chapter,m.level))}</span><h3>${esc(m.name)}</h3><p>${tx(m.rules)}</p></span></div>`;}
+R.minigames=()=>{const n=D.minigames.filter(m=>store.get('mg.'+m.id)).length;
+ return `<div class="sec"><h2>All ${D.minigames.length} minigames</h2><p>Every minigame sits at a tambourine; listen for it. Playing all of them unlocks <a class="lk" href="#achievement/${(D.achievements.find(a=>a.name==='Minigame Megalomania')||{}).api}">Minigame Megalomania</a>. Tap a card for where it is and how to win; tick it off inside the card (saved in this browser only).</p></div>
+ <p class="small"><b>${n}</b> of ${D.minigames.length} ticked</p><div class="prog"><span style="width:${(n/Math.max(1,D.minigames.length)*100).toFixed(1)}%"></span></div>
+ ${chTabs('MCH',MCH,D.minigames)}<div class="grid">${D.minigames.filter(m=>MCH==='all'||m.chapter===MCH).map(mgCard).join('')}</div>${vids(['minigames'])}`;};
+function mgModal(m){return `<span class="pill gold">Minigame · ${esc(chName(m.chapter))}</span><h2 style="margin:.3em 0">${esc(m.name)}</h2>${img(m.img,'mimg')}
+ <label class="check"><input type="checkbox" data-tick="mg.${m.id}" ${store.get('mg.'+m.id)?'checked':''}> We played this one</label>
+ <h3 style="margin-top:12px">Where it is</h3><p class="small muted">In <a class="lk" href="#level/${m.chapter}/${m.level}">${esc(lvName(m.chapter,m.level))}</a> (${esc(chName(m.chapter))}).</p>${steps(m.where)}
+ <h3>Rules</h3><p>${tx(m.rules)}</p><h3>How to win</h3><ul class="tips">${m.win.map(t=>`<li>${tx(t)}</li>`).join('')}</ul>${srcLine(allLines(m))}`;}
+
+// ---------- achievements + rarity
+let AF='all';
+function eachTag(a){return a.each===true?'<span class="pill may">Each player must do it</span>':a.each===false?'<span class="pill cody">Both get it together</span>':a.each==='disagree'?'<span class="pill gold">Sources disagree: swap and repeat</span>':'<span class="pill basic">Sources do not say who gets it</span>';}
+function achRow(a){const done=store.get('ach.'+a.api);return `<div class="card ach" id="a-${a.api}">${img(a.img)}<div><h3 style="margin:0">${esc(a.name)} ${done?'<span class="pill gold">Done</span>':''}</h3><p class="small muted" style="margin:0"><i>"${esc(a.desc)}"</i>${a.chapter?` · <a class="lk" href="#chapter/${a.chapter}">${esc(chName(a.chapter))}</a>`:''}${a.level?' · '+esc(a.level):''}</p>
+ <p>${tx(a.answer)}</p><div class="pills">${eachTag(a)}</div>
+ <details class="pz"><summary>Steps<span class="c">${a.steps.length}</span></summary>${steps(a.steps)}<p style="padding:0 14px 10px"><label class="check"><input type="checkbox" data-tick="ach.${a.api}" ${done?'checked':''}> We have this one</label></p></details>${srcLine([a.answer].concat(a.steps))}</div>
+ <div class="pct"><span class="band b${a.band}" title="Rarity band">${a.band}</span><b>${a.pct!=null?a.pct.toFixed(1)+'%':'?'}</b><span class="tiny muted">of Steam players</span></div></div>`;}
+R.achievements=()=>{const L=D.achievements.filter(a=>AF==='all'||(AF==='each'?a.each===true:AF==='rare'?a.pct<10:a.chapter===AF));const n=D.achievements.filter(a=>store.get('ach.'+a.api)).length;
+ return `<div class="sec"><h2>All ${D.achievements.length} achievements</h2><p>The Steam list (PlayStation adds a Platinum trophy). The percentage is the share of Steam players who have it, pulled ${esc(M.pct_pulled)}. Nothing is missable: chapter select lets you replay any part.</p></div>
+ <p class="small"><b>${n}</b> of ${D.achievements.length} ticked (saved in this browser only)</p><div class="prog"><span style="width:${(n/Math.max(1,D.achievements.length)*100).toFixed(1)}%"></span></div>
+ <div class="tabs" data-set="AF"><button data-v="all" class="${AF==='all'?'on':''}">All</button><button data-v="each" class="${AF==='each'?'on':''}">Each player must do it</button><button data-v="rare" class="${AF==='rare'?'on':''}">Rarest (under 10%)</button>${D.chapters.filter(c=>D.achievements.some(a=>a.chapter===c.id)).map(c=>`<button data-v="${c.id}" class="${AF===c.id?'on':''}">${esc(c.name)}</button>`).join('')}</div>
+ ${L.map(achRow).join('')||'<p class="muted">No achievement matches this filter.</p>'}
+ <div class="sec"><h2>Route to all of them</h2></div><div class="card">${steps(D.roadmap)}${srcLine(D.roadmap)}</div>${vids(['achievements'])}`;};
+R.rarity=()=>`<div class="sec"><h2>Achievement rarity list</h2><p>A priority list for 100%: lower percentages mean fewer Steam players have it, so check the D band first. Rating = the Steam global unlock rate (share of all Steam owners who have it), pulled ${esc(M.pct_pulled)}. The letters are bands of that number, not anyone's opinion.</p></div>
+ ${D.bands.map(b=>{const L=D.achievements.filter(a=>a.band===b.b).sort((x,y)=>y.pct-x.pct);return `<div class="card trow"><div class="lab b${b.b}">${b.b}<small>${esc(b.label)}</small></div><div class="its">${L.map(a=>`<a class="chip sq" href="#achievement/${a.api}">${img(a.img)}<span>${esc(a.name)} <span class="tiny muted">${a.pct.toFixed(1)}%</span></span></a>`).join('')||'<span class="muted small">none</span>'}</div></div>`;}).join('')}
+ <p class="note small">The unlock rate counts every Steam owner, including people who never reached that chapter, so read it as "how many players have it", not as a difficulty score.</p>`;
+
+// ---------- abilities matrix
+R.abilities=()=>`<div class="sec"><h2>Cody and May abilities, level by level</h2><p>Each chapter gives both characters new powers that only work together. This table shows what each of you has in every level; tap a chapter for how to use them.</p></div>
+ ${D.chapters.map(c=>`<div class="sec"><h3><a class="lk" href="#chapter/${c.id}">${c.n}. ${esc(c.name)}</a></h3></div><div class="tablewrap"><table><thead><tr><th>Level</th><th>Cody</th><th>May</th></tr></thead><tbody>
+ ${c.levels.map(l=>`<tr><td><a class="lk" href="#level/${c.id}/${l.id}">${esc(l.name)}</a></td>${['cody','may'].map(w=>{const A=((l.abilities||{})[w]||[]).map(id=>ABI[c.id+'/'+id]).filter(Boolean).filter(a=>!a.basic);return `<td>${A.map(a=>`<b>${esc(a.name)}</b>`).join(', ')||'<span class="muted">basic moves</span>'}</td>`;}).join('')}</tr>`).join('')}</tbody></table></div>`).join('')}`;
+
+// ---------- route
+R.route=()=>`<div class="sec"><span class="pill gold">Progression</span><h2 style="margin-top:10px">Chapter order and the 100% route</h2><p>The story runs in this fixed order; each chapter swaps your powers. After the story you can replay any chapter.</p></div>
+ <div class="tablewrap"><table class="stack"><thead><tr><th>Chapter</th><th>Levels</th><th>Cody gets</th><th>May gets</th><th>Bosses</th><th>Minigames</th></tr></thead><tbody>
+ ${D.chapters.map(c=>`<tr><td data-l="Chapter"><a class="lk" href="#chapter/${c.id}">${c.n}. ${esc(c.name)}</a></td><td data-l="Levels">${c.levels.length}</td><td data-l="Cody gets">${c.abilities.filter(a=>a.who==='cody'&&!a.basic).map(a=>esc(a.name)).join(', ')||'basic moves'}</td><td data-l="May gets">${c.abilities.filter(a=>a.who==='may'&&!a.basic).map(a=>esc(a.name)).join(', ')||'basic moves'}</td><td data-l="Bosses">${D.bosses.filter(b=>b.chapter===c.id).length}</td><td data-l="Minigames">${D.minigames.filter(m=>m.chapter===c.id).length}</td></tr>`).join('')}</tbody></table></div>
+ <p class="src">Chapter order and levels: the IGN wiki walkthrough. Abilities: the chapter pages of this guide (sources listed there).</p>
+ <div class="sec"><h2>100% in one go</h2><p>PowerPyx's trophy roadmap, in steps.</p></div><div class="card">${steps(D.roadmap)}${srcLine(D.roadmap)}</div>
+ <div class="sec"><h2>Numbers to know</h2></div><div class="card"><ul class="tips">${D.facts.map(f=>`<li>${tx(f)}</li>`).join('')}</ul>${srcLine(D.facts)}</div>${vids(['full'])}`;
+
+// ---------- videos
+const VT={full:'Full game walkthrough',bosses:'All boss fights',minigames:'All minigames',achievements:'Achievements and trophies','friends-pass':"Friend's Pass and cross-play"};
+function vtName(t){return VT[t]||(CH[t]?'Chapter '+CH[t].n+': '+CH[t].name:t);}
+function vidOld(v){const s=Date.parse(M.videos_searched),d=Date.parse(v.date);return s&&d&&(s-d)/864e5>60;}
+function vidCard(v){return `<div class="card vid" data-vid="${esc(v.videoId)}" data-title="${esc(v.title)}" tabindex="0" role="button"><span class="play"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span><b>${esc(v.title)}</b><span class="tiny muted">YouTube · uploaded ${esc(v.date)}${vidOld(v)?' (older than 60 days)':''}${v.duration?' · '+Math.round(v.duration/60)+' min':''}</span></span></div>`;}
+function vids(topics){const L=topics.flatMap(t=>(D.videos[t]||[]));if(!L.length)return '';return `<div class="sec"><h2>Videos</h2><p>Found by a YouTube search on ${esc(M.videos_searched)}; newest first. They play here when you are online.</p></div><div class="grid wide">${L.map(vidCard).join('')}</div>`;}
+R.videos=()=>{const order=['full'].concat(D.chapters.map(c=>c.id),['bosses','minigames','achievements','friends-pass']);const none=order.filter(t=>!(D.videos[t]||[]).length);
+ return `<div class="sec"><h2>Videos</h2><p>Up to 3 per topic, found by a YouTube search on ${esc(M.videos_searched)}: the title names It Takes Two and the topic, uploaded since ${esc((M.videos_min||'').replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3'))}, longer than a Short, one per channel, newest first. Titles were checked by hand to be guides or playthroughs (not couples' or reaction videos); the videos themselves were not watched. Nothing is downloaded; they play from youtube-nocookie.com.</p>
+ <p class="note small">Few new It Takes Two guides are being made, so most of these are full no-commentary playthroughs, not narrated guides, and ${(()=>{const L=order.flatMap(t=>D.videos[t]||[]);return L.filter(vidOld).length+' of '+L.length;})()} are older than 60 days at the search date (marked on each video). Use them to watch a section being played; the written steps in this guide are the explanation.</p></div>
+ ${order.filter(t=>(D.videos[t]||[]).length).map(t=>`<div class="sec"><h3>${esc(vtName(t))}</h3></div><div class="grid wide">${D.videos[t].map(vidCard).join('')}</div>`).join('')}
+ ${none.length?`<p class="note small">No video matched the rules for: ${none.map(vtName).map(esc).join(', ')}.</p>`:''}`;};
+
+// ---------- sources
+R.sources=()=>{const nl=D.chapters.reduce((a,c)=>a+c.levels.length,0),np=D.chapters.reduce((a,c)=>a+c.levels.reduce((b,l)=>b+l.puzzles.length,0),0);
+ const ns=D.chapters.reduce((a,c)=>a+c.levels.reduce((b,l)=>b+l.puzzles.reduce((x,p)=>x+p.steps.length,0),0),0)+D.bosses.reduce((a,b)=>a+b.phases.reduce((x,p)=>x+p.steps.length,0),0);
+ return `<div class="sec"><h2>Sources and method</h2><p>Every line in this guide was written from the cached pages below, and its names and numbers were checked against those pages by the build script.</p></div>
+ <div class="grid counts">${[[D.chapters.length,'chapters'],[nl,"levels (IGN's grouping)"],[np,'puzzles solved'],[ns,'walkthrough steps'],[D.bosses.length,'bosses'],[D.minigames.length,'minigames'],[D.achievements.length,'achievements'],[Object.keys(D.sources).length,'source pages cited']].map(([n,l])=>`<div class="card"><h2 style="margin:0;color:var(--gold)">${n}</h2><span class="muted">${l}</span></div>`).join('')}</div>
+ <div class="card" style="margin-top:16px"><h3>How it was made</h3><ul class="tips">
+ <li><b>Skeleton from data:</b> chapters, levels and bosses are the headings of the IGN wiki walkthrough; the 25 minigames are the headings of IGN's minigame page; the ${D.achievements.length} achievements, their descriptions, icons and unlock rates come from Steam.</li>
+ <li><b>Levels are IGN's grouping:</b> the ${nl} levels are the headings of IGN's 2021 walkthrough. The It Takes Two fandom wiki splits some of them into more sections, and chapter select may use those names. The build checks every section the wiki lists on a chapter page; it fails if a section has no card and is not named on one. The wiki lists sections only for The Shed and The Tree. The sections IGN merges into another level are named on that level's card and can be found in search: ${D.chapters.flatMap(c=>c.levels.filter(l=>(l.aka||[]).length).map(l=>esc(l.aka.join(' and '))+' on '+esc(l.name))).join('; ')}. No cached source lists the sections for the other five chapters, so their names follow IGN and were not cross-checked.</li>
+ <li><b>Prose is checked:</b> every number and every capitalised name in a step must appear in the cached page that step cites, and no 10-word run may be copied from it. Steps are checked for form too: one action each (no "and then", no chain of three verbs, no two actions joined by "and"), not too short to act on, and brackets that close. The build stops on any miss. The checks cannot tell whether a step reads the source correctly; that was done by hand on a sample.</li>
+ <li><b>Version:</b> ${esc(M.version&&M.version.title)} (Steam announcement, ${esc(M.version&&M.version.date)}). Released ${esc(M.release)} on Steam.</li>
+ <li><b>Rarity letters:</b> ${D.bands.map(b=>b.b+' = '+esc(b.label)).join('; ')}. Rated by Steam players' unlock data, not by an editor.</li>
+ <li><b>Not covered or not verified:</b> button prompts are given as the sources write them (Xbox/PlayStation) and were not checked on Switch or keyboard; the IGN walkthrough was last edited in ${esc((D.chapters.map(c=>c.updated).sort().pop()||'').slice(0,7))} and does not mention later patches; where sources disagreed the guide names both (list below) or leaves the detail out; story spoilers and collectible-free side activities are mostly skipped. There is no tier list of characters or builds in this game, so none is given.</li></ul></div>
+ ${(D.conflicts||[]).length?`<div class="sec"><h3>Where the sources disagree</h3></div><div class="card"><ul class="tips">${D.conflicts.map(c=>`<li>${tx(c)}</li>`).join('')}</ul>${srcLine(D.conflicts)}</div>`:''}
+ <div class="sec"><h3>Pages cited</h3></div><div class="tablewrap"><table><thead><tr><th>Source</th><th>Page date</th></tr></thead><tbody>${Object.entries(D.sources).map(([k,s])=>`<tr><td><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></td><td>${s.date?esc(s.date):'no page date; fetched '+esc(M.pulled)}</td></tr>`).join('')}</tbody></table></div>
+ <details class="pz" style="margin-top:14px"><summary>Fetch log: ${D.fetch_log.length} requests (all pulled ${esc(M.pulled)})<span class="c">show</span></summary><div class="tablewrap" style="margin:0 10px 10px"><table><tbody>${D.fetch_log.map(x=>`<tr><td style="word-break:break-all">${esc(x.url)}</td><td>${esc(x.at)}</td><td>${esc(x.status)}</td></tr>`).join('')}</tbody></table></div></details>
+ <p class="small muted" style="margin-top:16px">Fan-made guide, not affiliated with Hazelight Studios or Electronic Arts. Screenshots: IGN wiki; achievement icons and key art: Steam; character art: It Takes Two Wiki (fandom). Font: Grandstander (SIL Open Font License). Every picture's source is in assets/manifest.json.</p>`;};
+
+// ---------- search
+const IDX=[];
+D.chapters.forEach(c=>{IDX.push({t:c.name,k:'Chapter '+c.n,go:'chapter/'+c.id,img:c.img,x:c.abilities.map(a=>a.name).join(' ')});
+ c.levels.forEach(l=>{IDX.push({t:l.name,k:'Level · '+c.name,go:'level/'+c.id+'/'+l.id,img:l.img,x:l.answer.t});(l.aka||[]).forEach(a=>IDX.push({t:a,k:'Section · '+l.name+' card',go:'level/'+c.id+'/'+l.id,img:l.img,x:l.select?l.select.t:''}));l.puzzles.forEach(p=>IDX.push({t:p.title,k:'Puzzle · '+l.name,go:'level/'+c.id+'/'+l.id,x:p.steps.map(s=>s.t).join(' ')}));});
+ c.abilities.filter(a=>!a.basic).forEach(a=>IDX.push({t:a.name,k:(a.who==='cody'?'Cody':'May')+' ability · '+c.name,go:'chapter/'+c.id,x:a.does.t}));});
+D.bosses.forEach(b=>IDX.push({t:b.name,k:'Boss · '+chName(b.chapter),go:'boss/'+b.id,img:b.img,x:b.answer.t}));
+D.minigames.forEach(m=>IDX.push({t:m.name,k:'Minigame · '+chName(m.chapter),go:'minigame/'+m.id,img:m.img,x:m.rules.t}));
+D.achievements.forEach(a=>IDX.push({t:a.name,k:'Achievement',go:'achievement/'+a.api,img:a.img,x:a.desc+' '+(a.answer?a.answer.t:'')}));
+NAV.forEach(([g,l])=>l.forEach(([id,t])=>IDX.push({t,k:'Section',go:id,x:g})));
+const norm=s=>String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ');
+let hits=[],sel=0;
+function doSearch(q){const r=$('#res');q=norm(q).trim();if(!q){r.classList.remove('on');return;}
+ const words=q.split(' ');
+ hits=IDX.map(e=>{const t=norm(e.t),x=norm(e.x||'');let sc=0;if(t===q)sc=100;else if(t.startsWith(q))sc=60;else if(t.includes(q))sc=40;else if(words.every(w=>t.includes(w)||x.includes(w)))sc=10;return [sc,e];}).filter(a=>a[0]>0).sort((a,b)=>b[0]-a[0]||a[1].t.localeCompare(b[1].t)).slice(0,14).map(a=>a[1]);
+ sel=0;r.innerHTML=hits.length?hits.map((e,i)=>`<div class="${i===0?'sel':''}" data-i="${i}" role="option">${e.img?img(e.img):''}<span>${esc(e.t)}</span><i>${esc(e.k)}</i></div>`).join(''):'<div class="none">No match. Try a level, boss, minigame or achievement name.</div>';r.classList.add('on');}
+function goHit(e){if(!e)return;$('#res').classList.remove('on');$('#q').value='';$('#q').blur();closeSide();if(location.hash==='#'+e.go)render();else location.hash=e.go;}
+$('#q').addEventListener('input',e=>doSearch(e.target.value));
+$('#q').addEventListener('keydown',e=>{const r=$('#res');if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!hits.length)return;sel=(sel+(e.key==='ArrowDown'?1:hits.length-1))%hits.length;[...r.children].forEach((c,i)=>c.classList.toggle('sel',i===sel));}else if(e.key==='Enter'){e.preventDefault();goHit(hits[sel]);}else if(e.key==='Escape'){r.classList.remove('on');}});
+$('#res').addEventListener('mousedown',e=>{const d=e.target.closest('[data-i]');if(d){e.preventDefault();goHit(hits[+d.dataset.i]);}});
+document.addEventListener('click',e=>{if(!e.target.closest('.search'))$('#res').classList.remove('on');});
+
+// ---------- modal
+let lastFocus=null;
+function openModal(html,wide){lastFocus=document.activeElement;$('#mbody').innerHTML=html;$('#modal .box').classList.toggle('wide',!!wide);$('#modal').classList.add('on');$('#modal .box').scrollTop=0;$('#modal .x').focus();}
+function closeModal(){if(!$('#modal').classList.contains('on'))return;$('#modal').classList.remove('on');$('#mbody').innerHTML='';if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal'||e.target.closest('.x'))closeModal();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-mg],[data-vid]')){e.preventDefault();e.target.click();}});
+function playVideo(id,title){const yt=`https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;
+ // YouTube refuses to play an embed on a page opened from a file (Error 153), so offer the link instead
+ if(location.protocol==='file:'){openModal(`<h3 style="margin-right:34px">${esc(title)}</h3><p>YouTube does not play videos inside a guide opened as a file on your computer. Open it on YouTube instead, or open the guide from its web address to watch it here.</p><p><a class="ytbtn" href="${yt}" target="_blank" rel="noopener">Open on YouTube</a> <span class="muted small">(needs internet)</span></p>`,true);return;}
+ openModal(`<h3 style="margin-right:34px">${esc(title)}</h3><div style="position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><p class="small"><a href="${yt}" target="_blank" rel="noopener">Open on YouTube</a> <span class="muted">(needs internet)</span></p>`,true);}
+
+// ---------- clicks + routing
+document.addEventListener('click',e=>{
+ const v=e.target.closest('[data-vid]');if(v){playVideo(v.dataset.vid,v.dataset.title);return;}
+ const m=e.target.closest('[data-mg]');if(m){location.hash='minigame/'+m.dataset.mg;return;}
+ const b=e.target.closest('.tabs[data-set] button');if(b){const set=b.parentNode.dataset.set,val=b.dataset.v;
+  if(set==='BCH')BCH=val;else if(set==='MCH')MCH=val;else if(set==='AF')AF=val;render(false);}
+});
+document.addEventListener('change',e=>{const t=e.target.closest('[data-tick]');if(t){store.set(t.dataset.tick,t.checked);if(!$('#modal').classList.contains('on'))render(false);}});
+function closeSide(){$('#side').classList.remove('open');$('#menuBtn').setAttribute('aria-expanded','false');}
+$('#menuBtn').addEventListener('click',()=>{const o=$('#side').classList.toggle('open');$('#menuBtn').setAttribute('aria-expanded',String(o));});
+$('#nav').addEventListener('click',e=>{if(e.target.closest('a'))closeSide();});
+
+const MODALS={boss:[BO,bossModal,'bosses'],minigame:[MG,mgModal,'minigames'],achievement:[AC,null,'achievements']};
+function render(top=true){let h='';try{h=decodeURIComponent(location.hash.slice(1));}catch(e){h='';}h=h||'home';const parts=h.split('/'),r=parts[0],arg=parts[1],arg2=parts[2];
+ let page,cur,after=null;
+ if(r in MODALS&&Object.prototype.hasOwnProperty.call(MODALS,r)){const [map,fn,list]=MODALS[r];page=R[list];cur=list;const x=map[arg];
+  if(x&&fn)after=()=>openModal(fn(x));else if(x)after=()=>{const el=document.getElementById('a-'+x.api);if(el){el.scrollIntoView({block:'center'});const d=el.querySelector('details');if(d)d.open=true;}};}
+ else if(r==='level'){page=()=>R.chapter(arg);cur='chapter/'+arg;after=()=>{const el=document.getElementById('lv-'+arg2);if(el){el.scrollIntoView({block:'start'});el.querySelectorAll('details.pz')[0]&&(el.querySelectorAll('details.pz')[0].open=true);}};}
+ else if(r==='chapter'){page=()=>R.chapter(arg);cur='chapter/'+arg;}
+ else if(typeof R[r]==='function'&&Object.prototype.hasOwnProperty.call(R,r)){page=R[r];cur=r;}
+ else{page=R.home;cur='home';}
+ try{main.innerHTML=page(arg)+`<footer>${$('#checked').innerHTML}<br>Fan-made guide, not affiliated with Hazelight Studios or Electronic Arts · <a href="#sources">sources and method</a></footer>`;}
+ catch(err){main.innerHTML=`<p class="note red">This section failed to draw: ${esc(err.message)}. <a href="#home">Home</a></p>`;console.error(err);}
+ $('#nav').innerHTML=navHtml(cur);
+ if(top&&!after)window.scrollTo(0,0);
+ if(after){closeModal();after();}
+ const title=r==='chapter'&&CH[arg]?CH[arg].name:r==='level'&&LV[arg+'/'+arg2]?LV[arg+'/'+arg2].name:'';
+ document.title=(title?title+' · ':'')+'It Takes Two Guide';}
+window.addEventListener('hashchange',()=>{closeModal();render();});
+render();
+if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js').catch(()=>{});}
+})();
+</script>
+</body>
+</html>

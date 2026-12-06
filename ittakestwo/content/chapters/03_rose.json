@@ -1,0 +1,2556 @@
+{
+ "id": "rose",
+ "n": 3,
+ "name": "Rose's Room",
+ "intro": {
+  "t": "Rose's Room is a long chapter of toys: Cody changes size and May walks on yellow paths with space boots in Spaced Out, both glide on fidget spinners from Hopscotch, and in Dungeon Crawler Cody is an ice wizard and May a fire knight.",
+  "src": [
+   "fandom:Power_and_Abilities_Weapons",
+   "fandom:Cody",
+   "fandom:May"
+  ]
+ },
+ "abilities": [
+  {
+   "id": "size-change",
+   "who": "cody",
+   "name": "Size Change",
+   "does": {
+    "t": "In Spaced Out a belt lets you shrink with LT/L2 or grow with RT/R2: big, you move heavy things and press big buttons; small, you fit through small doors.",
+    "src": [
+     "ign:Rose_s_Room",
+     "fandom:Power_and_Abilities_Weapons"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Cody: if something looks squashable or is a huge button, grow and stand on it or ground pound it; that is often how May gets onto a platform.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Cody: at each robot, shrink all the way, go in through its side and push the battery while May pulls the lever on the front.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gravity-boots",
+   "who": "may",
+   "name": "Gravity Boots",
+   "does": {
+    "t": "In Spaced Out your space boots let you walk up walls and across ceilings, but only along the special yellow pathways.",
+    "src": [
+     "ign:Rose_s_Room",
+     "fandom:May",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "May: when you are stuck, look for a yellow path to climb while Cody looks for a small door.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "May: from the ceiling you can reach things Cody cannot, such as the fire door at the start that you pull up for him.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fidget-spinner-cody",
+   "who": "cody",
+   "name": "Fidget Spinner",
+   "does": {
+    "t": "From the chest at the top of the book staircase in Hopscotch, you wear a yellow fidget spinner: hold RT/R2 to launch up, then glide.",
+    "src": [
+     "ign:Rose_s_Room",
+     "fandom:Cody"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Cody: it slows your fall rather than letting you fly, so take off from bounce pads to gain height first.",
+     "src": [
+      "ign:Rose_s_Room",
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fidget-spinner-may",
+   "who": "may",
+   "name": "Fidget Spinner",
+   "does": {
+    "t": "From the same chest in Hopscotch, you wear a pink fidget spinner: hold RT/R2 to launch up, then glide short distances.",
+    "src": [
+     "ign:Rose_s_Room",
+     "fandom:May"
+    ]
+   },
+   "tips": [
+    {
+     "t": "May: use the bounce pads for height before you glide; the spinner keeps you up but does not climb.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ice-wizard",
+   "who": "cody",
+   "name": "Ice Wizard",
+   "does": {
+    "t": "In Dungeon Crawler wizard robes give you ice blasts, a long-range B/Circle attack, a short teleport with A/X through iron gates, and the power to freeze fire plumes.",
+    "src": [
+     "fandom:Cody",
+     "ign:Rose_s_Room",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Cody: teleport into cages and past gates to reach enemies and switches May cannot get to.",
+     "src": [
+      "ign:Rose_s_Room",
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Cody: freeze fire plumes so they turn into platforms you can both walk over.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Cody: build the bar in the corner with your three normal attacks, then press Y/Triangle for the special once it glows.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fire-knight",
+   "who": "may",
+   "name": "Fire Knight",
+   "does": {
+    "t": "In Dungeon Crawler a knight costume gives you a sword, flaming dashes (A/X) across gaps and bursts of fire.",
+    "src": [
+     "fandom:May",
+     "ign:Rose_s_Room",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "May: fire dash across gaps to reach buttons and enemies on the far side that Cody cannot reach.",
+     "src": [
+      "ign:Rose_s_Room",
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "May: fill the bar with your normal attacks, then press Y/Triangle for your special when it glows.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ground-pound-cody",
+   "who": "cody",
+   "name": "Ground Pound",
+   "does": {
+    "t": "Jump, then press B/Circle in the air to slam down: it breaks things, presses buttons and can bounce your partner up.",
+    "src": [
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Both: red buttons are usually meant to be ground pounded, and the other player tends to have a job close to them.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ground-pound-may",
+   "who": "may",
+   "name": "Ground Pound",
+   "does": {
+    "t": "Jump, then press B/Circle in the air to slam down on buttons, breakable things and seesaws.",
+    "src": [
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Both: when something blocks your way, look nearby for a button to ground pound; the two are usually linked.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wall-jump-cody",
+   "who": "cody",
+   "name": "Wall Jump",
+   "does": {
+    "t": "Jump at a wall and keep holding jump to stick to it for a moment, then jump off for extra height.",
+    "src": [
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Cody: you slide down slowly while stuck, so make your next jump quickly.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wall-jump-may",
+   "who": "may",
+   "name": "Wall Jump",
+   "does": {
+    "t": "Jump at a wall and hold jump to cling to it, then kick off to climb higher.",
+    "src": [
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "May: for double jumps, wait until the first jump peaks before pressing A/X again.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ship-wheel-cody",
+   "who": "cody",
+   "name": "Ship Wheel and Cannon",
+   "does": {
+    "t": "In Pirates Ahoy you run one paddle wheel of the pirate ship and the cannon on your side, fired with RT/R2.",
+    "src": [
+     "ign:Tips_and_Tricks",
+     "ign:Rose_s_Room"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Both: push the left stick the same way as your partner to go forward, turn or reverse.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ship-wheel-may",
+   "who": "may",
+   "name": "Ship Wheel and Cannon",
+   "does": {
+    "t": "In Pirates Ahoy you run the other paddle wheel and the cannon on your side, fired with RT/R2.",
+    "src": [
+     "ign:Tips_and_Tricks",
+     "ign:Rose_s_Room"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Both: point the ship at a target and get fairly close before you fire.",
+     "src": [
+      "ign:Tips_and_Tricks",
+      "ign:Rose_s_Room"
+     ]
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "id": "pillow-fort",
+   "name": "Pillow Fort",
+   "answer": {
+    "t": "A short, quiet level: grab Tank Brothers early, then solve the puzzles on the TV, which end in Moon Baboon's counterhack.",
+    "src": [
+     "ign:Tips_and_Tricks",
+     "ign:Rose_s_Room"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "ground-pound-cody",
+     "wall-jump-cody"
+    ],
+    "may": [
+     "ground-pound-may",
+     "wall-jump-may"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to solve the TV hacking puzzles",
+     "steps": [
+      {
+       "t": "Both: in the large room, use the joysticks in front of the TV.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: change the two words until they spell Override.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: line up the two bars so a single unbroken line runs from left to right.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: put the smaller figure in the open slot on the left and the taller one in the slot on the right.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: move the two lines so the face on the right is smiling.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: mash Y/Triangle at the end; you cannot win this part, and the counterhack starts a cutscene.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to find the A Way Out easter egg",
+     "steps": [
+      {
+       "t": "Both: go around the corner past the constellation globe.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: take the path that leads up rather than the one straight ahead.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: ground pound the circle in front of the two action figures to hear their lines.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: listen for a tambourine soon after the start; the first minigame floats above the first pillows you can climb.",
+     "src": [
+      "ign:Rose_s_Room",
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Both: lava lamps and constellation globes are just for fun, so skip them if you are in a hurry.",
+     "src": [
+      "ign:Rose_s_Room",
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": [
+    "tank-brothers"
+   ]
+  },
+  {
+   "id": "spaced-out",
+   "name": "Spaced Out",
+   "answer": {
+    "t": "Use Cody's size change and May's gravity boots to power the robot in each of the six portals (two sets of three), then beat Moon Baboon.",
+    "src": [
+     "ign:Tips_and_Tricks",
+     "ign:Rose_s_Room"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "size-change",
+     "ground-pound-cody",
+     "wall-jump-cody"
+    ],
+    "may": [
+     "gravity-boots",
+     "ground-pound-may",
+     "wall-jump-may"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to clear the Green Portal",
+     "steps": [
+      {
+       "t": "May: at the top of the first climb, take the yellow path on the left onto the ceiling.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: pull your levers at the lasers so your platforms move.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: jump over the lasers.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: ground pound the first accordion.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: stand on the second accordion, the one farthest right.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: jump across from the first accordion to the second one.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: ground pound the second accordion so it lifts Cody high enough to reach the third.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: jump over to the third accordion.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: ground pound the third accordion so May can move on.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: crouch to keep moving right.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: shrink to keep moving right.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: ground pound opposite ends of the wooden seesaw at the same moment to swap places.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: grow to full size.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: turn the big wheel to charge the spring under May on the red platform in the top right.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: when the spring is released with B/Circle, move right to catch the ceiling and miss the fire.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: hold the grappling hook.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: walk right to drag May, hooked to you, to the next hook.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to clear the Red Portal",
+     "steps": [
+      {
+       "t": "Cody: grow to full size.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: push the hanging red planet, with May standing on it, toward the planet above the half-planet.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: jump to the second planet; Cody pushes it until you can reach the tower.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: follow the yellow path to the blue side.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: ground pound the red buttons from the bottom up.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: jump up the blue rectangles on the star wall as each one sticks out.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to clear the Purple Portal",
+     "steps": [
+      {
+       "t": "Both: climb onto the first Tesla ball.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: roll the ball to the other side.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: bounce on the purple pads onto the second ball while Cody grows and pushes it to the wall.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: hop off the ball onto the wall top.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: hit the switch.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: climb back on once Cody pushes the ball through.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: drag the see-through cube down for Cody; he shrinks so you can lift him to the robot.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to clear the Grey Portal",
+     "steps": [
+      {
+       "t": "Cody: shrink to the smallest size.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: go through the small door in the orange and red platform to get inside the ball.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: grab the handle behind the ball.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: line the ball up with the clear path.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: lower the walls with LT/L2.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: fire Cody off with RT/R2.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: watching Cody's screen, toggle the walls as they come up while he steers into the hole at the end.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: use the umbrella to carry May to the anti-gravity square right above where she stood.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: go to the big white button on the left pillar to turn off the lasers so Cody can wall jump up.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to clear the Orange Portal",
+     "steps": [
+      {
+       "t": "Cody: grow to full size.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: ground pound one end of the seesaw to fling May onto the springy platform.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: ground pound from the spring onto the seesaw while normal-sized Cody sits on the other end.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: grow on the spring to lower it for May.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: shrink fully to lift you both; May steps off first.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to power the robot in the Grey Portal With the Cube Above It",
+     "steps": [
+      {
+       "t": "Both: carry each lightning bolt to the chain and set it just left of the last charged one, until it reaches the metal circle left of the robot.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: for the first bolt, shrink.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: enter the spaceship down the mattress path.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: dodge the lasers inside.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: ground pound the red button.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Either: for the second bolt, jump to each of the three switching cubes only once it has flipped to the right.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: for the third bolt, walk the path only you can use to the dome.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: grow to full size by the robot.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: ground pound the red button by the robot to open the dome.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: for the fourth bolt, shrink on the left end of the seesaw behind the robot while May stands on the right.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: take the rocket behind the red door.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: for the fifth bolt, grow to full size on the left end so May is lifted to the platform with the bolt.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: for the last bolt, ride the rail right of the first bolt's spot, grappling to the hooks on the way.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: shrink to get inside the powered robot.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: push the battery while May pulls the lever.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: after each set of three portals, spin the two yellow wheels until the stars above them fill up.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    },
+    {
+     "t": "Orange Portal: each hook you grab unlocks the next one for your partner, so take turns across the gap.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    },
+    {
+     "t": "Control room: one of you stands on a circle above a red pipe to hold it while the other ground pounds the big button to turn the next pipe into place.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    }
+   ],
+   "boss": "moon-baboon",
+   "minigames": [
+    "spacewalk",
+    "laser-tennis"
+   ]
+  },
+  {
+   "id": "hopscotch",
+   "name": "Hopscotch",
+   "answer": {
+    "t": "A chain of co-op puzzles with no single gimmick: watch colours and numbers, and expect one player to clear the way for the other.",
+    "src": [
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "fidget-spinner-cody",
+     "ground-pound-cody",
+     "wall-jump-cody"
+    ],
+    "may": [
+     "fidget-spinner-may",
+     "ground-pound-may",
+     "wall-jump-may"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to cross the number and colour walls",
+     "steps": [
+      {
+       "t": "Both: pick roles; the wall player stays behind, the bridge player crosses.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Wall player: stand on the 8 block in front of the wall of 5 blocks to bring out a bridge of eights.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Bridge player: cross the bridge of eights.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Bridge player: stand on a green 5 block to open a path for the wall player.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Bridge player: ground pound the yellow, green and blue buttons to flatten the matching walls for the wall player.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Wall player: at the far end, stand on a blue block to open a path for the bridge player.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Bridge player: cross over on the new path.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Bridge player: stand on a green block so the wall player can cross to you.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: on the spinning number blocks, ones turn first, then twos and so on, so never jump to the number about to turn.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to guide each other along the animal rails",
+     "steps": [
+      {
+       "t": "Square player: stay on the four animal squares (pig, bear, mouse, horse) while your partner, the rider, takes the left rail.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Square player: jump onto the animal shown on each block in the rider's way to move it aside.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Rider: if a block shows an animal that has no square, press RB/R1 to switch rails.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: swap roles at the end, where four more squares let the first rider guide the other along the right rail.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to finish the homework and maze rooms",
+     "steps": [
+      {
+       "t": "Both: for the math challenge, stand on the two numbers that add up to the one after the equals sign.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: for the memory challenge, note where each fruit is before the cards turn over.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: match the fruit pairs.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: for the drawing challenge, drag the pencil through the numbers in order.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: in the mouse room, walk to the far side.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: use the two red buttons there to get a top-down view.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: walk around each maze to tilt it until the cheese ball rolls to the goal.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: go back to the mouse.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: ground pound the button next to the mouse so it pulls the door down.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to use the whoopee cushions and hooks",
+     "steps": [
+      {
+       "t": "One player: stand on the cushion nearest the entrance while the other ground pounds the yellow button behind it.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Launched player: grab the grapple on the finger; while you hang on it, the ledge in the middle turns.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Launched player: drop onto the empty cushion just before your partner ground pounds its button, to be flung to the middle hook.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: ride that hook over.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: use the two yellow buttons there to do the same for the other player.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: on the 1, 2, 3 blocks, jump to each next number together.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    },
+    {
+     "t": "Both: once you have the spinners, glide to the wheels on the red, purple and yellow pipes in turn to shut off the ball pit waterfall.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    },
+    {
+     "t": "Both: in the kaleidoscope, copy the odd line of hexagons you see on the walls onto the floor.",
+     "src": [
+      "ign:Rose_s_Room",
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": [
+    "rodeo",
+    "feed-the-reptile",
+    "batting-team"
+   ]
+  },
+  {
+   "id": "train-station",
+   "name": "Train Station",
+   "answer": {
+    "t": "Move the barrier in front of the train cart by filling the circle with three dolls and putting the conductor inside the door that opens.",
+    "src": [
+     "ign:Tips_and_Tricks",
+     "ign:Rose_s_Room"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "wall-jump-cody"
+    ],
+    "may": [
+     "wall-jump-may"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to move the barrier",
+     "steps": [
+      {
+       "t": "Both: take the doll from the roof close to the circle.",
+       "src": [
+        "ign:Rose_s_Room",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "Both: put that doll in the outlet nearest the train.",
+       "src": [
+        "ign:Rose_s_Room",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "Both: take the doll from the high roof behind the train.",
+       "src": [
+        "ign:Rose_s_Room",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "Both: put that doll in the outlet opposite the first.",
+       "src": [
+        "ign:Rose_s_Room",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "Both: put the construction worker doll on the gear beside the circle to open the small door.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: fetch the conductor from the far right corner, looking forward from the cart.",
+       "src": [
+        "ign:Rose_s_Room",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "Both: place the conductor in the open doorway to lift the barrier.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: mash Y/Triangle on the train cart to ride it to the end of the tracks.",
+       "src": [
+        "ign:Rose_s_Room",
+        "ign:Tips_and_Tricks"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: split up to grab the dolls, but the gear doll must go in before the conductor has anywhere to go.",
+     "src": [
+      "ign:Rose_s_Room",
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": []
+  },
+  {
+   "id": "dino-land",
+   "name": "Dino Land",
+   "answer": {
+    "t": "One player bites and moves blocks with the green dinosaur while the other rides the red one and tail-slams pads to flip the path.",
+    "src": [
+     "ign:Tips_and_Tricks",
+     "ign:Rose_s_Room"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "ground-pound-cody",
+     "wall-jump-cody"
+    ],
+    "may": [
+     "ground-pound-may",
+     "wall-jump-may"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to get the red dinosaur along the track",
+     "steps": [
+      {
+       "t": "Cody (green dinosaur): learn the controls: Y/Triangle bites, RT/R2 raises, LT/L2 lowers and the left stick moves sideways.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody (green dinosaur): bite the first block on the outer path, with the red dinosaur on it, and lower it so May can climb on.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May (red dinosaur): press A/X on marked blocks to tail-slam them, which flips the path ahead.",
+       "src": [
+        "ign:Rose_s_Room",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "Cody (green dinosaur): bite each handle a flip reveals and hold the obstacle up while May's dinosaur passes under or onto your platform.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody (green dinosaur): at the two-block obstacle, hold a handle on the right so both blocks right of May match before her dinosaur attacks.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May (red dinosaur): keep attacking until both blocks to your right show handles.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: ride up on the green dinosaur's platform.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to get May across the spikes",
+     "steps": [
+      {
+       "t": "Cody (green dinosaur): lift the first platform above the spikes so May can jump on.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: jump to the wall and cling to it while Cody's dinosaur moves the next block under you.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody (green dinosaur): bite the wall near the green wall that only moves up and down.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: jump from the green wall to the wall Cody is holding; Cody lifts it so you can clear the spikes.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: press Y/Triangle at the top to hit the meteor.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Cody (green dinosaur): bite the red dinosaur once for the Snackosaurus achievement.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": []
+  },
+  {
+   "id": "pirates-ahoy",
+   "name": "Pirates Ahoy",
+   "answer": {
+    "t": "Steer the pirate ship together and sink everything on the way to the Giant Octopus.",
+    "src": [
+     "ign:Rose_s_Room",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "ship-wheel-cody"
+    ],
+    "may": [
+     "ship-wheel-may"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to sail and fight with the ship",
+     "steps": [
+      {
+       "t": "Both: push the left stick forward together to move; both turn it to turn and both pull back to reverse.",
+       "src": [
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "Both: face a target and get fairly close before firing with RT/R2.",
+       "src": [
+        "ign:Rose_s_Room",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "Both: steer off red targets on the deck and water, since they mark incoming cannonballs.",
+       "src": [
+        "ign:Rose_s_Room",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "Both: shoot boxes of firecrackers to hurt everything nearby and to get past the gate.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: sink the three moving pirate ships, shooting tentacles as they come out of the water.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: talk through turns; the ship only goes where you both push.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ],
+   "boss": "giant-octopus",
+   "minigames": []
+  },
+  {
+   "id": "the-greatest-show",
+   "name": "The Greatest Show",
+   "answer": {
+    "t": "Carry a metal ball across the circus; usually one player works a red button while the other moves the ball.",
+    "src": [
+     "ign:Tips_and_Tricks",
+     "ign:Rose_s_Room"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "ground-pound-cody",
+     "wall-jump-cody"
+    ],
+    "may": [
+     "ground-pound-may",
+     "wall-jump-may"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to move the ball over the ramp and cage wheels",
+     "steps": [
+      {
+       "t": "Both: push the movable ramp close to the button.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "One player: ground pound the button to drop the ball.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Run to one side of the ramp.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: move the ramp, with the ball on it, to the hoop on the right.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: ground pound the button on the right to open the door.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Wheel player: run in the yellow cage wheel to slide the red tip right to catch the ball, then back left to tip it out.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Button player: run to the second cage wheel to catch the ball.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Turn it left to pass it on.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: ground pound the red button on the left when the ball reaches the end.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to hit the cannon target and ride the unicycle",
+     "steps": [
+      {
+       "t": "One player: get in the cannon.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Same player: aim at the target in the far wall, not the balloons.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Other player: press Y/Triangle to fire your partner.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: cross on the ferris wheel.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: ground pound the next red button.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Bottom rider: push the right stick left or right to move along the rope.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Balance the unicycle with the left stick: press left if it tips back, right if it tips forward.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to pass the ball on the trapezes",
+     "steps": [
+      {
+       "t": "One player: hang on the trapeze while the other ground pounds the red button beside it.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Trapeze player: press Y/Triangle to grab the ball that drops below you.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Other player: jump across the balloons.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Other player: grab the far trapeze.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Ball holder: swing in time with your partner.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Ball holder: press RT/R2 to throw when you are closest.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Catcher: press RT/R2 again to send the ball into the blue funnel on the right.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: carry the next ball over the balloons and load it into the slingshot.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: pull back on the left stick to fire the slingshot at the balloon; popping it drops the bridge.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: red buttons get ground pounded and yellow things are usually part of the puzzle.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": []
+  },
+  {
+   "id": "once-upon-a-time",
+   "name": "Once Upon a Time",
+   "answer": {
+    "t": "A relaxed level with Birdstar and two achievements; to move on, use a crane to smash the castle gates with a bowling ball.",
+    "src": [
+     "ign:Tips_and_Tricks",
+     "ign:Rose_s_Room"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "ground-pound-cody",
+     "wall-jump-cody"
+    ],
+    "may": [
+     "ground-pound-may",
+     "wall-jump-may"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to break the castle gates",
+     "steps": [
+      {
+       "t": "Both: jump onto the drum below the crane.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: grapple onto the wire.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: swing to the train station on the right.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: jump across to the crane.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "One player: grab the bar outside the crane.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Same player: turn the bar with the left stick.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Other player: get into the crane.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Other player: move the hanging part up and down with the left stick.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: lower the crane's hanging part onto the bowling ball to pick it up.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: turn the crane all the way left to smash the towers.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: jump on the ball in front of the gates.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: swing the ball until the gates break.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: wait by the tracks and press Y/Triangle on the passing train for On Rails Experience.",
+     "src": [
+      "ign:Rose_s_Room",
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Both: jump into the grinders on the back of the printer near the easels for an achievement.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": [
+    "birdstar"
+   ]
+  },
+  {
+   "id": "dungeon-crawler",
+   "name": "Dungeon Crawler",
+   "answer": {
+    "t": "A top-down action RPG: Cody teleports and freezes fire, May fire-dashes over gaps, and you finish by escaping a doll and dropping a troll into lava.",
+    "src": [
+     "ign:Rose_s_Room",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "ice-wizard"
+    ],
+    "may": [
+     "fire-knight"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to open the gates and cross the fire",
+     "steps": [
+      {
+       "t": "Cody: teleport with A/X past the gate.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: stand on the small square so May's door opens.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: fire dash with A/X over the gap.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: step on the button to make a fire plume.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: freeze the plume.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: walk across the frozen plume.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: teleport through the next gate.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Cody: stand on the yellow square.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "May: dash over the bridge it raises before it drops.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to beat the knight mini-boss",
+     "steps": [
+      {
+       "t": "Both: get out of any lane marked with three purple lines before the orbs fly down it.",
+       "src": [
+        "ign:Rose_s_Room",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "If it crosses the gap on the left, May: fire dash over to it while Cody uses his long-range B/Circle attack.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "If it goes into the cage on the right, Cody: teleport in and attack it.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: spend your specials on it with Y/Triangle when your bars glow.",
+       "src": [
+        "ign:Tips_and_Tricks"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to escape the doll and beat the troll",
+     "steps": [
+      {
+       "t": "Both: stand on the two yellow squares to start the chase.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: run left, breaking gates and doors, to the four wooden pillars and destroy them.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: stand in front of the wall where a chain is fixed so the troll charges into it.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: repeat for all four chains to open the fire pit.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: make the troll charge at you across the pit.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: attack its two hands as it clings to the edge to knock it into the fire.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: if you lose yourselves, Cody has a blue circle around him and May a green one.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Both: get behind shielded enemies to damage them.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Both: at the spinning pillar of knives, follow it and wait in a corner until the way is clear.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    }
+   ],
+   "boss": "king-and-queen",
+   "minigames": []
+  },
+  {
+   "id": "the-queen",
+   "name": "The Queen",
+   "answer": {
+    "t": "Catch Cutie with the cardboard claw machine, then mash Y/Triangle to pull her free and throw her off.",
+    "src": [
+     "ign:Rose_s_Room",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "ground-pound-cody",
+     "wall-jump-cody"
+    ],
+    "may": [
+     "ground-pound-may",
+     "wall-jump-may"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to catch Cutie",
+     "steps": [
+      {
+       "t": "Both: go up the stairs to the cardboard claw machine.",
+       "src": [
+        "ign:Rose_s_Room",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "Both: move the claw over Cutie with the arrows.",
+       "src": [
+        "ign:Rose_s_Room",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "Both: ground pound the button between the arrows to drop the claw.",
+       "src": [
+        "ign:Rose_s_Room",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "Both: run to the chute where she gets stuck.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: mash Y/Triangle to pull her down.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      },
+      {
+       "t": "Both: keep mashing Y/Triangle until she is dragged to the edge and thrown off.",
+       "src": [
+        "ign:Rose_s_Room"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: after the claw machine you only mash Y/Triangle, so keep your thumbs ready.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": []
+  }
+ ],
+ "bosses": [
+  {
+   "id": "moon-baboon",
+   "name": "Moon Baboon",
+   "level": "spaced-out",
+   "answer": {
+    "t": "Turn his weapons on him: lead his laser into an orb pillar, ride his fallen missiles into him, then Cody ejects him and you shoot him down from the UFO.",
+    "src": [
+     "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "phases": [
+    {
+     "title": "Phase 1: Send the laser back",
+     "steps": [
+      {
+       "t": "Free player: stand on a bluish-white button at the edge to raise a pillar with an orb.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Chased player: run behind the pillar so the laser hits the orb.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: if the pillar rises very high, walk up the yellow path behind it so the laser points up at the orb.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: jump the lasers circling the centre.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: keep out of the red circles where grenades land.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: when he lands after losing a third of his health, grow to full size.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: mash Y/Triangle on the UFO to lift it.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: run under the lifted UFO.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: tap Y/Triangle on the laser to tear it off.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phase 2: Ride his missiles",
+     "steps": [
+      {
+       "t": "Both: dash again and again to shake off the homing missiles.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Either: when a missile stops and falls, press Y/Triangle on it to ride it.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Missile rider: steer it into Moon Baboon, keeping in mind the controls are inverted.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: repeat until the second third of his health is gone.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phase 3: Eject him and shoot him down",
+     "steps": [
+      {
+       "t": "Cody: jump on the open hatch of the crashed UFO.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: shrink to get in.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: climb past the platforms, lasers and swirling tunnels.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: when the power cuts out, go up the electrified wall.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: ground pound the big eject button at the top.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: meanwhile just survive the roaming lasers, grenades and UFO slams.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: fly the UFO toward the arrow on Cody's radar.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: put your target on the baboon shape on the radar.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: shoot with RT/R2; three hits end the fight.",
+       "src": [
+        "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: talk about who is being chased, so the other heads for a pillar button straight away.",
+     "src": [
+      "ign:How_to_Beat_the_Moon_Baboon___Boss_Guide_and_Tips"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giant-octopus",
+   "name": "Giant Octopus",
+   "level": "pirates-ahoy",
+   "answer": {
+    "t": "Tentacles are what hurt the ship, so shoot them first, then the face; in the whirlpool, shoot the rubber ducks.",
+    "src": [
+     "ign:How_to_Beat_the_Giant_Octopus___Boss_Guide_and_Tips"
+    ]
+   },
+   "phases": [
+    {
+     "title": "Phase 1: Face and tentacles",
+     "steps": [
+      {
+       "t": "Both: fire at the Giant Octopus' face right away.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Octopus___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: shoot down any tentacle that rises.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Octopus___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: turn back to the face.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Octopus___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: expect the tentacles to switch sides each time; shoot the right one, hit the face as you turn.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Octopus___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: shoot the left one.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Octopus___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phase 2: The whirlpool",
+     "steps": [
+      {
+       "t": "Both: spin the ship to face each explosive rubber duck a tentacle sends.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Octopus___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: shoot every duck until none are left.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Octopus___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phase 3: Many tentacles",
+     "steps": [
+      {
+       "t": "Both: ignore the small octopus; its cannonballs never hit the ship.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Octopus___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: destroy all the tentacles that come up together.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Octopus___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: shoot the head during the few seconds before new tentacles appear.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Octopus___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: repeat until the octopus goes down.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Octopus___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: the ship only hits what it faces, so line up before you fire.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "king-and-queen",
+   "name": "King and Queen",
+   "level": "dungeon-crawler",
+   "answer": {
+    "t": "Attack the King and Queen to drain the red bar, and keep out of the attack zones of the other chess pieces.",
+    "src": [
+     "ign:How_to_Beat_the_King_and_Queen___Boss_Guide_and_Tips"
+    ]
+   },
+   "phases": [
+    {
+     "title": "The King and Queen",
+     "steps": [
+      {
+       "t": "Both: hit the King and Queen with any attacks you have; they own the red health bar.",
+       "src": [
+        "ign:How_to_Beat_the_King_and_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: keep off the square they are about to jump onto.",
+       "src": [
+        "ign:How_to_Beat_the_King_and_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: use your specials on them when your bars glow.",
+       "src": [
+        "ign:Tips_and_Tricks"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "The other pieces",
+     "steps": [
+      {
+       "t": "Knights: stand in a row of squares the horses are not in; both they and their black trails hurt.",
+       "src": [
+        "ign:How_to_Beat_the_King_and_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Bishops: leave the X that spreads from the tall, slim piece when it charges.",
+       "src": [
+        "ign:How_to_Beat_the_King_and_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Pawns: step out of the square of electricity around the smallest pieces.",
+       "src": [
+        "ign:How_to_Beat_the_King_and_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: destroy pieces you can reach, otherwise dodge them and go back to the King and Queen.",
+       "src": [
+        "ign:How_to_Beat_the_King_and_Queen___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: IGN notes the fight is easier if you know how the pieces move in real chess.",
+     "src": [
+      "ign:How_to_Beat_the_King_and_Queen___Boss_Guide_and_Tips"
+     ]
+    }
+   ]
+  }
+ ],
+ "minigames": [
+  {
+   "id": "tank-brothers",
+   "name": "Tank Brothers",
+   "level": "pillow-fort",
+   "where": [
+    {
+     "t": "Both: walk forward from the start of Pillow Fort.",
+     "src": [
+      "ign:Rose_s_Room",
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Both: jump up the first pillows you can climb.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    },
+    {
+     "t": "Both: use the handhelds on the floor under the tambourine.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "You each drive a tank: move with the right stick, aim with the white circle that shows where a shot lands, and fire with RT/R2; three direct hits win.",
+    "src": [
+     "ign:Rose_s_Room",
+     "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+    ]
+   },
+   "win": [
+    {
+     "t": "Land three direct hits on your partner before they land three on you.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spacewalk",
+   "name": "Spacewalk",
+   "level": "spaced-out",
+   "where": [
+    {
+     "t": "Both: power up the first robot so the tube behind it carries you.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Both: float up and look for an opening below the first layer of portals; if you see portals, you went too high.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Both: go through the portal in that opening.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Both: press Y/Triangle on the small squares next to the tambourine.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Jump onto floating squares to claim them for a point each; the most points after 60 seconds wins.",
+    "src": [
+     "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+    ]
+   },
+   "win": [
+    {
+     "t": "Land on squares your partner has claimed to take their points.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "laser-tennis",
+   "name": "Laser Tennis",
+   "level": "spaced-out",
+   "where": [
+    {
+     "t": "Both: after the first three portals, float up the tube.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Both: halfway to the next portals, go into the opening and through its portal.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Both: use the machine ahead to start.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Step on lit squares to send lasers to your partner's side and jump the ones sent at you; whoever's health bar runs out first loses.",
+    "src": [
+     "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+    ]
+   },
+   "win": [
+    {
+     "t": "Step on as many lit squares as you can to swamp your partner's side.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Jump every laser that comes your way.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rodeo",
+   "name": "Rodeo",
+   "level": "hopscotch",
+   "where": [
+    {
+     "t": "Both: at the start of Hopscotch, jump over the blocks into the area with the road mat.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them",
+      "ign:Rose_s_Room"
+     ]
+    },
+    {
+     "t": "Both: look left for the cowboy hat.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    },
+    {
+     "t": "Both: jump up to the hat.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    },
+    {
+     "t": "Both: press Y/Triangle at the two bulls.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Press the button shown above your head as the big yellow ring closes on the white one; three misses throw you off, and the first rider off loses.",
+    "src": [
+     "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+    ]
+   },
+   "win": [
+    {
+     "t": "A green button means good timing; a red one is a strike.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feed-the-reptile",
+   "name": "Feed the Reptile",
+   "level": "hopscotch",
+   "where": [
+    {
+     "t": "Both: finish the animal rails to reach the room with a single cow square.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them",
+      "ign:Rose_s_Room"
+     ]
+    },
+    {
+     "t": "Both: skip the yellow bounce pads and follow the green floor to the reptile heads on the wall.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Both: press Y/Triangle at the shooters next to the tambourine.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Press Y/Triangle to pick up a ball, aim with the sticks and throw it into a reptile's mouth with RT/R2; most points in 30 seconds wins.",
+    "src": [
+     "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+    ]
+   },
+   "win": [
+    {
+     "t": "Keep picking up and throwing; every ball in a mouth scores.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "batting-team",
+   "name": "Batting Team",
+   "level": "hopscotch",
+   "where": [
+    {
+     "t": "Both: turn the two pipe wheels to stop the ball pit waterfall.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    },
+    {
+     "t": "Both: take the brick path.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    },
+    {
+     "t": "Both: pass the etch-a-sketch and keep jumping along the floating blocks.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Both: press Y/Triangle at your batter on the baseball toy on the right.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Press Y/Triangle as your ball passes your batter to hit it around the ring; most points after 60 seconds wins.",
+    "src": [
+     "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+    ]
+   },
+   "win": [
+    {
+     "t": "Hit the ball again each time it comes back around.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "birdstar",
+   "name": "Birdstar",
+   "level": "once-upon-a-time",
+   "where": [
+    {
+     "t": "Both: go under the drawbridge into the castle plaza.",
+     "src": [
+      "ign:Rose_s_Room",
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Both: head to the big CRT TV on the left.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    },
+    {
+     "t": "Both: use the blue and red figures in front of it.",
+     "src": [
+      "ign:Rose_s_Room"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Like Guitar Hero: press each falling button as it lines up with the circle at the bottom; most points after 60 seconds wins.",
+    "src": [
+     "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+    ]
+   },
+   "win": [
+    {
+     "t": "Watch the circle and press only when an icon is on it.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ]
+  }
+ ]
+}

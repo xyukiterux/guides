@@ -1,0 +1,1520 @@
+{
+ "id": "shed",
+ "n": 1,
+ "name": "The Shed",
+ "intro": {
+  "t": "The Shed is the first chapter: you chase runaway plugs, climb past an angry Vacuum, then fight a Toolbox. In The Depths, Cody gets nails to throw and May gets a hammer.",
+  "src": [
+   "ign:The_Shed",
+   "fandom:The_Shed"
+  ]
+ },
+ "abilities": [
+  {
+   "id": "nails",
+   "who": "cody",
+   "name": "Nails",
+   "does": {
+    "t": "Throw a nail into yellow wood or circles to hold things in place, hit switches or give May a swing point; you carry up to three and can call them back.",
+    "src": [
+     "fandom:Power_and_Abilities_Weapons",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Aim with LT/L2 and throw with RT/R2.",
+     "src": [
+      "ign:The_Shed"
+     ]
+    },
+    {
+     "t": "To recall a single nail, aim at it and press Y/Triangle; the 2D climb in The Depths depends on this.",
+     "src": [
+      "ign:The_Shed"
+     ]
+    },
+    {
+     "t": "IGN suggests the player with better aim plays Cody in this chapter.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hammer",
+   "who": "may",
+   "name": "Hammer",
+   "does": {
+    "t": "Use the Hammerhead to smash glass bottles, hit yellow buttons and circles, and hook onto Cody's nails to swing.",
+    "src": [
+     "fandom:Power_and_Abilities_Weapons",
+     "fandom:Hammerhead",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Press the right trigger to swing the hammer at something.",
+     "src": [
+      "ign:The_Shed"
+     ]
+    },
+    {
+     "t": "When you hang from a nail you swing back and forth; double jump off to reach the next spot.",
+     "src": [
+      "ign:The_Shed"
+     ]
+    },
+    {
+     "t": "IGN suggests the stronger platformer plays May in this chapter.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cody-ground-pound",
+   "who": "cody",
+   "name": "Ground Pound",
+   "does": {
+    "t": "Jump, then press B/Circle in the air to slam down; it breaks glass and presses red buttons.",
+    "src": [
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "If you see a red button, ground pound it.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "When there are two red buttons, land your ground pound at the same moment as May.",
+     "src": [
+      "ign:The_Shed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "may-ground-pound",
+   "who": "may",
+   "name": "Ground Pound",
+   "does": {
+    "t": "Jump, then press B/Circle in the air to slam down; it breaks glass and presses red buttons.",
+    "src": [
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "If something looks like it would break under a ground pound, try it.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "When there are two red buttons, land your ground pound at the same moment as Cody.",
+     "src": [
+      "ign:The_Shed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cody-dash",
+   "who": "cody",
+   "name": "Double Jump and Dash",
+   "does": {
+    "t": "Press A/X twice to double jump, and press X/Square in the air to dash further.",
+    "src": [
+     "ign:The_Shed"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Wait until the first jump peaks before pressing jump again; many gaps need that timing.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "may-dash",
+   "who": "may",
+   "name": "Double Jump and Dash",
+   "does": {
+    "t": "Press A/X twice to double jump, and press X/Square in the air to dash further.",
+    "src": [
+     "ign:The_Shed"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Wait until the first jump peaks before pressing jump again; many gaps need that timing.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cody-wall-jump",
+   "who": "cody",
+   "name": "Wall Jump",
+   "does": {
+    "t": "Jump at a wall and keep holding jump to stick to it, then jump between facing walls to climb.",
+    "src": [
+     "ign:Tips_and_Tricks",
+     "ign:The_Shed"
+    ]
+   },
+   "tips": [
+    {
+     "t": "You slowly slide down while stuck, so make your next jump quickly.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "may-wall-jump",
+   "who": "may",
+   "name": "Wall Jump",
+   "does": {
+    "t": "Jump at a wall and keep holding jump to stick to it, then jump between facing walls to climb.",
+    "src": [
+     "ign:Tips_and_Tricks",
+     "ign:The_Shed"
+    ]
+   },
+   "tips": [
+    {
+     "t": "You slowly slide down while stuck, so make your next jump quickly.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "id": "wake-up-call",
+   "name": "Wake-Up Call",
+   "answer": {
+    "t": "Plug three plugs into the generator; the third one runs away, so you chase it through a course that teaches every basic move.",
+    "src": [
+     "ign:The_Shed"
+    ]
+   },
+   "aka": [
+    "Intro"
+   ],
+   "select": {
+    "t": "The fandom wiki lists a short Intro section before Wake-up Call. IGN starts at Wake-Up Call, so if chapter select shows Intro, start on this card.",
+    "src": [
+     "fandom:The_Shed",
+     "ign:The_Shed"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "cody-ground-pound",
+     "cody-dash",
+     "cody-wall-jump"
+    ],
+    "may": [
+     "may-ground-pound",
+     "may-dash",
+     "may-wall-jump"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to catch the third plug",
+     "steps": [
+      {
+       "t": "Both: jump up to the lever left of the generator.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: press Y/Triangle to pull the lever down.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: grab the two plugs left of the generator with Y/Triangle.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: carry each plug to the generator to plug it in.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: climb up above where those plugs were to find the third one.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: when a glass jar traps the plug, jump on top of the jar.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: ground pound the jar to break it.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: follow the plug up the wall by jumping back and forth between the two walls with A/X.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to get past the saw, the door and the tunnel",
+     "steps": [
+      {
+       "t": "Both: jump off the saw and double jump to the hanging toolbox.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: jump up together to pull down the door ahead.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: hold B/Circle to crouch through the tunnel.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: sprint with LS/L3 to the two red buttons.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: ground pound the red buttons at the same time.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to cross the rotating cylinder and the rolling can",
+     "steps": [
+      {
+       "t": "Both: jump on the rotating gear.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: ride the gear up to the platform on the right.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: jump onto the striped side of the rotating cylinder when it faces you, holding A/X.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: once it has turned to the opposite side, let go to jump off.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: cross the next two gaps with a jump, a double jump and an air dash with X/Square.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody or May: step inside the rolling cylinder.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody or May: roll the cylinder over to the plug.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Partner: jump on top of the cylinder to ride it to the other side.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to ride the saw to the last plug",
+     "steps": [
+      {
+       "t": "Cody or May: ground pound the half-plugged cord to power the saw.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: grab the saw to ride it up the piece of wood.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: press A/X to jump off when you land on the spinning drill.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: slide down the wood, jumping when the slide runs out.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: carry the plug around to the generator to plug it in.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: many doors and levers only move when you both press Y/Triangle on them together.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Both: if you see an empty can, one of you rolls it from inside while the other rides on top.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Both: press RS/R3 to find your partner when you get split up.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": []
+  },
+  {
+   "id": "biting-the-dust",
+   "name": "Biting the Dust",
+   "answer": {
+    "t": "Climb to the Vacuum using hoses, funnels and air streams: one player keeps aiming a hose or working a switch while the other rides the air.",
+    "src": [
+     "ign:The_Shed"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "cody-ground-pound",
+     "cody-dash",
+     "cody-wall-jump"
+    ],
+    "may": [
+     "may-ground-pound",
+     "may-dash",
+     "may-wall-jump"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to use the two-ended hose to hit both red buttons",
+     "steps": [
+      {
+       "t": "Both: pick who is Player 1 and who is Player 2; either of you can do either job here.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 1: take the far end of the hose.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 1: aim the hose up at the red button.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 2: jump into the near end to ride the air up to that button.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 2: ground pound the red button.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 1: switch to the opposite hose end and point it at the second red button's platform.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 2: jump down into the hose to be blown up to the second button.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 2: ground pound it to bring up a new suction funnel.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: jump into the funnel.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: steer toward each next funnel until you land on a yellow platform.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to run electricity across the cut wires",
+     "steps": [
+      {
+       "t": "Both: pick who is Player 1 and who is Player 2; either of you can do either job here.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 1: press Y/Triangle at the first cut to bridge the wires.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 2: press the button to the right of the wires to start the current.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 2: run left right away to bridge the second cut.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 1: when the current reaches the second cut, dash back to bridge the third cut.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: jump into the hose once it starts up.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to cross the glass hallway with three air cans",
+     "steps": [
+      {
+       "t": "Both: pick who is Player 1 and who is Player 2; either of you can do either job here.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 1: take the switch in front of the glass panel; it swaps the outer two cans and the middle can between green and red.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 2: jump onto the first can while it is green, since green lifts you and red kills you.",
+       "src": [
+        "ign:The_Shed",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "Player 2: jump and dash toward the middle can.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 1: flip the switch during that dash so the middle can turns green.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: repeat the jump and the switch flip to reach the last can.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 2: run to the switch on the far side so Player 1 can cross the same way.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to feed red balls into the mouth platform",
+     "steps": [
+      {
+       "t": "Both: pick who is Player 1 and who is Player 2; either of you can do either job here.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 2: stand on the platform that shoots up when Player 1 ground pounds the red button.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 1: ground pound the button again to lift Player 2.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 2: jump from the raised platform into the hose.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 1: sprint ahead to the end of the hose.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 1: grab the hose end.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 1: aim it at the platform in front to shoot Player 2 onto it.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 2: ground pound the red button up there to reverse the air so Player 1 can use the hose.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 1: at the far end, use the small electrical box to release a bunch of red balls.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 2: ride the nearby hose.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 2: aim its far end at the mouth-like hole on the platform.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Player 1: suck up the red balls with your hose until enough fly in and the platform falls.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: to pass a blocked fan, one of you holds the door while the other goes through and turns the hose blowing on the fan away from it.",
+     "src": [
+      "ign:The_Shed",
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Both: at the big fan with a wheel, one turns the wheel while the other rides a fan platform across and uses the electrical box to keep the fan turning.",
+     "src": [
+      "ign:The_Shed"
+     ]
+    },
+    {
+     "t": "Both: a funnel shoots you high, so steer your fall toward the next funnel or solid ground.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ],
+   "boss": "vacuum",
+   "minigames": []
+  },
+  {
+   "id": "the-depths",
+   "name": "The Depths",
+   "answer": {
+    "t": "Cody gets nails and May gets a hammer, so Cody pins platforms and makes swing points while May hammers buttons and swings; it ends with a chase and a fight against the Toolbox.",
+    "src": [
+     "ign:The_Shed"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "nails",
+     "cody-dash"
+    ],
+    "may": [
+     "hammer",
+     "may-dash"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to cross the first nail and hammer gaps",
+     "steps": [
+      {
+       "t": "May: hit the bulb so the platform swings across.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody: from the far side, throw a nail into the circle when the platform lines up with it.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "May: jump at the nail in the yellow wood on the wall.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "May: hook onto the nail with the hammer.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "May: swing back and forth on the nail until you can reach the next platform.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "May: double jump across to the next platform.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody: nail each next yellow wood piece along the wall so May can swing to it.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "May: hit the small yellow circle by the gears over and over to raise a platform for Cody.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "May: pull the nail out of the tall yellow wood on the wall to give Cody a second nail.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to get May through the first 2D section",
+     "steps": [
+      {
+       "t": "May: hit the big red button after crossing on Cody's nail to switch to a 2D view.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody: pin the moving bottom platform with a nail.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "May: jump onto that platform.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody: recall the nail when the dangerous gears above reach the bottom so the platform carries May left.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "May: jump to the other platform, which Cody can also pin for you.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "May: hit the yellow button to launch up to the second floor.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody: nail the swinging yellow wood so May can swing across.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody: at the top, nail both spinning yellow wheels so May can jump from one to the other.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to climb the 2D nail wall",
+     "steps": [
+      {
+       "t": "Cody: nail the first and second low platforms, working right to left.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody: recall the first nail once May stands on the second platform.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody: throw it into the farthest left circle to bring out a vertical wall.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "May: jump to that wall.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "May: hold A/X to stick to the wall.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody: recall the second nail.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody: throw that nail into the circle nearest May's wall.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "May: jump from wall to wall up to the top.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody: recall the right-hand wall nail.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody: throw it into the new circle up top to make a ledge.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody: keep nailing the circles above so May can climb to the top.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to survive the Toolbox chase",
+     "steps": [
+      {
+       "t": "Both: stay out of the shadows on the ground, because that is where the nails land.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: if a nail pins you down, press Y/Triangle rapidly to break free.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "May: hit the yellow stub rapidly to bring out a small bridge for Cody.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody: after climbing the shelves, nail the circle in front of you to reveal a platform.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: jump forward along the moving platform while dodging its saw blades.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "May: hit the yellow circle so a platform launches up.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Cody: nail that platform so you can both jump onto it.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "May: smash the bottles in the way to reach the boss.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Cody: yellow wood and circles are nail targets; a nail in a circle holds a platform in place.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "May: glass bottles block the path a lot here; break them with the hammer.",
+     "src": [
+      "ign:Tips_and_Tricks",
+      "ign:The_Shed"
+     ]
+    },
+    {
+     "t": "Both: at a yellow square, Cody stands on it while May hits the nearby yellow button to launch him.",
+     "src": [
+      "ign:The_Shed"
+     ]
+    }
+   ],
+   "boss": "toolbox",
+   "minigames": [
+    "whack-a-cody",
+    "flip-the-switch"
+   ]
+  },
+  {
+   "id": "wired-up",
+   "name": "Wired Up",
+   "answer": {
+    "t": "Grind along rails, jumping obstacles and hopping rails to dodge electric jolts, then ride paired rails at the same time to hit switches together.",
+    "src": [
+     "ign:The_Shed"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "cody-dash",
+     "cody-ground-pound"
+    ],
+    "may": [
+     "may-dash",
+     "may-ground-pound"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to ride the rails safely",
+     "steps": [
+      {
+       "t": "Both: press RB/R1 on the nearby rail to get on.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: press A/X to jump the obstacles, which kill you if you hit them.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: press RB/R1 to switch to a safer rail when an electric jolt moves toward you.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: press X/Square to dash forward when needed.",
+       "src": [
+        "ign:Tips_and_Tricks"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to overload the fan and finish the level",
+     "steps": [
+      {
+       "t": "Cody: jump on one of the two rails at the same moment May jumps on the other.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: press Y/Triangle on the switch at the end of your rail at the same time.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: walk through the fan once the device is overloaded.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: ride the next rails together, hitting each switch as you pass.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      },
+      {
+       "t": "Both: ground pound the shovel at the same time.",
+       "src": [
+        "ign:The_Shed"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: jump the blueish-white sparks coming down the rail or hop to a rail beside you.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Both: Cody and May must jump onto the paired rails at the same time so you reach the switches together.",
+     "src": [
+      "ign:The_Shed"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": []
+  }
+ ],
+ "bosses": [
+  {
+   "id": "vacuum",
+   "name": "Vacuum",
+   "level": "biting-the-dust",
+   "answer": {
+    "t": "Use the hose platform: one player sucks up the Vacuum's mines with the floor hose while the other aims the top hose at the Vacuum; each round takes about a fourth of its health.",
+    "src": [
+     "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips",
+     "fandom:Vacuum"
+    ]
+   },
+   "phases": [
+    {
+     "title": "Phase 1: Mines and the double hose",
+     "steps": [
+      {
+       "t": "Both: dodge the explosive mines until a platform rises from the floor.",
+       "src": [
+        "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "One of you: take the hose on top of the platform.",
+       "src": [
+        "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Same player: aim the hose at the Vacuum.",
+       "src": [
+        "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Partner: take the hose on the ground.",
+       "src": [
+        "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Partner: aim it around to suck up the mines.",
+       "src": [
+        "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phase 2: Shockwaves and thumbtacks",
+     "steps": [
+      {
+       "t": "Both: double jump over the rings of air when it pounds the arena.",
+       "src": [
+        "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: repeat the double hose trick when the mines return.",
+       "src": [
+        "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: run out of each wide strip of explosive thumbtacks as soon as it lands.",
+       "src": [
+        "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: move onto the spot a strip covered once it explodes, since that is now the safe zone.",
+       "src": [
+        "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: use the hose trick a third time when the mines come back.",
+       "src": [
+        "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phase 3: Lint balls",
+     "steps": [
+      {
+       "t": "Both: watch for giant lint balls in the air and their shadows growing on the floor.",
+       "src": [
+        "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: step out of any shadow before the ball lands.",
+       "src": [
+        "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: keep up the hose trick and the dodging until its health bar is empty.",
+       "src": [
+        "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Finish: Suck out its eyes",
+     "steps": [
+      {
+       "t": "Both: grab one of the two fallen hose arms each with Y/Triangle.",
+       "src": [
+        "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: aim your hose at the Vacuum's eyes.",
+       "src": [
+        "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: tap Y/Triangle repeatedly until it explodes.",
+       "src": [
+        "ign:How_to_Beat_the_Vacuum___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: bosses can often be hurt with their own projectiles; here the mines are your ammo.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Both: anything falling from above casts a shadow first, so never stand in one.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toolbox",
+   "name": "Toolbox",
+   "level": "the-depths",
+   "answer": {
+    "t": "Cody pins the swinging arm and nails the yellow wood on it so May can cross and smash both locks; then May launches Cody so he can shoot the red and white can.",
+    "src": [
+     "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+    ]
+   },
+   "phases": [
+    {
+     "title": "Phase 1: The first lock",
+     "steps": [
+      {
+       "t": "Both: dodge the nails it drops on the platform.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: jump over the arm as it swings from right to left.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: once the arm stops on the left, pin it there with a nail.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: put your remaining two nails in the yellow wood pieces on the arm.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: swing across the arm on those nails.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: hammer a lock on the far side until it breaks.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phase 2: Hole saw and the second lock",
+     "steps": [
+      {
+       "t": "Both: avoid the large holes the hole saw drills while still dodging falling nails.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: jump over the two spinning horizontal saw blades.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: pin the arm and nail its yellow wood again when it comes back.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: cross the arm again to destroy the second lock.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phase 3: The red and white can",
+     "steps": [
+      {
+       "t": "Both: dodge the other arm as it slams down until it stays on the platform.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: stand on the hand.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: hit the yellow circle to launch Cody into the air.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: shoot the red and white can from up there.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: between launches, stay clear of the circular saw cutting off parts of the platform.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: jump over the arm when it spins like a horizontal ferris wheel.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: repeat the launch about three times to blow up the can.",
+       "src": [
+        "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "May: after each lock you are thrown back to Cody, so be ready to dodge right away.",
+     "src": [
+      "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+     ]
+    },
+    {
+     "t": "Both: if a nail pins you, press Y/Triangle rapidly to get loose.",
+     "src": [
+      "ign:The_Shed"
+     ]
+    },
+    {
+     "t": "Both: the platform shrinks as the saw cuts pieces off, so you have less room to run late in the fight.",
+     "src": [
+      "ign:How_to_Beat_the_Toolbox___Boss_Guide_and_Tips"
+     ]
+    }
+   ]
+  }
+ ],
+ "minigames": [
+  {
+   "id": "whack-a-cody",
+   "name": "Whack-a-Cody",
+   "level": "the-depths",
+   "where": [
+    {
+     "t": "Work through the first nail and hammer puzzles in The Depths.",
+     "src": [
+      "ign:The_Shed"
+     ]
+    },
+    {
+     "t": "Open the door with Y/Triangle together after May breaks the glass bottles.",
+     "src": [
+      "ign:The_Shed"
+     ]
+    },
+    {
+     "t": "Meet Dr. Hakim on the other side; he makes you play this one, so you cannot miss it.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Cody pops out of holes in a box with the left stick, scoring about every half-second he stays up, while May whacks him with RT/R2 for two points a hit; first to fill the bar wins.",
+    "src": [
+     "ign:Collectibles__All_Minigames_and_Where_to_Find_Them",
+     "fandom:Minigames"
+    ]
+   },
+   "win": [
+    {
+     "t": "May: aim at the hole Cody is in and hit fast, since each hit is worth two points.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Cody: you only score while popped up, so stay up as long as you can without getting hit.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "There is no prize for winning besides bragging rights.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flip-the-switch",
+   "name": "Flip the Switch",
+   "level": "the-depths",
+   "where": [
+    {
+     "t": "After Whack-a-Cody, solve the next puzzle, where Cody nails the gate circles.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them",
+      "ign:The_Shed"
+     ]
+    },
+    {
+     "t": "Turn right as soon as you leave that area.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Follow the path from there.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Find the tambourine floating over a large metal circle.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Cody: stand on the small square with the yellow circle while May hits the bigger yellow circle to start.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "May runs around a spinning platform hitting targets with her hammer while Cody throws nails at them from a raised pedestal; first to fill the score bar wins.",
+    "src": [
+     "ign:Collectibles__All_Minigames_and_Where_to_Find_Them",
+     "fandom:Minigames"
+    ]
+   },
+   "win": [
+    {
+     "t": "May: keep dashing between targets instead of walking.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Cody: keep throwing nails at targets from above.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "There is no prize for winning besides beating your partner.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ]
+  }
+ ]
+}

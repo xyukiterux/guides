@@ -1,0 +1,747 @@
+{
+ "note": "Hand-written steps. Every [[Name]] must be a card in the pulled data and every number must appear in one of the wiki pages listed in src (build.py checks both and exits 1 on a miss).",
+ "sections": [
+  {
+   "id": "howto-start",
+   "title": "How to set up your first base and survivors",
+   "kind": "How-to",
+   "need": "You'll need: a new character. Each step names the quest it belongs to; the quest marker on your map shows where to go.",
+   "steps": [
+    {
+     "t": "Reach the plains marked on your map (quest [[Claim A Spot For Your Base]]).",
+     "src": [
+      "Quests/Claim A Spot For Your Base"
+     ]
+    },
+    {
+     "t": "Craft a [[Flame Altar]] in Manual Crafting. It costs 5 of any stone.",
+     "src": [
+      "Flame Altar"
+     ]
+    },
+    {
+     "t": "Place the Altar on ground above the Shroud. Only changes inside the Altar's area are permanent; outside it the world resets after 30 minutes or a restart.",
+     "src": [
+      "Flame Altar"
+     ]
+    },
+    {
+     "t": "Talk to the Flame at the Altar to get the next quests.",
+     "src": [
+      "Quests/Claim A Spot For Your Base"
+     ]
+    },
+    {
+     "t": "Travel through the Shroud to the Ancient Vault marked on your map (quest [[Find The Sleeping Survivor]]).",
+     "src": [
+      "Quests/Find The Sleeping Survivor"
+     ]
+    },
+    {
+     "t": "Awaken the [[Blacksmith]] inside the vault.",
+     "src": [
+      "Quests/Find The Sleeping Survivor",
+      "Blacksmith"
+     ]
+    },
+    {
+     "t": "Craft a [[Summoning Staff]] (1 Twigs).",
+     "src": [
+      "Summoning Staff"
+     ]
+    },
+    {
+     "t": "Use the Summoning Staff to place the Blacksmith in your base.",
+     "src": [
+      "Quests/Find The Sleeping Survivor",
+      "Summoning Staff"
+     ]
+    },
+    {
+     "t": "Craft a [[Workbench]] (quest [[Building Shelter]]).",
+     "src": [
+      "Quests/Building Shelter"
+     ]
+    },
+    {
+     "t": "Craft Rough Stone or Wood Blocks at the Workbench.",
+     "src": [
+      "Quests/Building Shelter"
+     ]
+    },
+    {
+     "t": "Craft a [[Construction Hammer]].",
+     "src": [
+      "Quests/Building Shelter"
+     ]
+    },
+    {
+     "t": "Build walls and a roof around your Flame Altar with the hammer and blocks.",
+     "src": [
+      "Quests/Building Shelter"
+     ]
+    },
+    {
+     "t": "Place a Fireplace inside. Rested needs no threats nearby, some comfort, warmth, and being sheltered, sitting or sleeping.",
+     "src": [
+      "Quests/Building Shelter",
+      "Rested"
+     ]
+    },
+    {
+     "t": "Craft a [[Glider]] at the Workbench from Shroud Wood (quest [[Glider]]).",
+     "src": [
+      "Quests/Glider"
+     ]
+    },
+    {
+     "t": "Craft a [[Grappling Hook]] at the Workbench (quest [[Grappling Hook]]).",
+     "src": [
+      "Quests/Grappling Hook"
+     ]
+    },
+    {
+     "t": "Enter the nearest Elixir Well (quest [[Clear The Elixir Well]]).",
+     "src": [
+      "Quests/Clear The Elixir Well"
+     ]
+    },
+    {
+     "t": "Destroy the Shroud Root deep within the well to collect its reward.",
+     "src": [
+      "Quests/Clear The Elixir Well",
+      "Skill Points"
+     ],
+     "note": "Sources differ: the quest page lists a Skill Point as the reward (no number); the older Skill Points page says 3 per well, but it was last edited before release."
+    },
+    {
+     "t": "Rescue the [[Hunter]] from the Ancient Vault - Hunter (quest [[Hunter Becomes The Hunted]]).",
+     "src": [
+      "Hunter"
+     ]
+    },
+    {
+     "t": "Rescue the [[Alchemist]] from the Ancient Vault - Alchemist (quest [[Powerful Alchemy]]).",
+     "src": [
+      "Alchemist"
+     ]
+    },
+    {
+     "t": "Rescue the [[Carpenter]] from the Ancient Vault - Carpenter (quest [[Carpentry Assistance]]).",
+     "src": [
+      "Carpenter"
+     ]
+    },
+    {
+     "t": "Rescue the [[Farmer]] from the Ancient Vault - Farmer (quest [[Growing Stronger Together]]).",
+     "src": [
+      "Farmer"
+     ]
+    },
+    {
+     "t": "Place each rescued survivor in your base with the Summoning Staff.",
+     "src": [
+      "Quests/Find The Sleeping Survivor",
+      "Summoning Staff"
+     ]
+    },
+    {
+     "t": "Light every Ancient Spire you pass. Each one becomes a fast-travel point, and you can also fast travel to your own Flame Altars.",
+     "src": [
+      "Quests/Fast Travel"
+     ]
+    }
+   ],
+   "check": "You have a roofed base with a fire, your craftspeople placed, and the Rested buff appears when you stand inside with no enemies near.",
+   "why": "route"
+  },
+  {
+   "id": "howto-flame",
+   "title": "How to strengthen the Flame (raise your Flame level)",
+   "kind": "How-to",
+   "need": "You'll need: Sparks, the materials for the next level, rescued survivors and one boss trophy. The table under these steps lists all three for every level.",
+   "steps": [
+    {
+     "t": "At the Flame Altar, choose Strengthen the Flame to see what the next level needs.",
+     "src": [
+      "Flame Altar"
+     ]
+    },
+    {
+     "t": "Collect Sparks in Flame Shrines and Flame Sanctums (quest [[Flame Altar And Base Improvements (1)]]).",
+     "src": [
+      "Quests/Flame Altar And Base Improvements (1)"
+     ]
+    },
+    {
+     "t": "Rescue enough survivors: the count goes from 2 at Flame level 3 to 18 at Flame level 11. Villager souls count too (quest [[Increasing Your Follower Amount And Flame Level]]).",
+     "src": [
+      "Flame Altar",
+      "Quests/Increasing Your Follower Amount And Flame Level"
+     ]
+    },
+    {
+     "t": "Kill the boss whose head is in the recipe. The table below names the boss and where it lives.",
+     "src": [
+      "Flame Altar"
+     ]
+    },
+    {
+     "t": "Bring every material to the Altar.",
+     "src": [
+      "Flame Altar"
+     ]
+    },
+    {
+     "t": "Strengthen the Flame at the Altar.",
+     "src": [
+      "Flame Altar"
+     ]
+    },
+    {
+     "t": "Check the new Shroud Passage Level: it gives entry to areas that were red Deadly Shroud at the old level.",
+     "src": [
+      "Flame Altar",
+      "Attributes"
+     ]
+    },
+    {
+     "t": "If your base feels small, upgrade the Altar area: level 2 (80x80x80) costs 1 [[Shroud Core]], level 3 costs 5 Shroud Core, level 4 (160x160x160) costs 5 [[Shroud Nexus]].",
+     "src": [
+      "Flame Altar"
+     ]
+    }
+   ],
+   "check": "Each Flame level from 2 to 10 gives +1 to all attributes, +1 minute of Shroud time and +1 Shroud passage level (the wiki's table lists none of these for level 11).",
+   "why": "route"
+  },
+  {
+   "id": "howto-shroud",
+   "title": "How to stay longer in the Shroud",
+   "kind": "How-to",
+   "need": "You'll need: nothing at first; later a skill point and an Alchemist.",
+   "steps": [
+    {
+     "t": "Watch the timer at the top of the screen when you enter white or red fog. You start with five minutes: four base plus one for being Flameborn (blessed by the Flame).",
+     "src": [
+      "Attributes",
+      "Shroud"
+     ]
+    },
+    {
+     "t": "Strengthen the Flame: each level from 2 to 10 adds 1 minute (the wiki's table lists no Shroud time for level 11).",
+     "src": [
+      "Flame Altar"
+     ]
+    },
+    {
+     "t": "Take the skill [[Inner Fires]]: +2 minutes.",
+     "src": [
+      "Skills"
+     ]
+    },
+    {
+     "t": "Drink a [[Shroud Survival Flask]] from the Alchemist before a long dive: +2 minutes for 45 minutes.",
+     "src": [
+      "Shroud Survival Flask"
+     ]
+    },
+    {
+     "t": "Wear an [[Alchemist's Ring]] early on: +30s Time In The Shroud.",
+     "src": [
+      "Alchemist's Ring"
+     ]
+    },
+    {
+     "t": "Activate the glowing hourglasses you find in the Shroud to refill time.",
+     "src": [
+      "Attributes"
+     ]
+    },
+    {
+     "t": "Stay out of red Deadly Shroud until your Flame level allows it; your time drains much faster there.",
+     "src": [
+      "Shroud",
+      "Attributes"
+     ]
+    },
+    {
+     "t": "If the timer gets low, climb or glide out of the fog. The timer only runs inside it.",
+     "src": [
+      "Shroud"
+     ]
+    }
+   ],
+   "check": "Your attributes screen shows the longer Shroud time.",
+   "why": "flame"
+  },
+  {
+   "id": "howto-base",
+   "title": "How to build a base that lasts",
+   "kind": "How-to",
+   "why": "base",
+   "need": "You'll need: a placed Flame Altar, a Workbench, and stone or wood logs.",
+   "steps": [
+    {
+     "t": "Build only inside your Flame Altar's area. Changes inside it are permanent; outside it they reset after 30 minutes or a game restart.",
+     "src": [
+      "Flame Altar"
+     ]
+    },
+    {
+     "t": "Craft a [[Construction Hammer]] in Manual Crafting from 1 stone of any kind. Its recipe unlocks at the Return Beacon past the caves after you first leave the Cinder Vault.",
+     "src": [
+      "Construction Hammer"
+     ]
+    },
+    {
+     "t": "Craft blocks at the [[Workbench]]: most block recipes make 100 blocks at a time (the block table below lists every recipe).",
+     "src": [
+      "Fired Bricks Block",
+      "Rough Stone Block"
+     ]
+    },
+    {
+     "t": "Pick up a new material to unlock its block: for example the Fired Bricks Block unlocks the first time you get a [[Fired Brick]].",
+     "src": [
+      "Fired Bricks Block"
+     ]
+    },
+    {
+     "t": "Loot silver chests for more blocks: for example the Fancy Stone Block is in a silver chest inside Raven's Keep.",
+     "src": [
+      "Fancy Stone Block"
+     ]
+    },
+    {
+     "t": "Upgrade the Altar area when you run out of room: it grows from 40x40x40 at level 1 to 160x160x160 at level 4.",
+     "src": [
+      "Flame Altar"
+     ]
+    },
+    {
+     "t": "Place a second Flame Altar if you need one; your Flame level sets how many you may place.",
+     "src": [
+      "Flame Altar"
+     ],
+     "note": "Flame Altars allowed in the world: 4 at Flame level 2, up to 16 Flame Altars at Flame level 11 (full list on the Flame page)."
+    },
+    {
+     "t": "Furnish the base with the best item of each comfort category: the Flame Altar gives 1 Comfort by default, so the maximum Comfort level is 120.",
+     "src": [
+      "Comfort"
+     ]
+    }
+   ],
+   "check": "Your building is still there after you leave for more than 30 minutes or restart the game."
+  },
+  {
+   "id": "howto-rested",
+   "title": "How to get Rested and raise Comfort",
+   "kind": "How-to",
+   "need": "You'll need: a shelter with a fire, and comfort items such as beds, chairs, tables and carpets.",
+   "steps": [
+    {
+     "t": "Stand, sit or lie down inside your shelter with no enemies nearby. Rested needs no threats nearby, some comfort, warmth, and being sheltered, sitting or sleeping.",
+     "src": [
+      "Rested",
+      "Comfort"
+     ]
+    },
+    {
+     "t": "Add comfort items: beds, chairs, tables, baths, carpets, lights and paintings. Each comfort level adds about one minute of Rested time.",
+     "src": [
+      "Comfort"
+     ],
+     "note": "The wiki notes it is currently a bit less, reported as a bug."
+    },
+    {
+     "t": "Pick the highest-comfort item in each comfort category. The Comfort table on the Base page lists them.",
+     "src": [
+      "Comfort"
+     ]
+    },
+    {
+     "t": "Take [[Well Rested]] for a longer Rested buff.",
+     "src": [
+      "Skills",
+      "Well Rested"
+     ],
+     "note": "Sources differ: the Skills page says +5 minutes; the skill's own page says +6 minutes at rank 3 (2 minutes per rank)."
+    },
+    {
+     "t": "Play a musical instrument for a temporary +1, +2 or +3 comfort.",
+     "src": [
+      "Comfort"
+     ]
+    },
+    {
+     "t": "Leave the base once the buff shows. Rested raises your stamina by 40 at character level 1 and by 240 at level 50.",
+     "src": [
+      "Rested"
+     ]
+    }
+   ],
+   "check": "Your Comfort level goes up each time you add a new comfort category, and the Rested buff appears when you stand inside with no enemies near.",
+   "why": "base"
+  },
+  {
+   "id": "howto-skills",
+   "title": "How to earn, spend and reset skill points",
+   "kind": "How-to",
+   "need": "You'll need: Runes if you want to reset.",
+   "steps": [
+    {
+     "t": "Level up: every level gives 2 skill points.",
+     "src": [
+      "Skill Points"
+     ]
+    },
+    {
+     "t": "Destroy every Shroud Root you find: 1 skill point each.",
+     "src": [
+      "Skill Points"
+     ]
+    },
+    {
+     "t": "Clear every Elixir Well. Roots and wells pay out once per character, even after the world respawns.",
+     "src": [
+      "Quests/Clear The Elixir Well",
+      "Skill Points"
+     ],
+     "note": "Sources differ: the quest page lists a Skill Point as the reward (no number); the older Skill Points page says 3 per well, but it was last edited before release."
+    },
+    {
+     "t": "Spend points on any node that connects to one you own; class does not lock you in.",
+     "src": [
+      "Skills"
+     ]
+    },
+    {
+     "t": "To reset, pay 1 [[Runes]] per spent skill point at the Flame Altar.",
+     "src": [
+      "Flame Altar"
+     ]
+    }
+   ],
+   "check": "The skill tree shows no unspent points after each level up.",
+   "why": "builds",
+   "note": "The wiki's Skill Points page was last edited before the full release: its totals (levels 2-45, a maximum of 184 points) date from Early Access, before the release raised the level cap (see Coming back after a break), so they are out of date. The per-level, per-root and per-well numbers in these steps are the parts to trust."
+  },
+  {
+   "id": "howto-gear",
+   "title": "How to upgrade and enhance your gear",
+   "kind": "How-to",
+   "need": "You'll need: spare weapons to salvage, and the Blacksmith in your base. The quest uses the Blacksmith; the Runes page says weapons are enhanced at craftspeople.",
+   "steps": [
+    {
+     "t": "Salvage a higher-rarity weapon you no longer use to get [[Runes]] (quest [[Salvage And Enhance]]).",
+     "src": [
+      "Quests/Salvage And Enhance"
+     ]
+    },
+    {
+     "t": "Spend Runes at the [[Blacksmith]] to enhance a weapon's perks.",
+     "src": [
+      "Quests/Salvage And Enhance",
+      "Runes"
+     ]
+    },
+    {
+     "t": "Craft [[Legendary Runes]] at the Blacksmith from 25 Runes.",
+     "src": [
+      "Legendary Runes"
+     ]
+    },
+    {
+     "t": "Use Legendary Runes to upgrade a weapon to its maximum level. That lets you insert a gem into it.",
+     "src": [
+      "Legendary Runes"
+     ]
+    },
+    {
+     "t": "Upgrade eternal spells and arrows the same way as weapons (new in 1.0). Eternal spells are late-game spells that never run out of charges.",
+     "src": [
+      "1.0 Update"
+     ]
+    },
+    {
+     "t": "Keep upgrading through the end game: in 1.0 your level cap is 50 and gear goes up to level 55.",
+     "src": [
+      "1.0 Update"
+     ]
+    },
+    {
+     "t": "Pick armor of your class: Melee, Magic or Ranged Armor.",
+     "src": [
+      "Equipment"
+     ]
+    }
+   ],
+   "check": "The item's level and perk count go up in the crafting menu after enhancing.",
+   "why": "items"
+  },
+  {
+   "id": "howto-fight",
+   "title": "How to fight well",
+   "kind": "How-to",
+   "need": "You'll need: 2 skill points for Merciless Attack. Check an enemy's card for what it is weak to.",
+   "steps": [
+    {
+     "t": "Hit most Fell with fire: most Fell pages list Fire as Effective, but some, such as [[Fell Sicklescythe]], list it as Neutral. All Fell are immune to Shroud damage.",
+     "src": [
+      "Fell Sicklescythe",
+      "Combat Mechanics"
+     ],
+     "claims": [
+      {
+       "faction": "Fell",
+       "el": "Fire",
+       "as": "Effective",
+       "scope": "most"
+      },
+      {
+       "faction": "Fell",
+       "el": "Shroud",
+       "as": "Immune",
+       "scope": "all"
+      }
+     ]
+    },
+    {
+     "t": "Hit most Scavengers with ice; they resist fire, in the [[Albaneve Summits]] and [[Veilwater Basin]] too (the Scavenger Wolf as well; not the Scavenger Snow Sabertooth, which is the other way round).",
+     "src": [
+      "Scavenger Pyro",
+      "Scavenger Wolf",
+      "Scavenger Snow Sabertooth",
+      "Combat Mechanics"
+     ],
+     "claims": [
+      {
+       "faction": "Scavenger",
+       "el": "Ice",
+       "as": "Effective",
+       "scope": "most"
+      },
+      {
+       "faction": "Scavenger",
+       "el": "Fire",
+       "as": "Resisted",
+       "scope": "all",
+       "except": [
+        "Scavenger Snow Sabertooth"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hit Vukah with Shroud damage; they resist ice, and their current pages list Fire as Neutral.",
+     "src": [
+      "Vukah Warrior",
+      "Combat Mechanics"
+     ],
+     "claims": [
+      {
+       "faction": "Vukah",
+       "el": "Shroud",
+       "as": "Effective",
+       "scope": "all"
+      },
+      {
+       "faction": "Vukah",
+       "el": "Ice",
+       "as": "Resisted",
+       "scope": "all"
+      },
+      {
+       "faction": "Vukah",
+       "el": "Fire",
+       "as": "Neutral",
+       "scope": "all"
+      }
+     ]
+    },
+    {
+     "t": "Hit most wildlife with Shroud damage: most wildlife pages list it as Effective (not Fell wildlife; wisps resist it).",
+     "src": [
+      "Combat Mechanics",
+      "Wisp"
+     ],
+     "claims": [
+      {
+       "faction": "Wildlife",
+       "el": "Shroud",
+       "as": "Effective",
+       "scope": "most"
+      }
+     ]
+    },
+    {
+     "t": "Fill an enemy's stun bar by attacking while it blocks or by parrying its attacks. A full bar means the enemy is overpowered.",
+     "src": [
+      "Skills"
+     ]
+    },
+    {
+     "t": "Take [[Power Parry]] for stronger parries.",
+     "src": [
+      "Skills",
+      "Power Parry"
+     ],
+     "note": "Sources differ: the Skills page says enemy stun bar gain from parries is increased by 30% for 1 point; the skill's own page says Parry Power is increased by 30% at rank 3 (10% per rank)."
+    },
+    {
+     "t": "Once you fill the stun bar, press [E] for a [[Merciless Attack]] (2 skill points). The wiki lists only this PC key.",
+     "src": [
+      "Skills"
+     ]
+    },
+    {
+     "t": "Take [[Opportunity]] for a bigger Merciless Attack multiplier.",
+     "src": [
+      "Skills",
+      "Opportunity"
+     ],
+     "note": "Sources differ: the Skills page says the multiplier of the Merciless Attack and the Sneak Attack is increased by 100%; the skill's own page says the Merciless Attack multiplier is increased by 120% at rank 3 (40% per rank)."
+    },
+    {
+     "t": "Eat 3 foods of different types before a boss: you have 3 food slots and only one food of each type can be active.",
+     "src": [
+      "Food"
+     ]
+    },
+    {
+     "t": "In a group, take [[Saviour]]: reviving an ally takes 3 instead of 6 seconds.",
+     "src": [
+      "Skills",
+      "Saviour"
+     ]
+    },
+    {
+     "t": "If you die, go back to your tombstone: by default your backpack materials wait there.",
+     "src": [
+      "Death"
+     ]
+    }
+   ],
+   "check": "You are hitting each enemy family with a damage type its card lists as Effective: Fire for most Fell, Ice for most Scavengers, Shroud for Vukah and most wildlife.",
+   "why": "bosses",
+   "check_claims": [
+    {
+     "faction": "Fell",
+     "el": "Fire",
+     "as": "Effective",
+     "scope": "most"
+    },
+    {
+     "faction": "Scavenger",
+     "el": "Ice",
+     "as": "Effective",
+     "scope": "most"
+    },
+    {
+     "faction": "Vukah",
+     "el": "Shroud",
+     "as": "Effective",
+     "scope": "all"
+    },
+    {
+     "faction": "Wildlife",
+     "el": "Shroud",
+     "as": "Effective",
+     "scope": "most"
+    }
+   ],
+   "note": "The Combat Mechanics page was last edited before 1.0. It says all Fell and all Vukah are vulnerable to Fire, and that Scavengers swap fire and ice in the Albaneve Summits and Veilwater Basin. The current enemy pages do not show this, so steps 1 to 4 follow the enemy pages."
+  },
+  {
+   "id": "howto-farm",
+   "title": "How to start farming crops and animals",
+   "kind": "How-to",
+   "need": "You'll need: the Farmer (quest Growing Stronger Together), wood logs, metal scraps and farm soil.",
+   "steps": [
+    {
+     "t": "Rescue the [[Farmer]] from her Ancient Vault (quest [[Growing Stronger Together]], given by the Hunter).",
+     "src": [
+      "Quests/Growing Stronger Together"
+     ]
+    },
+    {
+     "t": "Have the Farmer craft a [[Seedbed]] from 10 Wood Logs, 2 Metal Scraps and 10 Farm Soil.",
+     "src": [
+      "Seedbed"
+     ]
+    },
+    {
+     "t": "Harvest a wild plant once to unlock its seedling at the Seedbed (example: harvesting Wheat Grains unlocks the [[Wheat Seedling]]).",
+     "src": [
+      "Wheat Seedling"
+     ]
+    },
+    {
+     "t": "Craft seedlings at the Seedbed.",
+     "src": [
+      "Wheat Seedling",
+      "Seedbed"
+     ]
+    },
+    {
+     "t": "Plant the seedlings in dirt or farm soil. Farm Soil grows them faster than ordinary dirt: a Wheat Seedling takes 15:00 in Farm Soil and 45:00 in Springlands Dirt.",
+     "src": [
+      "Wheat Seedling"
+     ]
+    },
+    {
+     "t": "Give stations that need water a source: a well, water barrel or watering can nearby.",
+     "src": [
+      "Water"
+     ]
+    },
+    {
+     "t": "Craft goat food bait at the Farmer to tame your first animal (quest [[Animal Farming]]). You will need about 3 baits.",
+     "src": [
+      "Quests/Animal Farming"
+     ]
+    },
+    {
+     "t": "Sneak up to a goat so you do not alert it.",
+     "src": [
+      "Quests/Animal Farming"
+     ]
+    },
+    {
+     "t": "Throw a goat bait close to it.",
+     "src": [
+      "Quests/Animal Farming"
+     ]
+    },
+    {
+     "t": "Pet the goat while it is feeding.",
+     "src": [
+      "Quests/Animal Farming"
+     ]
+    },
+    {
+     "t": "Repeat with more baits until the goat trusts you.",
+     "src": [
+      "Quests/Animal Farming"
+     ]
+    },
+    {
+     "t": "Pick up the tamed goat.",
+     "src": [
+      "Quests/Animal Farming"
+     ]
+    },
+    {
+     "t": "Place it in your base.",
+     "src": [
+      "Quests/Animal Farming"
+     ]
+    }
+   ],
+   "check": "Plants appear in your fields and the tamed animal stands in your base.",
+   "why": "farming"
+  }
+ ]
+}

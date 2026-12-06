@@ -1,0 +1,806 @@
+{
+ "note": "Pictures from the Call of Duty Wiki (callofduty.fandom.com); the images belong to Activision. Downloaded for a personal, non-commercial guide. Each entry: local file -> source URL.",
+ "files": {
+  "img/weapon-han-86.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/2/27/Han_86_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108034102",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Han_86_Gunsmith_MW4.png",
+   "wiki_file": "Han 86 Gunsmith MW4.png"
+  },
+  "img/weapon-m4.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/3/3c/M4_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261022162016",
+   "file_page": "https://callofduty.fandom.com/wiki/File:M4_Gunsmith_MW4.png",
+   "wiki_file": "M4 Gunsmith MW4.png"
+  },
+  "img/weapon-hyeon-burst.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/e/e2/Hyeon_Burst_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20260824022448",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Hyeon_Burst_Gunsmith_MW4.png",
+   "wiki_file": "Hyeon Burst Gunsmith MW4.png"
+  },
+  "img/weapon-patriot-xmr.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/e/e3/Patriot_XMR_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20260824022358",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Patriot_XMR_Gunsmith_MW4.png",
+   "wiki_file": "Patriot XMR Gunsmith MW4.png"
+  },
+  "img/weapon-kastov-762.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/f/ff/Kastov_762_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261022161803",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Kastov_762_Gunsmith_MW4.png",
+   "wiki_file": "Kastov 762 Gunsmith MW4.png"
+  },
+  "img/weapon-oden.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/3/30/Oden_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108034304",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Oden_Gunsmith_MW4.png",
+   "wiki_file": "Oden Gunsmith MW4.png"
+  },
+  "img/weapon-axion.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/3/3f/Axion_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20260715200711",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Axion_Gunsmith_MW4.png",
+   "wiki_file": "Axion Gunsmith MW4.png"
+  },
+  "img/weapon-cronen-squall.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/4/44/Cronen_Squall_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108034412",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Cronen_Squall_Gunsmith_MW4.png",
+   "wiki_file": "Cronen Squall Gunsmith MW4.png"
+  },
+  "img/weapon-cronen-osprey.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/a/a9/Cronen_Osprey_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108034201",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Cronen_Osprey_Gunsmith_MW4.png",
+   "wiki_file": "Cronen Osprey Gunsmith MW4.png"
+  },
+  "img/weapon-iso-nightshade.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/2/2a/ISO_Nightshade_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20260824022640",
+   "file_page": "https://callofduty.fandom.com/wiki/File:ISO_Nightshade_Gunsmith_MW4.png",
+   "wiki_file": "ISO Nightshade Gunsmith MW4.png"
+  },
+  "img/weapon-vel-46.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/3/3f/VEL_46_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108035001",
+   "file_page": "https://callofduty.fandom.com/wiki/File:VEL_46_Gunsmith_MW4.png",
+   "wiki_file": "VEL 46 Gunsmith MW4.png"
+  },
+  "img/weapon-wz55-striga.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/5/5b/Wz.55_Striga_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108035057",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Wz.55_Striga_Gunsmith_MW4.png",
+   "wiki_file": "Wz.55 Striga Gunsmith MW4.png"
+  },
+  "img/weapon-ppsh-41.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/d/d4/PPSh-41_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20260824022748",
+   "file_page": "https://callofduty.fandom.com/wiki/File:PPSh-41_Gunsmith_MW4.png",
+   "wiki_file": "PPSh-41 Gunsmith MW4.png"
+  },
+  "img/weapon-x-58-nyx.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/9/95/X-58_Nyx_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20260824022829",
+   "file_page": "https://callofduty.fandom.com/wiki/File:X-58_Nyx_Gunsmith_MW4.png",
+   "wiki_file": "X-58 Nyx Gunsmith MW4.png"
+  },
+  "img/weapon-csg-35.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/9/96/CSG-35_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108035153",
+   "file_page": "https://callofduty.fandom.com/wiki/File:CSG-35_Gunsmith_MW4.png",
+   "wiki_file": "CSG-35 Gunsmith MW4.png"
+  },
+  "img/weapon-rezi-12.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/6/61/Rezi_12_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20260824023118",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Rezi_12_Gunsmith_MW4.png",
+   "wiki_file": "Rezi 12 Gunsmith MW4.png"
+  },
+  "img/weapon-warlord.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/d/d5/Warlord_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108034759",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Warlord_Gunsmith_MW4.png",
+   "wiki_file": "Warlord Gunsmith MW4.png"
+  },
+  "img/weapon-jak-12.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/c/c7/JAK-12_Gunsmith_MW.png/revision/latest/scale-to-width-down/480?cb=20201015204317",
+   "file_page": "https://callofduty.fandom.com/wiki/File:JAK-12_Gunsmith_MW.png",
+   "wiki_file": "JAK-12 Gunsmith MW.png",
+   "note": "older-game picture of the same item"
+  },
+  "img/weapon-finn-lmg.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/1/1f/FiNN_LMG_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108034545",
+   "file_page": "https://callofduty.fandom.com/wiki/File:FiNN_LMG_Gunsmith_MW4.png",
+   "wiki_file": "FiNN LMG Gunsmith MW4.png"
+  },
+  "img/weapon-type-73.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/4/49/Type_73_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20260824023232",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Type_73_Gunsmith_MW4.png",
+   "wiki_file": "Type 73 Gunsmith MW4.png"
+  },
+  "img/weapon-apoc-338.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/0/07/APOC-338_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108034519",
+   "file_page": "https://callofduty.fandom.com/wiki/File:APOC-338_Gunsmith_MW4.png",
+   "wiki_file": "APOC-338 Gunsmith MW4.png"
+  },
+  "img/weapon-mar-9.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/4/49/MAR-9_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20260824023321",
+   "file_page": "https://callofduty.fandom.com/wiki/File:MAR-9_Gunsmith_MW4.png",
+   "wiki_file": "MAR-9 Gunsmith MW4.png"
+  },
+  "img/weapon-oris-86.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/0/09/Oris_8.6_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20260824023417",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Oris_8.6_Gunsmith_MW4.png",
+   "wiki_file": "Oris 8.6 Gunsmith MW4.png"
+  },
+  "img/weapon-mosin-nagant.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/9/98/Mosin-Nagant_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108034654",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Mosin-Nagant_Gunsmith_MW4.png",
+   "wiki_file": "Mosin-Nagant Gunsmith MW4.png"
+  },
+  "img/weapon-kg-7-vulcan.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/d/dc/KG-7_Vulcan_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20260824023558",
+   "file_page": "https://callofduty.fandom.com/wiki/File:KG-7_Vulcan_Gunsmith_MW4.png",
+   "wiki_file": "KG-7 Vulcan Gunsmith MW4.png"
+  },
+  "img/weapon-astaroth-57.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/8/81/Astaroth_.57_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108034855",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Astaroth_.57_Gunsmith_MW4.png",
+   "wiki_file": "Astaroth .57 Gunsmith MW4.png"
+  },
+  "img/weapon-signal-50.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/5/5e/Signal_50_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20260824023608",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Signal_50_Gunsmith_MW4.png",
+   "wiki_file": "Signal 50 Gunsmith MW4.png"
+  },
+  "img/weapon-sang-9mm.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/9/9b/Sang_9mm_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108035342",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Sang_9mm_Gunsmith_MW4.png",
+   "wiki_file": "Sang 9mm Gunsmith MW4.png"
+  },
+  "img/weapon-krait-p68.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/0/0c/Krait_P68_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108035450",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Krait_P68_Gunsmith_MW4.png",
+   "wiki_file": "Krait P68 Gunsmith MW4.png"
+  },
+  "img/weapon-50-gs.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/d/dd/.50_GS_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20260824023832",
+   "file_page": "https://callofduty.fandom.com/wiki/File:.50_GS_Gunsmith_MW4.png",
+   "wiki_file": ".50 GS Gunsmith MW4.png"
+  },
+  "img/weapon-mojave-357.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/a/a0/Mojave_.357_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108035407",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Mojave_.357_Gunsmith_MW4.png",
+   "wiki_file": "Mojave .357 Gunsmith MW4.png"
+  },
+  "img/weapon-pila.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/3/31/PILA_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108035734",
+   "file_page": "https://callofduty.fandom.com/wiki/File:PILA_Gunsmith_MW4.png",
+   "wiki_file": "PILA Gunsmith MW4.png"
+  },
+  "img/weapon-rpg-8.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/1/11/RPG-8_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108035653",
+   "file_page": "https://callofduty.fandom.com/wiki/File:RPG-8_Gunsmith_MW4.png",
+   "wiki_file": "RPG-8 Gunsmith MW4.png"
+  },
+  "img/weapon-jokr.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/e/e7/JOKR_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108035945",
+   "file_page": "https://callofduty.fandom.com/wiki/File:JOKR_Gunsmith_MW4.png",
+   "wiki_file": "JOKR Gunsmith MW4.png"
+  },
+  "img/weapon-pm-40-anvil.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/8/85/PM-40_Anvil_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20261108035603",
+   "file_page": "https://callofduty.fandom.com/wiki/File:PM-40_Anvil_Gunsmith_MW4.png",
+   "wiki_file": "PM-40 Anvil Gunsmith MW4.png"
+  },
+  "img/weapon-fss-carbon-edge-1095.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/c/ce/FSS_Carbon_Edge_1095_Gunsmith_MW4.png/revision/latest/scale-to-width-down/480?cb=20260828105209",
+   "file_page": "https://callofduty.fandom.com/wiki/File:FSS_Carbon_Edge_1095_Gunsmith_MW4.png",
+   "wiki_file": "FSS Carbon Edge 1095 Gunsmith MW4.png"
+  },
+  "img/equipment-frag-grenade.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/8/83/FragGrenade_Lethal_HUD_Icon_MW4.png/revision/latest?cb=20261001144524",
+   "file_page": "https://callofduty.fandom.com/wiki/File:FragGrenade_Lethal_HUD_Icon_MW4.png",
+   "wiki_file": "FragGrenade Lethal HUD Icon MW4.png"
+  },
+  "img/equipment-semtex.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/0/04/Semtex_Lethal_HUD_Icon_MW4.png/revision/latest?cb=20261001144535",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Semtex_Lethal_HUD_Icon_MW4.png",
+   "wiki_file": "Semtex Lethal HUD Icon MW4.png"
+  },
+  "img/equipment-drill-charge.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/6/6a/DrillCharge_Lethal_HUD_Icon_MW4.png/revision/latest?cb=20261001144519",
+   "file_page": "https://callofduty.fandom.com/wiki/File:DrillCharge_Lethal_HUD_Icon_MW4.png",
+   "wiki_file": "DrillCharge Lethal HUD Icon MW4.png"
+  },
+  "img/equipment-proximity-mine.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/a/af/ProximityMine_Lethal_HUD_Icon_MW4.png/revision/latest?cb=20261001144530",
+   "file_page": "https://callofduty.fandom.com/wiki/File:ProximityMine_Lethal_HUD_Icon_MW4.png",
+   "wiki_file": "ProximityMine Lethal HUD Icon MW4.png"
+  },
+  "img/equipment-zip-gun.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/8/8a/ZipGun_Lethal_HUD_Icon_MW4.png/revision/latest?cb=20261001144553",
+   "file_page": "https://callofduty.fandom.com/wiki/File:ZipGun_Lethal_HUD_Icon_MW4.png",
+   "wiki_file": "ZipGun Lethal HUD Icon MW4.png"
+  },
+  "img/equipment-trip-wire.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/5/5e/TripWire_Lethal_HUD_Icon_MW4.png/revision/latest?cb=20261001144551",
+   "file_page": "https://callofduty.fandom.com/wiki/File:TripWire_Lethal_HUD_Icon_MW4.png",
+   "wiki_file": "TripWire Lethal HUD Icon MW4.png"
+  },
+  "img/equipment-thermite.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/7/7b/Thermite_Lethal_HUD_Icon_MW4.png/revision/latest?cb=20261001144546",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Thermite_Lethal_HUD_Icon_MW4.png",
+   "wiki_file": "Thermite Lethal HUD Icon MW4.png"
+  },
+  "img/equipment-molotov-cocktail.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/b/b6/MolotovCocktail_Lethal_HUD_Icon_MW4.png/revision/latest?cb=20261001144529",
+   "file_page": "https://callofduty.fandom.com/wiki/File:MolotovCocktail_Lethal_HUD_Icon_MW4.png",
+   "wiki_file": "MolotovCocktail Lethal HUD Icon MW4.png"
+  },
+  "img/equipment-claymore.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/7/79/Claymore_Lethal_HUD_Icon_MW4.png/revision/latest?cb=20261001144512",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Claymore_Lethal_HUD_Icon_MW4.png",
+   "wiki_file": "Claymore Lethal HUD Icon MW4.png"
+  },
+  "img/equipment-c4.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/1/1d/C4_Lethal_HUD_Icon_MW4.png/revision/latest?cb=20261001144509",
+   "file_page": "https://callofduty.fandom.com/wiki/File:C4_Lethal_HUD_Icon_MW4.png",
+   "wiki_file": "C4 Lethal HUD Icon MW4.png"
+  },
+  "img/equipment-throwing-knife.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/4/4d/ThrowingKnife_Lethal_HUD_Icon_MW4.png/revision/latest?cb=20261001144548",
+   "file_page": "https://callofduty.fandom.com/wiki/File:ThrowingKnife_Lethal_HUD_Icon_MW4.png",
+   "wiki_file": "ThrowingKnife Lethal HUD Icon MW4.png"
+  },
+  "img/equipment-flash-grenade.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/0/04/FlashGrenade_Tactical_HUD_Icon_MW4.png/revision/latest?cb=20261001144522",
+   "file_page": "https://callofduty.fandom.com/wiki/File:FlashGrenade_Tactical_HUD_Icon_MW4.png",
+   "wiki_file": "FlashGrenade Tactical HUD Icon MW4.png"
+  },
+  "img/equipment-smoke-grenade.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/5/5b/SmokeGrenade_Tactical_HUD_Icon_MW4.png/revision/latest?cb=20261001144540",
+   "file_page": "https://callofduty.fandom.com/wiki/File:SmokeGrenade_Tactical_HUD_Icon_MW4.png",
+   "wiki_file": "SmokeGrenade Tactical HUD Icon MW4.png"
+  },
+  "img/equipment-snapshot-grenade.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/3/39/SnapshotGrenade_Tactical_HUD_Icon_MW4.png/revision/latest?cb=20261001144542",
+   "file_page": "https://callofduty.fandom.com/wiki/File:SnapshotGrenade_Tactical_HUD_Icon_MW4.png",
+   "wiki_file": "SnapshotGrenade Tactical HUD Icon MW4.png"
+  },
+  "img/equipment-concussion-grenade.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/c/c7/ConcussionGrenade_Tactical_HUD_Icon_MW4.png/revision/latest?cb=20261001144514",
+   "file_page": "https://callofduty.fandom.com/wiki/File:ConcussionGrenade_Tactical_HUD_Icon_MW4.png",
+   "wiki_file": "ConcussionGrenade Tactical HUD Icon MW4.png"
+  },
+  "img/equipment-heartbeat-sensor.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/4/43/HeartbeatSensor_Tactical_HUD_Icon_MW4.png/revision/latest?cb=20261001144526",
+   "file_page": "https://callofduty.fandom.com/wiki/File:HeartbeatSensor_Tactical_HUD_Icon_MW4.png",
+   "wiki_file": "HeartbeatSensor Tactical HUD Icon MW4.png"
+  },
+  "img/equipment-shock-stick.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/9/93/ShockStick_Tactical_HUD_Icon_MW4.png/revision/latest?cb=20261001144537",
+   "file_page": "https://callofduty.fandom.com/wiki/File:ShockStick_Tactical_HUD_Icon_MW4.png",
+   "wiki_file": "ShockStick Tactical HUD Icon MW4.png"
+  },
+  "img/equipment-decoy-grenade.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/d/df/DecoyGrenade_Tactical_HUD_Icon_MW4.png/revision/latest?cb=20261001144517",
+   "file_page": "https://callofduty.fandom.com/wiki/File:DecoyGrenade_Tactical_HUD_Icon_MW4.png",
+   "wiki_file": "DecoyGrenade Tactical HUD Icon MW4.png"
+  },
+  "img/equipment-stim.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/d/dc/Stim_Tactical_HUD_Icon_MW4.png/revision/latest?cb=20261001144544",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Stim_Tactical_HUD_Icon_MW4.png",
+   "wiki_file": "Stim Tactical HUD Icon MW4.png"
+  },
+  "img/equipment-screamer-mine.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/8/82/ScreamerMine_Tactical_HUD_Icon_MW4.png/revision/latest?cb=20261001144533",
+   "file_page": "https://callofduty.fandom.com/wiki/File:ScreamerMine_Tactical_HUD_Icon_MW4.png",
+   "wiki_file": "ScreamerMine Tactical HUD Icon MW4.png"
+  },
+  "img/equipment-portable-radar.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/0/0f/PortableRadar_FieldUpgrade_HUD_Icon_MW4.png/revision/latest?cb=20261001131204",
+   "file_page": "https://callofduty.fandom.com/wiki/File:PortableRadar_FieldUpgrade_HUD_Icon_MW4.png",
+   "wiki_file": "PortableRadar FieldUpgrade HUD Icon MW4.png"
+  },
+  "img/equipment-ddos.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/3/39/DDoS_FieldUpgrade_HUD_Icon_MW4.png/revision/latest?cb=20261001131159",
+   "file_page": "https://callofduty.fandom.com/wiki/File:DDoS_FieldUpgrade_HUD_Icon_MW4.png",
+   "wiki_file": "DDoS FieldUpgrade HUD Icon MW4.png"
+  },
+  "img/equipment-munitions-box.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/f/fd/MunitionsBox_FieldUpgrade_HUD_Icon_MW.png/revision/latest?cb=20250507044906",
+   "file_page": "https://callofduty.fandom.com/wiki/File:MunitionsBox_FieldUpgrade_HUD_Icon_MW.png",
+   "wiki_file": "MunitionsBox FieldUpgrade HUD Icon MW.png",
+   "note": "older-game picture of the same item"
+  },
+  "img/equipment-sam-airburst-turret.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/d/df/SAMAirburstTurret_FieldUpgrade_HUD_Icon_MW4.png/revision/latest?cb=20261001131213",
+   "file_page": "https://callofduty.fandom.com/wiki/File:SAMAirburstTurret_FieldUpgrade_HUD_Icon_MW4.png",
+   "wiki_file": "SAMAirburstTurret FieldUpgrade HUD Icon MW4.png"
+  },
+  "img/equipment-riot-shield.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/f/fc/RiotShield_FieldUpgrade_HUD_Icon_MW4.png/revision/latest?cb=20261001131210",
+   "file_page": "https://callofduty.fandom.com/wiki/File:RiotShield_FieldUpgrade_HUD_Icon_MW4.png",
+   "wiki_file": "RiotShield FieldUpgrade HUD Icon MW4.png"
+  },
+  "img/equipment-trophy-system.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/9/94/TrophySystem_FieldUpgrade_HUD_Icon_MW4.png/revision/latest?cb=20261001131222",
+   "file_page": "https://callofduty.fandom.com/wiki/File:TrophySystem_FieldUpgrade_HUD_Icon_MW4.png",
+   "wiki_file": "TrophySystem FieldUpgrade HUD Icon MW4.png"
+  },
+  "img/equipment-seeker-drone.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/2/2e/SeekerDrone_FieldUpgrade_HUD_Icon_MW4.png/revision/latest?cb=20261001131215",
+   "file_page": "https://callofduty.fandom.com/wiki/File:SeekerDrone_FieldUpgrade_HUD_Icon_MW4.png",
+   "wiki_file": "SeekerDrone FieldUpgrade HUD Icon MW4.png"
+  },
+  "img/equipment-inflatable-decoy.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/2/23/InflatableDecoy_FieldUpgrade_HUD_Icon_MW4.png/revision/latest?cb=20261001131202",
+   "file_page": "https://callofduty.fandom.com/wiki/File:InflatableDecoy_FieldUpgrade_HUD_Icon_MW4.png",
+   "wiki_file": "InflatableDecoy FieldUpgrade HUD Icon MW4.png"
+  },
+  "img/equipment-smoke-wall.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/f/f9/SmokeWall_FieldUpgrade_HUD_Icon_MW4.png/revision/latest?cb=20261001131217",
+   "file_page": "https://callofduty.fandom.com/wiki/File:SmokeWall_FieldUpgrade_HUD_Icon_MW4.png",
+   "wiki_file": "SmokeWall FieldUpgrade HUD Icon MW4.png"
+  },
+  "img/equipment-recon-drone.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/6/6a/ReconDrone_FieldUpgrade_HUD_Icon_MW4.png/revision/latest?cb=20261001131208",
+   "file_page": "https://callofduty.fandom.com/wiki/File:ReconDrone_FieldUpgrade_HUD_Icon_MW4.png",
+   "wiki_file": "ReconDrone FieldUpgrade HUD Icon MW4.png"
+  },
+  "img/equipment-razor-wire-trap.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/3/30/RazorWireTrap_FieldUpgrade_HUD_Icon_MW4.png/revision/latest?cb=20261001131207",
+   "file_page": "https://callofduty.fandom.com/wiki/File:RazorWireTrap_FieldUpgrade_HUD_Icon_MW4.png",
+   "wiki_file": "RazorWireTrap FieldUpgrade HUD Icon MW4.png"
+  },
+  "img/equipment-tactical-insertion.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/0/0c/TacticalInsertion_FieldUpgrade_HUD_Icon_MW4.png/revision/latest?cb=20261001131220",
+   "file_page": "https://callofduty.fandom.com/wiki/File:TacticalInsertion_FieldUpgrade_HUD_Icon_MW4.png",
+   "wiki_file": "TacticalInsertion FieldUpgrade HUD Icon MW4.png"
+  },
+  "img/equipment-revive-pistol.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/b/bc/StimPistol_FieldUpgrade_HUD_Icon_WZ2.png/revision/latest?cb=20240417142550",
+   "file_page": "https://callofduty.fandom.com/wiki/File:StimPistol_FieldUpgrade_HUD_Icon_WZ2.png",
+   "wiki_file": "StimPistol FieldUpgrade HUD Icon WZ2.png"
+  },
+  "img/perk-quick-fix.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/f/f4/QuickFix_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162911",
+   "file_page": "https://callofduty.fandom.com/wiki/File:QuickFix_Perk_Icon_MW4.png",
+   "wiki_file": "QuickFix Perk Icon MW4.png"
+  },
+  "img/perk-overkill.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/1/13/Overkill_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162909",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Overkill_Perk_Icon_MW4.png",
+   "wiki_file": "Overkill Perk Icon MW4.png"
+  },
+  "img/perk-high-alert.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/f/f1/HighAlert_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162859",
+   "file_page": "https://callofduty.fandom.com/wiki/File:HighAlert_Perk_Icon_MW4.png",
+   "wiki_file": "HighAlert Perk Icon MW4.png"
+  },
+  "img/perk-ghost.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/1/11/Ghost_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162855",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Ghost_Perk_Icon_MW4.png",
+   "wiki_file": "Ghost Perk Icon MW4.png"
+  },
+  "img/perk-resupply.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/e/e9/Resupply_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162914",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Resupply_Perk_Icon_MW4.png",
+   "wiki_file": "Resupply Perk Icon MW4.png"
+  },
+  "img/perk-kill-chain.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/d/dc/KillChain_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162901",
+   "file_page": "https://callofduty.fandom.com/wiki/File:KillChain_Perk_Icon_MW4.png",
+   "wiki_file": "KillChain Perk Icon MW4.png"
+  },
+  "img/perk-hardline.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/b/b9/Hardline_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162857",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Hardline_Perk_Icon_MW4.png",
+   "wiki_file": "Hardline Perk Icon MW4.png"
+  },
+  "img/perk-blood-rush.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/5/59/BloodRush_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162840",
+   "file_page": "https://callofduty.fandom.com/wiki/File:BloodRush_Perk_Icon_MW4.png",
+   "wiki_file": "BloodRush Perk Icon MW4.png"
+  },
+  "img/perk-bomb-squad.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/2/20/BombSquad_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162844",
+   "file_page": "https://callofduty.fandom.com/wiki/File:BombSquad_Perk_Icon_MW4.png",
+   "wiki_file": "BombSquad Perk Icon MW4.png"
+  },
+  "img/perk-fast-hands.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/6/62/FastHands_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162852",
+   "file_page": "https://callofduty.fandom.com/wiki/File:FastHands_Perk_Icon_MW4.png",
+   "wiki_file": "FastHands Perk Icon MW4.png"
+  },
+  "img/perk-ninja.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/b/b5/Ninja_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162907",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Ninja_Perk_Icon_MW4.png",
+   "wiki_file": "Ninja Perk Icon MW4.png"
+  },
+  "img/perk-birdseye.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/4/4e/Birdseye_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162838",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Birdseye_Perk_Icon_MW4.png",
+   "wiki_file": "Birdseye Perk Icon MW4.png"
+  },
+  "img/perk-lethal-reach.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/7/76/LethalReach_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162904",
+   "file_page": "https://callofduty.fandom.com/wiki/File:LethalReach_Perk_Icon_MW4.png",
+   "wiki_file": "LethalReach Perk Icon MW4.png"
+  },
+  "img/perk-combat-grid.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/2/27/CombatGrid_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162850",
+   "file_page": "https://callofduty.fandom.com/wiki/File:CombatGrid_Perk_Icon_MW4.png",
+   "wiki_file": "CombatGrid Perk Icon MW4.png"
+  },
+  "img/perk-battle-hardened.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/8/81/BattleHardened_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162834",
+   "file_page": "https://callofduty.fandom.com/wiki/File:BattleHardened_Perk_Icon_MW4.png",
+   "wiki_file": "BattleHardened Perk Icon MW4.png"
+  },
+  "img/perk-scavenger.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/a/a3/Scavenger_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162917",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Scavenger_Perk_Icon_MW4.png",
+   "wiki_file": "Scavenger Perk Icon MW4.png"
+  },
+  "img/perk-tracker.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/6/6d/Tracker_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162920",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Tracker_Perk_Icon_MW4.png",
+   "wiki_file": "Tracker Perk Icon MW4.png"
+  },
+  "img/perk-cold-blooded.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/5/5b/ColdBlooded_Perk_Icon_MW4.png/revision/latest/scale-to-width-down/480?cb=20260930162846",
+   "file_page": "https://callofduty.fandom.com/wiki/File:ColdBlooded_Perk_Icon_MW4.png",
+   "wiki_file": "ColdBlooded Perk Icon MW4.png"
+  },
+  "img/streak-uav.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/0/01/UAV_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153318",
+   "file_page": "https://callofduty.fandom.com/wiki/File:UAV_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "UAV Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-bomb-glider.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/1/1d/BombGlider_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153307",
+   "file_page": "https://callofduty.fandom.com/wiki/File:BombGlider_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "BombGlider Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-care-package.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/9/93/CarePackage_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153308",
+   "file_page": "https://callofduty.fandom.com/wiki/File:CarePackage_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "CarePackage Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-impact-warhead.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/2/21/ImpactWarhead_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153314",
+   "file_page": "https://callofduty.fandom.com/wiki/File:ImpactWarhead_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "ImpactWarhead Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-artillery-beacon.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/e/ea/ArtilleryBeacon_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153305",
+   "file_page": "https://callofduty.fandom.com/wiki/File:ArtilleryBeacon_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "ArtilleryBeacon Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-crossfire.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/9/98/Crossfire_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153311",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Crossfire_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "Crossfire Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-combat-drone.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/8/82/CombatDrone_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153309",
+   "file_page": "https://callofduty.fandom.com/wiki/File:CombatDrone_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "CombatDrone Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-counter-uav.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/8/8d/CounterUAV_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153310",
+   "file_page": "https://callofduty.fandom.com/wiki/File:CounterUAV_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "CounterUAV Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-wheelson.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/3/37/Wheelson_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153318",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Wheelson_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "Wheelson Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-missile-salvo.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/c/c1/MissileSalvo_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153315",
+   "file_page": "https://callofduty.fandom.com/wiki/File:MissileSalvo_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "MissileSalvo Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-railgun-sentry.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/6/65/RailgunSentry_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153316",
+   "file_page": "https://callofduty.fandom.com/wiki/File:RailgunSentry_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "RailgunSentry Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-attack-helicopter.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/c/cd/AttackHelicopter_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153306",
+   "file_page": "https://callofduty.fandom.com/wiki/File:AttackHelicopter_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "AttackHelicopter Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-deathstalker.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/8/8f/Deathstalker_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153312",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Deathstalker_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "Deathstalker Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-advanced-uav.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/1/17/AdvancedUAV_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153302",
+   "file_page": "https://callofduty.fandom.com/wiki/File:AdvancedUAV_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "AdvancedUAV Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-argonaut.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/5/5d/Argonaut_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153304",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Argonaut_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "Argonaut Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-gunship.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/7/74/Gunship_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153313",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Gunship_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "Gunship Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-air-lockdown.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/5/58/AirLockdown_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153303",
+   "file_page": "https://callofduty.fandom.com/wiki/File:AirLockdown_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "AirLockdown Killstreak HUD Icon MW4.png"
+  },
+  "img/streak-tactical-nuke.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/1/1a/TacticalNuke_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153317",
+   "file_page": "https://callofduty.fandom.com/wiki/File:TacticalNuke_Killstreak_HUD_Icon_MW4.png",
+   "wiki_file": "TacticalNuke Killstreak HUD Icon MW4.png"
+  },
+  "img/map-cachette.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/2/26/Cachette_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028113840",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Cachette_LoadingScreen_MW4.jpg",
+   "wiki_file": "Cachette LoadingScreen MW4.jpg"
+  },
+  "img/map-coal.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/3/3d/Coal_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028012905",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Coal_LoadingScreen_MW4.jpg",
+   "wiki_file": "Coal LoadingScreen MW4.jpg"
+  },
+  "img/map-lithium.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/e/e3/Lithium_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028113903",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Lithium_LoadingScreen_MW4.jpg",
+   "wiki_file": "Lithium LoadingScreen MW4.jpg"
+  },
+  "img/map-lotus.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/8/8d/Lotus_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028113916",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Lotus_LoadingScreen_MW4.jpg",
+   "wiki_file": "Lotus LoadingScreen MW4.jpg"
+  },
+  "img/map-mumbai.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/7/74/Mumbai_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028113927",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Mumbai_LoadingScreen_MW4.jpg",
+   "wiki_file": "Mumbai LoadingScreen MW4.jpg"
+  },
+  "img/map-munition.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/2/22/Munition_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028012922",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Munition_LoadingScreen_MW4.jpg",
+   "wiki_file": "Munition LoadingScreen MW4.jpg"
+  },
+  "img/map-nautical.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/0/0f/Nautical_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028113930",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Nautical_LoadingScreen_MW4.jpg",
+   "wiki_file": "Nautical LoadingScreen MW4.jpg"
+  },
+  "img/map-reactor-u92.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/e/ed/ReactorU92_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028012926",
+   "file_page": "https://callofduty.fandom.com/wiki/File:ReactorU92_LoadingScreen_MW4.jpg",
+   "wiki_file": "ReactorU92 LoadingScreen MW4.jpg"
+  },
+  "img/map-rooftops.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/0/03/Rooftops_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028113952",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Rooftops_LoadingScreen_MW4.jpg",
+   "wiki_file": "Rooftops LoadingScreen MW4.jpg"
+  },
+  "img/map-sentry.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/d/dc/Sentry_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028012928",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Sentry_LoadingScreen_MW4.jpg",
+   "wiki_file": "Sentry LoadingScreen MW4.jpg"
+  },
+  "img/map-silkworm.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/b/b9/Silkworm_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028114005",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Silkworm_LoadingScreen_MW4.jpg",
+   "wiki_file": "Silkworm LoadingScreen MW4.jpg"
+  },
+  "img/map-transit-213.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/6/6e/Transit213_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028114040",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Transit213_LoadingScreen_MW4.jpg",
+   "wiki_file": "Transit213 LoadingScreen MW4.jpg"
+  },
+  "img/map-forest.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/e/e4/Forest_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028012906",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Forest_LoadingScreen_MW4.jpg",
+   "wiki_file": "Forest LoadingScreen MW4.jpg"
+  },
+  "img/map-imjin-farmland.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/8/85/ImjinFarmland_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028012908",
+   "file_page": "https://callofduty.fandom.com/wiki/File:ImjinFarmland_LoadingScreen_MW4.jpg",
+   "wiki_file": "ImjinFarmland LoadingScreen MW4.jpg"
+  },
+  "img/map-wolves-stadium.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/5/50/WolvesStadium_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028012933",
+   "file_page": "https://callofduty.fandom.com/wiki/File:WolvesStadium_LoadingScreen_MW4.jpg",
+   "wiki_file": "WolvesStadium LoadingScreen MW4.jpg"
+  },
+  "img/map-cafe.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/2/27/Cafe_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028012904",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Cafe_LoadingScreen_MW4.jpg",
+   "wiki_file": "Cafe LoadingScreen MW4.jpg"
+  },
+  "img/map-kill-block.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/0/04/KillBlock_MenuScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028113853",
+   "file_page": "https://callofduty.fandom.com/wiki/File:KillBlock_MenuScreen_MW4.jpg",
+   "wiki_file": "KillBlock MenuScreen MW4.jpg"
+  },
+  "img/map-library.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/3/30/Library_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028012921",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Library_LoadingScreen_MW4.jpg",
+   "wiki_file": "Library LoadingScreen MW4.jpg"
+  },
+  "img/map-nyc.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/6/64/NYC_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028012924",
+   "file_page": "https://callofduty.fandom.com/wiki/File:NYC_LoadingScreen_MW4.jpg",
+   "wiki_file": "NYC LoadingScreen MW4.jpg"
+  },
+  "img/map-smuggler.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/d/d8/Smuggler_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028012932",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Smuggler_LoadingScreen_MW4.jpg",
+   "wiki_file": "Smuggler LoadingScreen MW4.jpg"
+  },
+  "img/map-hajin.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/9/9d/Hajin_LoadingScreen_MW4_WZ2.jpg/revision/latest/scale-to-width-down/480?cb=20261106235002",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Hajin_LoadingScreen_MW4_WZ2.jpg",
+   "wiki_file": "Hajin LoadingScreen MW4 WZ2.jpg"
+  },
+  "img/map-shipment.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/1/1d/Shipment_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028012929",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Shipment_LoadingScreen_MW4.jpg",
+   "wiki_file": "Shipment LoadingScreen MW4.jpg"
+  },
+  "img/map-backstab.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/9/9b/Backstab_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261111234659",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Backstab_LoadingScreen_MW4.jpg",
+   "wiki_file": "Backstab LoadingScreen MW4.jpg"
+  },
+  "img/map-canyon.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/b/b2/Canyon_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261111234709",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Canyon_LoadingScreen_MW4.jpg",
+   "wiki_file": "Canyon LoadingScreen MW4.jpg"
+  },
+  "img/map-shoot-house.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/4/4d/ShootHouse_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261111234720",
+   "file_page": "https://callofduty.fandom.com/wiki/File:ShootHouse_LoadingScreen_MW4.jpg",
+   "wiki_file": "ShootHouse LoadingScreen MW4.jpg"
+  },
+  "img/map-x01.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/c/c7/X01_UpperLevel_MiniMap_MW4.png/revision/latest/scale-to-width-down/480?cb=20261111232102",
+   "file_page": "https://callofduty.fandom.com/wiki/File:X01_UpperLevel_MiniMap_MW4.png",
+   "wiki_file": "X01 UpperLevel MiniMap MW4.png"
+  },
+  "img/mode-team-deathmatch.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/7/7a/TeamDeathmatch_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261002154845",
+   "file_page": "https://callofduty.fandom.com/wiki/File:TeamDeathmatch_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "TeamDeathmatch Gamemode Icon MP MW4.png"
+  },
+  "img/mode-frontline.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/b/b3/Frontline_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261102225513",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Frontline_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "Frontline Gamemode Icon MP MW4.png"
+  },
+  "img/mode-domination.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/9/97/Domination_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261002154803",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Domination_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "Domination Gamemode Icon MP MW4.png"
+  },
+  "img/mode-hardpoint.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/3/3b/Hardpoint_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261002154819",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Hardpoint_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "Hardpoint Gamemode Icon MP MW4.png"
+  },
+  "img/mode-kill-confirmed.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/e/eb/KillConfirmed_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261002154834",
+   "file_page": "https://callofduty.fandom.com/wiki/File:KillConfirmed_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "KillConfirmed Gamemode Icon MP MW4.png"
+  },
+  "img/mode-search-and-destroy.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/c/ca/SnD_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261002154840",
+   "file_page": "https://callofduty.fandom.com/wiki/File:SnD_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "SnD Gamemode Icon MP MW4.png"
+  },
+  "img/mode-free-for-all.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/4/40/FreeForAll_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261102230549",
+   "file_page": "https://callofduty.fandom.com/wiki/File:FreeForAll_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "FreeForAll Gamemode Icon MP MW4.png"
+  },
+  "img/mode-gunfight.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/d/d1/Gunfight_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261002154815",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Gunfight_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "Gunfight Gamemode Icon MP MW4.png"
+  },
+  "img/mode-inflation.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/2/2e/Inflation_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261002154828",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Inflation_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "Inflation Gamemode Icon MP MW4.png"
+  },
+  "img/mode-ground-war-combat-outpost.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/1/1f/CombatOutpost_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261002154802",
+   "file_page": "https://callofduty.fandom.com/wiki/File:CombatOutpost_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "CombatOutpost Gamemode Icon MP MW4.png"
+  },
+  "img/mode-hijack.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/3/32/Hijack_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261002154824",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Hijack_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "Hijack Gamemode Icon MP MW4.png"
+  },
+  "img/mode-gun-game.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/d/de/GunGame_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261102230551",
+   "file_page": "https://callofduty.fandom.com/wiki/File:GunGame_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "GunGame Gamemode Icon MP MW4.png"
+  },
+  "img/mode-collateral.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/f/fc/Collateral_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261102225509",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Collateral_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "Collateral Gamemode Icon MP MW4.png"
+  },
+  "img/mode-possession.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/0/00/Possession_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261102225518",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Possession_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "Possession Gamemode Icon MP MW4.png"
+  },
+  "img/mode-infected.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/b/bf/Infected_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261102230556",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Infected_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "Infected Gamemode Icon MP MW4.png"
+  },
+  "img/mode-grind.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/d/d9/Grind_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261112000422",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Grind_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "Grind Gamemode Icon MP MW4.png"
+  },
+  "img/mode-drop-zone.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/5/5d/DropZone_Gamemode_Icon_MP_MW4.png/revision/latest/scale-to-width-down/480?cb=20261112000418",
+   "file_page": "https://callofduty.fandom.com/wiki/File:DropZone_Gamemode_Icon_MP_MW4.png",
+   "wiki_file": "DropZone Gamemode Icon MP MW4.png"
+  },
+  "img/mode-face-off.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/8/85/FaceOff_Gamemode_Icon_MP_BO6.png/revision/latest/scale-to-width-down/480?cb=20240828191014",
+   "file_page": "https://callofduty.fandom.com/wiki/File:FaceOff_Gamemode_Icon_MP_BO6.png",
+   "wiki_file": "FaceOff Gamemode Icon MP BO6.png",
+   "note": "older-game picture of the same item"
+  },
+  "img/mode-hardcore.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/8/80/Hardcore_Icon_MWR.png/revision/latest?cb=20161226071825",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Hardcore_Icon_MWR.png",
+   "wiki_file": "Hardcore Icon MWR.png",
+   "note": "older-game picture of the same item"
+  },
+  "img/mode-mosh-pit.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/1/15/MoshPit_MenuScreen_WZM.jpg/revision/latest?cb=20250425171503",
+   "file_page": "https://callofduty.fandom.com/wiki/File:MoshPit_MenuScreen_WZM.jpg",
+   "wiki_file": "MoshPit MenuScreen WZM.jpg",
+   "note": "older-game picture of the same item"
+  },
+  "img/mode-transit-213-24-7.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/b/b1/Transit_213_Promo_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261021172447",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Transit_213_Promo_MW4.jpg",
+   "wiki_file": "Transit 213 Promo MW4.jpg"
+  },
+  "img/mode-shipment-24-7.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/1/1d/Shipment_LoadingScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028012929",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Shipment_LoadingScreen_MW4.jpg",
+   "wiki_file": "Shipment LoadingScreen MW4.jpg"
+  },
+  "img/mode-kill-block-24-7.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/0/04/KillBlock_MenuScreen_MW4.jpg/revision/latest/scale-to-width-down/480?cb=20261028113853",
+   "file_page": "https://callofduty.fandom.com/wiki/File:KillBlock_MenuScreen_MW4.jpg",
+   "wiki_file": "KillBlock MenuScreen MW4.jpg"
+  },
+  "img/map-hajin-battle-royale.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/9/9d/Hajin_LoadingScreen_MW4_WZ2.jpg/revision/latest/scale-to-width-down/480?cb=20261106235002",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Hajin_LoadingScreen_MW4_WZ2.jpg",
+   "wiki_file": "Hajin LoadingScreen MW4 WZ2.jpg"
+  },
+  "img/map-zodiac-resurgence.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/1/17/Zodiac_LoadingScreen_WZ2.jpg/revision/latest/scale-to-width-down/480?cb=20261111234725",
+   "file_page": "https://callofduty.fandom.com/wiki/File:Zodiac_LoadingScreen_WZ2.jpg",
+   "wiki_file": "Zodiac LoadingScreen WZ2.jpg"
+  },
+  "art/keyart.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/a/a8/ModernWarfare4_Keyart_MW4.jpg/revision/latest?cb=20260528150609",
+   "file_page": "https://callofduty.fandom.com/wiki/File:ModernWarfare4_Keyart_MW4.jpg",
+   "wiki_file": "ModernWarfare4 Keyart MW4.jpg"
+  },
+  "../card.jpg": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/a/a8/ModernWarfare4_Keyart_MW4.jpg/revision/latest?cb=20260528150609",
+   "file_page": "https://callofduty.fandom.com/wiki/File:ModernWarfare4_Keyart_MW4.jpg",
+   "wiki_file": "ModernWarfare4 Keyart MW4.jpg",
+   "note": "official MW4 key art, center-cropped to 1280x720"
+  },
+  "art/season1.webp": {
+   "source": "https://static.wikia.nocookie.net/callofduty/images/7/7f/SeasonOne_Keyart_MW4.jpg/revision/latest?cb=20261028173132",
+   "file_page": "https://callofduty.fandom.com/wiki/File:SeasonOne_Keyart_MW4.jpg",
+   "wiki_file": "SeasonOne Keyart MW4.jpg"
+  }
+ }
+}

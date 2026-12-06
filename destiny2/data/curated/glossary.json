@@ -1,0 +1,358 @@
+{
+ "note": "Shorthand used in Aegis's tier-list notes. 'verified': the expansion appears word for word in the cached source named in 'src' (aegis = the Aegis sheet CSVs, manifest = Bungie's item names and source lines); build.py checks it. 'general': a common gaming term, not specific to a source. 'unverified': the sheet uses it without expanding it; the guide does not guess. build.py fails if a note uses shorthand that is not listed here.",
+ "terms": [
+  {
+   "abbr": "StL",
+   "means": "Stats for All",
+   "what": "weapon perk",
+   "status": "verified",
+   "src": "aegis"
+  },
+  {
+   "abbr": "EP",
+   "means": "Explosive Payload",
+   "what": "weapon perk",
+   "status": "verified",
+   "src": "aegis"
+  },
+  {
+   "abbr": "AO",
+   "means": "Attrition Orbs",
+   "what": "weapon perk",
+   "status": "verified",
+   "src": "aegis"
+  },
+  {
+   "abbr": "ALH",
+   "means": "Auto-Loading Holster",
+   "what": "weapon perk",
+   "status": "verified",
+   "src": "aegis"
+  },
+  {
+   "abbr": "KT",
+   "means": "Kinetic Tremors",
+   "what": "weapon perk",
+   "status": "verified",
+   "src": "aegis"
+  },
+  {
+   "abbr": "JF",
+   "means": "Jolting Feedback",
+   "what": "weapon perk",
+   "status": "verified",
+   "src": "aegis"
+  },
+  {
+   "abbr": "FTTC",
+   "means": "Fourth Time's the Charm",
+   "what": "weapon perk",
+   "status": "verified",
+   "src": "aegis"
+  },
+  {
+   "abbr": "EL",
+   "means": "Explosive Light",
+   "what": "weapon perk",
+   "status": "verified",
+   "src": "aegis"
+  },
+  {
+   "abbr": "TT",
+   "means": "Triple Tap",
+   "what": "weapon perk",
+   "status": "verified",
+   "src": "aegis"
+  },
+  {
+   "abbr": "PI",
+   "means": "Precision Instrument",
+   "what": "weapon perk",
+   "status": "verified",
+   "src": "aegis"
+  },
+  {
+   "abbr": "eHP",
+   "means": "effective health (health after damage resistance)",
+   "what": "general gaming term",
+   "status": "general"
+  },
+  {
+   "abbr": "RotN",
+   "means": "Root of Nightmares",
+   "what": "raid; its weapon or armor set",
+   "status": "verified",
+   "src": "manifest"
+  },
+  {
+   "abbr": "RoN",
+   "means": "Root of Nightmares",
+   "what": "raid; its weapon or armor set",
+   "status": "verified",
+   "src": "manifest"
+  },
+  {
+   "abbr": "GoA",
+   "means": "Grasp of Avarice",
+   "what": "dungeon; its armor set",
+   "status": "verified",
+   "src": "manifest"
+  },
+  {
+   "abbr": "DSC",
+   "means": "Deep Stone Crypt",
+   "what": "raid; its armor set",
+   "status": "verified",
+   "src": "manifest"
+  },
+  {
+   "abbr": "PoH",
+   "means": "Pit of Heresy",
+   "what": "dungeon; its armor set",
+   "status": "verified",
+   "src": "manifest"
+  },
+  {
+   "abbr": "EDZ",
+   "means": "European Dead Zone",
+   "what": "destination",
+   "status": "verified",
+   "src": "manifest"
+  },
+  {
+   "abbr": "NPE",
+   "means": "New Pacific Epitaph",
+   "what": "weapon",
+   "status": "verified",
+   "src": "manifest"
+  },
+  {
+   "abbr": "NLB",
+   "means": "New Land Beyond",
+   "what": "Exotic weapon",
+   "status": "verified",
+   "src": "manifest"
+  },
+  {
+   "abbr": "DR",
+   "means": "damage resistance",
+   "what": "general gaming term",
+   "status": "general"
+  },
+  {
+   "abbr": "QoL",
+   "means": "quality of life",
+   "what": "general gaming term",
+   "status": "general"
+  },
+  {
+   "abbr": "DPS",
+   "means": "damage per second; in Destiny, boss damage",
+   "what": "general gaming term",
+   "status": "general"
+  },
+  {
+   "abbr": "ICD",
+   "means": "internal cooldown",
+   "what": "general gaming term",
+   "status": "general"
+  },
+  {
+   "abbr": "CD",
+   "means": "cooldown",
+   "what": "general gaming term",
+   "status": "general"
+  },
+  {
+   "abbr": "PvE",
+   "means": "player versus environment (raids, dungeons, Ops)",
+   "what": "general gaming term",
+   "status": "general"
+  },
+  {
+   "abbr": "PvP",
+   "means": "player versus player (Crucible, Trials)",
+   "what": "general gaming term",
+   "status": "general"
+  },
+  {
+   "abbr": "HP",
+   "means": "health points",
+   "what": "general gaming term",
+   "status": "general"
+  },
+  {
+   "abbr": "BiS",
+   "means": "best in slot",
+   "what": "general gaming term",
+   "status": "general"
+  },
+  {
+   "abbr": "DoT",
+   "means": "damage over time",
+   "what": "general gaming term",
+   "status": "general"
+  },
+  {
+   "abbr": "RoF",
+   "means": "rate of fire",
+   "what": "general gaming term",
+   "status": "general"
+  },
+  {
+   "abbr": "RPM",
+   "means": "rounds per minute",
+   "what": "general gaming term",
+   "status": "general"
+  },
+  {
+   "abbr": "OP",
+   "means": "overpowered",
+   "what": "general gaming term",
+   "status": "general"
+  },
+  {
+   "abbr": "SMG",
+   "means": "Submachine Gun",
+   "what": "weapon type",
+   "status": "verified",
+   "src": "manifest"
+  },
+  {
+   "abbr": "LMG",
+   "means": "Machine Gun (light machine gun)",
+   "what": "weapon type",
+   "status": "general"
+  },
+  {
+   "abbr": "HC",
+   "means": "Hand Cannon",
+   "what": "weapon type",
+   "status": "verified",
+   "src": "manifest"
+  },
+  {
+   "abbr": "GL",
+   "means": "Grenade Launcher",
+   "what": "weapon type",
+   "status": "verified",
+   "src": "manifest"
+  },
+  {
+   "abbr": "BGL",
+   "means": "breech-loaded (special ammo) Grenade Launcher",
+   "what": "weapon type",
+   "status": "general"
+  },
+  {
+   "abbr": "LFG",
+   "means": "not expanded by the sheet",
+   "what": "Aegis shorthand",
+   "status": "unverified"
+  },
+  {
+   "abbr": "LP",
+   "means": "not expanded by the sheet",
+   "what": "Aegis shorthand",
+   "status": "unverified"
+  },
+  {
+   "abbr": "DSM",
+   "means": "not expanded by the sheet",
+   "what": "Aegis shorthand",
+   "status": "unverified"
+  },
+  {
+   "abbr": "GPG",
+   "means": "not expanded by the sheet",
+   "what": "Aegis shorthand",
+   "status": "unverified"
+  },
+  {
+   "abbr": "NTM",
+   "means": "not expanded by the sheet",
+   "what": "Aegis shorthand",
+   "status": "unverified"
+  },
+  {
+   "abbr": "HHSN",
+   "means": "not expanded by the sheet",
+   "what": "Aegis shorthand",
+   "status": "unverified"
+  },
+  {
+   "abbr": "BA",
+   "means": "not expanded by the sheet",
+   "what": "Aegis shorthand",
+   "status": "unverified"
+  },
+  {
+   "abbr": "OoB",
+   "means": "not expanded by the sheet",
+   "what": "Aegis shorthand",
+   "status": "unverified"
+  },
+  {
+   "abbr": "SWU",
+   "means": "not expanded by the sheet",
+   "what": "Aegis shorthand",
+   "status": "unverified"
+  },
+  {
+   "abbr": "CNS",
+   "means": "not expanded by the sheet",
+   "what": "Aegis shorthand",
+   "status": "unverified"
+  },
+  {
+   "abbr": "HIR",
+   "means": "not expanded by the sheet",
+   "what": "Aegis shorthand",
+   "status": "unverified"
+  },
+  {
+   "abbr": "FP",
+   "means": "not expanded by the sheet",
+   "what": "Aegis shorthand",
+   "status": "unverified"
+  },
+  {
+   "abbr": "BRAVE",
+   "means": "a reissued copy of the weapon with BRAVE in its source; the sheet does not say more",
+   "what": "Aegis shorthand",
+   "status": "unverified"
+  },
+  {
+   "abbr": "PK",
+   "means": "not expanded by the sheet",
+   "what": "Aegis shorthand",
+   "status": "unverified"
+  },
+  {
+   "abbr": "Gjally",
+   "means": "Gjallarhorn",
+   "what": "community nickname; the sheet does not spell it out",
+   "status": "verified",
+   "src": "manifest"
+  },
+  {
+   "abbr": "Moebius",
+   "means": "Shadowshot: Moebius Quiver",
+   "what": "community short name for a Hunter Super; the sheet does not spell it out",
+   "status": "verified",
+   "src": "manifest"
+  },
+  {
+   "abbr": "Fafnir",
+   "means": "Fafnir, an Exotic weapon (search for its card)",
+   "what": "item name, not shorthand",
+   "status": "general"
+  },
+  {
+   "abbr": "roam",
+   "means": "play between boss-damage phases: moving through the activity and clearing enemies",
+   "what": "read from the sheet's 'Roam' column next to 'DPS'; the sheet does not define it",
+   "status": "general"
+  }
+ ]
+}

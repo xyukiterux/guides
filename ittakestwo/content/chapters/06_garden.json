@@ -1,0 +1,1684 @@
+{
+ "id": "garden",
+ "n": 6,
+ "name": "The Garden",
+ "intro": {
+  "t": "The Garden has you clear a purple infection from Cody's garden and greenhouse. Cody gets a vine on his head and can merge with plants, while May gets a water hose and a sickle.",
+  "src": [
+   "ign:The_Garden",
+   "ign:Tips_and_Tricks",
+   "fandom:Power_and_Abilities_Weapons"
+  ]
+ },
+ "abilities": [
+  {
+   "id": "vine",
+   "who": "cody",
+   "name": "Vine",
+   "does": {
+    "t": "Aim with LT/L2 and fire with RT/R2 to grab and pull things down, such as plant flaps, hanging hooks and shields.",
+    "src": [
+     "ign:The_Garden",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Cody: when you see a giant plant, pull its front flap down so May can slash the yellow globules inside.",
+     "src": [
+      "ign:Tips_and_Tricks",
+      "ign:The_Garden"
+     ]
+    },
+    {
+     "t": "Cody: in fights, hold a target in place with the vine so May can land heavy sickle hits.",
+     "src": [
+      "ign:Tips_and_Tricks",
+      "ign:The_Garden"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dandelion",
+   "who": "cody",
+   "name": "Dandelion",
+   "does": {
+    "t": "Ground pound a watered soil pot to become a dandelion that glides over short gaps.",
+    "src": [
+     "ign:The_Garden",
+     "fandom:Power_and_Abilities_Weapons"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Cody: in Weed Whacking, glide over the fan plants May switches on to cross the gap.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cactus",
+   "who": "cody",
+   "name": "Cactus",
+   "does": {
+    "t": "Turn into a cactus that rapid-fires needles to break obstacles and kill enemies.",
+    "src": [
+     "fandom:Power_and_Abilities_Weapons",
+     "ign:The_Garden"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Cody: press B/Circle to drop back to your normal form once the path is clear.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    },
+    {
+     "t": "Cody: guard May with cactus fire while she waters a blue plant.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flower",
+   "who": "cody",
+   "name": "Flower",
+   "does": {
+    "t": "Turn into a flower: stretch its vine with RT/R2, steer with the left stick and press Y/Triangle to grow leaves May can stand on.",
+    "src": [
+     "ign:The_Garden",
+     "fandom:Power_and_Abilities_Weapons"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Cody: grow leaves about every second while you stretch so May always has a next step.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flowers",
+   "who": "cody",
+   "name": "Flowers",
+   "does": {
+    "t": "Merge with soil to grow patches of flowers that help cure the infection.",
+    "src": [
+     "fandom:Cody"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Cody: in Affliction, cover the whole cleared pool with flowers; enemies attack when you finish.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moss",
+   "who": "cody",
+   "name": "Moss",
+   "does": {
+    "t": "Become a moving patch of moss that muffles May's footsteps when she walks on it.",
+    "src": [
+     "fandom:Power_and_Abilities_Weapons"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Cody: slide over the loud dry leaves so May can cross on top of you.",
+     "src": [
+      "ign:The_Garden",
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Cody: in this form you can pass under the moles while May goes around.",
+     "src": [
+      "ign:The_Garden",
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mushroom",
+   "who": "cody",
+   "name": "Mushroom",
+   "does": {
+    "t": "Become a bouncy mushroom that lets May reach high spots.",
+    "src": [
+     "fandom:Power_and_Abilities_Weapons",
+     "ign:The_Garden"
+    ]
+   },
+   "tips": [
+    {
+     "t": "May: water the soil pot first, then let Cody ground pound it into the mushroom.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tomato-potato-lime",
+   "who": "cody",
+   "name": "Tomato, Potato, Lime",
+   "does": {
+    "t": "During the Joy fight you are turned into a tomato, then a potato, then a lime, and roll into enemies to hurt them.",
+    "src": [
+     "fandom:Power_and_Abilities_Weapons",
+     "fandom:Joy"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Cody: dash into the small copies of Joy; they go down after about five or six hits.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    },
+    {
+     "t": "Cody: follow May while she hoses the poison and take out enemies in her way.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spider-cody",
+   "who": "cody",
+   "name": "Spider",
+   "does": {
+    "t": "Ride a spider: aim its web with LT/L2 and shoot it with RT/R2 to leap to platforms above or ahead.",
+    "src": [
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Cody: on the poison bark, wait for May to wash a path before you walk.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frog-cody",
+   "who": "cody",
+   "name": "Frog",
+   "does": {
+    "t": "Ride a frog in Frog Pond and press A/X to jump.",
+    "src": [
+     "ign:The_Garden",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Cody: in the pipe room, ride your frog only on platforms May has cleared of poison.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "water-hose",
+   "who": "may",
+   "name": "Water hose",
+   "does": {
+    "t": "Aim with LT/L2 and spray with RT/R2 to water soil pots, fill blue plants and wash away poison.",
+    "src": [
+     "ign:The_Garden",
+     "ign:Tips_and_Tricks",
+     "fandom:May"
+    ]
+   },
+   "tips": [
+    {
+     "t": "May: water a soil pot so Cody can ground pound it into a plant form.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    },
+    {
+     "t": "May: a full blue plant often grows plants, drops a grappling hook or makes leaves appear.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "May: in the mole den, stop before a blue plant overfills, since the noise can fill the sound meter.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sickle",
+   "who": "may",
+   "name": "Sickle",
+   "does": {
+    "t": "Press RT/R2 to swing it at yellow globules, enemies and infected bulbs.",
+    "src": [
+     "ign:The_Garden",
+     "ign:Tips_and_Tricks",
+     "fandom:May"
+    ]
+   },
+   "tips": [
+    {
+     "t": "May: attack fast while Cody holds a target with his vine to do a lot of damage each time.",
+     "src": [
+      "ign:The_Garden",
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "IGN suggests the partner who is better at combat plays May in this chapter.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spider-may",
+   "who": "may",
+   "name": "Spider",
+   "does": {
+    "t": "Ride a spider: aim its web with LT/L2 and shoot it with RT/R2 to leap to platforms above or ahead.",
+    "src": [
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "May: you get your spider first, so you water the plants that let Cody catch up.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frog-may",
+   "who": "may",
+   "name": "Frog",
+   "does": {
+    "t": "Ride a frog in Frog Pond and press A/X to jump.",
+    "src": [
+     "ign:The_Garden",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "May: on the sinking disc platforms, jump off fast before the plant goes under.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "id": "green-fingers",
+   "name": "Green Fingers",
+   "answer": {
+    "t": "Pair May's watering with Cody's plant forms to open the path into the garden, then beat the [[Burrower]].",
+    "src": [
+     "ign:The_Garden"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "vine",
+     "dandelion",
+     "cactus",
+     "flower"
+    ],
+    "may": [
+     "water-hose",
+     "sickle"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to cross with the dandelion and the hook",
+     "steps": [
+      {
+       "t": "May: destroy the yellow blobs on the plant to the left of the path.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: water the soil pot on the right to grow sprouts.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: ground pound the pot to become a dandelion.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: float over to the far side.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: pull down the hook-like plant hanging there with your vine.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: grapple across on the hook.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to clear the path with the cactus",
+     "steps": [
+      {
+       "t": "May: water the soil pot at the bottom of the path so cactus plants grow.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: ground pound the pot to turn into a cactus.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: shoot every pumpkin blocking the way.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: gun down the cactus minions that appear.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: press B/Circle to return to your normal form.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to carry May across on the flower vine",
+     "steps": [
+      {
+       "t": "May: water the soil pot ahead.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: ground pound it to become a flower with a stretching vine.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: hold RT/R2 to stretch the vine through the path on the right, steering with the left stick.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: press Y/Triangle about every second to grow leaves.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: jump along the leaves to the end of the vine.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: water the plant there to open a hole.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: stretch the vine through the new hole so May can reach the plant with yellow bulbs.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: cut that plant down with the sickle.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to open the blue plant at the end",
+     "steps": [
+      {
+       "t": "Cody: go back to normal form.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: ride the vine on the right over to May.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: water the next soil pot.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: ground pound it to become another flower.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: carry May over on the leaves.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: destroy the plant covered in yellow blobs.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: switch back to normal form.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: grapple over to May.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: open the blue plant with your vine.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: water the blue plant to start the boss fight.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: after the boss, skip the wooden stairs at first and go through the small curtains on the right to sit in the bug spa for [[Bug Sized Relaxation]].",
+     "src": [
+      "ign:The_Garden",
+      "steam:achievements"
+     ]
+    },
+    {
+     "t": "Both: at the top of the stairs, Cody pulls the plant flap down and May cuts it to finish the level.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    }
+   ],
+   "boss": "burrower",
+   "minigames": []
+  },
+  {
+   "id": "weed-whacking",
+   "name": "Weed Whacking",
+   "answer": {
+    "t": "Team up on shielded and flying enemies and use spider webs to climb the tree branches.",
+    "src": [
+     "ign:The_Garden",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "vine",
+     "dandelion",
+     "spider-cody",
+     "cactus"
+    ],
+    "may": [
+     "water-hose",
+     "sickle",
+     "spider-may"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to beat the shield enemies",
+     "steps": [
+      {
+       "t": "Cody: hold the enemy's shield down with your vine.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: hit it with the sickle while the shield is down.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: repeat until it falls, watching for the minions that attack too.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: keep going until every shield enemy is beaten.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to get Cody across with the fan plants",
+     "steps": [
+      {
+       "t": "May: water the soil pot while riding your spider.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: climb the tree ramp nearby.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: water the blue plant at the top to turn the plants below into fans.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: ground pound the earlier soil pot to become a dandelion.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: glide over the fans to the far side.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: water the next blue plant ahead to free a second spider for Cody.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to cross the poison bark and the wagon wheel",
+     "steps": [
+      {
+       "t": "May: walk to the end of your bark plank.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: step sideways onto the bark covered in purple goop.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: spray a clear path through the poison for Cody.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: stand in front of the wagon wheel at the far end.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: from the other side, web onto the piece of wheel in front of you.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: turn the wheel in a circle with your vine to lift May.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: at the top, web onto the branch above and crawl down.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to fill the last blue plant under attack",
+     "steps": [
+      {
+       "t": "Cody: pull each flying enemy down to the ground with your vine.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: cut it with the sickle once it is down.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: as a cactus, shoot the enemies that come at May.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: keep watering the blue plant until it is full and grows leaves.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: jump across the gap on the leaves.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: pull down the big plant's front flap ahead.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: slash the yellow globules inside to end the level.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: on the tree branch turning on the water, stay on the path and keep out of the water.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    },
+    {
+     "t": "Cody: filling the final blue plant takes May a while, so keep every enemy off her.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": [
+    "garden-swings",
+    "larva-basket"
+   ]
+  },
+  {
+   "id": "trespassing",
+   "name": "Trespassing",
+   "answer": {
+    "t": "Sneak through the mole den without filling the sound meter, then escape the moles in a chase.",
+    "src": [
+     "ign:The_Garden",
+     "fandom:Moles"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "moss",
+     "vine"
+    ],
+    "may": [
+     "water-hose",
+     "sickle"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to sneak past the sleeping moles",
+     "steps": [
+      {
+       "t": "Both: crouch while you move.",
+       "src": [
+        "ign:The_Garden",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "Both: jump only between the green patches, never onto the red, dry leaves.",
+       "src": [
+        "ign:The_Garden",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "Both: wall jump up the gap in the stone wall at the end.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: water the soil pot ahead.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: ground pound it to turn into a moving patch of grass.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: slide over the loud leaves so May can walk on you quietly.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to pass the three moles blocking the path",
+     "steps": [
+      {
+       "t": "Cody: go under the moles in your grass form.",
+       "src": [
+        "ign:The_Garden",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "May: bounce on the mushroom just before them.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: water the blue plant up there without overfilling it.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: swing over the moles on the grappling hook it drops.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: land on Cody's patch of grass.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to pass the sit-up mole",
+     "steps": [
+      {
+       "t": "Both: wait for the mole to reach the top of a sit-up.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: slip behind it while it is up.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: platform around the edge of the round room to the plant at the end.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: pull its front flap down.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: slash it until it bursts to start the chase.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to survive the mole chase",
+     "steps": [
+      {
+       "t": "Both: run toward the screen, jumping obstacles or stepping left or right around them.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: split up when the view turns top-down and take your own maze path.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: ground pound the wooden planks over the hole at the same moment.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: ground pound the mole's belly again and again to reach the bottom.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: run right until you reach the gap.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: jump the gap.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: wall jump up the wall.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: keep heading right, using the hooks to cross the gaps.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: drop down the white-glowing gap when moles close in from both sides.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: do not spray, hook or jump on the moles; the fan wiki says these wake them, and that kills you at once.",
+     "src": [
+      "fandom:Moles"
+     ]
+    },
+    {
+     "t": "May: when Cody is under moles, stay on your own route around them.",
+     "src": [
+      "ign:The_Garden",
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": []
+  },
+  {
+   "id": "frog-pond",
+   "name": "Frog Pond",
+   "answer": {
+    "t": "Ride frogs across the pond, wash the poison off Cody's route, then water the coloured lines in the right order.",
+    "src": [
+     "ign:The_Garden"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "frog-cody",
+     "vine",
+     "mushroom"
+    ],
+    "may": [
+     "frog-may",
+     "water-hose"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to cross the pink pond",
+     "steps": [
+      {
+       "t": "Both: send one partner onto the stone lily pad under the fountain spray to reveal another pad.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: send the other partner onto that new pad to reveal a third.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: keep swapping this way until you reach the far side.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to clear Cody's path in the pipe room",
+     "steps": [
+      {
+       "t": "Both: get off the frogs by the taxi stand.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: pull the pipe's lid down with your vine.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: crouch through the pipe into the larger room.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: water the outer platforms to wash off the poison.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: ride your frog along the cleared platforms.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: at the last platform, jump up onto the centerpiece instead of dropping down.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: pull the red switch with your vine so May can join you.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: destroy the plant at the top.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to water the coloured lines for Cody",
+     "steps": [
+      {
+       "t": "May: water the soil pot by the greenhouse wall.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: ground pound it to become a mushroom.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: launch off Cody's mushroom to the wooden ledge above.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: water the blue plants tied to the yellow, red and blue lines to grow leaves on the matching plant below.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: water in this order: yellow, red, yellow, red, blue, red, yellow, red, blue.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: climb the leaves as they grow until you reach the ledge.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: open the greenhouse window together.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Cody: tell May which leaves you need next so she waters the right line at the right time.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    },
+    {
+     "t": "Both: on the sinking disc platforms, jump on to the next one quickly.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": [
+    "snail-race"
+   ]
+  },
+  {
+   "id": "affliction",
+   "name": "Affliction",
+   "answer": {
+    "t": "Clear each pink pool, fill it with flowers, beat the enemies that follow and destroy the bulb, then take on [[Joy]].",
+    "src": [
+     "ign:The_Garden"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "flowers",
+     "vine",
+     "tomato-potato-lime"
+    ],
+    "may": [
+     "water-hose",
+     "sickle"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to clear a pink pool",
+     "steps": [
+      {
+       "t": "May: water the pool of pink liquid to reveal the soil under it.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: ground pound the soil to become a flower.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: spread flowers over all of the soil.",
+       "src": [
+        "ign:The_Garden",
+        "fandom:Cody"
+       ]
+      },
+      {
+       "t": "Both: beat the shield enemy and minions that attack.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: destroy the small bulb covered in yellow globules.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to reach the other pools",
+     "steps": [
+      {
+       "t": "Both: climb the wooden steps nearby.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: ground pound the two electrical cords to power the plant heaters.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: slide down the wooden board to the shovel.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: press RB/R1 to ride up the shovel like a rail.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: clear the second pool the same way.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Both: ride the green hose across to the next pool and clear it too.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "Cody: pull down the front flap of the giant plant in the centre of the greenhouse.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      },
+      {
+       "t": "May: attack what is inside to start the boss fight.",
+       "src": [
+        "ign:The_Garden"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "May: the broken soil pot with a flower sign by the first pool hints that soil lies under the pink liquid.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    },
+    {
+     "t": "Cody: once a pool is covered, get ready, because a wave of enemies comes next.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    }
+   ],
+   "boss": "joy",
+   "minigames": []
+  }
+ ],
+ "bosses": [
+  {
+   "id": "burrower",
+   "name": "Burrower",
+   "level": "green-fingers",
+   "answer": {
+    "t": "Stay out of its path while it tunnels; when it rises, Cody grabs it with the vine and May hits it with the sickle.",
+    "src": [
+     "ign:How_to_Beat_the_Burrower___Boss_Guide_and_Tips",
+     "ign:The_Garden"
+    ]
+   },
+   "phases": [
+    {
+     "title": "Phase 1: Dodge and grab",
+     "steps": [
+      {
+       "t": "Both: watch the Burrower race through the ground like a snake.",
+       "src": [
+        "ign:How_to_Beat_the_Burrower___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: keep out of its path.",
+       "src": [
+        "ign:How_to_Beat_the_Burrower___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: avoid the large needle-like spikes it leaves in the ground.",
+       "src": [
+        "ign:How_to_Beat_the_Burrower___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: grab it with your vine when it rises into the air.",
+       "src": [
+        "ign:How_to_Beat_the_Burrower___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: hit it with the sickle as quickly as you can.",
+       "src": [
+        "ign:How_to_Beat_the_Burrower___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phase 2: Minions and repeat",
+     "steps": [
+      {
+       "t": "Both: expect it to dig back down and call in small tree-like creatures.",
+       "src": [
+        "ign:How_to_Beat_the_Burrower___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: kill the creatures with the sickle.",
+       "src": [
+        "ign:How_to_Beat_the_Burrower___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: kill the creatures with your vine.",
+       "src": [
+        "ign:How_to_Beat_the_Burrower___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: repeat the grab and slash each time it pops back up until it goes down.",
+       "src": [
+        "ign:How_to_Beat_the_Burrower___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "IGN calls it one of the easier boss fights, but it can do a lot of damage fast.",
+     "src": [
+      "ign:How_to_Beat_the_Burrower___Boss_Guide_and_Tips"
+     ]
+    },
+    {
+     "t": "Cody: your vine stops it in its tracks so May can deal heavy sickle damage.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joy",
+   "name": "Joy",
+   "level": "affliction",
+   "answer": {
+    "t": "Clear the poison and enemies each round, then May waters the soil at Joy's base so Cody can get inside her and pull down an infected part for May to cut.",
+    "src": [
+     "ign:How_to_Beat_Joy___Boss_Guide_and_Tips",
+     "fandom:Joy"
+    ]
+   },
+   "phases": [
+    {
+     "title": "Phase 1: Tomato and the right hand",
+     "steps": [
+      {
+       "t": "Cody: dash into the small copies of Joy as a tomato; each takes about five or six hits.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: take out the minions that spawn meanwhile.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: hose away the poison the copies spit over the arena.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: follow May and defeat any enemies in her way.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: water the patch of dirt at Joy's base once the enemies are gone.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: ground pound the patch to get inside Joy.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: when you reach her right hand, press Y/Triangle repeatedly to bring it down.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: destroy the hand with the sickle.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phase 2: Potato and the left arm",
+     "steps": [
+      {
+       "t": "Both: watch for shadows on the ground, which mark where giant plant bulbs will slam down.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: dodge each slam as thorns close in on the arena.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips",
+        "fandom:Joy"
+       ]
+      },
+      {
+       "t": "Cody: fight as a potato through the same cycle.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: water the soil again so Cody can take control of Joy.",
+       "src": [
+        "fandom:Joy"
+       ]
+      },
+      {
+       "t": "Cody: lower Joy's left arm so a leaf comes down for May.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips",
+        "fandom:Joy"
+       ]
+      },
+      {
+       "t": "May: rail ride up the leaf and attack the bulb with yellow globules at the top.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phase 3: Pot lids, lime and the head",
+     "steps": [
+      {
+       "t": "Both: get onto one of the five pot lids at the centre of the arena.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: jump to a lid with no shadow on it each time the lids rise.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: fight as a lime through the cycle once more.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: water the soil so Cody can get back inside Joy.",
+       "src": [
+        "fandom:Joy"
+       ]
+      },
+      {
+       "t": "Cody: bring Joy's head down.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: attack the head until it explodes.",
+       "src": [
+        "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "May: the fan wiki says the sap hurts you fast on contact but only slowly hurts Cody, so hose it before you walk in.",
+     "src": [
+      "fandom:Joy"
+     ]
+    },
+    {
+     "t": "Cody: in each vegetable form, guard May while she cleans the floor.",
+     "src": [
+      "ign:How_to_Beat_Joy___Boss_Guide_and_Tips"
+     ]
+    }
+   ]
+  }
+ ],
+ "minigames": [
+  {
+   "id": "garden-swings",
+   "name": "Garden Swings",
+   "level": "weed-whacking",
+   "where": [
+    {
+     "t": "Look for stone steps on the right as Weed Whacking begins.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them",
+      "ign:The_Garden"
+     ]
+    },
+    {
+     "t": "Climb up and over them to find the swings and the tambourine.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them",
+      "ign:The_Garden"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Swing with the left stick, then jump off with A/X near the end of the timer; whoever lands furthest from the swing wins.",
+    "src": [
+     "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+    ]
+   },
+   "win": [
+    {
+     "t": "Push up on the left stick, then down at the top of each swing, like a real swing set.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Jump with A/X when the timer up top is close to zero.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "larva-basket",
+   "name": "Larva Basket",
+   "level": "weed-whacking",
+   "where": [
+    {
+     "t": "Cross the gap on the leaves to reach the field of bouncy mushrooms.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    },
+    {
+     "t": "Go left to the stone pathway with mushrooms in front of it.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Bounce from the mushrooms to the grappling hook.",
+     "src": [
+      "ign:The_Garden"
+     ]
+    },
+    {
+     "t": "Reach the large stone pillar with the tambourine.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Jump with A/X and throw food with X/Square at the bugs on the rotating tower; each bug fed is a point and the most points after 60 seconds wins.",
+    "src": [
+     "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+    ]
+   },
+   "win": [
+    {
+     "t": "Use the yellow line to see where your throw will go.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Jump to different heights at the right moment so the food reaches the bugs.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "snail-race",
+   "name": "Snail Race",
+   "level": "frog-pond",
+   "where": [
+    {
+     "t": "Ride the vine rails to the end in Frog Pond.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them",
+      "ign:The_Garden"
+     ]
+    },
+    {
+     "t": "Walk forward toward the large wooden box.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Climb the stones beside it into the box to find the tambourine.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Steer your snail with the left stick and hold X/Square to squeeze it forward; the first across the finish line wins.",
+    "src": [
+     "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+    ]
+   },
+   "win": [
+    {
+     "t": "Keep aiming with the left stick while you hold X/Square so the snail stays on the path.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ]
+  }
+ ]
+}

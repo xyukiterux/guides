@@ -1,0 +1,1028 @@
+{
+ "id": "attic",
+ "n": 7,
+ "name": "The Attic",
+ "intro": {
+  "t": "In the final chapter you build a stage for May to sing on, returning to the Setting the Stage hub between sections. May uses her voice and Cody a cymbal that works as a shield.",
+  "src": [
+   "ign:The_Attic",
+   "ign:Tips_and_Tricks",
+   "fandom:Microphone_Snakes"
+  ]
+ },
+ "abilities": [
+  {
+   "id": "cymbal",
+   "who": "cody",
+   "name": "Cymbal",
+   "does": {
+    "t": "Cody gets a cymbal he can throw to cut tape, break obstacles and hit buttons, or hold up as a shield that blocks lasers.",
+    "src": [
+     "fandom:Cody",
+     "fandom:Power_and_Abilities_Weapons",
+     "ign:The_Attic"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Aim with LT/L2 and throw with RT/R2; hold RT/R2 to block instead when lasers or purple smoke come at you.",
+     "src": [
+      "ign:Tips_and_Tricks",
+      "ign:The_Attic"
+     ]
+    },
+    {
+     "t": "When May has charmed a microphone snake, throw the cymbal at its coil to destroy it.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    },
+    {
+     "t": "In shield-block sections, May should stay right behind Cody so the shield covers her too.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "voice",
+   "who": "may",
+   "name": "Voice",
+   "does": {
+    "t": "May can sing to raise objects and calm microphone snakes, or fire short bursts of her voice to break glass, knock down doors and send sound into microphones.",
+    "src": [
+     "fandom:May",
+     "ign:The_Attic",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Firing into a microphone is not the same as singing into it: aim with LT/L2 and fire with RT/R2.",
+     "src": [
+      "ign:Tips_and_Tricks",
+      "ign:The_Attic"
+     ]
+    },
+    {
+     "t": "Singing drains a breath bar, so cross record platforms quickly before it runs out.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    },
+    {
+     "t": "IGN suggests the player who aims better should play May in this chapter.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "id": "setting-the-stage",
+   "name": "Setting the Stage",
+   "answer": {
+    "t": "Win the speakers for May's stage by working through the jukebox and the radio transmitter puzzle; the hub also holds four of the five minigames.",
+    "src": [
+     "ign:The_Attic",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "cymbal"
+    ],
+    "may": [
+     "voice"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to get both of you up to the jukebox",
+     "steps": [
+      {
+       "t": "Cody: cut the tape straps on the left and right of the VHS tape with cymbal throws.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: knock the tape down with her voice.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: at the edge of the record room, sing so the records rise.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: cross the records fast, before May's breath bar empties.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: stand together on the speaker so one launch sends you both up.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: fire her voice into each mic in turn to launch you higher.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: while in the air, hit the jukebox button to make a platform to land on.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to get inside the jukebox",
+     "steps": [
+      {
+       "t": "Both: grab three of the coins that fall down.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: push them into the coin slot, with the last coin pushed together.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: jump from the first record to the grapple hooks under the second.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: swing to the vinyl staircase.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: climb the staircase.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to solve the radio transmitter puzzle",
+     "steps": [
+      {
+       "t": "Cody: stand on the trap door in front of the mic.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: fire her voice into the mic to drop Cody down.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: pick up the radio transmitter.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: carry it across the computer system.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: fire into the mic overhead so the sound comes out of Cody's transmitter and clears his path.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: set the transmitter down facing the mic on the far side.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: push the volume bar all the way up.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: fire into the mic to finish and earn the speakers.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Ignore the missed minigame count at the start: you come back to this hub after each section and can pick them up then.",
+     "src": [
+      "ign:Tips_and_Tricks",
+      "ign:The_Attic"
+     ]
+    },
+    {
+     "t": "May: you can fire into a mic while standing on its speaker to launch yourself.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    },
+    {
+     "t": "Both: listen for a tambourine to find each minigame in the hub.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": [
+    "slotcars",
+    "chess",
+    "musical-chairs",
+    "track-runner"
+   ]
+  },
+  {
+   "id": "rehearsal",
+   "name": "Rehearsal",
+   "answer": {
+    "t": "Get past the reversed mic puzzle, defeat the microphone snakes, escape the giant snake and guide Cody through the dark with spotlights.",
+    "src": [
+     "ign:The_Attic",
+     "fandom:Microphone_Snakes"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "cymbal"
+    ],
+    "may": [
+     "voice"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to cross the room with the four mics and cords",
+     "steps": [
+      {
+       "t": "Cody: stand on the platform with the cross on it.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: sing into the mics to steer Cody; the green letters on his platform name the mics.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: to move Cody forward, sing into the D mic, not the B mic that looks right; the letters are flipped.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: once across, climb the amps up to the cords.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: hit the cord with the cymbal until it snaps so May can cross.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to beat the 2D tape wheel and mixer sections",
+     "steps": [
+      {
+       "t": "Cody: rotate the sticks to turn the matching tape wheels.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: jump onto the platforms as Cody lines them up, heading for the top right door.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: in the mixer, rotate the left stick for the blue waves and the right stick for the red waves.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: carry May along the waves while keeping her clear of the gray waves above and below.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: on the wind chime, move left and right to change chime heights so Cody can jump between them.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to destroy a microphone snake",
+     "steps": [
+      {
+       "t": "May: sing at the snake to calm it, which opens its base and shows the coil.",
+       "src": [
+        "ign:The_Attic",
+        "fandom:Microphone_Snakes"
+       ]
+      },
+      {
+       "t": "Cody: throw the cymbal at the coil to blow the snake up.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: for the snake with rotating platforms, hit the green thing in the middle with the cymbal to turn May toward the snake.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: at the bounce pad, bounce at the same moment while May sings so Cody can hit the coil on the other side.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "If a snake is out of reach, May just keeps singing so you can walk past it.",
+       "src": [
+        "ign:The_Attic",
+        "fandom:Microphone_Snakes"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to get Cody through the spotlight section",
+     "steps": [
+      {
+       "t": "May: move the green spotlight with the left stick at Cody's pace.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: shine the light on the orange button on the right to open the path.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: once you have the red spotlight too, use red for buttons on the right and green for buttons on the left.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: always keep the spare spotlight on Cody.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: pull the light switch at the end.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Cody: hold RT/R2 in front of the laser wall to block it for both of you.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    },
+    {
+     "t": "Both: in the giant snake chase, keep running, grapple to the rail with RB/R1, then press Y/Triangle fast to shut the door.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    },
+    {
+     "t": "Both: at the three mixing tables, light each cord fully, then ground pound the red button.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": []
+  },
+  {
+   "id": "symphony",
+   "name": "Symphony",
+   "answer": {
+    "t": "Free the missing orchestra members from the cages in the two domes by the orchestra pit.",
+    "src": [
+     "ign:The_Attic"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "cymbal"
+    ],
+    "may": [
+     "voice"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to cross the flue and trombone rooms",
+     "steps": [
+      {
+       "t": "May: use the flue to blow air out of the hole at the far end.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: stand on that hole to be launched.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: grapple across the hanging hooks.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: cut the hanging rope with a cymbal throw to lower the hooks for May.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: hold RT/R2 to block the accordion's purple smoke while May stays close behind.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: blow into the left blowhole, then the right one, so Cody can hop across the raised platforms.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: pull the lever on the far side to raise the platforms for May.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to open the dome doors",
+     "steps": [
+      {
+       "t": "Both: fly through the floating gold notes with the jetpack.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: knock each note into the cutouts above a dome door until it opens.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to free the orchestra in the left dome",
+     "steps": [
+      {
+       "t": "Cody: hit the clouds with cymbal throws so they cry and clear the fog below.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: hit the crying clouds with her voice to move them and clear more fog.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: pull the lever you uncover to release the demons.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: take the key from the demon carrying it to the cage in the middle.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: repeat for the second key to open the cage.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to free the orchestra in the right dome",
+     "steps": [
+      {
+       "t": "Both: destroy all the demons that swarm you, with May using her voice and Cody his cymbal.",
+       "src": [
+        "ign:The_Attic",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "Both: pick up the two keys during the fight.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: open the cage with the keys.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: return to the orchestra pit.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: use the book on the podium.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: look for a circus-like tent while collecting notes; meditating on its seat unlocks Meditation Maestro.",
+     "src": [
+      "ign:Tips_and_Tricks",
+      "ign:The_Attic"
+     ]
+    },
+    {
+     "t": "Both: check the cloud below the start of the heaven area for the volleyball court before flying off.",
+     "src": [
+      "ign:The_Attic",
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": [
+    "volleyball"
+   ]
+  },
+  {
+   "id": "turn-up",
+   "name": "Turn Up",
+   "answer": {
+    "t": "Get through the slide race, the disco ball and the dance club, where you fill the dance floor by playing the music machines.",
+    "src": [
+     "ign:The_Attic"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "cymbal"
+    ],
+    "may": [
+     "voice"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to get through the slide and the climb",
+     "steps": [
+      {
+       "t": "Both: jump the gaps on the slide.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: hit the turbo marks on the way down.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: grapple to the hooks you pass.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: jump to the rail at the end.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: jump the final gap from the rail.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: knock down the door ahead with her voice.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: on the wall climb, wait for the moving wall to come close before you jump.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to drop the disco ball",
+     "steps": [
+      {
+       "t": "Both: ground pound the disco ball at the same moment.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: repeat until you have hit it three times and it drops.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: run on top of the ball as it rolls down the path.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to fill the dance floor",
+     "steps": [
+      {
+       "t": "Both: tap Y/Triangle fast on one machine.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: rotate the right stick on another machine.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: push the right stick up and down on a third machine.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: on the fourth machine, press Y/Triangle when the bar is in the yellow part.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: when the stands on the left and right light up, step in.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: hit the buttons as they pass through the circles.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: on the hoverboard, jump the obstacles you can and steer around the rest.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": []
+  },
+  {
+   "id": "a-grand-finale",
+   "name": "A Grand Finale",
+   "answer": {
+    "t": "There is no fight: you walk each character to the stage in turn, then hold Y/Triangle to start the fireworks.",
+    "src": [
+     "ign:The_Attic"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "cymbal"
+    ],
+    "may": [
+     "voice"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to finish the show",
+     "steps": [
+      {
+       "t": "May: walk forward to the stage.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Cody: walk forward when control switches to you.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "May: walk forward one more time.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      },
+      {
+       "t": "Both: once May sings, hold Y/Triangle so the two embrace.",
+       "src": [
+        "ign:The_Attic"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: after that, the rest of the game plays as a cutscene.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": []
+  }
+ ],
+ "bosses": [],
+ "minigames": [
+  {
+   "id": "slotcars",
+   "name": "Slotcars",
+   "level": "setting-the-stage",
+   "where": [
+    {
+     "t": "Follow the red carpet from the start of The Attic.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Look for the small race track on the right with the tambourine.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them",
+      "ign:The_Attic"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Hold RT/R2 to speed up your car; steering is automatic, and the first to finish three laps wins.",
+    "src": [
+     "ign:The_Attic"
+    ]
+   },
+   "win": [
+    {
+     "t": "Ease off on curves and corners or the car leaves the track.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chess",
+   "name": "Chess",
+   "level": "setting-the-stage",
+   "where": [
+    {
+     "t": "Finish Rehearsal to return to the hub.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Follow the new red carpet to the chess set on the right.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Start it at the time clock beside the board; it plays as normal chess.",
+    "src": [
+     "ign:The_Attic"
+    ]
+   },
+   "win": [
+    {
+     "t": "Knock the other player's king off the board first.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "musical-chairs",
+   "name": "Musical Chairs",
+   "level": "setting-the-stage",
+   "where": [
+    {
+     "t": "Go left of the chess board to the path of books.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    },
+    {
+     "t": "Climb it to the area above the shiny door.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    },
+    {
+     "t": "Jump the gap to the left or ride the rail around to the small radio with a chair.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Start the music at the chair; when it stops, press the circle shown on screen to sit.",
+    "src": [
+     "ign:The_Attic"
+    ]
+   },
+   "win": [
+    {
+     "t": "Be the one in the chair when the music stops.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    },
+    {
+     "t": "Take three rounds to win the game.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "volleyball",
+   "name": "Volleyball",
+   "level": "symphony",
+   "where": [
+    {
+     "t": "After the first cutscene in the heaven-like area, go to the edge of your platform.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    },
+    {
+     "t": "Look down for the court on a cloud.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Cody: take one side of the net while May takes the other.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Keep the ball off your floor and send it to the other side; the first to 12 points wins.",
+    "src": [
+     "ign:The_Attic"
+    ]
+   },
+   "win": [
+    {
+     "t": "Press X/Square to spike the ball.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "track-runner",
+   "name": "Track Runner",
+   "level": "setting-the-stage",
+   "where": [
+    {
+     "t": "Finish Symphony to return to the hub.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Follow the red carpet.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Watch the right side for two arcade cabinets.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Both use a cabinet and race forward, switching lanes with the left stick; first to the finish line wins.",
+    "src": [
+     "ign:The_Attic"
+    ]
+   },
+   "win": [
+    {
+     "t": "Press A/X to jump the obstacles.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    },
+    {
+     "t": "Play all 25 minigames to get Minigame Megalomania.",
+     "src": [
+      "ign:The_Attic"
+     ]
+    }
+   ]
+  }
+ ]
+}

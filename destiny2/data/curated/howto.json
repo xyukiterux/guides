@@ -1,0 +1,1571 @@
+{
+ "note": "Hand-written how-to steps: one action per step ('t'); the reason or detail goes in 'note'. Status lines and every step that cites a wiki page or Bungie's announcements carry verbatim 'quote' excerpts that build.py finds in the cited sources. Every step lists the cached source(s) it comes from (keys = files in data/raw/wiki without .json, 'news' = official Steam announcements, 'manifest' = Bungie's game definitions). build.py fails if a number in a step is not in its sources or a [[name]] is not in the game data.",
+ "sections": [
+  {
+   "id": "start",
+   "kind": "How-to",
+   "title": "How to come back after a break",
+   "need": "You'll need: the game installed and about 30 minutes. Do these in order the first time you log in.",
+   "steps": [
+    {
+     "t": "Read the status box on the Home page.",
+     "src": [
+      "news"
+     ],
+     "note": "Monument of Triumph, released on June 9, 2026, was the last live-service content update, and Bungie has since announced that vaulted content will return.",
+     "quote": [
+      "on June 9 2026 we will release the final live-service content update for Destiny 2",
+      "since the unvaulting announcement"
+     ]
+    },
+    {
+     "t": "Open the **Director**.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "quote": [
+      "Ops now live at the bottom of the Director"
+     ]
+    },
+    {
+     "t": "Go to the **Destinations** tab.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0",
+      "d2w__Monument_of_Triumph"
+     ],
+     "note": "Solo, Fireteam, Arena and Pinnacle Ops, Crucible Ops, and the Raids and Dungeons node all live there now; the separate Portal screen was removed in Update 9.7.0.",
+     "quote": [
+      "Ops Category Content has been moved to the Destinations tab",
+      "The Portal tab has been deprecated",
+      "replaced by the Raids and Dungeons node in the Destinations tab",
+      "The update reorganized the Director around a set of Ops hubs reached from the Destinations screen"
+     ]
+    },
+    {
+     "t": "Open the **Loadouts** screen.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "quote": [
+      "Added 8 more Loadout slots bringing the total to 20"
+     ]
+    },
+    {
+     "t": "Save what you are wearing as a loadout.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "You have 20 loadout slots, and the Artifact and its perk choices are saved with each loadout.",
+     "quote": [
+      "bringing the total to 20",
+      "The Artifact and its perk selections will now be saved to Loadouts"
+     ]
+    },
+    {
+     "t": "Open the **Inventory** menu.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "quote": [
+      "attune to specific rewards from a new menu in their Inventory"
+     ]
+    },
+    {
+     "t": "Go to **Accessories**.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "quote": [
+      "This will be available in the Accessories section of the Inventory"
+     ]
+    },
+    {
+     "t": "Attune one weapon from the activity menu you plan to play.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "An attuned weapon has a much higher drop chance from that activity.",
+     "quote": [
+      "Attunement will give the selected weapon significantly higher drop chances from that activity’s rewards"
+     ]
+    },
+    {
+     "t": "Play Solo Ops or Fireteam Ops to an A grade or better.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "A grades keep raising your Power all the way to the 550 cap.",
+     "quote": [
+      "\"A\" grades or higher will now continue to award positive Power progression all the way to the hard cap of 550"
+     ]
+    },
+    {
+     "t": "If your Power is under 300, pick Normal or Advanced.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "The matchmade difficulties (Expert to Grandmaster) need Power 300.",
+     "quote": [
+      "Matchmaking Portal difficulties now range from Expert to Grandmaster",
+      "All of these difficulties now require Power 300 to enter"
+     ]
+    },
+    {
+     "t": "Open the **Raids and Dungeons** node.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "quote": [
+      "the new Raids and Dungeons node on the Destinations tab"
+     ]
+    },
+    {
+     "t": "Note this week's featured raids and dungeons.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "Two raids and two dungeons are featured each week and drop farmable high-quality gear.",
+     "quote": [
+      "Each week two raids and two dungeons will be featured",
+      "These featured activities will reward players with farmable high-quality gear"
+     ]
+    },
+    {
+     "t": "Open the **Journey** tab.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "Its Triumphs section leads to the Monument of Triumph categories: a permanent Triumph track with no end date.",
+     "quote": [
+      "Switched the Triumphs and Titles sections’ placement on Journey tab for easier access to Monument of Triumph categories"
+     ]
+    },
+    {
+     "t": "Pick one Triumph from the Monument of Triumph categories to work on.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0",
+      "d2w__Monument_of_Triumph"
+     ],
+     "note": "Completing its Triumphs pays Legendary Marks.",
+     "quote": [
+      "Earn Legendary Marks by completing Triumphs across the new Monument of Triumph category",
+      "The Monument of Triumph turns the game's Triumphs into a permanent reward track with no expiration date"
+     ]
+    },
+    {
+     "t": "Spend Legendary Marks at the Monument of Guardian Tenets in the Tower Courtyard.",
+     "src": [
+      "d2w__Monument_of_Triumph"
+     ],
+     "note": "It is four vendors. Spend Marks at the Tenet of Bravery first: that unlocks the other three, which sell ornaments, accessories, weapon engrams and some Exotic weapons.",
+     "quote": [
+      "a currency spent at a set of vendors in the Tower Courtyard called the Monument of Guardian Tenets",
+      "A Guardian spends Marks at the Tenet of Bravery first which unlocks access to the other three",
+      "weapon engrams along with several Exotic weapons"
+     ]
+    },
+    {
+     "t": "Pick a build from the **Builds** page of this guide.",
+     "src": [
+      "manifest"
+     ],
+     "note": "Copy its subclass, Exotic and mods by hand or open it in DIM."
+    }
+   ],
+   "check": "You have a saved loadout, an attuned weapon, and a list of this week's featured raids and dungeons.",
+   "why": "status"
+  },
+  {
+   "id": "howto-power",
+   "kind": "How-to",
+   "title": "How to raise your Power to 550",
+   "need": "The hard cap is 550 Power. It will not go up and your Power will not be reset (Update 9.7.0).",
+   "steps": [
+    {
+     "t": "Play any Ops activity (Solo, Fireteam, Arena or Pinnacle Ops) to an A grade or better.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "A grades and higher keep giving positive Power progression up to 550.",
+     "quote": [
+      "\"A\" grades or higher will now continue to award positive Power progression all the way to the hard cap of 550"
+     ]
+    },
+    {
+     "t": "Pick the highest difficulty you can clear.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "Expert gives an A grade, Master A+, Grandmaster S. Higher grades give larger Power bonuses, and the reward Power is no longer capped by the difficulty you chose.",
+     "quote": [
+      "Expert = A Master = A+ Grand Master = S",
+      "Higher grades will continue to provide larger Power bonuses",
+      "The Power of Portal Activity rewards are no longer capped per the difficulty level selected"
+     ]
+    },
+    {
+     "t": "Beat the time limit.",
+     "src": [
+      "dp__Portal",
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "Time left on the clock turns into a score bonus, and in matchmade Ops the time bonus can raise your grade.",
+     "quote": [
+      "the remaining time is converted into a score bonus",
+      "Fireteams can rank up their reward grade through time bonuses"
+     ]
+    },
+    {
+     "t": "Press **Rank Up** before launching if your grade falls short.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "It adds random modifiers that bump you up one grade.",
+     "quote": [
+      "A \"rank up\" button has been implemented that selects random mods to bump players up one grade"
+     ]
+    },
+    {
+     "t": "Under 400 Power, also play older content.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "Its rewards can drop at +1 Power up to 400.",
+     "quote": [
+      "such as pre-The Edge of Fate content",
+      "These rewards now have a chance to drop +1 Power up to 400 Power"
+     ]
+    },
+    {
+     "t": "Buy from legacy vendors for the gear itself, not for Power.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "Their rewards are no longer capped at 300 Power, but they drop close to, but below, your current Power.",
+     "quote": [
+      "Rewards purchased from legacy vendors have been buffed. These rewards will no longer be capped at 300 Power. These rewards will drop close to but below your current Power level"
+     ]
+    },
+    {
+     "t": "Over 400 Power, stop counting on older content for Power.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "It drops close to, but below, your current Power.",
+     "quote": [
+      "After 400 Power these rewards will drop close to but below your current Power level"
+     ]
+    },
+    {
+     "t": "Pull gear from Collections only for its looks or perks.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "Collections rewards drop at 300 Power.",
+     "quote": [
+      "Rewards pulled from Collections have been buffed to drop at 300 Power"
+     ]
+    }
+   ],
+   "check": "Your Power goes up after each A-grade (or better) Ops clear until it reaches 550.",
+   "why": "ref"
+  },
+  {
+   "id": "howto-gear",
+   "kind": "How-to",
+   "title": "How to farm Tier 5 gear",
+   "need": "Gear has five tiers; Tier 5 has the best stats and perks. The grade you finish an activity with decides the tier of what drops.",
+   "steps": [
+    {
+     "t": "Launch Ops on Grandmaster for an S grade.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "S drops Tier 5. On lower difficulties the tier follows the grade: Expert A = Tier 3, Master A+ = Tier 4.",
+     "quote": [
+      "Expert = A Master = A+ Grand Master = S",
+      "B = Tier 1 B+ = Tier 2 A = Tier 3 A+ = Tier 4 S = Tier 5"
+     ]
+    },
+    {
+     "t": "Add player modifiers (or press **Rank Up**) to climb one reward grade.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "quote": [
+      "Each difficulty will have enough player selectable modifications to rank up at least one reward grade and therefore reward tier"
+     ]
+    },
+    {
+     "t": "Attune the weapon you want in **Inventory > Accessories** before you play.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "An attuned weapon drops much more often.",
+     "quote": [
+      "This will be available in the Accessories section of the Inventory",
+      "significantly higher drop chances"
+     ]
+    },
+    {
+     "t": "Equip the Armorer mod for the armor archetype you want on your Ghost.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "That archetype then drops about one in two times.",
+     "quote": [
+      "Increased the strength of Armorer mods on Ghosts",
+      "your chosen archetype will now approximately have a one in two chance to drop"
+     ]
+    },
+    {
+     "t": "Run the featured dungeons of the week on Standard or Master.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "Both modes drop Tier 5 weapons and armor.",
+     "quote": [
+      "Featured Dungeon Standard: Tier 5 weapons and armor. Master: Tier 5 weapons and armor"
+     ]
+    },
+    {
+     "t": "In raids, turn on Feats.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "Each encounter then drops more, from 1x Tier 3 at Grade 0 up to 3x Tier 5 at Grade 5. Cutthroat Combatants adds 4 grades, Challenges 3, Shocktroopers 2.",
+     "quote": [
+      "Grade 0: 1x Tier 3",
+      "Grade 5: 3x Tier 5",
+      "Cutthroat Combatants: +4 Reward Grade",
+      "Challenges: +3 Reward Grade",
+      "Shocktroopers: +2 Reward Grade"
+     ]
+    },
+    {
+     "t": "During a Distortion, do that destination's public events on heroic.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "The Distortion moves to a new destination every hour. Heroic completions drop Tier 4, and the Distortion adds 1 Tier on top.",
+     "quote": [
+      "These Distortions will rotate through a single destination every hour",
+      "Heroic completion: Tier 4 rewards",
+      "During a Distortion these tiers will be increased by 1 Tier each"
+     ]
+    },
+    {
+     "t": "Spend engrams at Zavala, Lord Shaxx, the Drifter or Saint-14 to get a specific piece (this is called focusing).",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "Zavala focuses Ops gear, Lord Shaxx Crucible gear (with Crucible engrams), Drifter Gambit gear (with Gambit engrams), and Saint-14 Trials gear.",
+     "quote": [
+      "Updated Vanguard Focusing: Now includes focusing for all tiered Solo Ops Fireteam Ops Arena Ops and Pinnacle Ops gear",
+      "Tiered Focusing will utilize Crucible engrams",
+      "Tired focusing will utilize Gambit engrams",
+      "Updated Trials Focusing: Now includes focusing for all tiered Trials gear"
+     ]
+    },
+    {
+     "t": "Raise a crafted or raid Adept weapon under **Weapon Level Boost**.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "These can now reach the power of Gear Tier 5.",
+     "quote": [
+      "Crafted Weapons and Raid Adepts capable of Reshape can now reach the power of Gear Tier 5",
+      "players can improve the item's gear tier under Weapon Level Boost"
+     ]
+    }
+   ],
+   "check": "The item's details screen shows Tier 5.",
+   "why": "ref"
+  },
+  {
+   "id": "howto-build",
+   "kind": "How-to",
+   "title": "How to set up a build",
+   "need": "You'll need: one subclass you like and about 10 minutes. The Subclasses pages list every Super, Aspect and Fragment from the game data.",
+   "steps": [
+    {
+     "t": "Open your subclass screen.",
+     "src": [
+      "manifest"
+     ]
+    },
+    {
+     "t": "Pick the element.",
+     "src": [
+      "manifest"
+     ],
+     "note": "Arc, Solar, Void, Stasis, Strand or Prismatic."
+    },
+    {
+     "t": "Choose the Super.",
+     "src": [
+      "manifest"
+     ]
+    },
+    {
+     "t": "Choose the class ability.",
+     "src": [
+      "manifest"
+     ]
+    },
+    {
+     "t": "Choose the jump.",
+     "src": [
+      "manifest"
+     ]
+    },
+    {
+     "t": "Choose the melee.",
+     "src": [
+      "manifest"
+     ]
+    },
+    {
+     "t": "Choose the grenade.",
+     "src": [
+      "manifest"
+     ]
+    },
+    {
+     "t": "Slot two Aspects.",
+     "src": [
+      "manifest"
+     ],
+     "note": "Each Aspect adds Fragment slots (the number is on its card in this guide)."
+    },
+    {
+     "t": "Fill every Fragment slot.",
+     "src": [
+      "manifest"
+     ],
+     "note": "Read the stat line on each Fragment (for example +10 Grenade or -10 Class) before you slot it."
+    },
+    {
+     "t": "Equip one Exotic armor piece that feeds the Super or ability your build is about.",
+     "src": [
+      "manifest",
+      "dp__Exotic"
+     ],
+     "note": "See Exotic armor in this guide.",
+     "quote": [
+      "Only one Exotic weapon and one Exotic armor can ever be equipped at any time"
+     ]
+    },
+    {
+     "t": "Wear armor whose archetype's primary stat is the stat your build uses most.",
+     "src": [
+      "manifest",
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "There are 12 archetypes; each has a primary and a secondary stat.",
+     "quote": [
+      "Added six additional Armor Archetypes for a total of 12"
+     ]
+    },
+    {
+     "t": "Wear 2 or 4 pieces of one armor set to switch on its set bonus.",
+     "src": [
+      "manifest"
+     ],
+     "note": "See Armor sets in this guide."
+    },
+    {
+     "t": "Pick one of the seven Artifacts and its perks.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "Artifact mods do not work in Competitive Crucible or Trials.",
+     "quote": [
+      "Players will have access to a total of seven Artifacts",
+      "Artifact mods are now disabled in competitive Crucible modes. This includes both the Glory playlist and Trials matches"
+     ]
+    },
+    {
+     "t": "Copy the armor mods from a build on the **Builds** page.",
+     "src": [
+      "manifest"
+     ]
+    },
+    {
+     "t": "Save everything as a loadout.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "quote": [
+      "Added 8 more Loadout slots bringing the total to 20"
+     ]
+    }
+   ],
+   "check": "Your Character screen shows no empty Aspect or Fragment slot and the loadout is saved.",
+   "why": "builds"
+  },
+  {
+   "id": "howto-exotics",
+   "kind": "How-to",
+   "title": "How to get Exotics",
+   "need": "Every Exotic card in this guide shows its source line from the game data. Search for the Exotic you want first.",
+   "steps": [
+    {
+     "t": "Look up the Exotic in this guide or in **Collections**.",
+     "src": [
+      "manifest"
+     ],
+     "note": "Its card shows the source line from the game data and, where the game data lists one, where to get it now (Exotic Archive, Seasonal Archive or a vendor)."
+    },
+    {
+     "t": "If the card names the Exotic Archive, buy it at the Exotic Archive kiosk (Monument to Lost Lights) in the Tower.",
+     "src": [
+      "manifest"
+     ]
+    },
+    {
+     "t": "If the card names the Seasonal Archive, claim it at the Monument to Seasons Past in the Tower.",
+     "src": [
+      "manifest"
+     ]
+    },
+    {
+     "t": "If the source names a quest, start that quest.",
+     "src": [
+      "manifest"
+     ]
+    },
+    {
+     "t": "If it is a mission Exotic, play the mission in Pinnacle Ops.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "[[Whisper of the Worm]] (The Whisper) and [[Outbreak Perfected]] (Zero Hour) now drop on completion.",
+     "quote": [
+      "Added The Whisper and Zero Hour",
+      "Their Exotic rewards are now awarded on activity completion like other Exotic missions in Pinnacle Ops"
+     ]
+    },
+    {
+     "t": "If it comes from a raid or dungeon, play it in a week it is featured.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "The weekly rotator features two raids and two dungeons.",
+     "quote": [
+      "Each week two raids and two dungeons will be featured"
+     ]
+    },
+    {
+     "t": "Visit Xûr for rotating Exotics.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "His inventory now includes new Catalysts and tiered armor, and buying from him raises his reputation track.",
+     "quote": [
+      "Xûr's Inventory has been updated: New Catalysts Tiered Armor",
+      "Purchasing items from Xur grants reputation"
+     ]
+    },
+    {
+     "t": "If you own The Edge of Fate or Renegades, claim [[New Land Beyond]] from the Special Deliveries kiosk in the Tower.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "Its catalyst comes with it.",
+     "quote": [
+      "The New Land Beyond Exotic and its catalyst will now be available to new and existing owners of either The Edge of Fate Standard Edition or Renegades Standard Edition",
+      "These can be claimed from the Special Deliveries Kiosk in the Tower"
+     ]
+    }
+   ],
+   "check": "The Exotic shows as collected in Collections.",
+   "why": "exotics"
+  },
+  {
+   "id": "howto-weekly",
+   "kind": "How-to",
+   "title": "How to run your weekly loop",
+   "need": "The week resets every Tuesday at 17:00 UTC. You'll need: 2 to 4 hours for the full list; stop after step 4 if you are short on time.",
+   "steps": [
+    {
+     "t": "Log in after the reset on Tuesday at 17:00 UTC.",
+     "src": [
+      "fandom__Weekly_Reset"
+     ],
+     "quote": [
+      "The weekly reset occurs each Tuesday at 9:00 UTC in Destiny 1 and 17:00 UTC in Destiny 2"
+     ]
+    },
+    {
+     "t": "Play your first 250K XP of the week while the weekly rest bonus is active.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "quote": [
+      "The weekly rest bonus remains available for the first 250K XP earned each week"
+     ]
+    },
+    {
+     "t": "Run the two featured raids and two featured dungeons.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "Their Director Challenge and hidden chests give Tier 5 loot (or a Deepsight weapon in raids) once per week.",
+     "quote": [
+      "Each week two raids and two dungeons will be featured",
+      "Director Challenge: Tier 5 weapons and armor weekly lockout",
+      "Hidden Chests: Tier 5 armor weekly lockout",
+      "Director Challenge: Deepsight weapon or Tier 5 armor weekly lockout"
+     ]
+    },
+    {
+     "t": "Buy the weekly Deepsight weapon from the featured raid's vendor.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "quote": [
+      "Vendor: Weekly Deepsight purchase"
+     ]
+    },
+    {
+     "t": "Finish the Vanguard Alerts.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "250 Bright Dust each, twice a week, plus 200 Chronologs once a week.",
+     "quote": [
+      "Vanguard Alerts: 250 each (up from 50) This can be earned twice a week",
+      "Vanguard Alerts: 200 total (Up from 50). This can be earned once a week"
+     ]
+    },
+    {
+     "t": "Finish the weekly objectives and the Weekly Reward Track.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "100 Bright Dust per weekly objective; the track gives 1000 Bright Dust and 300 Chronologs in total.",
+     "quote": [
+      "Weekly Objectives: 100 each",
+      "Weekly Reward Track: 1000 total",
+      "Weekly Reward Track: 300 total"
+     ]
+    },
+    {
+     "t": "Spend Chronologs at Zavala on last week's Vanguard Arsenal Credit.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "100 Chronologs for the first credit, 50 each for the fourth and fifth weapon choices.",
+     "quote": [
+      "Commander Zavala’s offer to acquire the previous week’s Vanguard Arsenal Credits",
+      "100 Chronologs awards the first Arsenal Credit",
+      "The fourth and fifth weapon choices can be unlocked for 50 Chronologs"
+     ]
+    },
+    {
+     "t": "Pick up your new Threader bounty from Ada-1.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "One more per class each week, up to ten.",
+     "quote": [
+      "players will earn one additional threader bounty per class per week",
+      "Maximum number of available Threader Bounties per class is ten"
+     ]
+    },
+    {
+     "t": "On the weekend, play Trials of Osiris in Crucible Ops if you play PvP.",
+     "src": [
+      "dp__Portal",
+      "fandom__Weekly_Reset"
+     ],
+     "quote": [
+      "including Trials of Osiris during weekends"
+     ]
+    },
+    {
+     "t": "Visit Xûr when he returns on Friday.",
+     "src": [
+      "fandom__Weekly_Reset"
+     ],
+     "quote": [
+      "Xûr departs from the Tower until he returns on Friday"
+     ]
+    }
+   ],
+   "check": "The featured raid and dungeon chests show as claimed for the week.",
+   "why": "ref"
+  },
+  {
+   "id": "howto-raids",
+   "kind": "How-to",
+   "title": "How to start raids and dungeons",
+   "need": "Raids are for six players, dungeons for up to three. The Raids & dungeons page lists every one with its picture.",
+   "steps": [
+    {
+     "t": "Open the **Raids and Dungeons** node on the Destinations screen of the Director.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "quote": [
+      "replaced by the Raids and Dungeons node in the Destinations tab"
+     ]
+    },
+    {
+     "t": "Start with a dungeon.",
+     "src": [
+      "dp__Dungeon"
+     ],
+     "note": "There are no revive tokens, you can self-revive after 45 seconds, and bosses never enrage.",
+     "quote": [
+      "There are no revive tokens or timers for light to fade",
+      "players can self-revive after 45 seconds",
+      "bosses will never enrage"
+     ]
+    },
+    {
+     "t": "Pick Standard mode.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "Feats are optional: Standard still earns the weekly tiered rewards.",
+     "quote": [
+      "Separated out a Standard mode where weekly tiered rewards can continue to be earned without Feats"
+     ]
+    },
+    {
+     "t": "Choose this week's featured raid or dungeon.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "It rewards farmable high-quality gear.",
+     "quote": [
+      "These featured activities will reward players with farmable high-quality gear"
+     ]
+    },
+    {
+     "t": "If your clan is offline, post the activity in **Fireteam Finder**.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "quote": [
+      "A Fireteam Finder group host can now see if Guardians are actively joining them or not"
+     ]
+    },
+    {
+     "t": "Wait in the lobby for the Incoming Guardian nameplates.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "quote": [
+      "Host will see \"Incoming Guardian\" nameplates in the lobby for the actively joining fireteam members"
+     ]
+    },
+    {
+     "t": "Watch one guide video for the activity before you go in.",
+     "src": [
+      "manifest"
+     ],
+     "note": "Each raid and dungeon card lists recent guide videos when there are any."
+    },
+    {
+     "t": "When you know the raid bosses, try Pantheon.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "A weekly rotator features two bosses at a time.",
+     "quote": [
+      "A weekly rotation of individual boss features",
+      "Two bosses will be featured in these rotators at a time"
+     ]
+    }
+   ],
+   "check": "The activity shows a completion on its card in the Director.",
+   "why": "raids"
+  },
+  {
+   "id": "howto-pvp",
+   "kind": "How-to",
+   "title": "How to play PvP for rewards",
+   "need": "PvP lives in Crucible Ops. Trials of Osiris runs on weekends.",
+   "steps": [
+    {
+     "t": "Open **Crucible Ops**.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "The 6v6 rotator, 3v3 rotator, Rumble and Private Match are all inside it.",
+     "quote": [
+      "6v6 rotator 3v3 rotator Rumble and Private Match have been integrated into Crucible Ops"
+     ]
+    },
+    {
+     "t": "Aim for an A grade.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "A and above drops Tier 5 gear, B drops Tier 4, C drops Tier 3.",
+     "quote": [
+      "C = Tier 3 B = Tier 4 A and above = Tier 5"
+     ]
+    },
+    {
+     "t": "Test your loadout without Artifact mods before Competitive (Glory) or Trials.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "Artifact mods are switched off in those matches.",
+     "quote": [
+      "Artifact mods are now disabled in competitive Crucible modes. This includes both the Glory playlist and Trials matches"
+     ]
+    },
+    {
+     "t": "Plan for one charge of multi-charge abilities at match start.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "quote": [
+      "when the match begins multi-charge abilities now start with one charge instead of all charges"
+     ]
+    },
+    {
+     "t": "Play Competitive for the Competitive Gear reward.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "77 wins earn the new Competitive emblem.",
+     "quote": [
+      "Replaced the seasonal Competitive Weapon reward with Competitive Gear reward",
+      "Will require 77 Competitive playlist wins"
+     ]
+    },
+    {
+     "t": "Play Trials of Osiris on the weekend for the weekly featured Lighthouse weapon.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0",
+      "dp__Portal"
+     ],
+     "quote": [
+      "Updated the weekly featured weapon (Lighthouse chest reward)",
+      "including Trials of Osiris during weekends"
+     ]
+    },
+    {
+     "t": "Focus Crucible gear at Lord Shaxx with Crucible engrams.",
+     "src": [
+      "fandom__Destiny_2_Update_9_7_0"
+     ],
+     "note": "Competitive gear also needs Crucible Ciphers.",
+     "quote": [
+      "Tiered Focusing will utilize Crucible engrams",
+      "Competitive Crucible gear will require Crucible Ciphers"
+     ]
+    },
+    {
+     "t": "Pick one build marked PvP on the **Builds** page.",
+     "src": [
+      "manifest"
+     ],
+     "note": "Keep it for a full session before changing anything. The What creators use page lists the few PvP items that 2+ recent creators use."
+    }
+   ],
+   "check": "Your post-game screen shows grade A or better.",
+   "why": "meta"
+  }
+ ],
+ "tables": [
+  {
+   "id": "t-grades",
+   "title": "Difficulty, grade and reward tier (Ops)",
+   "src": "fandom__Destiny_2_Update_9_7_0",
+   "cols": [
+    "Difficulty",
+    "Grade",
+    "Reward tier"
+   ],
+   "rows": [
+    [
+     "Normal",
+     "B",
+     "Tier 1"
+    ],
+    [
+     "Advanced",
+     "B+",
+     "Tier 2"
+    ],
+    [
+     "Expert",
+     "A",
+     "Tier 3"
+    ],
+    [
+     "Master",
+     "A+",
+     "Tier 4"
+    ],
+    [
+     "Grandmaster",
+     "S",
+     "Tier 5"
+    ],
+    [
+     "Ultimate",
+     "S+",
+     "Tier 5"
+    ]
+   ],
+   "quotes": [
+    [
+     "Normal = B",
+     "B = Tier 1"
+    ],
+    [
+     "Advanced = B+",
+     "B+ = Tier 2"
+    ],
+    [
+     "Expert = A",
+     "A = Tier 3"
+    ],
+    [
+     "Master = A+",
+     "A+ = Tier 4"
+    ],
+    [
+     "Grand Master = S",
+     "S = Tier 5"
+    ],
+    [
+     "Ultimate = S+",
+     "S+ = Tier 5"
+    ]
+   ]
+  },
+  {
+   "id": "t-feats",
+   "title": "Raid Feats: drops per encounter",
+   "src": "fandom__Destiny_2_Update_9_7_0",
+   "cols": [
+    "Reward grade",
+    "Drops"
+   ],
+   "rows": [
+    [
+     "Grade 0",
+     "1x Tier 3"
+    ],
+    [
+     "Grade 1",
+     "1x Tier 3, 1x Tier 4"
+    ],
+    [
+     "Grade 2",
+     "1x Tier 4, 1x Tier 5"
+    ],
+    [
+     "Grade 3",
+     "2x Tier 5"
+    ],
+    [
+     "Grade 4",
+     "1x Tier 4, 2x Tier 5"
+    ],
+    [
+     "Grade 5",
+     "3x Tier 5"
+    ]
+   ],
+   "quotes": [
+    [
+     "Grade 0: 1x Tier 3."
+    ],
+    [
+     "Grade 1: 1x Tier 3, 1x Tier 4."
+    ],
+    [
+     "Grade 2: 1x Tier 4, 1x Tier 5."
+    ],
+    [
+     "Grade 3: 2x Tier 5."
+    ],
+    [
+     "Grade 4: 1x Tier 4, 2x Tier 5."
+    ],
+    [
+     "Grade 5: 3x Tier 5."
+    ]
+   ]
+  },
+  {
+   "id": "t-featvalue",
+   "title": "What each Feat adds",
+   "src": "fandom__Destiny_2_Update_9_7_0",
+   "cols": [
+    "Feat",
+    "Adds"
+   ],
+   "rows": [
+    [
+     "Cutthroat Combatants",
+     "+4 Reward Grade"
+    ],
+    [
+     "Challenges",
+     "+3 Reward Grade"
+    ],
+    [
+     "Shocktroopers",
+     "+2 Reward Grade"
+    ],
+    [
+     "Token Limit, Phase Limit",
+     "+1 Reward Grade"
+    ]
+   ],
+   "quotes": [
+    [
+     "Cutthroat Combatants: +4 Reward Grade."
+    ],
+    [
+     "Challenges: +3 Reward Grade."
+    ],
+    [
+     "Shocktroopers: +2 Reward Grade."
+    ],
+    [
+     "Token Limit, Phase Limit: +1 Reward Grade."
+    ]
+   ]
+  },
+  {
+   "id": "t-rotator",
+   "title": "Raid and dungeon rotator rewards",
+   "src": "fandom__Destiny_2_Update_9_7_0",
+   "cols": [
+    "Activity",
+    "Mode",
+    "Rewards"
+   ],
+   "rows": [
+    [
+     "Featured raid",
+     "Standard",
+     "Deepsight weapons or Tier 5 armor"
+    ],
+    [
+     "Featured raid",
+     "Master",
+     "Same as Standard plus Adept weapons from challenges"
+    ],
+    [
+     "Featured raid",
+     "Director Challenge",
+     "Deepsight weapon or Tier 5 armor, weekly lockout"
+    ],
+    [
+     "Featured raid",
+     "Hidden chests",
+     "Tier 5 armor, weekly lockout"
+    ],
+    [
+     "Featured raid",
+     "Vendor",
+     "Weekly Deepsight purchase; Master offers Adepts for 25 Spoils"
+    ],
+    [
+     "Other raids",
+     "Standard",
+     "Chance for Deepsight weapons and Tier 3 armor"
+    ],
+    [
+     "Featured dungeon",
+     "Standard / Master",
+     "Tier 5 weapons and armor"
+    ],
+    [
+     "Other dungeons",
+     "Standard",
+     "Tier 3 weapons and armor"
+    ],
+    [
+     "Other dungeons",
+     "Master",
+     "Tier 5 weapons and armor"
+    ]
+   ],
+   "quotes": [
+    [
+     "Featured Raid Standard: Deepsight weapons or Tier 5 armor from encounters and challenges."
+    ],
+    [
+     "Master: Same as Standard plus Adept weapons from challenges."
+    ],
+    [
+     "Director Challenge: Deepsight weapon or Tier 5 armor, weekly lockout."
+    ],
+    [
+     "Hidden Chests: Tier 5 armor, weekly lockout."
+    ],
+    [
+     "Vendor: Weekly Deepsight purchase, Master offers Adepts for 25 Spoils."
+    ],
+    [
+     "Non-Featured Raid Standard: Chance for Deepsight weapons and Tier 3 armor."
+    ],
+    [
+     "Featured Dungeon Standard: Tier 5 weapons and armor. Master: Tier 5 weapons and armor."
+    ],
+    [
+     "Non-Featured Dungeon Standard: Tier 3 weapons and armor."
+    ],
+    [
+     "Non-Featured Dungeon Standard: Tier 3 weapons and armor. Master: Tier 5 weapons and armor."
+    ]
+   ]
+  },
+  {
+   "id": "t-crucible",
+   "title": "Crucible Ops: grade and reward tier",
+   "src": "fandom__Destiny_2_Update_9_7_0",
+   "cols": [
+    "Grade",
+    "Reward tier"
+   ],
+   "rows": [
+    [
+     "C",
+     "Tier 3"
+    ],
+    [
+     "B",
+     "Tier 4"
+    ],
+    [
+     "A and above",
+     "Tier 5"
+    ]
+   ],
+   "quotes": [
+    [
+     "Updated the gear tier for rewards per performance grade: C = Tier 3"
+    ],
+    [
+     "B = Tier 4"
+    ],
+    [
+     "A and above = Tier 5"
+    ]
+   ]
+  },
+  {
+   "id": "t-events",
+   "title": "Public events and Distortions",
+   "src": "fandom__Destiny_2_Update_9_7_0",
+   "cols": [
+    "Completion",
+    "Rewards",
+    "During a Distortion"
+   ],
+   "rows": [
+    [
+     "Base",
+     "Tier 3 (chance at Tier 4 or 5)",
+     "+1 Tier"
+    ],
+    [
+     "Heroic",
+     "Tier 4 (chance at Tier 5)",
+     "+1 Tier"
+    ]
+   ],
+   "quotes": [
+    [
+     "Base completion: Tier 3 rewards (with a chance at Tier 4 or 5)",
+     "During a Distortion, these tiers will be increased by 1 Tier each."
+    ],
+    [
+     "Heroic completion: Tier 4 rewards (with a chance at a Tier 5)",
+     "During a Distortion, these tiers will be increased by 1 Tier each."
+    ]
+   ]
+  },
+  {
+   "id": "t-power",
+   "title": "Power rules (Update 9.7.0)",
+   "src": "fandom__Destiny_2_Update_9_7_0",
+   "cols": [
+    "Rule",
+    "Value"
+   ],
+   "rows": [
+    [
+     "Hard cap",
+     "550 Power"
+    ],
+    [
+     "New rewards drop at least at",
+     "300 Power"
+    ],
+    [
+     "Matchmade Expert to Grandmaster needs",
+     "Power 300"
+    ],
+    [
+     "Older content (such as pre-The Edge of Fate)",
+     "A chance of +1 Power up to 400, then close to but below your Power"
+    ],
+    [
+     "Legacy vendors",
+     "Close to but below your Power"
+    ],
+    [
+     "Collections pulls",
+     "300 Power"
+    ]
+   ],
+   "quotes": [
+    [
+     "The hard cap remains 550 Power"
+    ],
+    [
+     "Players will continue to find new rewards at minimum 300 Power"
+    ],
+    [
+     "Matchmaking Portal difficulties now range from Expert to Grandmaster.",
+     "All of these difficulties now require Power 300 to enter."
+    ],
+    [
+     "Miscellaneous rewards from sources throughout the game (such as pre-The Edge of Fate content) have been buffed.",
+     "These rewards now have a chance to drop +1 Power up to 400 Power. After 400 Power, these rewards will drop close to, but below, your current Power level."
+    ],
+    [
+     "Rewards purchased from legacy vendors have been buffed. These rewards will no longer be capped at 300 Power. These rewards will drop close to, but below, your current Power level."
+    ],
+    [
+     "Rewards pulled from Collections have been buffed to drop at 300 Power (up from 200)."
+    ]
+   ]
+  },
+  {
+   "id": "t-weekly",
+   "title": "Weekly Bright Dust and Chronologs",
+   "src": "fandom__Destiny_2_Update_9_7_0",
+   "cols": [
+    "Source",
+    "Bright Dust",
+    "Chronologs"
+   ],
+   "rows": [
+    [
+     "Daily objectives",
+     "20 each",
+     "-"
+    ],
+    [
+     "Weekly objectives",
+     "100 each",
+     "-"
+    ],
+    [
+     "Weekly Hub Bonus",
+     "20",
+     "-"
+    ],
+    [
+     "Weekly Reward Track",
+     "1000 total",
+     "300 total"
+    ],
+    [
+     "Vanguard Alerts",
+     "250 each, twice a week",
+     "200 total, once a week"
+    ],
+    [
+     "Active Orders before the weekly softcap",
+     "1500 total",
+     "-"
+    ]
+   ],
+   "quotes": [
+    [
+     "Daily Objectives: 20 each"
+    ],
+    [
+     "Weekly Objectives: 100 each"
+    ],
+    [
+     "Weekly Hub Bonus: 20"
+    ],
+    [
+     "Weekly Reward Track: 1000 total",
+     "Weekly Reward Track: 300 total"
+    ],
+    [
+     "Vanguard Alerts: 250 each (up from 50) This can be earned twice a week.",
+     "Vanguard Alerts: 200 total (Up from 50). This can be earned once a week."
+    ],
+    [
+     "Active Orders (before Weekly Softcap): 1500 total"
+    ]
+   ]
+  },
+  {
+   "id": "t-caps",
+   "title": "Currency limits",
+   "src": "fandom__Destiny_2_Update_9_7_0",
+   "cols": [
+    "Currency",
+    "Limit"
+   ],
+   "rows": [
+    [
+     "Strange Coins",
+     "777"
+    ],
+    [
+     "Enhancement Cores",
+     "9999"
+    ],
+    [
+     "Enhancement Prisms",
+     "200"
+    ],
+    [
+     "Ascendant Shard",
+     "50"
+    ],
+    [
+     "Ascendant Alloy",
+     "50"
+    ],
+    [
+     "Raid Banner",
+     "999"
+    ]
+   ],
+   "quotes": [
+    [
+     "Strange Coins New Limit: 777"
+    ],
+    [
+     "Enhancement Cores New Limit: 9999"
+    ],
+    [
+     "Enhancement Prisms New Limit: 200"
+    ],
+    [
+     "Ascendant Shard New Limit: 50"
+    ],
+    [
+     "Ascendant Alloy New Limit: 50"
+    ],
+    [
+     "Raid Banner New Limit: 999"
+    ]
+   ]
+  },
+  {
+   "id": "t-champions",
+   "title": "Anti-Champion by weapon frame",
+   "src": "fandom__Destiny_2_Update_9_7_0",
+   "cols": [
+    "Frame",
+    "Stuns"
+   ],
+   "rows": [
+    [
+     "Aggressive",
+     "Unstoppable"
+    ],
+    [
+     "High Impact",
+     "Unstoppable"
+    ],
+    [
+     "Precision",
+     "Barrier"
+    ],
+    [
+     "Adaptive",
+     "Barrier"
+    ],
+    [
+     "Lightweight",
+     "Overload"
+    ],
+    [
+     "Rapid-Fire",
+     "Overload"
+    ],
+    [
+     "Support (Auto Rifle)",
+     "Overload"
+    ],
+    [
+     "Heavy Burst (Hand Cannon, Pulse)",
+     "Unstoppable"
+    ],
+    [
+     "Spread Shot (Hand Cannon)",
+     "Overload"
+    ],
+    [
+     "Aggressive Burst (SMG, Pulse)",
+     "Unstoppable"
+    ],
+    [
+     "Rocket-Assisted (Pulse, Sidearm)",
+     "Unstoppable"
+    ],
+    [
+     "Disruption (Sniper Rifle)",
+     "Barrier"
+    ],
+    [
+     "Caster (Sword)",
+     "Barrier"
+    ],
+    [
+     "Vortex (Sword)",
+     "Overload"
+    ],
+    [
+     "Wave (Sword, Breach GL)",
+     "Unstoppable"
+    ],
+    [
+     "Dynamic and Balanced Heat weapons",
+     "Overload"
+    ]
+   ],
+   "quotes": [
+    [
+     "Aggressive Unstoppable"
+    ],
+    [
+     "High Impact Unstoppable"
+    ],
+    [
+     "Precision Barrier"
+    ],
+    [
+     "Adaptive Barrier"
+    ],
+    [
+     "Lightweight Overload"
+    ],
+    [
+     "Rapid-Fire Overload"
+    ],
+    [
+     "Support AR Overload"
+    ],
+    [
+     "Heavy Burst HC Unstoppable",
+     "Heavy Burst Pulse Unstoppable"
+    ],
+    [
+     "Spread Shot HC Overload"
+    ],
+    [
+     "Aggressive Burst SMG Unstoppable",
+     "Aggressive Burst Pulse Unstoppable"
+    ],
+    [
+     "Rocket-Assisted Pulse Unstoppable",
+     "Rocket-Assisted Sidearm Unstoppable"
+    ],
+    [
+     "Disruption Sniper Rifle Barrier"
+    ],
+    [
+     "Caster Sword Barrier"
+    ],
+    [
+     "Vortex Sword Overload"
+    ],
+    [
+     "Wave Sword Unstoppable",
+     "Wave Breach GL Unstoppable"
+    ],
+    [
+     "Dynamic Heat Weapons Various Overload",
+     "Balanced Heat Weapons Various Overload"
+    ]
+   ]
+  }
+ ],
+ "status": [
+  {
+   "t": "On May 21, 2026 Bungie announced that the final live-service content update would release on June 9, 2026, and that Destiny 2 will stay playable.",
+   "src": [
+    "news"
+   ],
+   "quote": [
+    "on June 9 2026 we will release the final live-service content update for Destiny 2",
+    "we will ensure that Destiny 2 remains playable"
+   ]
+  },
+  {
+   "t": "Monument of Triumph (Update 9.7.0) brought back the Director, overhauled activity difficulty and rewards, added new armor archetypes and set bonuses, 25 new Exotic weapon catalysts, more vault space and loadout slots, past Artifacts, and Sparrow Racing League.",
+   "src": [
+    "news",
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "quote": [
+    "sees the Director returning",
+    "a sweeping overhaul of activity difficulty and rewards",
+    "new armor archetypes as well as new set bonus",
+    "25 new Exotic weapon catalysts",
+    "increased vault space and loadout slots",
+    "the return of Sparrow Racing League"
+   ]
+  },
+  {
+   "t": "Power caps do not go up any more: the hard cap stays at 550 and your Power is not reset.",
+   "src": [
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "quote": [
+    "Power caps will not be increasing and Power level will not be reset",
+    "The hard cap remains 550 Power"
+   ]
+  },
+  {
+   "t": "On October 29, 2026 Bungie said vaulted content is coming back. The first pass targets the Red War, Forsaken, Curse of Osiris and Warmind campaigns, their strikes, raids and raid lairs, and the Menagerie.",
+   "src": [
+    "news"
+   ],
+   "quote": [
+    "Red War Forsaken Curse of Osiris and Warmind campaigns",
+    "Strikes from the above releases",
+    "Raids and Raid Lairs from the above releases",
+    "Menagerie Activity with reprised rewards"
+   ]
+  },
+  {
+   "t": "Bungie expects pre-production to last until roughly January/February, then about 12 months of full production to port the content.",
+   "src": [
+    "news"
+   ],
+   "quote": [
+    "We expect this part of the process to last until roughly January/February",
+    "full production will be about 12mos"
+   ]
+  },
+  {
+   "t": "Bungie is targeting February for its next major communications update, and plans a further Destiny 2 \"Celebration\" update, with details still to come.",
+   "src": [
+    "news"
+   ],
+   "quote": [
+    "Targeting February for our next major comms update",
+    "We believe we need to have a celebration in Destiny 2",
+    "More details to come!"
+   ]
+  }
+ ]
+}

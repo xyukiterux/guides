@@ -1,0 +1,1109 @@
+{
+ "id": "snow",
+ "n": 5,
+ "name": "Snow Globe",
+ "intro": {
+  "t": "The Snow Globe is a magnet chapter: Cody carries the red half of a magnet and May the blue half, and late in the chapter the two halves can pull the pair toward each other.",
+  "src": [
+   "fandom:Power_and_Abilities_Weapons"
+  ]
+ },
+ "abilities": [
+  {
+   "id": "red-magnet",
+   "who": "cody",
+   "name": "Red magnet",
+   "does": {
+    "t": "Cody's red half pulls blue magnetic objects, pushes red ones, and lets him pull himself to special spots or launch himself into the air from them.",
+    "src": [
+     "fandom:Power_and_Abilities_Weapons"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Remember the rule: opposite colours attract, same colours repel, so Cody pulls himself to blue circles and bounces off red ones.",
+     "src": [
+      "ign:Tips_and_Tricks",
+      "ign:Snow_Globe"
+     ]
+    },
+    {
+     "t": "If you are stuck, look for anything red or blue; that colour marks it as magnetic.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Later in the chapter the halves are upgraded, so Cody can pull toward May across gaps.",
+     "src": [
+      "fandom:Power_and_Abilities_Weapons"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blue-magnet",
+   "who": "may",
+   "name": "Blue magnet",
+   "does": {
+    "t": "May's blue half pulls red magnetic objects, pushes blue ones, and lets her pull herself to special spots or launch herself into the air from them.",
+    "src": [
+     "fandom:Power_and_Abilities_Weapons"
+    ]
+   },
+   "tips": [
+    {
+     "t": "May pulls herself to red circles and launches off blue ones; most puzzles need her to use the opposite colour to Cody.",
+     "src": [
+      "ign:Tips_and_Tricks",
+      "ign:Snow_Globe"
+     ]
+    },
+    {
+     "t": "Every bell tower needs both magnets working together, so ask what each of you can grab before moving.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "After the upgrade, May and Cody can pull themselves toward each other to cross gaps.",
+     "src": [
+      "fandom:Power_and_Abilities_Weapons"
+     ]
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "id": "warming-up",
+   "name": "Warming Up",
+   "answer": {
+    "t": "Warming Up teaches the magnet rule through a chain of two-player puzzles, ending with a rotating magnet building and a split bridge.",
+    "src": [
+     "ign:Snow_Globe"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "red-magnet"
+    ],
+    "may": [
+     "blue-magnet"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to get past the catapult",
+     "steps": [
+      {
+       "t": "May: pull the catapult out of the tunnel at the bottom of the slide.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: pull the catapult basket down so May can climb in.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: let go of the basket to fire May across.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: push the blue wooden block over toward Cody.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: launch off the red circle beside the catapult.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: jump onto the block May is pushing to ride it over.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to climb the building with the rotating magnet circle",
+     "steps": [
+      {
+       "t": "Both: pull yourselves to the circle with your opposite-colour magnet.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: jump to the rotating circles.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: launch off a same-colour magnet up to the second floor.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: at the end of the bridge, use your magnet to jump the gap.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: go left inside.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: pull the blue handle down to expose a red circle for May.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: hold the circle in place while May launches off it to the next floor.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: let the circle turn back.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: bounce off it to follow May up.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: push down the bridge with the blue wooden piece so you can both cross.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to join the two halves of the bridge",
+     "steps": [
+      {
+       "t": "Cody: from the left of the first bridge piece, push it.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: when it points straight ahead, hold it from the right side with your magnet.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: let go of the bridge piece.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: walk out to the end of the bridge.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: pull the other bridge piece over to the one you are standing on.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Cody: at the saw in the tree, take the blue side while May takes the red side, then pull it back and forth in turn until the tree drops.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    },
+    {
+     "t": "May: on the wood platforms, one of you rides while the other pushes or pulls; swap roles for each ledge.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    },
+    {
+     "t": "Both: on the skating run, boost with X/Square and jump with A/X; nothing can be missed there.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": []
+  },
+  {
+   "id": "winter-village",
+   "name": "Winter Village",
+   "answer": {
+    "t": "Winter Village asks you to ring a first bell, then three bell towers (in any order) to clear the ice, and each tower is a magnet puzzle for both of you.",
+    "src": [
+     "ign:Snow_Globe",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "red-magnet"
+    ],
+    "may": [
+     "blue-magnet"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to ring the first bell",
+     "steps": [
+      {
+       "t": "Cody: pull the blue handle back to lift the big rock.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: launch off the blue magnet under the rock onto the tower ledge.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: raise the rock slowly so it keeps pace with May.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: wall-jump between the tower wall and the rock as it rises.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: at the top, pull the bell with your magnet.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: open the door in the middle of town together.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to solve the First Bell Tower (crane)",
+     "steps": [
+      {
+       "t": "May: move the crane's hanging wall close to the wall on the bell tower.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: wall-jump between the two walls up to the top.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: jump onto the top of the wall May controls.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: swing the crane, with Cody on it, over to the next wall.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: wall-jump up to the top again.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: move the crane back to the bell tower.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: launch off the red circle on top of the crane onto the tower.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: follow the path up.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: pull the bell.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to solve the Second Bell Tower (wheel)",
+     "steps": [
+      {
+       "t": "Cody: pull the blue handle on the small ground circle to turn the big wheel until its red magnet shows.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: pull yourself to the red magnet so Cody can carry you to the top.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: at the top, let go of the red magnet.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: run along the wheel while Cody keeps turning the handle.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: when the blue circle reaches the top with you, launch off it to the ledge above.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: use the red handle up there the same way to bring Cody up.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: stand on the elevator while May pulls its red handle to lift you.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: ring the bell at the top.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to solve the third bell tower (magnet turret)",
+     "steps": [
+      {
+       "t": "Both: go to the right of the tower, since there is no way up at the tower itself.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: pull yourselves over the bridge gap with the red and blue magnets.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: take the giant turret, which fires red magnet circles onto the ice wall.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: find the red magnet on the wooden wall past the turret.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: shoot red circles close together to build May a path.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: pull yourself from red magnet to red magnet along the path.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: ride the rail at the end to the tower.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: ring the bell.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: after each bell, look at the village below it; minigames and things to interact with appear once the ice is gone.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Cody: on the turret, keep the circles close together so May never has a gap she cannot pull across.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    },
+    {
+     "t": "Both: to leave, ride the glass ball lift in the village centre, then mash Y/Triangle at the bobsled; missing turbo pads is fine.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": [
+    "icicle-throwing",
+    "shuffle-board",
+    "snow-warfare"
+   ]
+  },
+  {
+   "id": "beneath-the-ice",
+   "name": "Beneath the Ice",
+   "answer": {
+    "t": "Beneath the Ice has you restart three candy machines (in any order) while dodging an angler fish, then turn the key in the generator.",
+    "src": [
+     "ign:Snow_Globe",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "red-magnet"
+    ],
+    "may": [
+     "blue-magnet"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to tighten the three screws",
+     "steps": [
+      {
+       "t": "Both: swim down to the wrench.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: lift the wrench with your magnets.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: set the wrench on the nearby red screw.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: turn it clockwise until the screw is tight and a green light comes on.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: dash clear as soon as the angler fish attacks after each screw.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: repeat on the other two screws.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to start the second candy machine",
+     "steps": [
+      {
+       "t": "Both: follow the left idle tube from the big mechanism to a door.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: pull the door's magnets up together.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: steer along the current inside, avoiding the fan blades.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: after the grapple hooks, launch off the left red circle to cross.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: pull yourself across on the red magnets on the wall.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: grapple into the water tubes.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: dash from tube to tube.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: at the spinning fan, aim at the tube behind it.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: dash through between the blades.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: Cody pushes the red magnets while May pushes the blue ones to spin the machine.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to start the third candy machine (globe walkway)",
+     "steps": [
+      {
+       "t": "Both: follow the only pipe with no candy in it to the globe.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: go outside the globe.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: open the door for Cody, since only your magnet works on it.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: step onto the walkway inside the globe.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: grab the magnet on the walkway side.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: pull that magnet all the way to the right.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: swim to the far side.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: use the magnet there to guide the walkway up to the exit opposite the entrance.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: ground pound the button inside to start the machine.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: go back to the generator.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: turn the key in its centre.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: stay out of the angler fish's green light; if it turns red, the fish attacks.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    },
+    {
+     "t": "Both: before turning the generator key, surface to find the Ice Race and more near the lighthouse.",
+     "src": [
+      "ign:Tips_and_Tricks",
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Both: at the end, climb the lighthouse stairs and press Y/Triangle on the two buttons together.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": [
+    "ice-race"
+   ]
+  },
+  {
+   "id": "slippery-slopes",
+   "name": "Slippery Slopes",
+   "answer": {
+    "t": "Slippery Slopes mixes skating runs with puzzles, then upgrades your magnets so you can pull toward each other and hold on to X magnets against the wind.",
+    "src": [
+     "ign:Snow_Globe",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "red-magnet"
+    ],
+    "may": [
+     "blue-magnet"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to get up the frozen village at the bottom",
+     "steps": [
+      {
+       "t": "May: drag the frozen villager onto the red magnet button under the ice.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: ground pound that ice.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: launch off the red magnet up onto the frozen village.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: drag Cody near the ceiling grapple hooks so he can swing up the path.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: break any breakable ice; the first one opens a way for May to jump up.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to cross with the two red magnets",
+     "steps": [
+      {
+       "t": "May: launch off the blue magnet circle.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: jump to the grapple hook under the red magnet.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: walk to the far end of the walkway.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: pull the far red magnet toward Cody.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: move the red magnet Cody hangs from over to the far one.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: jump across to the far magnet so May can carry you over.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: push down the wooden door with the red magnet to start the skating race.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to climb the windy mountain to the tower",
+     "steps": [
+      {
+       "t": "Both: when the wind picks up, the matching player grabs the nearest X magnet: Cody on blue, May on red.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: the other player magnetizes to the one holding the X magnet.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: crouch where prompted.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: move right to the red X magnet.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "May: hold that X magnet while Cody connects to you.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: walk right to the red circle at the end of the path.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: launch up from the red circle.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: drop down to the blue X magnet.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Cody: go left until you are out of the wind.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      },
+      {
+       "t": "Both: from opposite sides, magnetize to each other at the same moment to meet in the middle.",
+       "src": [
+        "ign:Snow_Globe"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: on the skating runs, use the red and blue flags for a big speed boost; you need it to clear the falling ice later.",
+     "src": [
+      "ign:Tips_and_Tricks",
+      "ign:Snow_Globe"
+     ]
+    },
+    {
+     "t": "Both: watch for ramps and rails while skating; ramps give speed and height for gaps.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Both: at the big gap with paths left and right, split to opposite ends and pull toward each other at the same time.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": []
+  }
+ ],
+ "bosses": [],
+ "minigames": [
+  {
+   "id": "icicle-throwing",
+   "name": "Icicle Throwing",
+   "level": "winter-village",
+   "where": [
+    {
+     "t": "Ring the bell of the First Bell Tower on the left to clear the ice below it.",
+     "src": [
+      "ign:Snow_Globe",
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Go back into the main part of the village to the Icicle Throwing booth.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    },
+    {
+     "t": "Both: at the booths, press Y/Triangle.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Aim with the left stick and fire icicles with RT/R2 at targets; the higher score after 60 seconds wins.",
+    "src": [
+     "ign:Snow_Globe"
+    ]
+   },
+   "win": [
+    {
+     "t": "Hit targets through the big 2x circle to score double.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shuffle-board",
+   "name": "Shuffle Board",
+   "level": "winter-village",
+   "where": [
+    {
+     "t": "Ring the bell of the Second Bell Tower in the middle of the village.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them",
+      "ign:Snow_Globe"
+     ]
+    },
+    {
+     "t": "Go to the Shuffleboard entrance by the large ferris wheel, near that tower.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    },
+    {
+     "t": "Both: pull the levers at the big board to start.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Hold RT/R2 to charge your puck and release to slide it; the closer to the edge it stops, the more points.",
+    "src": [
+     "ign:Snow_Globe"
+    ]
+   },
+   "win": [
+    {
+     "t": "Do not charge fully or the puck slides off the end.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    },
+    {
+     "t": "Charge to the second bar for the 2 zone and to the third bar for the 4 point mark.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "snow-warfare",
+   "name": "Snow Warfare",
+   "level": "winter-village",
+   "where": [
+    {
+     "t": "After the third bell tower, grapple onto one of the flying birds.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    },
+    {
+     "t": "Look for the brightly lit snowball arena while the bird carries you.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    },
+    {
+     "t": "Go inside to the tambourine.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    },
+    {
+     "t": "Both: stand on the blue and red snowflake platforms to start.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Aim with LT/L2, move the reticle with the left stick and throw with RT/R2; the first player hit five times loses.",
+    "src": [
+     "ign:Snow_Globe"
+    ]
+   },
+   "win": [
+    {
+     "t": "Restock at the snowpile behind your starting platform.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ice-race",
+   "name": "Ice Race",
+   "level": "beneath-the-ice",
+   "where": [
+    {
+     "t": "After the second candy machine starts, jump off its platform at the top onto the ice.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    },
+    {
+     "t": "Skate down and jump off the ramp to land at the race, before you turn the generator key.",
+     "src": [
+      "ign:Snow_Globe",
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Both: press Y/Triangle at the starting line.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Race around the track; the first across the finish line after three laps wins.",
+    "src": [
+     "ign:Snow_Globe"
+    ]
+   },
+   "win": [
+    {
+     "t": "Skate through green rings for a speed boost.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    },
+    {
+     "t": "Pass every yellow checkpoint or the lap does not count.",
+     "src": [
+      "ign:Snow_Globe"
+     ]
+    }
+   ]
+  }
+ ]
+}

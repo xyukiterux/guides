@@ -1,0 +1,1088 @@
+{
+ "id": "tree",
+ "n": 2,
+ "name": "The Tree",
+ "intro": {
+  "t": "The Tree is the second chapter: you climb the tree with a new grappling hook, then help the squirrels in their war on the wasps. Cody gets a sap gun and May gets a rocket launcher that sets the sap off.",
+  "src": [
+   "fandom:The_Tree",
+   "ign:The_Tree",
+   "ign:Tips_and_Tricks"
+  ]
+ },
+ "abilities": [
+  {
+   "id": "sap-gun",
+   "who": "cody",
+   "name": "Sap Gun (Tree Sap Habschaiki 57)",
+   "does": {
+    "t": "Shoots sticky sap that clings to whatever it hits, weighs objects down and explodes when May hits it.",
+    "src": [
+     "fandom:Cody",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "If a platform or object is out of reach, sap it so its weight pulls it down to you.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "If you spot sap already in the level, add more to it: it often rises and opens the way.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "IGN suggests the player who likes a machine-gun style of shooting takes Cody here.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rocket-launcher",
+   "who": "may",
+   "name": "Rocket Launcher (DrillBazzer X200)",
+   "does": {
+    "t": "Fires explosive matches that detonate Cody's sap and turn mechanisms marked with a red and white target.",
+    "src": [
+     "fandom:May",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Wait until Cody has coated a wasp, larva or swarm in sap before you fire; that is how they die.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "If you see a red and white target, shoot it; it spins or moves something that helps you on.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "IGN suggests the player with the most precise aim takes May here.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grapple-cody",
+   "who": "cody",
+   "name": "Grappling Hook",
+   "does": {
+    "t": "Press RB/R1 when prompted to swing across gaps from hanging hooks; you keep it for the rest of the game.",
+    "src": [
+     "ign:The_Tree",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "If you cannot see how to cross a gap, look up for a hook.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grapple-may",
+   "who": "may",
+   "name": "Grappling Hook",
+   "does": {
+    "t": "Press RB/R1 when prompted to swing across gaps from hanging hooks; you keep it for the rest of the game.",
+    "src": [
+     "ign:The_Tree",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "tips": [
+    {
+     "t": "If you cannot see how to cross a gap, look up for a hook.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "id": "fresh-air",
+   "name": "Fresh Air",
+   "answer": {
+    "t": "Grapple from hook to hook up the outside of the tree, then pull down the red bar together to get inside.",
+    "src": [
+     "ign:The_Tree"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "grapple-cody"
+    ],
+    "may": [
+     "grapple-may"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to climb the tree and get inside",
+     "steps": [
+      {
+       "t": "Both: press RB/R1 at the prompt to grapple over to the tree.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: follow the path, swinging between the hanging hooks.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: bounce on the mushrooms stuck to the trunk to get high enough for the next hooks.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: keep grappling upward until the path ends under a red bar.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: jump up to the red bar.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: pull the bar down together to open the entrance.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: the paper airplane on the path does nothing for progress, so throw it or ignore it.",
+     "src": [
+      "ign:The_Tree"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": []
+  },
+  {
+   "id": "captured",
+   "name": "Captured",
+   "answer": {
+    "t": "Almost every obstacle is solved the same way: Cody saps something yellow, May blows the sap up or shoots a target.",
+    "src": [
+     "ign:The_Tree"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "sap-gun",
+     "grapple-cody"
+    ],
+    "may": [
+     "rocket-launcher",
+     "grapple-may"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to raise the yellow bridge and circle",
+     "steps": [
+      {
+       "t": "Cody: sap the yellow bridge to weigh it down.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Cody: once across, sap the yellow circle overhead on the side nearest you so it tips your way.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Cody: stand on the bridge end opposite its hinges.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "May: blow up the sap on the bridge so it lifts.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: walk up the raised bridge onto the yellow circle.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "May: shoot the target to lift the circle.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to get Cody past the cargo and the red can",
+     "steps": [
+      {
+       "t": "Cody: sap the yellow cargo on the right that has a hook under it so it drops low enough to grapple.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Cody: grapple onto the hook.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "May: blow up the sap so the cargo rises with Cody.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Cody: jump to the upper platform, then onto the red can.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "May: quickly shoot the target under the red can to spin it before Cody slides off.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Cody: jump across to the hanging can to open the door.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to cross the yellow Xs",
+     "steps": [
+      {
+       "t": "May: stand on the right-hand sewer lid.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Cody: sap the yellow box hanging on the far right to lift May.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Cody: sap the left-side arms of each X to turn it counter-clockwise.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "May: hop from X to X as Cody turns them.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Cody: stand on the far-left sewer lid.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "May: only now shoot the target at the end to lift Cody.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to ride the cart along the flags",
+     "steps": [
+      {
+       "t": "Cody: sap the first yellow flag to pull a small cart over.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: jump on the cart.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Cody: keep sapping the flags ahead as the cart moves.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "May: blow up the sap on the flags as you pass them to keep the cart going to the far end.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Cody: for the hanging cage, sap the yellow wall inside to drop it; once up top, sap it again and stand on its roof for the second lift.",
+     "src": [
+      "ign:The_Tree"
+     ]
+    },
+    {
+     "t": "May: on the rails, press RB/R1 to switch rails away from oncoming carts.",
+     "src": [
+      "ign:The_Tree"
+     ]
+    },
+    {
+     "t": "Cody: on the round lid with red hinges, sap every yellow gap between the hinges so one rocket sets off a chain blast.",
+     "src": [
+      "ign:The_Tree"
+     ]
+    }
+   ],
+   "boss": "shield-wasp",
+   "minigames": [
+    "tug-of-war"
+   ]
+  },
+  {
+   "id": "deeply-rooted",
+   "name": "Deeply Rooted",
+   "answer": {
+    "t": "A long run of set pieces: three bosses, a wasp-wall slide, a river ride you steer with sap and a plane escape.",
+    "src": [
+     "ign:The_Tree"
+    ]
+   },
+   "aka": [
+    "Extermination",
+    "Getaway"
+   ],
+   "select": {
+    "t": "The fandom wiki splits this part of The Tree into three sections: Deeply Rooted, Extermination and Getaway. IGN's walkthrough has no heading for the last two and runs Deeply Rooted to the end of the chapter, so if chapter select shows Extermination or Getaway, your place is on this card.",
+    "src": [
+     "fandom:The_Tree",
+     "ign:The_Tree"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "sap-gun",
+     "grapple-cody"
+    ],
+    "may": [
+     "rocket-launcher",
+     "grapple-may"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to get past the hanging bottles and drawbridge",
+     "steps": [
+      {
+       "t": "Cody: sap the yellow bottle closest to you.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "May: blow it up to bring it down.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: kill the wasps that attack before you jump onto the bottle.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: repeat on the next bottle; this starts the [[Mortar Wasp]] fight.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Cody: after the fight, stand on the fallen bottles.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Cody: sap the drawbridge with yellow bows to drop it.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Cody: sap the last yellow bottle.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "May: blow up the sapped bottle.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: cross over it.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to survive the wasp-hammer arena and slide",
+     "steps": [
+      {
+       "t": "Both: dodge the hammer each swarm forms while Cody saps it and May blows it up.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: watch for two hammers at once when the second pair of swarms appears.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: on the slide, jump over the small wasp walls.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Cody: sap each large wasp wall, which cannot be jumped.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "May: blow up the sap to clear the wall.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: use the sap and rocket combo on the big swirling swarm at the bottom.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to ride the river on the wooden lid",
+     "steps": [
+      {
+       "t": "Cody: steer by shooting sap the opposite way from where you want the lid to go.",
+       "src": [
+        "ign:The_Tree",
+        "ign:Tips_and_Tricks"
+       ]
+      },
+      {
+       "t": "May: shoot the explosive larvae dropping from the ceiling.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "May: at the metal wall, shoot the target on the right.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: avoid the wasp waterspouts; if one throws you up, float back down onto the lid.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Cody: at the lantern, sap the hole at its bottom.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "May: blow the sap up to light the lantern.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: at the third lantern, jump into a blue glowing ball.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: press A/X to launch to the next ball, aiming for the white light at the top.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to finish the plane escape and the Chief fight",
+     "steps": [
+      {
+       "t": "Cody: steer the plane, keeping in mind that pulling up takes you down and pulling down takes you up.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Cody: press X/Square to boost.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "May: press RT/R2 to shoot turrets and the large moss circles.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "May: when the Chief jumps aboard, fight him with Y/Triangle to punch and X/Square to kick.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "May: jump over his moves and back away from his forward attacks until his health bar is empty.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: hanging under the wing, agree on left or right to steer out of the tunnel toward the house.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Cody: on the beetle ride you steer and jump with A/X; May only shoots the falling larvae.",
+     "src": [
+      "ign:The_Tree"
+     ]
+    },
+    {
+     "t": "Both: larvae die the same way wasps do: sap first, rocket second.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Both: on the rising wooden platform, dash and run out of the way of the wasps with saws.",
+     "src": [
+      "ign:The_Tree"
+     ]
+    }
+   ],
+   "boss": "wasp-queen",
+   "minigames": [
+    "plunger-dunger"
+   ]
+  }
+ ],
+ "bosses": [
+  {
+   "id": "shield-wasp",
+   "name": "Shield Wasp",
+   "level": "captured",
+   "answer": {
+    "t": "Its shield blocks hits from the front, so dash aside as it charges and shoot it from behind: sap from Cody, then a rocket from May.",
+    "src": [
+     "ign:How_to_Beat_the_Shield_Wasp___Boss_Guide_and_Tips"
+    ]
+   },
+   "phases": [
+    {
+     "title": "Opening the vault",
+     "steps": [
+      {
+       "t": "Cody: sap the yellow wood farthest left on the vault door; its weight turns the wheel to open a lock.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Both: kill the wasps that come out.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      },
+      {
+       "t": "Cody: sap the vault wheel again to open the second lock, which brings in the boss.",
+       "src": [
+        "ign:The_Tree"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "The fight",
+     "steps": [
+      {
+       "t": "Both: watch who it targets; it charges one of you three or four times, then switches.",
+       "src": [
+        "ign:How_to_Beat_the_Shield_Wasp___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: dash left or right as it charges.",
+       "src": [
+        "ign:How_to_Beat_the_Shield_Wasp___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: turn around fast to face it.",
+       "src": [
+        "ign:How_to_Beat_the_Shield_Wasp___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: sap it from behind.",
+       "src": [
+        "ign:How_to_Beat_the_Shield_Wasp___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: once it is sapped, hit it with a rocket.",
+       "src": [
+        "ign:How_to_Beat_the_Shield_Wasp___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: repeat; each blast removes about a fifth of its health.",
+       "src": [
+        "ign:How_to_Beat_the_Shield_Wasp___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: do not shoot at its front; the shield stops it.",
+     "src": [
+      "ign:How_to_Beat_the_Shield_Wasp___Boss_Guide_and_Tips"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mortar-wasp",
+   "name": "Mortar Wasp",
+   "level": "deeply-rooted",
+   "answer": {
+    "t": "Same plan as the [[Shield Wasp]], but it hovers overhead dropping green bombs, so keep moving while you sap it and blow it up.",
+    "src": [
+     "ign:How_to_Beat_the_Mortar_Wasp___Boss_Guide_and_Tips"
+    ]
+   },
+   "phases": [
+    {
+     "title": "The fight",
+     "steps": [
+      {
+       "t": "Both: keep moving to dodge the green mortar bombs it drops several at a time.",
+       "src": [
+        "ign:How_to_Beat_the_Mortar_Wasp___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: sap the wasp.",
+       "src": [
+        "ign:How_to_Beat_the_Mortar_Wasp___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: fire a rocket only after it is sapped.",
+       "src": [
+        "ign:How_to_Beat_the_Mortar_Wasp___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: repeat until it goes down.",
+       "src": [
+        "ign:How_to_Beat_the_Mortar_Wasp___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: one bomb hurts a lot and the others tend to follow, so get clear of the whole group.",
+     "src": [
+      "ign:How_to_Beat_the_Mortar_Wasp___Boss_Guide_and_Tips"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giant-beetle",
+   "name": "Giant Beetle",
+   "level": "deeply-rooted",
+   "answer": {
+    "t": "Cody raises sap out of a grate and stands by it as bait; May blows the sap up just as the beetle runs over it.",
+    "src": [
+     "ign:How_to_Beat_the_Giant_Beetle___Boss_Guide_and_Tips"
+    ]
+   },
+   "phases": [
+    {
+     "title": "The fight",
+     "steps": [
+      {
+       "t": "Cody: pick one of the four grates.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Beetle___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: shoot the sap pit below it until the sap rises above the grate.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Beetle___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: stand next to that sap until the beetle charges you.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Beetle___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: aim at the sap early so you are ready.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Beetle___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: fire a rocket at the sap the moment the beetle is over it.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Beetle___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: when it jumps, leap over the red ring, or the three rings, that spread out from it.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Beetle___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: repeat until the fight ends.",
+       "src": [
+        "ign:How_to_Beat_the_Giant_Beetle___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "May: the timing is tight, so keep your aim on the sap rather than on the beetle.",
+     "src": [
+      "ign:How_to_Beat_the_Giant_Beetle___Boss_Guide_and_Tips"
+     ]
+    },
+    {
+     "t": "Both: after the fight the beetle joins you and carries you toward the hive.",
+     "src": [
+      "ign:The_Tree",
+      "fandom:Giant_Beetle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wasp-queen",
+   "name": "Wasp Queen",
+   "level": "deeply-rooted",
+   "answer": {
+    "t": "Sap the two red Xs on its back (reached by rail) and later its front, blow them up, and finish by destroying its chain from the circling rail.",
+    "src": [
+     "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+    ]
+   },
+   "phases": [
+    {
+     "title": "Phase 1: the back",
+     "steps": [
+      {
+       "t": "Both: dodge or destroy the hammer swarm.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: ride a rail on the left or right side to the back of the boss.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: sap the two red Xs on its back.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: ride the same rail.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: blow the sap up from the rail.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: when it raises its rear and breathes fire, get on a rail; you cannot dodge or jump the fire.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phase 2: the front",
+     "steps": [
+      {
+       "t": "Both: jump over the swarm bar that sweeps side to side along the floor.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: sap the two red Xs on its front.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: shoot the sapped Xs.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: at half health, jump the hexagon of wasps that spreads from each bomb strike.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: run from the scissors once the bombs turn into them.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: keep clearing swarms and blasting the Xs, front and back, until a third of its health is left.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phase 3: the chain",
+     "steps": [
+      {
+       "t": "Both: ride the rail that circles the boss once the arena falls away.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: destroy the swarms first.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Cody: sap the bottom of the chain holding it up, the part closest to the boss.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: blow that sap up.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: repeat a couple of times to bring it down.",
+       "src": [
+        "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: the rails are your escape from the fire attack, so stay near one.",
+     "src": [
+      "ign:How_to_Beat_the_Wasp_Queen___Boss_Guide_and_Tips"
+     ]
+    }
+   ]
+  }
+ ],
+ "minigames": [
+  {
+   "id": "tug-of-war",
+   "name": "Tug of War",
+   "level": "captured",
+   "where": [
+    {
+     "t": "Both: after crossing the moss bridge and meeting up, climb the wall-jump section.",
+     "src": [
+      "ign:The_Tree"
+     ]
+    },
+    {
+     "t": "Both: at the top, find the soccer ball.",
+     "src": [
+      "ign:The_Tree",
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Both: look to the far left of the ball for the tambourine.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Each of you grabs an end of the rope with Y/Triangle and mashes it; the one pulled into the hole loses.",
+    "src": [
+     "ign:The_Tree",
+     "fandom:Minigames"
+    ]
+   },
+   "win": [
+    {
+     "t": "Press Y/Triangle as fast as you can for the whole round.",
+     "src": [
+      "ign:The_Tree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plunger-dunger",
+   "name": "Plunger Dunger",
+   "level": "deeply-rooted",
+   "where": [
+    {
+     "t": "Both: ride the blue floating fish until you land on solid ground.",
+     "src": [
+      "ign:The_Tree",
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Both: walk past the tambourine ahead of you.",
+     "src": [
+      "ign:The_Tree"
+     ]
+    },
+    {
+     "t": "May: go around the left side to the gun on the boxes.",
+     "src": [
+      "ign:The_Tree"
+     ]
+    },
+    {
+     "t": "Cody: go around the right side to the other gun.",
+     "src": [
+      "ign:The_Tree"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Shoot plungers at targets heading your way to send them back; you score when one reaches your opponent, and most points after 60 seconds wins.",
+    "src": [
+     "ign:Collectibles__All_Minigames_and_Where_to_Find_Them",
+     "fandom:Minigames"
+    ]
+   },
+   "win": [
+    {
+     "t": "Aim with the right stick, hold RT/R2 to charge and release to fire.",
+     "src": [
+      "ign:The_Tree"
+     ]
+    },
+    {
+     "t": "Do not let a target reach your side; that gives your opponent a point.",
+     "src": [
+      "fandom:Minigames"
+     ]
+    }
+   ]
+  }
+ ]
+}

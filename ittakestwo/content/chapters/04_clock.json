@@ -1,0 +1,981 @@
+{
+ "id": "clock",
+ "n": 4,
+ "name": "Cuckoo Clock",
+ "intro": {
+  "t": "In the Cuckoo Clock you guide the wooden Cody and May dolls up to the top of the clock tower. Cody gets a stopwatch that winds time backwards and forwards on certain objects, and May gets a wrist watch that leaves clones she can teleport to.",
+  "src": [
+   "ign:Tips_and_Tricks",
+   "fandom:Cody",
+   "fandom:May"
+  ]
+ },
+ "abilities": [
+  {
+   "id": "time-control",
+   "who": "cody",
+   "name": "Time Control",
+   "does": {
+    "t": "Hold RT/R2 on an object and push the left stick left to reverse its time or right to fast forward it; let go and the object plays out normally again.",
+    "src": [
+     "ign:Cuckoo_Clock"
+    ]
+   },
+   "tips": [
+    {
+     "t": "Look for grey objects that carry a clock symbol: those are the ones Cody can control.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "If you feel something is missing from a room, try reversing time to lift an item off the ground and reveal what is under it.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Tell May out loud when you are about to hold or release time, since many of her jumps and teleports hang on that timing.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clone",
+   "who": "may",
+   "name": "Clone",
+   "does": {
+    "t": "Press LT/L2 to leave a clone of yourself in place, then press RT/R2 later to teleport back to it.",
+    "src": [
+     "ign:Cuckoo_Clock"
+    ]
+   },
+   "tips": [
+    {
+     "t": "When you are stuck, ask what a clone could do: carry you somewhere higher or lower, or let you help Cody across and then jump back.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "A clone placed on a moving object rides along with it, so drop one at the top of a lift or platform and teleport up once Cody lets it fall.",
+     "src": [
+      "ign:Cuckoo_Clock"
+     ]
+    },
+    {
+     "t": "IGN suggests the player who platforms better takes May.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "id": "gates-of-time",
+   "name": "Gates of Time",
+   "answer": {
+    "t": "Clear the path for the wooden dolls through the halls, the village and two small towers by pairing Cody's time control with May's clones and teleports.",
+    "src": [
+     "ign:Cuckoo_Clock",
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "time-control"
+    ],
+    "may": [
+     "clone"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to get May onto the second ground-pound button in the bird statue room",
+     "steps": [
+      {
+       "t": "Cody: reverse time on the hanging hook while May grapples to it, lifting her high enough to land on the ceiling.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: ground pound the button up there to drop something on the left side of the room.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: reverse time on the giant bird statue so it rises along with a bridge.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: go to the far end of the raised bridge below the bird.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: leave a clone there.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: release time so the bird falls.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: teleport to your clone to end up on top of the bird.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: reverse time again to raise the bird while May stands on it.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: jump off the wing onto the second button.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: ground pound that button.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to ride the owl statue and the elevator up",
+     "steps": [
+      {
+       "t": "Cody: reverse time on the owl statue to restore it.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: while Cody holds time, stand on the black platform past the ledge.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: let go of time to launch May onto the silver elevator.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: reverse time on the elevator to lift it as high as it goes.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: drop a clone at the top while Cody still holds time.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: let go of time on the elevator.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: teleport to the clone, which puts you one floor higher on the elevator.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: reverse time once more so May can step off to the right and use the bird statue to open the next door.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to press all three cuckoo house buttons at once",
+     "steps": [
+      {
+       "t": "Cody: stand on one of the three small cuckoo clock houses.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: drop a clone on a second house.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: stand on the third house.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: once your house and Cody's are pressed down, teleport to the clone so all three are down together.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: reverse time on the platform that appears in the middle while May stands on it.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: release time to launch May forward.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: stand on the button to open the door.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to put out the burning house",
+     "steps": [
+      {
+       "t": "Both: climb to the roof of the house on fire.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: jump onto the cloud.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: steer the cloud left or right over the flames.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: use time control on the cloud to make it rain.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: lower the rain slightly to hit the upper flames first.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: drop the rain further to hit the lower flames until all four sets are out.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to solve the two small clock towers",
+     "steps": [
+      {
+       "t": "May: in the right tower's cavern, cross the bridge Cody makes with time control.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: drop a clone on the far side.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: walk back to Cody so the blocking door sinks.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: teleport to the clone.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: go through the door.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: read the time under each animal clock out to Cody.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: ground pound the animals on the circle from earliest time to latest: Bee, Bird, Cat, Moon, Dog, Sun.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: fly the birds up.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: grab an orange bomb bird with Y/Triangle.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: aim with LT/L2 at the machine on the tower roof.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: fire with RT/R2; the machine needs three hits.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: in the second tower, jump on each coloured air tuft only while the rotating hand is in that colour on the circle above.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: in the next room, cross the bridge Cody reveals.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: step on the arrow buttons to switch tuft colours as Cody hops across.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: once across, use time control on the hand to move it to the colour May needs next, without leaving her current tuft too soon.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: return to the birds and bomb the second tower's machine to break the shield.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Cody: when the wall closes in, wait while May drops a clone right by the wall, teleports past it once it moves on, and uses the statue to stop it.",
+     "src": [
+      "ign:Cuckoo_Clock"
+     ]
+    },
+    {
+     "t": "May: at the bell-blocked buttons, put a clone on the left button, press the right one Cody uncovered, then teleport back quickly to the left one.",
+     "src": [
+      "ign:Cuckoo_Clock"
+     ]
+    },
+    {
+     "t": "Both: at the big gate, turn the right wheel for the hour hand and the left wheel for the minute hand until they match the clock tower in the distance.",
+     "src": [
+      "ign:Cuckoo_Clock"
+     ]
+    }
+   ],
+   "boss": null,
+   "minigames": [
+    "bomb-run",
+    "horse-derby"
+   ]
+  },
+  {
+   "id": "clockworks",
+   "name": "Clockworks",
+   "answer": {
+    "t": "Fetch two keys for the gatekeeper, beat the bull, then survive the climb and the collapse of the clock tower with tight time and clone timing.",
+    "src": [
+     "ign:Cuckoo_Clock"
+    ]
+   },
+   "abilities": {
+    "cody": [
+     "time-control"
+    ],
+    "may": [
+     "clone"
+    ]
+   },
+   "puzzles": [
+    {
+     "title": "How to get the first key (right-hand rails)",
+     "steps": [
+      {
+       "t": "May: stand on the platform nearest Cody.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: use time control to carry the platform and May to the far side.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: drop a clone there.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: let Cody bring you all the way back.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: teleport to the clone to land on the next platform.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: repeat the same pattern for each platform.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: on the rising and sinking platforms, drop a clone at each high point.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: teleport to the clone when Cody's timing lines up.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: keep the spiral turning with time control while May runs along it.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: drop to the round platform below.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: climb the ramp.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: take the key.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: ride the rail back to Cody.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: turn the key in the keyhole together.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to get the second key out of the bird cage",
+     "steps": [
+      {
+       "t": "Cody: reverse time to open the wall slit on the right while May wall-jumps up inside it.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: at the top, turn around and reverse time on the object above to make a platform for May.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: while May is in the air, swing time the other way to form a platform on the far side for her to land on.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: lower the slanted object with time control, then reverse time to fling May across.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: turn the handle to lower the bird cage all the way.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: reverse time near the cage to bring out scissors that cut its rope.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: while Cody lifts the cage, drop a clone where it will land, let it fall.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: teleport in to grab the key.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: drop another clone inside.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: teleport out once Cody lifts the cage again.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to climb the moving vertical walls after the bull",
+     "steps": [
+      {
+       "t": "May: start jumping between the grey vertical walls.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: when May jumps right, move the walls left with time control.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: when May jumps left, move the walls right.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: at the top, push the empty lantern down so it shatters.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: stand on the broken lid and reverse time to ride the lantern up.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: stand on the gold button so stairs appear for May.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: climb to the top.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: drop a clone there.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: come back down.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: take Cody's place on the button.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "May: once Cody reaches the top, teleport to your clone.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to survive the rising clock face and the mechanical bird",
+     "steps": [
+      {
+       "t": "Both: jump over the minute and hour hands as the clock face rises, since a hit kills you at once.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: hop across the pocket watches.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: ride the rail.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: time your jumps between the rotating grapple hooks.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: when prompted, press RB/R1 to grab the bird's talons.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: on the glass clock face, step out of any shadow, because the bird is about to fly through it.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How to get through the tower collapse",
+     "steps": [
+      {
+       "t": "Both: stand in the open slot of each swinging chime as it sweeps past.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: step away from the shadows where chimes are about to drop.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: steer around the saws and bars while falling down the shaft.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: walk your white circle onto a clock face.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: wait for the circle to turn orange.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Both: dodge away so the grenade lands on the clock.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: in slow motion, reverse or fast forward time so each platform lines up for May's next jump.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      },
+      {
+       "t": "Cody: when the screen shows only you, push the left stick right to fast forward until the cutscene starts.",
+       "src": [
+        "ign:Cuckoo_Clock"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "Both: inside the clock tower, talk constantly about where the clone goes and when time is reversed or sped up.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "May: after the bull, Cody reverses time so you can climb the fallen pieces, then grapple through the hole and pull the lever to drop him a pocket watch.",
+     "src": [
+      "ign:Cuckoo_Clock"
+     ]
+    },
+    {
+     "t": "Both: in the final run along the glass path, jump the gaps.",
+     "src": [
+      "ign:Cuckoo_Clock"
+     ]
+    }
+   ],
+   "boss": "mechanical-bull",
+   "minigames": []
+  }
+ ],
+ "bosses": [
+  {
+   "id": "mechanical-bull",
+   "name": "Mechanical Bull",
+   "level": "clockworks",
+   "answer": {
+    "t": "Lure the bull into the wall with the red bull symbol by having May stand in front of it and teleport away to a clone at the last moment.",
+    "src": [
+     "ign:How_to_Beat_the_Mechanical_Bull___Boss_Guide_and_Tips"
+    ]
+   },
+   "phases": [
+    {
+     "title": "Phase 1: Bait the bull into the wall",
+     "steps": [
+      {
+       "t": "Cody: reverse time near the grey circle to lower a wall and show the red bull symbol.",
+       "src": [
+        "ign:How_to_Beat_the_Mechanical_Bull___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: drop a clone somewhere away from the statue.",
+       "src": [
+        "ign:How_to_Beat_the_Mechanical_Bull___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: stand in front of the red symbol while Cody keeps it showing.",
+       "src": [
+        "ign:How_to_Beat_the_Mechanical_Bull___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: teleport to your clone at the very last moment as the bull charges.",
+       "src": [
+        "ign:How_to_Beat_the_Mechanical_Bull___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: stay clear of shadows on the floor, since ceiling pieces fall after each hit.",
+       "src": [
+        "ign:How_to_Beat_the_Mechanical_Bull___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "Both: repeat until the bull has hit the wall twice and the statue drops and misses.",
+       "src": [
+        "ign:How_to_Beat_the_Mechanical_Bull___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Phase 2: Drop the statue on the bull",
+     "steps": [
+      {
+       "t": "Cody: reverse time to lift the statue back up.",
+       "src": [
+        "ign:How_to_Beat_the_Mechanical_Bull___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: drop a clone.",
+       "src": [
+        "ign:How_to_Beat_the_Mechanical_Bull___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: stand in front of the statue.",
+       "src": [
+        "ign:How_to_Beat_the_Mechanical_Bull___Boss_Guide_and_Tips"
+       ]
+      },
+      {
+       "t": "May: teleport away as the bull charges so the statue falls on it.",
+       "src": [
+        "ign:How_to_Beat_the_Mechanical_Bull___Boss_Guide_and_Tips"
+       ]
+      }
+     ]
+    }
+   ],
+   "tips": [
+    {
+     "t": "IGN calls this fight tricky because one hit from the bull usually leads to more and a quick death, so avoid that first hit.",
+     "src": [
+      "ign:How_to_Beat_the_Mechanical_Bull___Boss_Guide_and_Tips"
+     ]
+    },
+    {
+     "t": "May: place your clone well away from the statue before you bait the bull.",
+     "src": [
+      "ign:How_to_Beat_the_Mechanical_Bull___Boss_Guide_and_Tips"
+     ]
+    }
+   ]
+  }
+ ],
+ "minigames": [
+  {
+   "id": "bomb-run",
+   "name": "Bomb Run",
+   "level": "gates-of-time",
+   "where": [
+    {
+     "t": "Reach the main village and solve the bell-and-buttons puzzle so the wooden dolls move on.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them",
+      "ign:Cuckoo_Clock"
+     ]
+    },
+    {
+     "t": "Follow the rails past the small gazebo with dancers, watching the houses on your left.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Enter the square opening in a house wall where the rails turn down a hill.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them",
+      "ign:Cuckoo_Clock"
+     ]
+    },
+    {
+     "t": "Turn right inside to find the tambourine.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Both press Y/Triangle at the triangles to strap on a bomb, then run through yellowish-orange time bubbles; whoever lasts longest without exploding wins.",
+    "src": [
+     "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+    ]
+   },
+   "win": [
+    {
+     "t": "Follow the arrow on each time bubble, which points to the next one.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Keep moving from bubble to bubble so your bomb does not go off.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "horse-derby",
+   "name": "Horse Derby",
+   "level": "gates-of-time",
+   "where": [
+    {
+     "t": "After the Helltower climb, drop down to the fishing poles by the water in the village.",
+     "src": [
+      "ign:Cuckoo_Clock",
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    },
+    {
+     "t": "Walk to the large horse derby display to the right of the water until the tambourine appears.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ],
+   "rules": {
+    "t": "Each of you rides a horse, jumping obstacles with A/X and crouching under others by pressing down on the left stick; first to the end wins.",
+    "src": [
+     "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+    ]
+   },
+   "win": [
+    {
+     "t": "Jump or crouch in time so obstacles do not slow you down and leave you behind.",
+     "src": [
+      "ign:Collectibles__All_Minigames_and_Where_to_Find_Them"
+     ]
+    }
+   ]
+  }
+ ]
+}

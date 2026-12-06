@@ -1,0 +1,288 @@
+{
+ "sections": [
+  {
+   "id": "start",
+   "kind": "How-to",
+   "title": "How to start again after a break",
+   "need": {
+    "t": "You need a partner. It Takes Two is co-op only and has no online matchmaking, so line up your player two first.",
+    "src": [
+     "pp"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Pick your partner and how you play: local split-screen with two controllers, or online with a friend you invite yourself.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "If your partner does not own the game, have them install the free Friend's Pass (steps on the Friend's Pass page).",
+     "src": [
+      "ea:friends_pass_steam"
+     ]
+    },
+    {
+     "t": "Choose who plays Cody and who plays May on the doll screen at the start.",
+     "src": [
+      "ign:The_Shed"
+     ]
+    },
+    {
+     "t": "Select continue to go back to your last checkpoint; you do not restart the section.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "If you finished the story before, use chapter select to replay any chapter for missed minigames or achievements.",
+     "src": [
+      "pp"
+     ]
+    },
+    {
+     "t": "Open the chapter page you are on.",
+     "src": [
+      "fandom:Power_and_Abilities_Weapons"
+     ]
+    },
+    {
+     "t": "Read its ability table, so each of you knows what your character can do there.",
+     "src": [
+      "fandom:Power_and_Abilities_Weapons"
+     ]
+    },
+    {
+     "t": "Warm up on these moves before the first hard jump: the double jump, the wall jump, the ground pound and the crouch.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ],
+   "check": {
+    "t": "You are back in the game together, and each of you knows your character's ability for this chapter.",
+    "src": [
+     "fandom:Power_and_Abilities_Weapons"
+    ]
+   }
+  },
+  {
+   "id": "basics",
+   "kind": "How-to",
+   "title": "How to move and solve puzzles as a team",
+   "need": {
+    "t": "These moves work for both characters in every chapter.",
+    "src": [
+     "ign:Tips_and_Tricks"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Press RS/R3 to see where your partner is; the game splits you up often.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Wait for the top of the first jump's arc before you press jump again; many gaps need that exact double jump.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Jump at a wall.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Keep holding jump to stick to it; you slide down slowly, so move quickly.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Jump from wall to wall to climb higher than a double jump can reach.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Ground pound by pressing B/Circle in mid-air; it breaks glass and bounces your partner like a trampoline.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Crouch with B/Circle when a gap looks low (IGN's Shed page lists Y/Triangle instead, so try that if B/Circle does nothing).",
+     "src": [
+      "ign:Tips_and_Tricks",
+      "ign:The_Shed"
+     ]
+    },
+    {
+     "t": "Look for yellow when you are lost: levers, buttons and handles you can use are painted yellow.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "At a puzzle, each of you looks for a different thing to use; most puzzles give Cody and May separate jobs.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "If a boss seems unbeatable, try to send its own attacks or projectiles back at it.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    },
+    {
+     "t": "Follow the sound of a tambourine: it means a minigame is close.",
+     "src": [
+      "ign:Tips_and_Tricks"
+     ]
+    }
+   ],
+   "check": {
+    "t": "Green usually means good and red usually means danger, which helps you read a new room fast.",
+    "src": [
+     "ign:Tips_and_Tricks"
+    ]
+   }
+  },
+  {
+   "id": "friends-pass",
+   "kind": "How-to",
+   "title": "How to play with the Friend's Pass",
+   "need": {
+    "t": "One of you must own the full game. The Friend's Pass is a free download for the other player.",
+    "src": [
+     "ea:friends_pass_steam"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Friend: search the store for It Takes Two.",
+     "src": [
+      "ea:friends_pass_steam"
+     ]
+    },
+    {
+     "t": "Friend: download the Friend's Pass (Steam Store, EA App, PlayStation Store, Microsoft Store or Nintendo eShop).",
+     "src": [
+      "ea:friends_pass_steam",
+      "ea:friends_pass_ea_app",
+      "ea:friends_pass_playstation",
+      "ea:friends_pass_xbox",
+      "ea:friends_pass_switch"
+     ]
+    },
+    {
+     "t": "Owner: start the game and invite your friend from the main menu.",
+     "src": [
+      "ea:friends_pass_steam"
+     ]
+    },
+    {
+     "t": "On Steam, send the invite through your Steam friends list; you no longer need the EA friends list.",
+     "src": [
+      "ea:steam_friends_deck"
+     ]
+    },
+    {
+     "t": "If your friend plays through the EA App, choose the EA Friends List option in the game and add their EA account.",
+     "src": [
+      "ea:steam_friends_deck"
+     ]
+    },
+    {
+     "t": "If neither of you owns the game, you can still play the first level together, local or online, with the Friend's Pass.",
+     "src": [
+      "ea:friends_pass_steam"
+     ]
+    }
+   ],
+   "check": {
+    "t": "Your friend joins your game and plays the whole story with you, because one of you owns the full game.",
+    "src": [
+     "ea:friends_pass_steam"
+    ]
+   }
+  },
+  {
+   "id": "crossplay",
+   "kind": "How-to",
+   "title": "How to play across platforms",
+   "need": {
+    "t": "Cross-play arrived on 15 October 2026. It links PC, both Xbox generations (Series X|S and One), PlayStation 4 and 5, and Nintendo Switch 2.",
+    "src": [
+     "steam:news"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Update the game to the latest version on both systems.",
+     "src": [
+      "steam:news"
+     ]
+    },
+    {
+     "t": "If your partner does not own the game, have them get the Friend's Pass on their own platform.",
+     "src": [
+      "ea:switch2"
+     ]
+    },
+    {
+     "t": "Invite your partner from the main menu.",
+     "src": [
+      "ea:friends_pass_steam"
+     ]
+    },
+    {
+     "t": "If you are on the original Nintendo Switch, check first: the cross-play announcement lists Nintendo Switch 2, not the first Switch.",
+     "src": [
+      "steam:news"
+     ]
+    }
+   ],
+   "check": {
+    "t": "On Nintendo Switch 2 the game runs at 1080p and 60 FPS docked, and Switch owners can upgrade to the Switch 2 version for free (not in every region).",
+    "src": [
+     "ea:switch2"
+    ]
+   }
+  }
+ ],
+ "conflicts": [
+  {
+   "t": "Crouch button: IGN's Shed page lists crouch on Y/Triangle, while its tips page and its own Shed walkthrough use B/Circle. This guide uses B/Circle.",
+   "src": [
+    "ign:The_Shed",
+    "ign:Tips_and_Tricks"
+   ]
+  },
+  {
+   "t": "[[Faraway Frequencies]] portal: PowerPyx calls it the yellow portal, IGN the Orange portal in the second set of three. The card names both.",
+   "src": [
+    "pp",
+    "ign:Achievements_and_Trophies"
+   ]
+  },
+  {
+   "t": "[[Struck A Pose]]: PowerPyx has your partner take the photo, and only the player in the picture gets it; IGN has both of you pose for the camera timer. The card follows PowerPyx and swaps places.",
+   "src": [
+    "pp",
+    "ign:Achievements_and_Trophies"
+   ]
+  },
+  {
+   "t": "[[A Daring Devil]]: PowerPyx got it only as the driver, while other players reported it for both. The card says to swap roles and repeat.",
+   "src": [
+    "pp"
+   ]
+  }
+ ]
+}

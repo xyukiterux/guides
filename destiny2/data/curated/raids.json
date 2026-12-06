@@ -1,0 +1,461 @@
+{
+ "note": "Hand-curated from the cached wiki pages named in 'src'. 'name' must match an activity name in the Bungie manifest (build.py checks it). Released-with, location and bosses come from the Destinypedia Raid and Dungeon tables; status comes from the 9.7.0 patch notes, the Destinypedia vaulting section and Bungie's October 2026 community update. 'wiki' is the Destiny Wiki (Fandom) page whose infobox 'required=' field build.py reads for the Access line; fireteam size comes from the manifest activity's matchmaking block. 'd2w' is the Destiny 2 Wiki (destinygamewiki) page whose infobox 'Expansion' field build.py reads when the Destiny Wiki page lists no requirement: '(free for all players)' is stated as free; otherwise only the release expansion is given and the card still says 'not verified'.",
+ "playable_src": [
+  "fandom__Destiny_2_Update_9_7_0",
+  "dp__Raid",
+  "dp__Dungeon"
+ ],
+ "status_text": {
+  "playable": "Playable now",
+  "vaulted": "Vaulted (removed from the game in Beyond Light)",
+  "returning": "Vaulted; named in Bungie's unvaulting plan (October 2026 update)"
+ },
+ "list": [
+  {
+   "name": "The Desert Perpetual",
+   "kind": "raid",
+   "released": "The Edge of Fate",
+   "location": "Kepler, The Oort Cloud",
+   "bosses": [
+    "Epoptes, Lord of Quanta",
+    "Agraios, Inherent",
+    "Iatros, Inward-Turned",
+    "Koregos, the Worldline"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Raid",
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "note": "Has an Epic version. Its Simulant Ansible vendor sells gear at the highest tier your Feat selection allows, after you clear any encounter.",
+   "wiki": "The Desert Perpetual"
+  },
+  {
+   "name": "Salvation's Edge",
+   "kind": "raid",
+   "released": "The Final Shape",
+   "location": "The Pale Heart, The Traveler",
+   "bosses": [
+    "Herald of Finality",
+    "The Witness"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Raid",
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "wiki": "Salvation's Edge"
+  },
+  {
+   "name": "Crota's End",
+   "kind": "raid",
+   "released": "Season of the Witch (Lightfall)",
+   "location": "Ocean of Storms, Moon",
+   "bosses": [
+    "Ir Yût, the Deathsinger",
+    "Crota, Son of Oryx"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Raid",
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "wiki": "Crota's End",
+   "d2w": "Crota's End"
+  },
+  {
+   "name": "Root of Nightmares",
+   "kind": "raid",
+   "released": "Lightfall",
+   "location": "Essence, Earth Orbit",
+   "bosses": [
+    "Zo'aurc, Explicator of Planets",
+    "Nezarec, Final God of Pain"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Raid",
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "wiki": "Root of Nightmares"
+  },
+  {
+   "name": "King's Fall",
+   "kind": "raid",
+   "released": "Season of Plunder (The Witch Queen)",
+   "location": "Dreadnaught, Saturn",
+   "bosses": [
+    "Warpriest",
+    "Golgoroth",
+    "Ir Halak, Deathsinger",
+    "Ir Anûk, Deathsinger",
+    "Oryx, the Taken King"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Raid",
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "wiki": "King's Fall",
+   "d2w": "King's Fall"
+  },
+  {
+   "name": "Vow of the Disciple",
+   "kind": "raid",
+   "released": "The Witch Queen",
+   "location": "Court of Savathûn, Ascendant Realm",
+   "bosses": [
+    "The Caretaker",
+    "Rhulk, Disciple of the Witness"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Raid",
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "wiki": "Vow of the Disciple"
+  },
+  {
+   "name": "Vault of Glass",
+   "kind": "raid",
+   "released": "Season of the Splicer (Beyond Light)",
+   "location": "Ishtar Sink, Venus",
+   "bosses": [
+    "The Templar",
+    "Atheon, Time's Conflux"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Raid",
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "wiki": "Vault of Glass",
+   "d2w": "Vault of Glass"
+  },
+  {
+   "name": "Deep Stone Crypt",
+   "kind": "raid",
+   "released": "Beyond Light",
+   "location": "Rathmore Chaos, Europa",
+   "bosses": [
+    "Crypt Security",
+    "Atraks-1, Fallen Exo",
+    "Taniks, the Abomination"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Raid",
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "wiki": "Deep Stone Crypt (Raid)"
+  },
+  {
+   "name": "Garden of Salvation",
+   "kind": "raid",
+   "released": "Shadowkeep",
+   "location": "The Black Garden, Moon",
+   "bosses": [
+    "Consecrated Mind, Sol Inherent",
+    "Sanctified Mind, Sol Inherent"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Raid",
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "wiki": "Garden of Salvation",
+   "d2w": "Garden of Salvation"
+  },
+  {
+   "name": "Last Wish",
+   "kind": "raid",
+   "released": "Forsaken",
+   "location": "Dreaming City, Reef",
+   "bosses": [
+    "Kalli, the Corrupted",
+    "Shuro Chi, the Corrupted",
+    "Morgeth, the Spirekeeper",
+    "Riven of a Thousand Voices"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Raid",
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "wiki": "Last Wish",
+   "d2w": "Last Wish"
+  },
+  {
+   "name": "Crown of Sorrow",
+   "kind": "raid",
+   "released": "Season of Opulence (Forsaken)",
+   "location": "Leviathan, Nessus Orbit",
+   "bosses": [
+    "Gahlran's Deception",
+    "Gahlran, the Sorrow-Bearer"
+   ],
+   "status": "vaulted",
+   "src": [
+    "dp__Raid"
+   ],
+   "wiki": "Crown of Sorrow"
+  },
+  {
+   "name": "Scourge of the Past",
+   "kind": "raid",
+   "released": "Season of the Forge (Forsaken)",
+   "location": "Last City, Earth",
+   "bosses": [
+    "Ablazed Glory, Kell's Scourge",
+    "INSURRECTION PRIME, Kell's Scourge"
+   ],
+   "status": "vaulted",
+   "src": [
+    "dp__Raid"
+   ],
+   "wiki": "Scourge of the Past"
+  },
+  {
+   "name": "Leviathan",
+   "kind": "raid",
+   "released": "Base game (Red War)",
+   "location": "Leviathan, Nessus Orbit",
+   "bosses": [
+    "Royal Beasts",
+    "Emperor Calus"
+   ],
+   "status": "returning",
+   "src": [
+    "dp__Raid",
+    "news"
+   ]
+  },
+  {
+   "name": "Leviathan, Eater of Worlds",
+   "kind": "raid lair",
+   "released": "Curse of Osiris",
+   "location": "The Leviathan, Nessus Orbit",
+   "bosses": [
+    "Argos, Planetary Core"
+   ],
+   "status": "returning",
+   "src": [
+    "dp__Raid",
+    "news"
+   ],
+   "wiki": "Leviathan, Eater of Worlds"
+  },
+  {
+   "name": "Leviathan, Spire of Stars",
+   "kind": "raid lair",
+   "released": "Warmind",
+   "location": "The Leviathan, Nessus Orbit",
+   "bosses": [
+    "Val Ca'uor"
+   ],
+   "status": "returning",
+   "src": [
+    "dp__Raid",
+    "news"
+   ],
+   "wiki": "Leviathan, Spire of Stars"
+  },
+  {
+   "name": "Equilibrium",
+   "kind": "dungeon",
+   "released": "Renegades",
+   "location": "Venus",
+   "bosses": [
+    "Harrow, Dredgen-Apprentice",
+    "Dredgen Sere"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Dungeon"
+   ],
+   "wiki": "Equilibrium"
+  },
+  {
+   "name": "Sundered Doctrine",
+   "kind": "dungeon",
+   "released": "Episode: Heresy (The Final Shape)",
+   "location": "The Sunken Pyramid, Savathûn's Throne World",
+   "bosses": [
+    "Zoetic Lockset",
+    "Kerrev, the Erased"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Dungeon"
+   ],
+   "wiki": "Sundered Doctrine"
+  },
+  {
+   "name": "Vesper's Host",
+   "kind": "dungeon",
+   "released": "Episode: Revenant (The Final Shape)",
+   "location": "Vesper Station, Europa Orbit",
+   "bosses": [
+    "Raneiks Unified",
+    "The Corrupted Puppeteer"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Dungeon"
+   ],
+   "wiki": "Vesper's Host"
+  },
+  {
+   "name": "Warlord's Ruin",
+   "kind": "dungeon",
+   "released": "Season of the Wish (Lightfall)",
+   "location": "Windswept Crag, European Dead Zone",
+   "bosses": [
+    "Rathil, First Broken Knight of Fikrul",
+    "Locus of Wailing Grief",
+    "Hefnd's Vengeance, Blighted Chimaera"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Dungeon"
+   ],
+   "wiki": "Warlord's Ruin"
+  },
+  {
+   "name": "Ghosts of the Deep",
+   "kind": "dungeon",
+   "released": "Season of the Deep (Lightfall)",
+   "location": "New Pacific Arcology, Titan",
+   "bosses": [
+    "Ecthar, Shield of Savathun",
+    "Šimmumah ur-Nokru, Lucent Necromancer"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Dungeon",
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "wiki": "Ghosts of the Deep"
+  },
+  {
+   "name": "Spire of the Watcher",
+   "kind": "dungeon",
+   "released": "Season of the Seraph (The Witch Queen)",
+   "location": "Ares Spire, Mars",
+   "bosses": [
+    "Akelous, the Siren's Current",
+    "Persys, Primordial Ruin"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Dungeon"
+   ],
+   "wiki": "Spire of the Watcher"
+  },
+  {
+   "name": "Duality",
+   "kind": "dungeon",
+   "released": "Season of the Haunted (The Witch Queen)",
+   "location": "Derelict Leviathan, Moon",
+   "bosses": [
+    "Nightmare of Gahlran, Sorrow Bearer",
+    "Nightmare of Caiatl, Princess-Imperial"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Dungeon"
+   ],
+   "wiki": "Duality (Dungeon)"
+  },
+  {
+   "name": "Grasp of Avarice",
+   "kind": "dungeon",
+   "released": "30th Anniversary Pack (Beyond Light)",
+   "location": "Skywatch, Cosmodrome",
+   "bosses": [
+    "Phry'zhia, the Insatiable",
+    "Fallen Shield",
+    "Captain Avarokk, the Covetous"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Dungeon",
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "wiki": "Grasp of Avarice"
+  },
+  {
+   "name": "Prophecy",
+   "kind": "dungeon",
+   "released": "Season of Arrivals (Shadowkeep)",
+   "location": "Heaven/Hell, Unknown Space",
+   "bosses": [
+    "Phalanx Echo",
+    "Kell Echo"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Dungeon",
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "wiki": "Prophecy",
+   "d2w": "Prophecy"
+  },
+  {
+   "name": "Pit of Heresy",
+   "kind": "dungeon",
+   "released": "Shadowkeep",
+   "location": "Necropolis, Moon",
+   "bosses": [
+    "Zulmak, Instrument of Torment"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Dungeon"
+   ],
+   "wiki": "Pit of Heresy"
+  },
+  {
+   "name": "The Shattered Throne",
+   "kind": "dungeon",
+   "released": "Forsaken",
+   "location": "Eleusinia, Ascendant Realm",
+   "bosses": [
+    "Asterion, Set Apart",
+    "Vorgeth, the Boundless Hunger",
+    "Dûl Incaru, the Eternal Return"
+   ],
+   "status": "playable",
+   "src": [
+    "dp__Dungeon"
+   ],
+   "wiki": "The Shattered Throne"
+  },
+  {
+   "name": "Pantheon: Calus Resplendent",
+   "kind": "pantheon",
+   "released": "Monument of Triumph",
+   "location": "Raids and Dungeons node",
+   "bosses": [],
+   "status": "playable",
+   "src": [
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "note": "A gauntlet of raid bosses with its own lineup.",
+   "wiki": "Pantheon"
+  },
+  {
+   "name": "Pantheon: Morgeth Surpassing",
+   "kind": "pantheon",
+   "released": "Monument of Triumph",
+   "location": "Raids and Dungeons node",
+   "bosses": [],
+   "status": "playable",
+   "src": [
+    "fandom__Destiny_2_Update_9_7_0"
+   ],
+   "note": "A gauntlet of raid bosses with its own lineup.",
+   "wiki": "Pantheon"
+  }
+ ]
+}

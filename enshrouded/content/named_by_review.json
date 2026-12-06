@@ -1,0 +1,329 @@
+{
+ "note": "Quotes behind the Builds and Skill priority pages, read by hand. A (name, channel) pair listed under 'rejected' is not counted anywhere (build.py named_by and the per-creator cards). Fix round 1 (2026-11-20): after the matching rules were tightened (no runner-up, Emergency Blink, frost wand / frost resistance, 'a blink', short spell names like 'chain lightning', no best-and-worst ranking videos), every remaining quote was read; the pairs below were the only ones not about the skill. Fix round 7 (2026-12-01): a creator can name a skill to say skip it. Every counted quote with skip-it wording near a mention (build.py ADVICE_CUE, within 220 characters) was read by hand. 'advised_against' pairs (name, video) are not counted anywhere and show apart as 'named but advised against'; 'read_ok' pairs were read and the creator does take the thing. The build fails if a counted quote with such wording is in neither list.",
+ "reviewed": "2026-12-01",
+ "rejected": [
+  {
+   "name": "Ice Resistance",
+   "channel": "Glitchiz",
+   "reason": "'lowers the shock and ice resistance of that enemy': a gem effect on enemies, not the skill"
+  }
+ ],
+ "advised_against": [
+  {
+   "name": "Blink Attack",
+   "vid": "LxafvzD67qI",
+   "channel": "rifeye",
+   "reason": "Says to hold off on it if short on points; Emergency Blink is the higher priority.",
+   "quote": "you can grab the blink attack to will do a little extra AoE damage. I would kind of hold off on these two if you're short on points."
+  },
+  {
+   "name": "Emergency Blink",
+   "vid": "LxafvzD67qI",
+   "channel": "rifeye",
+   "reason": "Optional: grab it if worried about stuns, otherwise hold off if short on points.",
+   "quote": "You could grab emergency blink if you're worried about getting stunned, [music] and you can grab the blink attack to will do a little extra AoE damage. I would kind of hold off on these two if you're short on points."
+  },
+  {
+   "name": "Blink Attack",
+   "vid": "q53Q3rnSAQQ",
+   "channel": "Fervor",
+   "reason": "Says you can go without it.",
+   "quote": "Blink attack as well as emergency blink. You can go without the blink attack."
+  },
+  {
+   "name": "Water Aura",
+   "vid": "LxafvzD67qI",
+   "channel": "rifeye",
+   "reason": "Says the build does not really need it.",
+   "quote": "We have water aura. This gives a little extra health per intelligence point. We don't really need this that much"
+  },
+  {
+   "name": "Life Burst",
+   "vid": "LxafvzD67qI",
+   "channel": "rifeye",
+   "reason": "Says you do not really need it with a life leech ring.",
+   "quote": "grab this life burst. Defeating an enemy get a little bit health back. You don't really need this with a life leech ring, but it's it's not bad to have."
+  },
+  {
+   "name": "Spirit",
+   "vid": "iraJgNK1JUs",
+   "channel": "Glitchiz",
+   "reason": "Says the ring means you do not have to put points into Spirit; the one point is only a path to Water Aura.",
+   "quote": "pick up the point in spirit for a little bit more mana, but we're manly taking this to get the point into water aura."
+  },
+  {
+   "name": "Last Meal",
+   "vid": "6nhpgyGTwHc",
+   "channel": "Spyro ZA",
+   "reason": "Calls it not critically important, only if you want to save food.",
+   "quote": "this perk may not be that necessary. But if you want to save on food recipes and don't want to craft them every time you die, you can choose \"The Last Meal\"."
+  }
+ ],
+ "read_ok": [
+  {
+   "name": "Arc Lightning",
+   "vid": "XzIWhTygv7Q",
+   "reason": "'weak' is about enemies weak to ice; the build casts it."
+  },
+  {
+   "name": "Blessed Arrows",
+   "vid": "iraJgNK1JUs",
+   "reason": "'don't need the mana' is about the Absorb node; Blessed Arrows is an example, not dismissed."
+  },
+  {
+   "name": "Blink",
+   "vid": "K69phuB4uFg",
+   "reason": "Calls Blink 'really really nutty'; 'wasted' is about Eternal Spark."
+  },
+  {
+   "name": "Blink",
+   "vid": "q53Q3rnSAQQ",
+   "reason": "'Blink is one of the best defensive nodes'; 'go without' is about Blink Attack."
+  },
+  {
+   "name": "Blink",
+   "vid": "LxafvzD67qI",
+   "reason": "'We need blink'; 'hold off' is about Emergency Blink and Blink Attack."
+  },
+  {
+   "name": "Candlelight Wand",
+   "vid": "XzIWhTygv7Q",
+   "reason": "Recommended for survivability ('if you want to go survivability')."
+  },
+  {
+   "name": "Constitution",
+   "vid": "iraJgNK1JUs",
+   "reason": "Takes points in Constitution; 'throwaway' is about Finesse/Vaca Language."
+  },
+  {
+   "name": "Constitution",
+   "vid": "XzIWhTygv7Q",
+   "reason": "'focus a few points early on into constitution'; 'avoid' is about staff perks."
+  },
+  {
+   "name": "Constitution",
+   "vid": "YZI0sEcHLco",
+   "reason": "Takes a point in Constitution; 'not using' is about one-handed weapons."
+  },
+  {
+   "name": "Counter Battery",
+   "vid": "q53Q3rnSAQQ",
+   "reason": "Picks it up; 'go without' is about Eagle Eye."
+  },
+  {
+   "name": "Dessert Stomach",
+   "vid": "q53Q3rnSAQQ",
+   "reason": "'I really like this node'."
+  },
+  {
+   "name": "Dessert Stomach",
+   "vid": "iraJgNK1JUs",
+   "reason": "Takes it for a fourth food; 'weak' is about enemies."
+  },
+  {
+   "name": "Dexterity",
+   "vid": "q53Q3rnSAQQ",
+   "reason": "'dexterity scales our range damage, so we want to make sure we get this'."
+  },
+  {
+   "name": "Dexterity",
+   "vid": "iraJgNK1JUs",
+   "reason": "Takes Dexterity points for bow and dagger damage; 'avoid' is about poison."
+  },
+  {
+   "name": "Dexterity",
+   "vid": "YZI0sEcHLco",
+   "reason": "'not a full waste' / 'actually not useless': takes the points for Veiled Vigor."
+  },
+  {
+   "name": "Double Jump",
+   "vid": "iraJgNK1JUs",
+   "reason": "A combat tip about firing while double jumping, not advice on the skill."
+  },
+  {
+   "name": "Double Jump",
+   "vid": "6nhpgyGTwHc",
+   "reason": "'you should definitely take a double jump. This is extremely important'."
+  },
+  {
+   "name": "Emergency Blink",
+   "vid": "q53Q3rnSAQQ",
+   "reason": "'Emergency blink is mandatory'."
+  },
+  {
+   "name": "Endurance",
+   "vid": "q53Q3rnSAQQ",
+   "reason": "Grabs the Endurance nodes; 'not that important' is about poison resistance and Swift Sustenance."
+  },
+  {
+   "name": "Endurance",
+   "vid": "iraJgNK1JUs",
+   "reason": "Takes Endurance for stamina; 'avoid' is about poison."
+  },
+  {
+   "name": "Endurance",
+   "vid": "XzIWhTygv7Q",
+   "reason": "Takes Endurance for stamina; 'throwaway' is about Slice and Dice."
+  },
+  {
+   "name": "Endurance",
+   "vid": "YZI0sEcHLco",
+   "reason": "Takes Endurance; 'not useless' is about Dexterity points."
+  },
+  {
+   "name": "Endurance Of The Flame",
+   "vid": "iraJgNK1JUs",
+   "reason": "Compared with Thick Skin as a good node; 'don't need the mana' is about Absorb."
+  },
+  {
+   "name": "Exalted",
+   "vid": "XzIWhTygv7Q",
+   "reason": "Explains why Exalted raises Intelligence; 'isn't bad' is about the aura."
+  },
+  {
+   "name": "Good Metabolism",
+   "vid": "iraJgNK1JUs",
+   "reason": "'pick up good metabolism'; 'throwaway' is about Finesse."
+  },
+  {
+   "name": "Heavy Plates",
+   "vid": "6nhpgyGTwHc",
+   "reason": "Takes a few levels; advises not to max it early, still takes it."
+  },
+  {
+   "name": "Intelligence",
+   "vid": "K69phuB4uFg",
+   "reason": "'it's important to always take any points of intelligence'."
+  },
+  {
+   "name": "Intelligence",
+   "vid": "iraJgNK1JUs",
+   "reason": "Takes Intelligence points for elemental arrows; 'waste' is about mana before the ring."
+  },
+  {
+   "name": "Intelligence",
+   "vid": "XzIWhTygv7Q",
+   "reason": "'we now can get up to 25 intelligence': builds around it."
+  },
+  {
+   "name": "Intelligence",
+   "vid": "6nhpgyGTwHc",
+   "reason": "Waters of Life scales with Intelligence; not advice against Intelligence."
+  },
+  {
+   "name": "Multi Shot",
+   "vid": "iraJgNK1JUs",
+   "reason": "Multi shot raises the gem's damage; 'weak' is about enemies."
+  },
+  {
+   "name": "Phoenix Bow",
+   "vid": "iraJgNK1JUs",
+   "reason": "'best in slot for the shroud'; 'lackluster' is about another bow."
+  },
+  {
+   "name": "Polymath's Wand",
+   "vid": "XzIWhTygv7Q",
+   "reason": "Recommended for damage ('if you want to go straight damage')."
+  },
+  {
+   "name": "Quick Charge",
+   "vid": "XzIWhTygv7Q",
+   "reason": "'quick charge, which is amazing for all of our staff spells'."
+  },
+  {
+   "name": "Radiant Aura",
+   "vid": "K69phuB4uFg",
+   "reason": "'grab radiant aura. Then max this out'."
+  },
+  {
+   "name": "Sinister Crescent Staff",
+   "vid": "XzIWhTygv7Q",
+   "reason": "Named as the Veilwater Basin staff."
+  },
+  {
+   "name": "Skill Shot",
+   "vid": "iraJgNK1JUs",
+   "reason": "The gloves make skill shot damage 'skyrocket'."
+  },
+  {
+   "name": "Slasher",
+   "vid": "YZI0sEcHLco",
+   "reason": "Compares Slasher with Titan's Edge; describes the perk, takes it."
+  },
+  {
+   "name": "Sniper",
+   "vid": "q53Q3rnSAQQ",
+   "reason": "Picks it up for crit chance; 'go without' is about Eagle Eye."
+  },
+  {
+   "name": "Spirit",
+   "vid": "XzIWhTygv7Q",
+   "reason": "'the point in spirit for more mana'."
+  },
+  {
+   "name": "Strength",
+   "vid": "iraJgNK1JUs",
+   "reason": "'dragon strength' perk on a bow; 'weak' is about enemies."
+  },
+  {
+   "name": "Strength",
+   "vid": "YZI0sEcHLco",
+   "reason": "'we want that extra point in strength ... it's worth it'."
+  },
+  {
+   "name": "Strength",
+   "vid": "6nhpgyGTwHc",
+   "reason": "The title builds around HP and strength buffs."
+  },
+  {
+   "name": "Thick Skin",
+   "vid": "LxafvzD67qI",
+   "reason": "'Thick skin is a really good passive'."
+  },
+  {
+   "name": "Unity",
+   "vid": "LxafvzD67qI",
+   "reason": "The build keeps mana topped off with Unity; 'don't need' is about gear."
+  },
+  {
+   "name": "Violet Storm",
+   "vid": "XzIWhTygv7Q",
+   "reason": "Named as a stronger staff for the same test; not dismissed."
+  },
+  {
+   "name": "Water Aura",
+   "vid": "iraJgNK1JUs",
+   "reason": "Takes one point; 'waste' is about Emergency Blink points."
+  },
+  {
+   "name": "Water Aura",
+   "vid": "6nhpgyGTwHc",
+   "reason": "'I recommend ... taking the Water Aura perk'."
+  },
+  {
+   "name": "Blood Rage",
+   "vid": "-1EJeZdGXR0",
+   "reason": "'Take Blood Rage only once'; 'optional' is about Critical Crescendo."
+  },
+  {
+   "name": "Blood Warrior",
+   "vid": "-1EJeZdGXR0",
+   "reason": "Explains where the health orbs come from; 'not very useful' is about Dexterity."
+  },
+  {
+   "name": "Constitution",
+   "vid": "-1EJeZdGXR0",
+   "reason": "'Take constitution for more health'; 'don't take' is about Absorption."
+  },
+  {
+   "name": "Endurance",
+   "vid": "-1EJeZdGXR0",
+   "reason": "'Just take endurance here'; 'don't take' is about another node."
+  },
+  {
+   "name": "Strength",
+   "vid": "-1EJeZdGXR0",
+   "reason": "'we rely mostly on strength'; 'not bad' is about stamina drain."
+  }
+ ]
+}
