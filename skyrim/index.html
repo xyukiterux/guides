@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noai, noimageai, noarchive"><meta name="googlebot" content="noarchive"><meta name="last-updated" content="2026-12-06">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skyrim Field Guide</title>
+<meta name="description" content="Skyrim Special Edition and Anniversary Edition guide: races, standing stones, every perk, builds, questlines, Daedric artifacts, unique gear, crafting, shouts, followers, houses and missables, from UESP data.">
+<meta name="theme-color" content="#0e1114">
+<meta property="og:title" content="Skyrim Field Guide">
+<meta property="og:description" content="Every perk, quest, artifact, shout, follower and house in Skyrim SE/AE, with builds, a crafting loop and missables. Works offline.">
+<meta property="og:image" content="card.jpg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+@font-face{font-family:"Cinzel";src:url("assets/fonts/cinzel-latin.woff2") format("woff2");font-weight:400 900;font-display:swap}
+:root{
+  --bg:#0e1114;--ink:#14181c;--panel:#191e23;--panel2:#20262c;--well:#0b0e11;
+  --line:rgba(220,230,238,.09);--line2:rgba(220,230,238,.17);
+  --snow:#e8edf1;--muted:#aab4bc;--dim:#8f99a1;
+  --frost:#8fbcd4;--frost2:#5f93ad;--steel:#7d8a95;--gold:#c9a75e;--blood:#d06650;--moss:#97ba82;--arcane:#ae98dc;
+  --head:"Cinzel","Trajan Pro","Times New Roman",Georgia,serif;
+  --body:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+  --r:6px;
+}
+*{box-sizing:border-box}
+html{background:var(--bg);-webkit-text-size-adjust:100%;font-size:17px}
+body{margin:0;min-height:100vh;color:var(--snow);font:1rem/1.6 var(--body);
+  background:
+   radial-gradient(1200px 520px at 80% -8%,rgba(143,188,212,.10),transparent 62%),
+   radial-gradient(900px 600px at -10% 110%,rgba(125,138,149,.10),transparent 60%),
+   radial-gradient(1.2px 1.2px at 12% 18%,rgba(255,255,255,.35),transparent 60%),
+   radial-gradient(1.2px 1.2px at 62% 32%,rgba(255,255,255,.25),transparent 60%),
+   radial-gradient(1px 1px at 82% 72%,rgba(255,255,255,.25),transparent 60%),
+   radial-gradient(1px 1px at 32% 82%,rgba(255,255,255,.2),transparent 60%),
+   linear-gradient(180deg,#11151a,#0c0f12 60%,#0b0d10);background-attachment:fixed}
+a{color:var(--frost)}
+a:hover{color:#c3dcea}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4{font-family:var(--head);font-weight:700;letter-spacing:.03em;margin:0 0 .45em;line-height:1.2;color:#f2f5f7}
+h2{font-size:1.75rem}
+h3{font-size:1.2rem}
+p{margin:.4em 0}
+img{max-width:100%}
+.shell{display:grid;grid-template-columns:290px minmax(0,1fr);min-height:100vh}
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:18px 14px 40px;border-right:1px solid var(--line2);
+  background:linear-gradient(180deg,rgba(22,27,32,.96),rgba(12,15,18,.96))}
+.brand{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--snow)}
+.brand svg{flex:none}
+.brand b{display:block;font-family:var(--head);font-size:1.25rem;letter-spacing:.08em}
+.brand small{color:var(--frost);letter-spacing:.22em;font-size:.72rem;text-transform:uppercase}
+#checked{font-size:.86rem;color:var(--muted);margin:12px 2px 12px;line-height:1.45}
+#checked a{color:var(--frost)}
+.search{position:relative}
+.search input{width:100%;padding:11px 12px 11px 36px;border-radius:var(--r);border:1px solid var(--line2);background:rgba(5,7,9,.7);color:var(--snow);font:inherit;outline:none}
+.search input:focus{border-color:var(--frost);box-shadow:0 0 0 3px rgba(143,188,212,.18)}
+.search svg{position:absolute;left:12px;top:14px;opacity:.7}
+.results{position:absolute;left:0;right:0;top:50px;background:#1a2025;border:1px solid var(--line2);border-radius:var(--r);max-height:64vh;overflow:auto;z-index:40;display:none;box-shadow:0 18px 40px rgba(0,0,0,.55)}
+.results.on{display:block}
+.results div{padding:9px 12px;cursor:pointer;font-size:.95rem;display:flex;align-items:baseline;gap:8px;border-bottom:1px solid var(--line)}
+.results div i{margin-left:auto;font-style:normal;color:var(--dim);font-size:.82rem;text-align:right}
+.results div:hover,.results div.sel{background:rgba(143,188,212,.12)}
+.results .none{color:var(--muted);cursor:default}
+nav{margin-top:10px;display:flex;flex-direction:column;gap:1px}
+nav .grp{font-family:var(--head);font-size:.78rem;letter-spacing:.2em;color:var(--frost);margin:16px 8px 4px;text-transform:uppercase;opacity:.9}
+nav a{display:flex;gap:10px;align-items:center;padding:6px 10px;border-radius:4px;color:var(--snow);text-decoration:none;font-size:.97rem}
+nav a:hover{background:rgba(255,255,255,.05)}
+nav a.on{background:linear-gradient(90deg,rgba(143,188,212,.22),rgba(143,188,212,.04));box-shadow:inset 3px 0 0 var(--frost)}
+nav a .n{margin-left:auto;font-size:.8rem;color:var(--dim)}
+main{min-width:0;padding:26px clamp(16px,2.6vw,46px) 90px}
+.topbar{display:none}
+.card,.tile{background:linear-gradient(180deg,rgba(232,237,241,.045),rgba(232,237,241,.012)),rgba(25,30,35,.82);border:1px solid var(--line2);border-radius:var(--r);box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 10px 26px rgba(0,0,0,.28)}
+.card{padding:16px 18px;min-width:0;position:relative}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr))}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr))}
+.sec{margin:30px 0 12px}
+.sec>p{margin:.25em 0 0;color:var(--muted);max-width:1100px}
+.sec h2{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px}
+.sec h2 .rn{flex:none;color:var(--frost);opacity:.9}
+.sec h2 .tt{flex:0 1 auto;min-width:0}
+/* the rule needs 160px beside the title; when the title is longer it drops under it as a full-width rule, never a dash */
+.sec h2::after{content:"";flex:1 0 160px;height:1px;background:linear-gradient(90deg,rgba(143,188,212,.55),transparent)}
+.muted{color:var(--muted)}.small{font-size:.94rem}.tiny{font-size:.86rem}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:2px 9px;border-radius:3px;font-size:.84rem;border:1px solid var(--line2);background:rgba(5,7,9,.5);color:#d6dde2;white-space:nowrap}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.pill.dlc{border-color:rgba(174,152,220,.5);color:#cdbff0}
+.pill.gold{border-color:rgba(201,167,94,.6);color:#e8cf95}
+.pill.frost{border-color:rgba(143,188,212,.6);color:#bfdbea}
+.pill.warn{border-color:rgba(208,102,80,.6);color:#f0a897}
+.note{border-left:3px solid var(--frost);background:rgba(143,188,212,.07);padding:10px 14px;border-radius:0 var(--r) var(--r) 0;color:#d6dde2;margin:12px 0}
+.note.warn{border-left-color:var(--blood);background:rgba(208,102,80,.08)}
+.note.gold{border-left-color:var(--gold);background:rgba(201,167,94,.07)}
+/* hero */
+.hero{position:relative;overflow:hidden;border-radius:8px;padding:clamp(22px,4vw,48px);margin-bottom:22px;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid var(--line2);isolation:isolate}
+.hero .bgi{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center 30%;filter:saturate(.75) brightness(.8)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(10,12,15,.97) 10%,rgba(10,12,15,.55) 58%,rgba(10,12,15,.2)),linear-gradient(90deg,rgba(10,12,15,.85),transparent 72%)}
+.hero::before{content:"";position:absolute;inset:10px;border:1px solid rgba(232,237,241,.16);border-radius:4px;pointer-events:none}
+.hero .k{color:var(--frost);font-size:.82rem;letter-spacing:.26em;text-transform:uppercase;font-weight:600}
+.hero h1{font-size:clamp(2.3rem,6vw,4.4rem);margin:.08em 0 .12em;letter-spacing:.08em;text-shadow:0 3px 18px rgba(0,0,0,.7)}
+.hero p{max-width:820px;color:#dfe6eb;font-size:1.06rem}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.stat{padding:8px 14px;border:1px solid var(--line2);border-radius:4px;background:rgba(5,7,9,.55);min-width:96px}
+.stat b{display:block;font:700 1.35rem var(--head);color:var(--snow)}
+.stat span{font-size:.84rem;color:var(--muted)}
+.go{display:block;text-decoration:none;color:inherit}
+.go:hover{border-color:rgba(143,188,212,.55)}
+.go h3{margin-bottom:.2em}
+.go .arrow{color:var(--frost);font-size:.92rem}
+/* tiles with pictures */
+.tiles{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
+.tile{display:flex;gap:12px;align-items:center;padding:10px 12px;cursor:pointer;text-decoration:none;color:var(--snow);min-width:0;text-align:left;width:100%}
+.tile:hover{border-color:var(--frost)}
+.tile .pic{flex:none;width:64px;height:64px;border-radius:4px;background:var(--well);display:grid;place-items:center;overflow:hidden;border:1px solid var(--line)}
+.tile .pic img{width:100%;height:100%;object-fit:contain}
+.tile .pic.cover img{object-fit:cover}
+.tile b{display:block;font-weight:600;line-height:1.25}
+.tile .t{min-width:0}
+.tile .sub{display:block;font-size:.86rem;color:var(--muted);line-height:1.3;margin-top:2px}
+.tiles.big{grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.tiles.big .tile{flex-direction:column;align-items:stretch;text-align:left;padding:0;overflow:hidden}
+.tiles.big .tile .pic{width:100%;height:170px;border-radius:0;border:0;border-bottom:1px solid var(--line)}
+.tiles.big .tile .pic img{object-fit:cover}
+.tiles.big .tile .t{padding:10px 12px 12px}
+.noimg{width:60%;height:60%;opacity:.35}
+.ccimg{display:block;width:120px;aspect-ratio:685/430;object-fit:cover;border-radius:4px;border:1px solid var(--line);margin-bottom:6px}
+.nopic{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;padding:6px;line-height:1.2}.nopic .noimg{width:56px;height:56px}
+/* filters */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 12px}
+.tabs button{padding:7px 14px;border-radius:3px;border:1px solid var(--line2);background:rgba(25,30,35,.8);cursor:pointer;font-size:.95rem}
+.tabs button.on{background:var(--frost);color:#0b1217;border-color:var(--frost);font-weight:700}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:6px 0 14px}
+.filters input,.filters select{background:rgba(5,7,9,.7);color:var(--snow);border:1px solid var(--line2);border-radius:4px;padding:9px 11px;font:inherit;min-width:min(100%,260px)}
+@media(max-width:600px){.filters select{min-width:0;flex:1 1 40%}.filters input{flex:1 1 100%}}
+/* tables: real tables on wide screens, stacked rows on phones */
+.tablewrap{border:1px solid var(--line2);border-radius:var(--r);background:rgba(14,17,20,.75);overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:1rem}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:rgba(32,38,44,.95);font-family:var(--head);font-size:.86rem;letter-spacing:.08em;color:var(--frost);font-weight:700}
+tr:hover td{background:rgba(255,255,255,.02)}
+td .lk,td a{cursor:pointer}
+/* steps */
+.steps{counter-reset:s;list-style:none;padding:0;margin:12px 0;display:flex;flex-direction:column;gap:8px;max-width:1100px}
+.steps li{position:relative;padding:12px 16px 12px 58px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:3px;background:rgba(143,188,212,.16);border:1px solid rgba(143,188,212,.55);color:#dceaf2;display:grid;place-items:center;font:700 .95rem var(--head)}
+.src{display:inline-flex;gap:6px;flex-wrap:wrap;margin-left:4px;vertical-align:middle}
+.src a{font-size:.82rem;color:var(--dim);border:1px solid var(--line2);border-radius:3px;padding:0 6px;text-decoration:none;white-space:nowrap}
+.src a:hover{color:var(--frost);border-color:var(--frost)}
+.lk{color:var(--frost);text-decoration:underline;text-decoration-color:rgba(143,188,212,.4);text-underline-offset:2px;cursor:pointer}
+/* key-value lists */
+.kv{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 16px;margin:8px 0}
+.kv dt{color:var(--muted)}.kv dd{margin:0;min-width:0;overflow-wrap:anywhere}
+details.more{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+details.more summary{cursor:pointer;color:var(--frost);font-size:.95rem;list-style:none}
+details.more summary::before{content:"+ ";font-weight:700}
+details.more[open] summary::before{content:"\2212  "}
+details.more summary::-webkit-details-marker{display:none}
+/* perks */
+.perk{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.perk:last-child{border-bottom:0}
+.perk.hl{background:rgba(143,188,212,.1);border-radius:4px}
+.grade{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:3px;font:700 1.05rem var(--head);color:#0b0e11;flex:none}
+.gP{background:#c9a75e}.gN{background:#8fbcd4}.gE{background:#7d8a95}
+.ranks{margin:4px 0 0;padding-left:1.1em}
+.ranks li{margin:2px 0}
+.fix{color:#c9d6de;border-left:2px solid var(--frost);padding-left:8px;margin-top:4px}
+.trow{display:grid;grid-template-columns:66px minmax(0,1fr);border:1px solid var(--line2);border-radius:var(--r);overflow:hidden;margin-bottom:8px;background:rgba(14,17,20,.6)}
+.trow .lab{display:grid;place-items:center;font:700 1.8rem var(--head);color:#0b0e11}
+.trow .its{display:flex;flex-wrap:wrap;gap:6px;padding:10px}
+.trow .lab.ord{font:700 .8rem var(--head);letter-spacing:.06em;text-transform:uppercase;color:#0b0e11;background:#c9a75e}.trow .lab.ord.st{background:#7d8a95}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:3px;background:rgba(5,7,9,.5);border:1px solid var(--line);font-size:.95rem;text-decoration:none;color:var(--snow)}
+.chip:hover{border-color:var(--frost)}
+.chip i{font-style:normal;color:var(--dim);font-size:.84rem}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(4,6,8,.74);display:none;align-items:center;justify-content:center;z-index:60;padding:14px}
+.modal.on{display:flex}
+.modal .box{background:linear-gradient(180deg,#1d2329,#13171b);border:1px solid rgba(143,188,212,.35);border-radius:8px;max-width:760px;width:100%;max-height:90vh;overflow:auto;padding:22px;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.modal .box.wide{max-width:980px}
+.modal .x{position:absolute;right:10px;top:6px;background:none;border:0;font-size:1.9rem;cursor:pointer;color:var(--muted);line-height:1;padding:6px 10px}
+.ch{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:start;padding-right:28px}
+.ch .pic{width:150px;height:150px;border-radius:6px;background:var(--well);border:1px solid var(--line2);display:grid;place-items:center;overflow:hidden}
+.ch .pic img{width:100%;height:100%;object-fit:contain}
+.ch .pic.cover img{object-fit:cover}
+.ch h2{margin:0 0 4px;font-size:1.6rem}
+.answer{font-size:1.04rem;margin:8px 0}
+.isec{border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.isec h4{font-family:var(--head);font-size:.86rem;letter-spacing:.16em;text-transform:uppercase;color:var(--frost);margin:0 0 4px}
+.vid{display:flex;gap:12px;align-items:center;padding:12px;cursor:pointer;color:var(--snow);text-align:left;width:100%}
+.vid .play{flex:none;width:52px;height:52px;border-radius:4px;display:grid;place-items:center;background:rgba(143,188,212,.16);border:1px solid rgba(143,188,212,.5)}
+.vid b{display:block;font-size:.98rem;line-height:1.3;font-weight:600}
+.rune{display:inline-block;vertical-align:middle}
+footer{margin-top:44px;color:var(--dim);font-size:.9rem;border-top:1px solid var(--line);padding-top:14px}
+.divider{height:14px;margin:18px 0;background:linear-gradient(90deg,transparent,rgba(143,188,212,.45),transparent) center/100% 1px no-repeat;position:relative}
+.divider::after{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;transform:translate(-50%,-50%) rotate(45deg);border:1px solid var(--frost);background:var(--bg)}
+::selection{background:var(--frost);color:#0b1217}
+*{scrollbar-color:rgba(143,188,212,.4) transparent}
+:focus-visible{outline:2px solid var(--frost);outline-offset:2px}
+@media (max-width:980px){
+  .shell{grid-template-columns:1fr}
+  aside{position:fixed;inset:0 auto 0 0;width:min(320px,88vw);z-index:50;transform:translateX(-102%);transition:transform .2s}
+  aside.open{transform:none;box-shadow:20px 0 50px rgba(0,0,0,.6)}
+  .topbar{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:30;padding:10px 14px;background:rgba(12,15,18,.95);border-bottom:1px solid var(--line2)}
+  .topbar button{background:rgba(32,38,44,.9);border:1px solid var(--line2);border-radius:4px;padding:7px 12px;cursor:pointer}
+  .topbar b{font-family:var(--head);letter-spacing:.06em}
+  .topbar{flex-wrap:wrap;row-gap:4px}
+  .topbar .topver{flex-basis:100%;font-size:13px;color:var(--muted);white-space:nowrap}
+  main{padding:16px 14px 80px}
+}
+@media (max-width:700px){
+  h2{font-size:1.45rem}
+  .ch{grid-template-columns:1fr;padding-right:0}
+  .ch .pic{width:120px;height:120px}
+  .tiles.big .tile{flex-direction:row;align-items:center;padding:8px 10px}
+  .tiles.big .tile .pic{width:96px;height:72px;border-radius:4px;border:1px solid var(--line)}
+  .tiles.big .tile .t{padding:0}
+  .tablewrap{border:0;background:none}
+  table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+  table.stack thead{display:none}
+  table.stack tr{border:1px solid var(--line2);border-radius:var(--r);margin-bottom:10px;padding:6px 4px;background:rgba(25,30,35,.82)}
+  table.stack td{border:0;padding:4px 10px;display:grid;grid-template-columns:minmax(90px,38%) minmax(0,1fr);gap:10px}
+  table.stack td::before{content:attr(data-l);color:var(--muted);font-size:.9rem}
+  table.stack td.full{display:block}
+  table.stack td.empty{display:none}
+  table.stack td.full::before{content:none}
+  .trow{grid-template-columns:48px minmax(0,1fr)}
+  .trow .lab.ord{font-size:.6rem;letter-spacing:0}
+  .sec h2::after{display:none}
+  .steps li{padding:12px 12px 12px 52px}
+  .hero{min-height:240px}
+  .modal{padding:0}
+  .modal .box{max-height:100vh;height:100%;border-radius:0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="topbar"><button id="menuBtn" aria-label="Open the section list">Sections</button><b>Skyrim Field Guide</b><span id="topver" class="topver"></span></div>
+<div class="shell">
+<aside id="side">
+  <a class="brand" href="#home"><svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><rect x="3" y="3" width="58" height="58" fill="none" stroke="#8fbcd4" stroke-width="2"/><path d="M19 13l8 36M31 13l8 36M43 13l-6 26" stroke="#e8edf1" stroke-width="4.5" stroke-linecap="square" fill="none"/><circle cx="32" cy="55" r="3" fill="#8fbcd4"/></svg><span><b>SKYRIM</b><small>Field Guide</small></span></a>
+  <div id="checked"></div>
+  <div class="search">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Search perks, quests, items, shouts" autocomplete="off" aria-label="Search the guide">
+    <div class="results" id="res" role="listbox"></div>
+  </div>
+  <nav id="nav" aria-label="Sections"></nav>
+</aside>
+<main id="main"><p class="muted">Loading the guide...</p></main>
+</div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Details"><div class="box"><button class="x" aria-label="Close">&times;</button><div id="mbody"></div></div></div>
+<noscript><p style="padding:20px">This guide needs JavaScript.</p></noscript>
+<script src="data/core.js?v=2026-11-19-1424225"></script>
+<script>
+(function(){
+'use strict';
+const SK=window.SK||{};
+const C=SK.core;
+const $=s=>document.querySelector(s), main=$('#main');
+if(!C){main.innerHTML='<p class="note warn">The data file data/core.js did not load. Keep the whole guide folder together and open index.html again.</p>';return;}
+const VER='2026-11-19-1424225';
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dict=pairs=>Object.assign(Object.create(null),Object.fromEntries(pairs));
+const M=C.meta, V=M.version, N=M.counts;
+const UESP='https://en.uesp.net/wiki/';
+const pageUrl=t=>UESP+encodeURI(String(t).replace(/ /g,'_')).replace(/'/g,'%27').replace(/\?/g,'%3F');
+const CARDS=dict(Object.entries(C.cards||{}));
+const RUNE='<svg class="rune rn" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l3 18M12 3l3 18M18 3l-2.5 12" stroke="currentColor" stroke-width="2.2" fill="none"/><circle cx="12" cy="22" r="1.3" fill="currentColor"/></svg>';
+const NOIMG='<svg class="noimg" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l3 18M12 3l3 18M18 3l-2.5 12" stroke="#8fbcd4" stroke-width="2" fill="none"/></svg>';
+// no picture on UESP: the rune glyph plus what the thing is, so no card is blank
+const NOPIC=label=>`<span class="nopic">${NOIMG}${label?`<span class="tiny">${esc(label)}</span>`:''}<span class="tiny muted">No UESP picture</span></span>`;
+const pic=(src,cls='',label='')=>`<span class="pic ${cls}">${src?`<img src="${esc(src)}" alt="" loading="lazy" onerror="this.replaceWith(document.createRange().createContextualFragment('${NOIMG.replace(/"/g,'&quot;')}'))">`:(label?NOPIC(label):NOIMG)}</span>`;
+
+// ---------- lazy data packs
+const PACK_FILES={gear:'data/gear.js',quests:'data/quests.js',world:'data/world.js',craft:'data/craft.js'};
+const loading=Object.create(null);
+function need(p){if(SK[p])return Promise.resolve();if(loading[p])return loading[p];
+ loading[p]=new Promise((ok,bad)=>{const s=document.createElement('script');s.src=PACK_FILES[p]+'?v='+VER;s.onload=()=>SK[p]?ok():bad(new Error(p));s.onerror=()=>bad(new Error('could not load '+PACK_FILES[p]));document.head.appendChild(s);});
+ return loading[p];}
+
+// ---------- header line
+const CON=(V.console||[]).map(r=>`${esc(r.version)} (${/xbox/i.test(r.note)&&/playstation/i.test(r.note)?'Xbox/PlayStation':/xbox/i.test(r.note)?'Xbox':'PlayStation'} fixes)`).join(', ');
+const CHK=M.pulled_newest||M.pulled;
+$('#topver').textContent=`v${V.version} · checked ${CHK}`;
+$('#checked').innerHTML=`Last checked against <a href="https://en.uesp.net/wiki/Skyrim:Skyrim" target="_blank" rel="noopener">UESP</a> on ${esc(CHK)}, game version ${esc(V.version)} (Skyrim Special Edition / Anniversary Edition, released ${esc(V.date)}; <a href="${pageUrl(V.src)}" target="_blank" rel="noopener">patch notes</a>).${CON?` <span class="tiny">Console only: ${CON}.</span>`:''}`;
+
+// ---------- shared bits
+function prose(t){return esc(t).replace(/\[\[([^\]]+)\]\]/g,(m,n)=>{const raw=n.replace(/&#39;/g,"'").replace(/&amp;/g,'&').replace(/&quot;/g,'"');const r=CARDS[raw];return r?`<a class="lk" href="#${esc(r)}">${n}</a>`:n;});}
+function srcs(list){return `<span class="src">${(list||[]).map(s=>`<a href="${pageUrl(s)}" target="_blank" rel="noopener" title="UESP page this line comes from">UESP: ${esc(String(s).replace(/^Skyrim:/,''))}</a>`).join('')}</span>`;}
+// answer first: the opening sentence (two if the first is very short), the rest of UESP's lead behind a button
+function lead(t,src){const S=(t||'').split(/(?<=[.!?])\s+(?=[A-Z0-9"'(])/);let n=1;while(n<S.length&&S.slice(0,n).join(' ').length<90)n++;
+ const a=S.slice(0,n).join(' '),r=S.slice(n).join(' ');return `<p>${esc(a)}</p>${r?`<details class="more"><summary>More from UESP</summary><p class="small">${esc(r)}</p>${src?srcs(src):''}</details>`:''}`;}
+function sec(title,intro){return `<div class="sec"><h2>${RUNE}<span class="tt">${esc(title)}</span></h2>${intro?`<p>${intro}</p>`:''}</div>`;}
+function dlcPill(d){return d?`<span class="pill dlc">${esc(d)}</span>`:'';}
+function tile(route,img,name,sub,cover){return `<a class="tile" href="#${esc(route)}">${pic(img,cover?'cover':'')}<span class="t"><b>${esc(name)}</b>${sub?`<span class="sub">${sub}</span>`:''}</span></a>`;}
+function table(cols,rows,opts){opts=opts||{};return `<div class="tablewrap"><table class="stack"><thead><tr>${cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${esc(cols[i])}"${opts.full===i?' class="full"':c===''?' class="empty"':''}><div>${c}</div></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;}
+function vids(topic){const T=(C.videos||[]).find(t=>t.id===topic);if(!T||!T.videos.length)return '';
+ return `<div class="sec"><h2>${RUNE}<span class="tt">Videos: ${esc(T.label)}</span></h2><p>Found by a YouTube search on ${esc(T.searched||M.videos_searched)} (rule on the <a href="#videos">Videos</a> page). They are other people's views, not checked facts. They play here when you are online.</p></div><div class="grid wide">${T.videos.map(vidCard).join('')}</div>`;}
+function buildVids(b){const T=(C.videos||[]).find(t=>t.id==='builds');const L=T?T.videos.filter(v=>(b.videos||[]).includes(v.videoId)):[];
+ if(!L.length)return `<div class="sec" id="bvids"><p class="small muted">No video from this guide's search names this build in its title. Videos about builds in general are on the <a href="#builds">Builds</a> and <a href="#videos">Videos</a> pages.</p></div>`;
+ return `<div class="sec" id="bvids"><h2>${RUNE}<span class="tt">Videos: this build</span></h2><p>Found by a YouTube search on ${esc(T.searched||M.videos_searched)} (rule on the <a href="#videos">Videos</a> page); the title names this build. They are other people's views, not checked facts. They play here when you are online.</p></div><div class="grid wide">${L.map(vidCard).join('')}</div>`;}
+function vidCard(v){return `<button class="vid card" data-vid="${esc(v.videoId)}" data-title="${esc(v.title)}"><span class="play"><svg width="20" height="20" viewBox="0 0 24 24" fill="#e8edf1" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span><b>${esc(v.title)}</b><span class="tiny muted">${esc(v.channel)} &middot; ${esc(v.date)}${v.duration?' &middot; '+Math.round(v.duration/60)+' min':''}</span>${v.older?` <span class="pill warn">older upload, from ${esc(String(v.date).slice(0,4))}</span>`:v.year_old?' <span class="pill warn">over a year old</span>':''}</span></button>`;}
+const num=s=>{const m=String(s||'').replace(/,/g,'').match(/-?\d+(\.\d+)?/);return m?parseFloat(m[0]):-1;};
+
+// ---------- navigation
+const HOW=(C.howto.sections||[]);
+const NAV=[
+ ['Start',[['home','Home'],['start','Start here / coming back']]],
+ ['Play well',HOW.map(s=>[s.id,s.short||s.title])],
+ ['Character',[['races','Races',N.races],['stones','Standing Stones',N.stones],['skills','Skills and perks',N.perks],['tiers','Perk priority list'],['trees','Vampire Lord and Werewolf']]],
+ ['Builds',[['builds','Builds by playstyle',(C.builds.builds||[]).length]]],
+ ['Quests',[['quests','Questlines',N.quests],['missables','Missables',(C.missables.items||[]).length],['bosses','Bosses',N.bosses]]],
+ ['Gear',[['gear','Artifacts and unique gear',N.items],['arsenal','Standard weapons and armor',N.gear]]],
+ ['Crafting',[['smithing','Smithing'],['enchanting','Enchanting',N.enchantments],['alchemy','Alchemy',N.ingredients]]],
+ ['World',[['shouts','Shouts and word walls',N.shouts],['followers','Followers',N.followers],['houses','Houses',N.houses],['marriage','Marriage',N.spouses]]],
+ ['Add-ons',[['dlc','Dawnguard, Dragonborn, Hearthfire'],['creations','Anniversary and Creations',N.cc]]],
+ ['More',[['videos','Videos',N.videos],['sources','Sources and method']]],
+];
+function navHtml(cur){return NAV.map(([g,l])=>`<div class="grp">${g}</div>`+l.map(([id,t,n])=>`<a href="#${id}" class="${cur===id?'on':''}">${esc(t)}${n?`<span class="n">${n}</span>`:''}</a>`).join('')).join('');}
+
+// ---------- pages (R[name] = {packs, f})
+const R=Object.create(null);
+R.home={f:()=>{
+ const go=[['start','Start here / coming back','The first ten hours in order, and how to pick up an old save.'],['howto-level','How to get stronger','Leveling, perks, trainers, skill books and the Legendary reset.'],['builds','Builds by playstyle',`${(C.builds.builds||[]).length} plans: race, stone, perk order and gear.`],['tiers','Perk priority list',`All ${N.perks} perks: the ones this guide's plans take, then the rest sorted by what they do.`],['quests','Questlines in order',`${N.quests} quest cards: main quest, guilds, Daedric, Civil War, add-ons.`],['gear','Artifacts and unique gear',`${N.daedric_base} base-game Daedric artifacts, ${N.daedric-N.daedric_base} more from Creations, and ${N.items-N.daedric} other unique items with locations.`],['howto-craft','Crafting loop','Smithing, enchanting and alchemy that feed each other.'],['shouts','Shouts and word walls',`${N.shouts} shouts, ${N.words} words of power.`],['missables','Missables','Choices and rewards you can lose for good.']];
+ return `<section class="hero"><img class="bgi" src="card.jpg" alt=""><span class="k">The Elder Scrolls V &middot; Field Guide</span><h1>SKYRIM</h1>
+ <p>Special Edition and Anniversary Edition, game version ${esc(V.version)}. The game facts come from the UESP wiki, pulled ${M.pulled_newest&&M.pulled_newest!==M.pulled?`between ${esc(M.pulled)} and ${esc(M.pulled_newest)}`:`on ${esc(M.pulled)}`}: every perk, quest, artifact, shout, follower and house, with plans for getting good.</p>
+ <div class="stats">${[[N.perks,'perks'],[N.quests,'quests'],[N.items+N.gear,'gear cards'],[N.shouts,'shouts'],[N.followers,'followers'],[N.ingredients,'ingredients']].map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('')}</div></section>
+ <p class="note">Use the search box (top left, or Sections on a phone) to jump to any perk, quest, item, shout or person. Every fact links back to the UESP page it came from.</p>
+ <div class="grid">${go.map(([r,t,s])=>`<a class="card go" href="#${r}"><h3>${esc(t)}</h3><p class="muted small">${s}</p><span class="arrow">Open &rarr;</span></a>`).join('')}</div>
+ ${sec('How to play well','Short how-to guides: one action per step, each with its source.')}
+ <div class="grid">${HOW.map(s=>`<a class="card go" href="#${s.id}"><h3>${esc(s.title)}</h3><p class="muted small">${s.steps.length} steps</p></a>`).join('')}</div>`;}};
+
+function stepList(steps){return `<ol class="steps">${steps.map(p=>`<li class="card">${prose(p.t)} ${srcs(p.src)}</li>`).join('')}</ol>`;}
+R.start={f:()=>{const S=C.start;
+ return sec('Start here / coming back','Two paths. New character: the first part. Old save: the second part. Each step links to its quest or item card.')+
+ S.parts.map(p=>`<div class="sec"><h3>${esc(p.title)}</h3><p class="muted">${esc(p.intro)}</p></div>${stepList(p.steps)}`).join('<div class="divider"></div>')+
+ `<p class="small">Then: <a href="#builds">pick a build</a>, read the <a href="#tiers">perk priority list</a>, and check <a href="#missables">missables</a>.</p>`+vids('start');}};
+
+const WHY={races:['races','Races'],skills:['skills','Skills and perks'],craft:['smithing','Smithing'],shouts:['shouts','Shouts'],followers:['followers','Followers'],artifacts:['gear','Artifacts'],dlc:['dlc','Add-ons']};
+const HOWVID={'howto-character':'builds','howto-level':'start','howto-fight':'builds','howto-craft':'smithing','howto-shouts':'shouts','howto-home':'followers','howto-daedric':'artifacts','howto-dlc':'dragonborn'};
+HOW.forEach(s=>{R[s.id]={packs:s.id==='howto-daedric'?['quests']:[],f:()=>{
+ let h=`<div class="sec"><span class="pill frost">${esc(s.kind)}</span><h2 style="margin-top:8px">${RUNE}<span class="tt">${esc(s.title)}</span></h2></div>`;
+ if(s.need)h+=`<p class="note">${prose(s.need.t)} ${srcs(s.need.src)}</p>`;
+ h+=stepList(s.steps);
+ if(s.check)h+=`<p class="note gold"><b>${prose(s.check.t)}</b> ${srcs(s.check.src)}</p>`;
+ if(s.id==='howto-daedric')h+=daedricTable();
+ const w=WHY[s.why];if(w)h+=`<p class="small muted">Reference: <a href="#${w[0]}">${w[1]}</a></p>`;
+ return h+vids(HOWVID[s.id]);}};});
+
+function daedricTable(){const D=SK.quests.daedric||[];const Q=SK.quests.quests;
+ const qlink=n=>{const r=CARDS[n];return r?`<a class="lk" href="#${esc(r)}">${esc(n)}</a>`:esc(n);};
+ return sec('Daedric quests by level','From the UESP Daedric Quests table, lowest level first. "Start" is where the quest begins.')+
+  table(['Quest','Prince','Level','Reward','Start'],D.slice().sort((a,b)=>num(a.level)-num(b.level)).map(d=>[qlink(d.quest.split(';')[0]),esc(d.prince),esc(d.level),esc(d.reward),esc(d.start)]))+
+  `<p>${srcs(['Skyrim:Daedric Quests'])}</p>`;}
+
+// races
+R.races={f:()=>sec('Races',`All ${N.races} playable races. Each gives +10 to one skill and +5 to five others, plus abilities and a once-a-day power. Tap a race for its card.`)+
+ `<div class="tiles big">${C.races.map(r=>tile('race/'+r.slug,r.img,r.name,`+10 ${esc(r.plus10)} &middot; ${esc(r.power)}`,true)).join('')}</div>`+
+ table(['Race','+10','+5','Power','Abilities'],C.races.map(r=>[`<a class="lk" href="#race/${r.slug}">${esc(r.name)}</a>`,esc(r.plus10),esc(r.plus5.join(', ')),`<b>${esc(r.power)}</b>: ${esc(r.power_text)}`,esc(r.abilities.join('; '))]))+`<p>${srcs(['Skyrim:Races'])}</p>`};
+function raceCard(r){return `<div class="ch">${pic(r.img,'cover','Race')}<div><h2>${esc(r.name)}</h2><div class="pills"><span class="pill frost">+10 ${esc(r.plus10)}</span></div>
+ <p class="answer"><b>${esc(r.power)}</b> (power): ${esc(r.power_text)}</p></div></div>
+ <div class="isec"><h4>Skill bonuses</h4><p>+10 ${esc(r.plus10)}; +5 ${esc(r.plus5.join(', '))}.${r.extra.length?' '+esc(r.extra.join('; ')):''}</p></div>
+ <div class="isec"><h4>Abilities</h4><p>${esc(r.abilities.join('; '))||'None'}</p>${r.survival.length?`<p class="small muted">Survival Mode only: ${esc(r.survival.join(' '))}</p>`:''}</div>
+ <div class="isec"><h4>Builds that use it</h4><p>${(C.builds.builds||[]).filter(b=>b.races.some(x=>x.name===r.name)).map(b=>`<a class="lk" href="#build/${b.id}">${esc(b.name)}</a>`).join(', ')||'None in this guide'}</p></div>
+ <p>${srcs([r.src])}</p>`;}
+
+// stones
+R.stones={f:()=>sec('Standing Stones',`${N.stones} stones. One stone is active at a time; activate another to switch. The three Guardian Stones (Warrior, Mage, Thief) stand together near Riverwood.`)+
+ `<div class="tiles big">${C.stones.map(s=>tile('stone/'+s.slug,s.img,s.name,esc(s.effects.join('; ')),true)).join('')}</div>`+`<p>${srcs(['Skyrim:Standing Stone'])}</p>`};
+function stoneCard(s){return `<div class="ch">${pic(s.img,'cover','Standing Stone')}<div><h2>${esc(s.name)}</h2>${s.guardian?'<div class="pills"><span class="pill frost">Guardian Stone</span></div>':''}<p class="answer">${esc(s.lead)}.</p></div></div>
+ <div class="isec"><h4>Effects</h4><ul>${s.effects.map(e=>`<li>${esc(e)}</li>`).join('')}</ul></div><div class="isec"><h4>Where</h4><p>${esc(s.loc)}</p></div><p>${srcs([s.src])}</p>`;}
+
+// skills
+const SKB=dict(C.skills.map(s=>[s.slug,s]));
+R.skills={f:()=>sec('Skills and perks',`${N.skills} skills, ${N.perks} perks (${N.perk_ranks} perk ranks). Letters: see the <a href="#tiers">perk priority list</a>.`)+
+ ['Combat','Magic','Stealth'].map(sc=>`<div class="sec"><h3>${sc}</h3></div><div class="tiles">${C.skills.filter(s=>s.school===sc).map(s=>tile('skill/'+s.slug,null,s.name,`${s.n_perks} perks, ${s.n_points} ranks`)).join('')}</div>`).join('')};
+function perkRow(p,hl){const req=p.ranks.map(r=>r.req??0);if(!req.some(x=>x))req.length=0;return `<div class="perk${hl?' hl':''}" id="p-${esc(p.slug)}"><span class="grade g${p.grade}" title="${esc(p.why)}">${p.grade}</span><div><b>${esc(p.name)}</b> <span class="tiny muted">${req.length?'needs skill '+req.join(' / '):'no skill requirement'}${p.needs?' &middot; after '+esc(p.needs):''}${p.ranks.length>1?' &middot; '+p.ranks.length+' ranks':''}</span>
+ ${p.ranks.length>1?`<ol class="ranks small">${p.ranks.map(r=>`<li>${esc(r.desc)}${r.req?` <span class="muted">(${r.req})</span>`:''}</li>`).join('')}</ol>`:`<div class="small">${esc(p.ranks[0].desc)}</div>`}${p.fix?`<div class="small fix"><b>UESP correction:</b> ${esc(p.fix)}</div>`:''}
+ ${p.unlocks.length?`<div class="tiny muted">Leads to: ${esc(p.unlocks.join(', '))}</div>`:''}${p.grade==='P'?`<div class="tiny" style="color:#e8cf95">${esc(p.why)}</div>`:''}</div></div>`;}
+R.skill={f:(slug,perk)=>{const s=SKB[slug];if(!s)return notFound('skills');
+ const builds=(C.builds.builds||[]).filter(b=>b.skills.includes(s.name));
+ return `<div class="sec"><span class="pill frost">${esc(s.school)}</span><h2 style="margin-top:8px">${RUNE}<span class="tt">${esc(s.name)}</span></h2>${lead(s.intro,[s.src||'Skyrim:'+s.name])}</div>
+ <div class="pills"><span class="pill">${s.n_perks} perks</span><span class="pill">${s.n_points} perk points to fill</span></div>
+ <div class="card">${s.perks.map(p=>perkRow(p,p.slug===perk)).join('')}</div>
+ <p class="tiny muted">Letters: P = taken by one of this guide's builds or how-tos; N = raises a number (damage, armor, cost, potion strength); E = adds an effect or a convenience. N and E describe what the perk does, not how strong it is. More on the <a href="#tiers">perk priority</a> page. Numbers in brackets are the skill level each rank needs.</p>
+ ${builds.length?`<p>Builds that use ${esc(s.name)}: ${builds.map(b=>`<a class="lk" href="#build/${b.id}">${esc(b.name)}</a>`).join(', ')}</p>`:''}<p>${srcs([s.src])}</p>`;},after:(slug,perk)=>{if(perk){const e=document.getElementById('p-'+perk);if(e)e.scrollIntoView({block:'center'});}}};
+
+// perk priority list
+R.tiers={f:()=>{const L={P:"In this guide's plans",N:'Raises a number',E:'Adds an effect or a convenience'};
+ const plan=C.skills.flatMap(s=>s.perks.filter(p=>p.grade==='P').map(p=>[s,p]));
+ return sec('Perk priority list',`<b>Whose rating:</b> this guide's own plans, not a community poll. No dated community perk ranking from the last 60 days was found (no recent source). ${plan.length} of the ${N.perks} perks are taken by the ${(C.builds.builds||[]).length} <a href="#builds">builds</a> or by a how-to step; the rest are only sorted by what their UESP text does.`)+
+ `<div class="grid"><div class="card"><span class="grade gP">P</span> <b>${L.P}.</b> A build's perk order or a how-to step takes it. Open a perk to see which plan.</div><div class="card"><span class="grade gN">N</span> <b>${L.N}.</b> The perk raises one of the skill's numbers: damage, armor, spell cost, potion or enchantment strength, prices, how hard you are to detect, how easy locks are.</div><div class="card"><span class="grade gE">E</span> <b>${L.E}.</b> The perk adds something new (a chance to paralyze, a second summon, silent casting) or a convenience.</div></div>
+ <p class="note small">N and E come from a text rule over the perk's UESP description. They say what a perk does, not how strong it is in play, and they are not a ranking of N over E. Read the perk text before you spend a point.</p>
+ <p class="note small"><b>Order</b> under each skill: its P perks plus any perk they need first, in the order the tree lets you take them (a perk after its prerequisite, lower skill level first). The number is the skill level the perk needs. It comes from the UESP perk tables and is the unlock order, not a ranking. A skill that no plan uses shows where its tree starts.</p>`+
+ C.skills.map(s=>`<div class="sec"><h3><a class="lk" href="#skill/${s.slug}">${esc(s.name)}</a> <span class="tiny muted">${esc(s.school)}</span></h3></div>`+
+ ((s.order||[]).length?`<div class="trow"><div class="lab ord" title="Unlock order of the P perks">Order</div><div class="its">${s.order.map((p,i)=>`<a class="chip" href="#skill/${s.slug}/${p.slug}">${i+1}. ${esc(p.name)} &middot; ${esc(p.req)}${p.needed?' <i>needed first</i>':''}</a>`).join('')}</div></div>`
+ :`<div class="trow"><div class="lab ord st" title="No plan in this guide uses this skill">Start</div><div class="its">${(s.roots||[]).map(p=>`<a class="chip" href="#skill/${s.slug}/${p.slug}">${esc(p.name)} &middot; ${esc(p.req)}</a>`).join('')} <span class="small muted">No plan in this guide uses this skill; the tree starts here.</span></div></div>`)+['P','N','E'].map(g=>{const ps=s.perks.filter(p=>p.grade===g);return ps.length?`<div class="trow"><div class="lab g${g}" title="${esc(L[g])}">${g}</div><div class="its">${ps.map(p=>`<a class="chip" href="#skill/${s.slug}/${p.slug}" title="${esc(p.why)}">${esc(p.name)}${p.unlocks.length?' <i>leads to more</i>':''}</a>`).join('')}</div></div>`:'';}).join('')).join('');}};
+
+R.trees={f:()=>sec('Vampire Lord and Werewolf perk trees','Both trees come with Dawnguard. Vampire Lord perks are earned by feeding and killing in Vampire Lord form; Werewolf perks by feeding as a werewolf.')+
+ C.trees.map(t=>`<div class="sec"><h3>${esc(t.name)} <span class="pill dlc">${esc(t.dlc)}</span></h3></div>`+table(['Perk','Effect','After'],t.perks.map(p=>[`<b>${esc(p.name)}</b>`,esc(p.desc),esc(p.needs||'')]))+`<p>${srcs([t.src])}</p>`).join('')};
+
+// builds
+R.builds={f:()=>sec('Builds by playstyle',`${(C.builds.builds||[]).length} plans. ${esc(C.builds.label)}`)+
+ `<div class="grid wide">${C.builds.builds.map(b=>`<a class="card go" href="#build/${b.id}"><span class="pill">${esc(b.style)}</span><h3 style="margin-top:6px">${esc(b.name)}</h3><p class="small">${esc(b.pitch)}</p><p class="tiny muted">${esc(b.races.map(r=>r.name).join(' or '))} &middot; ${esc(b.skills.slice(0,3).join(', '))}</p></a>`).join('')}</div>`+vids('builds')};
+R.build={packs:['gear','world'],f:id=>{const b=C.builds.builds.find(x=>x.id===id);if(!b)return notFound('builds');
+ const IT=dict(SK.gear.items.map(i=>[i.name,i]).concat(SK.gear.gear.map(g=>[g.name,g])));
+ const per=dict(C.skills.flatMap(s=>s.perks.map(p=>[s.name+'|'+p.name,[s,p]])));
+ return `<div class="sec"><span class="pill">${esc(b.style)}</span><h2 style="margin-top:8px">${RUNE}<span class="tt">${esc(b.name)}</span></h2><p>${esc(b.pitch)}</p></div>
+ <p class="note gold small">${esc(C.builds.label)} Each line names the UESP page it comes from.</p>
+ <div class="grid two"><div class="card"><h3>Race</h3>${b.races.map(r=>`<p><a class="lk" href="#race/${CARDS[r.name]?CARDS[r.name].split('/')[1]:''}">${esc(r.name)}</a>: ${esc(r.why)}</p>`).join('')}${srcs(['Skyrim:Races'])}</div>
+ <div class="card"><h3>Standing Stone</h3>${b.stones.map(s=>`<p>${prose('[['+s.name+']]')}: ${esc(s.why)}</p>`).join('')}${srcs(['Skyrim:Standing Stone'])}</div></div>
+ <div class="sec"><h3>Skills to raise</h3><p>${b.skills.map(s=>prose('[['+s+']]')).join(' &middot; ')}</p></div>
+ <div class="sec"><h3>How to play it, in order</h3></div>${stepList(b.plan)}
+ <div class="sec"><h3>Perk order (${b.perks.length} perks)</h3><p>Take them top to bottom. Each perk only shows after the one before it in its tree, and the build check confirms that order.</p></div>
+ <div class="card">${b.perks.map((st,i)=>{const sp=per[st.skill+'|'+st.perk];if(!sp)return '';const [s,p]=sp;return `<div class="perk"><span class="grade g${p.grade}">${i+1}</span><div><a class="lk" href="#skill/${s.slug}/${p.slug}"><b>${esc(p.name)}</b></a> <span class="tiny muted">${esc(s.name)}${p.ranks[0].req?' '+p.ranks[0].req:''}${p.ranks.length>1?' &middot; '+p.ranks.length+' ranks':''}</span><div class="small">${esc(p.ranks[0].desc)}</div>${p.fix?`<div class="small fix"><b>UESP correction:</b> ${esc(p.fix)}</div>`:''}</div></div>`;}).join('')}</div>
+ <div class="sec"><h3>Gear to look for</h3></div><div class="grid">${b.gear.map(g=>{const it=IT[g.name];const r=CARDS[g.name]||'';return `<a class="tile" href="#${esc(r)}">${pic(it&&it.img)}<span class="t"><b>${esc(g.name)}</b><span class="sub">${esc(g.why)}</span></span></a>`;}).join('')}</div>
+ <p>${srcs([...new Set(b.gear.flatMap(g=>g.src))])}</p>
+ <div class="grid two"><div class="card"><h3>Shouts</h3><p>${b.shouts.map(s=>prose('[['+s+']]')).join(' &middot; ')}</p></div>${b.followers.length?`<div class="card"><h3>Follower</h3><p>${b.followers.map(f=>prose('[['+f+']]')).join(' &middot; ')}</p></div>`:''}</div>`+buildVids(b);}};
+
+// quests
+R.quests={packs:['quests'],f:()=>{const L=SK.quests.lines;
+ return sec('Questlines',`${N.quests} quests from ${L.length} questlines, in the order UESP lists them. Each line shows its story chain first (the first quest and every quest its "Next" field leads to); the other quests are one tap away.`)+
+ `<div class="grid">${L.map(l=>`<a class="card go" href="#line/${l.id}"><h3>${esc(l.name)} ${dlcPill(l.dlc)}</h3><p class="muted small">${l.story.length} story quests &middot; ${l.quests.length} in all</p><span class="arrow">Open &rarr;</span></a>`).join('')}</div>`;}};
+R.line={packs:['quests'],f:id=>{const l=SK.quests.lines.find(x=>x.id===id);if(!l)return notFound('quests');const Q=SK.quests.quests;
+ const row=s=>{const q=Q[s];return `<a class="tile" href="#quest/${q.slug}">${pic(q.img,'cover')}<span class="t"><b>${esc(q.name)}</b><span class="sub">${esc(q.desc)}</span></span></a>`;};
+ const rest=l.quests.filter(s=>!l.story.includes(s));
+ return `<div class="sec"><h2>${RUNE}<span class="tt">${esc(l.name)} ${dlcPill(l.dlc)}</span></h2><p>${esc(l.intro)}</p></div>
+ <div class="sec"><h3>Story quests, in order</h3></div><div class="tiles big">${l.story.map(row).join('')||'<p class="muted">None marked.</p>'}</div>
+ ${rest.length?`<details class="more card" style="margin-top:14px"><summary>Other quests in this line: side quests, radiant quests (the game picks the target or place at random, and many repeat), optional and branch quests (${rest.length})</summary><div class="tiles" style="margin-top:10px">${rest.map(row).join('')}</div></details>`:''}
+ <p>${srcs([l.page])}</p>`;}};
+function questCard(q){const L=SK.quests.lines.find(l=>l.id===q.line);
+ return `<div class="ch">${pic(q.img,'cover','Quest')}<div><h2>${esc(q.name)}</h2><div class="pills">${q.type?`<span class="pill frost">${esc(q.type)}</span>`:''}${dlcPill(q.dlc)}</div><p class="answer">${esc(q.desc)}</p></div></div>
+ <dl class="kv">${q.giver?`<dt>Quest giver</dt><dd>${esc(q.giver)}</dd>`:''}${q.loc?`<dt>Where</dt><dd>${esc(q.loc)}</dd>`:''}${q.reward?`<dt>Reward</dt><dd>${linkNames(q.reward)}</dd>`:''}${q.prereq?`<dt>Needs</dt><dd>${esc(q.prereq)}</dd>`:''}${q.next?`<dt>Next</dt><dd>${linkNames(q.next)}</dd>`:''}</dl>
+ ${q.steps.length?`<div class="isec"><h4>Quick walkthrough</h4><ol>${q.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>`:''}
+ <p>${L?`Questline: <a class="lk" href="#line/${L.id}">${esc(L.name)}</a> `:''}${srcs([q.src])}</p>`;}
+function linkNames(t){let h=esc(t);Object.keys(CARDS).filter(n=>n.length>5&&t.includes(n)).sort((a,b)=>b.length-a.length).slice(0,6).forEach(n=>{h=h.replace(esc(n),`<a class="lk" href="#${esc(CARDS[n])}">${esc(n)}</a>`);});return h;}
+
+R.missables={f:()=>sec('Missables','Choices that lock you out of something, and rewards fixed at your level. Each line quotes the UESP page it comes from.')+
+ `<div class="grid wide">${C.missables.items.map(m=>`<div class="card"><span class="pill warn">${esc(m.kind)}</span><p style="margin-top:8px">${prose(m.t)}</p>${srcs(m.src)}<details class="more"><summary>UESP quote</summary>${(m.quote||[]).map(q=>`<p class="small muted">"${esc(q)}"</p>`).join('')}</details></div>`).join('')}</div>`+
+ `<p class="small">Leveled items and the level for their best version: <a href="#gear">Gear</a> &gt; Leveled.</p>`+vids('missables')};
+
+// bosses (unique Dragon Priests + named bosses; every value from the boss's UESP page)
+R.bosses={packs:['quests'],f:()=>{const B=SK.quests.bosses;const dp=B.filter(b=>b.kind==='Dragon Priest'),ot=B.filter(b=>b.kind!=='Dragon Priest');
+ const lv=l=>/^your level/.test(l)?l.replace(/^your level × [\d.]+ \((\d+) to (\d+)\)$/,'level $1 to $2, scales with you'):'level '+l;
+ const tl=b=>tile('boss/'+b.slug,b.img,b.name,`${esc(b.kind)} &middot; ${esc(lv(b.level))}${b.dlc?' &middot; '+esc(b.dlc):''}`,true);
+ return sec('Bosses',`${B.length} named bosses. Level, health, place, what they resist and what they drop come from each boss's UESP page. On a card, "your level × N (A to B)" means the boss is N times your level, kept between level A and level B.`)+
+ sec('Named bosses',`${ot.map(b=>esc(b.name)).join(', ')}.`)+`<div class="tiles big">${ot.map(tl).join('')}</div>`+
+ sec('Dragon Priests',`The ${dp.length} unique Dragon Priests UESP lists, in Skyrim and on Solstheim. Their masks are cards under <a href="#gear">Gear</a>.`)+`<div class="tiles big">${dp.map(tl).join('')}</div><p>${srcs(['Skyrim:Dragon Priest'])}</p>`;}};
+function bossCard(b){const kv=[['Level',esc(b.level)],['Health',esc(b.health)],['Where',esc(b.loc)],['Resists',esc(b.resist.join('; '))],['Weak to',esc(b.weak.join('; '))],['Soul',esc(b.soul)],['Drops',esc(b.drops.join('; '))],
+  ['Quests',b.quests.map(q=>CARDS[q]?`<a class="lk" href="#${esc(CARDS[q])}">${esc(q.replace(/ \((quest|Vampire)\)$/,''))}</a>`:esc(q)).join(', ')]].filter(x=>x[1]);
+ const lead=(b.about||'').split(/(?<=\.)\s+/);
+ return `<div class="ch">${pic(b.img,'cover','Boss')}<div><h2>${esc(b.name)}</h2><div class="pills"><span class="pill gold">${esc(b.kind)}</span>${dlcPill(b.dlc)}</div><p class="answer">${esc(lead.slice(0,2).join(' '))}</p></div></div>
+ <dl class="kv">${kv.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>${b.resist.length&&b.src2?`<p class="small muted">Resistances: shared by every Dragon Priest (UESP Dragon Priest abilities table).</p>`:''}
+ ${lead.length>2?`<details class="more"><summary>More from UESP</summary><p class="small">${esc(lead.slice(2).join(' '))}</p></details>`:''}<p>${srcs([b.src,b.src2].filter(Boolean))}</p>`;}
+
+// gear (artifacts, unique, leveled)
+let GF={g:'all',k:'all',d:'all',q:''};
+const GROUPS=['Daedric artifact','Artifact','Unique item','Leveled item'];
+R.gear={packs:['gear'],f:()=>{const I=SK.gear.items;
+ const L=I.filter(i=>(GF.g==='all'||i.group===GF.g)&&(GF.k==='all'||i.kind===GF.k)&&(GF.d==='all'||(GF.d==='base'?!i.dlc:i.dlc===GF.d))&&(!GF.q||(i.name+' '+i.enchant+' '+i.type+' '+i.about).toLowerCase().includes(GF.q)));
+ const sel=(id,cur,opts,label)=>`<select id="${id}" aria-label="${label}">${opts.map(([v,t])=>`<option value="${esc(v)}" ${cur===v?'selected':''}>${esc(t)}</option>`).join('')}</select>`;
+ const tb=(set,opts)=>`<div class="tabs" data-set="${set}">${opts.map(([v,t])=>`<button data-v="${v}" class="${GF[set]===v?'on':''}">${esc(t)}</button>`).join('')}</div>`;
+ return sec('Artifacts and unique gear',`${I.length} items: ${N.daedric_base} base-game Daedric artifacts (the rewards in UESP's Daedric quest table) and ${N.daedric-N.daedric_base} from Creations, other artifacts, unique and leveled items, each with stats, enchantment, how to get it and how to improve it.`)+
+ tb('g',[['all','All groups']].concat(GROUPS.map(g=>[g,g])))+
+ `<div class="filters">${sel('gk',GF.k,[['all','All types'],['weapon','Weapons'],['armor','Armor'],['clothing','Clothing'],['jewelry','Jewelry'],['misc','Soul gems, books and other']],'Item type')}${sel('gd',GF.d,[['all','All sources'],['base','Base game'],['Dawnguard','Dawnguard'],['Dragonborn','Dragonborn'],['Creation Club','Creation Club']],'Base game or add-on')}<input id="gq" type="search" placeholder="Filter by name or effect" value="${esc(GF.q)}" aria-label="Filter gear"><span class="muted">${L.length} shown</span></div>
+ <div class="tiles">${L.map(i=>tile('item/'+i.slug,i.img,i.name,`${esc(i.group)} &middot; ${esc(i.type)}${i.dlc?' &middot; '+esc(i.dlc):''}`)).join('')||'<p class="muted">Nothing matches. Clear the filter.</p>'}</div>
+ <div class="isec" style="margin-top:20px"><h4>About leveled items</h4><p class="small">${esc(SK.gear.leveled_note)}</p></div>`+vids('artifacts');}};
+// "Improve with": only items UESP gives a tempering material get the grindstone/workbench and perk sentences
+function improveLine(i){const note=i.temper_note?' '+esc(i.temper_note):'';
+ if(i.improvable===false)return `<dt>Improve with</dt><dd>Cannot be improved.${note}</dd>`;
+ if(!i.improvable||!i.temper)return '';
+ return `<dt>Improve with</dt><dd>${esc(i.temper)} at a ${i.kind==='weapon'?'grindstone':'workbench'}.${i.perk&&i.perk!=='None'?` The ${prose('[['+i.perk+']]')} perk makes the improvement twice as strong.`:i.perk==='None'?' No Smithing material perk makes the improvement stronger.':''}${i.enchant?` It is enchanted, so you also need the ${prose('[[Arcane Blacksmith]]')} perk to improve it.`:''}${note}</dd>`;}
+function itemCard(i){const stat=[['Damage',i.damage],['Armor rating',i.armor],['Weight',i.weight],['Value',i.value],['Speed',i.speed],['Reach',i.reach]].filter(x=>x[1]);
+ const how=(i.about||'').split(/(?<=\.)\s+/);const GET=/receiv|given|reward|found|obtain|acquir|locat|purchas|sold|bought|quest|complet|chest|display|carried|wield|dropped|loot|craft|forg|altar|pedestal/i;
+ const pick=how.filter(s=>GET.test(s)).slice(0,2);const first=(pick.length?pick:how.slice(0,2)).join(' ');const rest=how.join(' ')!==first?how.join(' '):'';
+ return `<div class="ch">${pic(i.img,'',i.img||!i.looks?i.type:`UESP: looks the same as the ${i.looks}`)}<div><h2>${esc(i.name)}</h2><div class="pills"><span class="pill gold">${esc(i.group)}</span><span class="pill">${esc(i.type)}</span>${dlcPill(i.dlc)}${i.lvl?`<span class="pill warn">Best at level ${esc(i.lvl)}</span>`:''}</div>
+ ${i.enchant?`<p class="answer"><b>Enchantment${i.enchant_fix?' (in-game text)':''}:</b> ${esc(i.enchant)}</p>`:''}${i.enchant_fix?`<p class="note small"><b>UESP correction:</b> ${esc(i.enchant_fix)}</p>`:''}</div></div>
+ <dl class="kv">${stat.map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}${improveLine(i)}${i.quests.length?`<dt>Quests</dt><dd>${i.quests.map(q=>CARDS[q]?`<a class="lk" href="#${esc(CARDS[q])}">${esc(q)}</a>`:esc(q)).join(', ')}</dd>`:''}${i.cc?`<dt>Creation</dt><dd>${esc(i.cc)}</dd>`:''}</dl>
+ <div class="isec"><h4>How to get it</h4><p>${esc(first)}</p>${rest?`<details class="more"><summary>Full UESP description</summary><p class="small">${esc(rest)}</p></details>`:''}</div>
+ <p>${srcs([i.src,i.src2].filter(Boolean))}</p>`;}
+
+let AF={k:'weapon',s:'all',q:''};
+R.arsenal={packs:['gear'],f:()=>{const G=SK.gear.gear.filter(g=>g.kind===AF.k);const secs=[...new Set(G.map(g=>g.section))];
+ const L=G.filter(g=>(AF.s==='all'||g.section===AF.s)&&(!AF.q||g.name.toLowerCase().includes(AF.q)));
+ const mats=SK.gear.materials.filter(m=>m.kind===AF.k);
+ return sec('Standard weapons and armor',`${N.gear} pieces from the UESP Weapons and Armor tables. Material decides the forge perk and the tempering item.`)+
+ `<div class="tabs" data-set="ak"><button data-v="weapon" class="${AF.k==='weapon'?'on':''}">Weapons</button><button data-v="armor" class="${AF.k==='armor'?'on':''}">Armor</button></div>
+ <div class="filters"><select id="as" aria-label="Weapon or armor type"><option value="all">All types</option>${secs.map(s=>`<option ${AF.s===s?'selected':''}>${esc(s)}</option>`).join('')}</select><input id="aq" type="search" placeholder="Filter by name (e.g. Glass, Ebony)" value="${esc(AF.q)}" aria-label="Filter by name"><span class="muted">${L.length} shown</span></div>
+ <div class="tiles">${L.map(g=>tile('arms/'+g.slug,g.img,g.name,`${esc(g.section)}${g.damage?' &middot; damage '+esc(g.damage):''}${g.armor?' &middot; armor '+esc(g.armor):''}${g.dlc?' &middot; '+esc(g.dlc):''}`)).join('')}</div>
+ ${sec(AF.k==='weapon'?'Weapon materials':'Armor sets','What each material needs. "Perk to forge" is the Smithing perk that lets you make it; with it, improving the item (tempering, at a grindstone or workbench) is also twice as strong. "Improve with" is the material that improving uses.')}
+ ${table(AF.k==='weapon'?['Material','Perk to forge','Improve with']:['Set','Class','Perk to forge','Improve with','Weight','Rating'],mats.map(m=>AF.k==='weapon'?[esc(m.material),esc(m.forge),esc(m.temper)]:[esc(m.material),esc(m.class),esc(m.forge),esc(m.temper),esc(m.weight),esc(m.rating)]))}<p>${srcs([AF.k==='weapon'?'Skyrim:Weapons':'Skyrim:Armor'])}</p>`;}};
+function gearCard(g){const mat=SK.gear.materials.find(m=>m.kind===g.kind&&g.name.startsWith(m.material.replace(/ \(.*\)$/,'')+' '));
+ return `<div class="ch">${pic(g.img,'',g.type)}<div><h2>${esc(g.name)}</h2><div class="pills"><span class="pill">${esc(g.section)}</span><span class="pill">${esc(g.group)}</span>${dlcPill(g.dlc)}</div>
+ <p class="answer">${g.damage?'Damage <b>'+esc(g.damage)+'</b>':''}${g.armor?'Armor rating <b>'+esc(g.armor)+'</b>':''} &middot; weight ${esc(g.weight)} &middot; value ${esc(g.value)}</p></div></div>
+ ${mat?`<dl class="kv"><dt>Forge with</dt><dd>${esc(mat.forge)}</dd><dt>Improve (temper) with</dt><dd>${esc(mat.temper)}</dd></dl>`:''}<p class="small muted">Standard item: found as loot, sold by blacksmiths, or forged at a forge once you have the perk.</p><p>${srcs([g.src])}</p>`;}
+
+// crafting
+R.smithing={packs:['gear','craft'],f:()=>{const S=SK.craft.smith;const sk=SKB['smithing'];
+ return sec('Smithing','Forge new gear, then improve it at a grindstone (weapons) or workbench (armor). The loop with enchanting and alchemy is in <a href="#howto-craft">How to run the crafting loop</a>.')+
+ `<div class="card">${sk.perks.map(p=>perkRow(p)).join('')}</div>`+
+ (S.xp&&S.xp.length?sec('Experience per ore','From the UESP Smithing page: which item to forge for the most experience per ore.')+table(['Item','XP per ore','Gems needed'],S.xp.map(r=>r.map(esc))):'')+
+ `<p class="small">Material tables: <a href="#arsenal">Standard weapons and armor</a>.</p><p>${srcs(['Skyrim:Smithing'])}</p>`+vids('smithing');}};
+R.enchanting={packs:['craft'],f:()=>{const E=SK.craft.ench;
+ const learn=t=>esc(String(t||'').split(';').slice(0,3).join('; '));
+ return sec('Enchanting',`Learn an effect by disenchanting an item that has it, then put it on gear with a filled soul gem. ${E.weapon.length} weapon and ${E.apparel.length} apparel effects.`)+
+ `<div class="card">${SKB['enchanting'].perks.map(p=>perkRow(p)).join('')}</div>`+
+ sec('Weapon enchantments','Base magnitude and cost from UESP; "Learn from" lists items you can disenchant.')+table(['Effect','School','Base magnitude','Learn from'],E.weapon.map(w=>[`<b>${esc(w.name)}</b>`,esc(w.school),esc(w.mag),learn(w.learn)]))+
+ sec('Apparel enchantments','Which body slots can carry each effect.')+table(['Effect','Slots','Base magnitude','Learn from'],E.apparel.map(a=>[`<b>${esc(a.name)}</b>`,esc(a.slots.join(', ')),esc(a.mag),learn(a.learn)]))+`<p>${srcs(['Skyrim:Enchanting Effects','Skyrim:Enchanting'])}</p>`+vids('smithing');}};
+let XF={e:'',q:''};
+R.alchemy={packs:['craft'],f:()=>{const I=SK.craft.ingredients,E=SK.craft.effects;
+ const L=I.filter(i=>(!XF.e||i.effects.includes(XF.e))&&(!XF.q||i.name.toLowerCase().includes(XF.q)));
+ const eff=XF.e?E.find(e=>e.name===XF.e):null;
+ return sec('Alchemy',`${I.length} ingredients and ${E.length} effects. Pick an effect to see every ingredient that has it: two ingredients sharing an effect make a potion (good effect) or a poison (harmful effect).`)+
+ `<div class="filters"><select id="xe" aria-label="Alchemy effect"><option value="">All effects</option>${E.map(e=>`<option ${XF.e===e.name?'selected':''}>${esc(e.name)}</option>`).join('')}</select><input id="xq" type="search" placeholder="Filter ingredients by name" value="${esc(XF.q)}" aria-label="Filter ingredients"><span class="muted">${L.length} shown</span></div>
+ ${eff?`<p class="note"><b>${esc(eff.name)}:</b> ${esc(eff.desc)} <span class="muted">Base cost ${esc(eff.cost)}, magnitude ${esc(eff.mag)}, duration ${esc(eff.dur)}.</span></p>`:''}
+ <div class="tiles">${L.map(i=>tile('ingredient/'+i.slug,i.img,i.name,esc(i.effects.join(', ')))).join('')}</div>
+ <div class="card" style="margin-top:16px">${SKB['alchemy'].perks.map(p=>perkRow(p)).join('')}</div><p>${srcs(['Skyrim:Ingredients','Skyrim:Alchemy Effects','Skyrim:Alchemy'])}</p>`+vids('smithing');}};
+function ingCard(i){const E=SK.craft.effects;return `<div class="ch">${pic(i.img,'','Ingredient')}<div><h2>${esc(i.name)}</h2><div class="pills">${dlcPill(i.dlc)}${i.merchant?`<span class="pill">Merchants: ${esc(i.merchant)}</span>`:''}</div><p class="answer">${esc(i.where)}</p></div></div>
+ <div class="isec"><h4>Effects (in order)</h4><ol>${i.effects.map((e,k)=>`<li>${(E.find(x=>x.name===e)||{}).slug?`<a class="lk" href="#effect/${esc(E.find(x=>x.name===e).slug)}">${esc(e)}</a>`:esc(e)}${i.mult&&i.mult[k]?` <span class="muted small">(UESP multiplier ${esc(i.mult[k])})</span>`:''}</li>`).join('')}</ol></div>
+ <dl class="kv"><dt>Value</dt><dd>${esc(i.value)}</dd><dt>Weight</dt><dd>${esc(i.weight)}</dd>${i.garden?`<dt>Hearthfire garden</dt><dd>${esc(i.garden)}</dd>`:''}</dl><p>${srcs([i.src])}</p>`;}
+
+// shouts
+R.shouts={f:()=>sec('Shouts and word walls',`${N.shouts} shouts with ${N.words} words of power. Learn a word at a word wall, then unlock it with a dragon soul. How-to: <a href="#howto-shouts">learn and use shouts</a>.`)+
+ `<div class="tiles">${C.shouts.map(s=>tile('shout/'+s.slug,s.img,s.name,esc(s.words.map(w=>w.word).join(' ')))).join('')}</div>`+
+ table(['Shout','Words','Cooldown (1/2/3 words, s)','Word walls'],C.shouts.map(s=>[`<a class="lk" href="#shout/${s.slug}">${esc(s.name)}</a> ${dlcPill(s.dlc)}`,esc(s.words.map(w=>w.word+' ('+w.trans+')').join(', ')),esc(s.words.map(w=>w.cool).join(' / ')),esc(s.walls.join('; '))]))+`<p>${srcs(['Skyrim:Dragon Shouts','Skyrim:Word Wall'])}</p>`+vids('shouts')};
+function shoutCard(s){return `<div class="ch">${pic(s.img,'','Shout')}<div><h2>${esc(s.name)}</h2><div class="pills">${dlcPill(s.dlc)}</div><p class="answer">${esc(s.desc)}</p></div></div>
+ ${table(['Word','Meaning','Cooldown (s)'],s.words.map(w=>[`<b>${esc(w.word)}</b>`,esc(w.trans),esc(w.cool)]))}
+ <div class="isec"><h4>Where to learn it</h4><ul>${s.walls.map(w=>`<li>${esc(w)}</li>`).join('')}</ul></div><p>${srcs([s.src])}</p>`;}
+
+// world
+let FF={g:'all'};
+const MORAL={'0':'any crime','1':'violence against enemies and property crime','2':'property crime only','3':'no crime'};
+R.followers={packs:['world'],f:()=>{const F=SK.world.followers;const groups=[...new Set(F.map(f=>f.group))];
+ const L=F.filter(f=>FF.g==='all'||f.group===FF.g);
+ return sec('Followers',`${F.length} followers. How to recruit and command one: <a href="#howto-home">follower, house, spouse</a>.`)+
+ `<div class="filters"><select id="fg" aria-label="Follower group"><option value="all">All groups</option>${groups.map(g=>`<option ${FF.g===g?'selected':''}>${esc(g)}</option>`).join('')}</select><span class="muted">${L.length} shown</span></div>
+ <div class="tiles big">${L.map(f=>tile('follower/'+f.slug,f.img,f.name,`${esc(f.desc)}${f.marry?' &middot; can marry':''}`,true)).join('')}</div>`+vids('followers');}};
+function followerCard(f){return `<div class="ch">${pic(f.img,'cover','Follower')}<div><h2>${esc(f.name)}</h2><div class="pills"><span class="pill">${esc(f.group)}</span>${f.marry?'<span class="pill gold">Can marry</span>':''}${dlcPill(f.dlc)}</div><p class="answer">${esc(f.desc)}</p></div></div>
+ <dl class="kv">${f.loc?`<dt>Where</dt><dd>${linkNames(f.loc)}</dd>`:''}${f.prereq&&f.prereq!=='None'?`<dt>Recruit after</dt><dd>${linkNames(f.prereq)}</dd>`:''}${f.how?`<dt>How to recruit</dt><dd>${linkNames(f.how)}${f.how_more?`<details class="more"><summary>More from UESP</summary><p class="small">${esc(f.how_more)}</p></details>`:''}</dd>`:''}<dt>Best skills</dt><dd>${esc(f.skills.join(', '))}</dd><dt>Max level</dt><dd>${esc(f.maxlvl)}</dd><dt>Morality</dt><dd>${esc(f.moral)}${MORAL[f.moral]?' &middot; '+MORAL[f.moral]:''} <span class="tiny muted">(what crimes they will commit for you)</span></dd>${f.race?`<dt>Race</dt><dd>${esc(f.race)}</dd>`:''}${f.steward==='Yes'?`<dt>Hearthfire steward</dt><dd>Yes</dd>`:''}</dl>
+ <p>${srcs([f.src,f.page])}</p>`;}
+R.houses={packs:['world'],f:()=>{const H=SK.world.houses;const PN=[...new Set(H.map(h=>h.price_note).filter(Boolean))].map(esc).join(' ');
+ return sec('Houses',`${H.length} homes: the five city houses, three Hearthfire homes you build, Severin Manor on Solstheim and the Creation Club homes.${PN?' Where a price is a range: '+PN:''}`)+
+ `<div class="tiles big">${H.map(h=>tile('house/'+h.slug,h.img,h.name,`${esc(h.hold||(h.region||'').split('; ')[0]||h.group)}${h.price?' &middot; '+esc(h.price)+(/^\d/.test(h.price)?' gold':''):''}`,true)).join('')}</div>`+
+ sec('City houses compared','Price, upgrades and storage from the UESP Houses table.'+(PN?' Where a price is a range: '+PN:''))+table(['House','City','Price','Upgrades','Housecarl','Storage','Features'],H.filter(h=>h.total).map(h=>[`<a class="lk" href="#house/${h.slug}">${esc(h.name)}</a>`,esc(h.hold),esc(h.price),esc(h.upgrades),esc(h.housecarl),esc(h.storage),esc(h.features.join(', '))]))+`<p>${srcs(['Skyrim:Houses'])}</p>`+vids('houses');}};
+function houseCard(h){return `<div class="ch">${pic(h.img,'cover',h.group)}<div><h2>${esc(h.name)}</h2><div class="pills"><span class="pill">${esc(h.group)}</span>${dlcPill(h.dlc)}${h.cc?`<span class="pill dlc">Creation: ${esc(h.cc)}</span>`:''}</div><p class="answer">${esc(h.about||h.desc).split(/(?<=\.)\s+/).slice(0,2).join(' ')}</p></div></div>
+ ${h.get?`<dl class="kv"><dt>How to get</dt><dd>${linkNames(h.get)} <span class="tiny muted">${srcs(h.get_src)}</span></dd>${h.region?`<dt>Where</dt><dd>${linkNames(h.region)}</dd>`:''}${h.price?`<dt>Price</dt><dd>${esc(h.price)}${/^\d/.test(h.price)?' gold':''}</dd>`:''}</dl>`:''}
+ ${h.total?`<dl class="kv"><dt>City</dt><dd>${esc(h.hold)}</dd><dt>Price</dt><dd>${esc(h.price)} gold${h.price_note?`<span class="small muted" style="display:block">${esc(h.price_note)}</span>`:''}</dd><dt>Upgrades</dt><dd>${esc(h.upgrades)} gold</dd><dt>Total</dt><dd>${esc(h.total)} gold</dd><dt>Housecarl</dt><dd>${prose('[['+h.housecarl+']]')}</dd><dt>Storage spaces</dt><dd>${esc(h.storage)}</dd><dt>Features</dt><dd>${esc(h.features.join(', '))}</dd></dl>`:''}
+ ${h.desc||h.about?`<details class="more"><summary>More from UESP</summary><p class="small">${esc([h.about,h.desc].filter(Boolean).join(' '))}</p></details>`:''}<p>${srcs([h.src,h.page])}</p>`;}
+R.marriage={packs:['world'],f:()=>{const S=SK.world.spouses;
+ return sec('Marriage',`${S.length} people you can marry. Wear an Amulet of Mara and finish their condition first. Steps: <a href="#howto-home">follower, house, spouse</a>.`)+
+ table(['Name','Race','Where','Condition','Also'],S.map(s=>[CARDS[s.name]?prose('[['+s.name+']]'):esc(s.name),esc(s.race),esc(s.loc),esc(s.cond),esc([s.follower===true&&'can be a follower',s.merchant&&('merchant: '+s.merchant),s.trainer&&('trainer: '+s.trainer)].filter(Boolean).join('; '))]))+`<p>${srcs(['Skyrim:Marriage'])}</p>`;}};
+
+// add-ons
+R.dlc={packs:['world','quests'],f:()=>{const D=SK.world.dlc;
+ const A=SK.world.addons||{};
+ const block=(k,line)=>{const a=A[k];if(!D[k]&&!a)return '';return `<div class="card"><h3>${esc(k)}</h3>${a?`<p><b>What it adds:</b> ${prose(a.adds.t)} ${srcs(a.adds.src)}</p><p><b>How to start:</b></p>${a.start.length>1?`<ol class="steps">${a.start.map(st=>`<li>${prose(st.t)} ${srcs(st.src)}</li>`).join('')}</ol>`:`<p>${prose(a.start[0].t)} ${srcs(a.start[0].src)}</p>`}`:''}${line?`<p><a class="lk" href="#line/${line}">${esc(k)} questline &rarr;</a></p>`:''}${D[k]&&D[k].intro?`<details class="more"><summary>More from UESP</summary><p class="small">${esc(D[k].intro)}</p>${srcs([D[k].src])}</details>`:''}</div>`;};
+ return sec('Dawnguard, Dragonborn and Hearthfire','All three official add-ons are part of Special Edition and Anniversary Edition. How to start them: <a href="#howto-dlc">start the add-ons</a>.')+
+ `<div class="grid wide">${block('Dawnguard','dawnguard')}${block('Dragonborn','dragonborn')}${block('Hearthfire','')}</div>`+
+ `<p class="small">Add-on gear: <a href="#gear">Gear</a> (filter Dawnguard or Dragonborn). Hearthfire homes: <a href="#houses">Houses</a>. Vampire Lord and Werewolf trees: <a href="#trees">here</a>.</p>`+vids('dawnguard')+vids('dragonborn');}};
+R.creations={packs:['world'],f:()=>{const W=SK.world;const ae=new Set(W.ae);
+ return sec('Anniversary Edition and Creations',`Anniversary Edition bundles Special Edition with ${W.cc.length} Creations. The ${W.ae.length} marked "AE" were new with the Anniversary Edition. Each Creation can be switched on in the Creations menu.`)+
+ (W.dlc['Anniversary Edition']?`<p class="note small">${esc(W.dlc['Anniversary Edition'].intro.split(/(?<=\.)\s+/).slice(0,2).join(' '))} ${srcs(['Skyrim:Anniversary Edition'])}</p>`:'')+
+ table(['Creation','Released','Type','What it adds'],W.cc.map(c=>[`${c.img?`<img class="ccimg" src="${esc(c.img)}" alt="" loading="lazy">`:''}<b>${esc(c.name)}</b>${ae.has(c.name)?' <span class="pill frost">AE</span>':''}`,esc(c.date),esc(c.cats),`${esc(c.desc.split(/(?<=\.)\s+/)[0])}`]))+`<p>${srcs(['Skyrim:Creation Club','Skyrim:Anniversary Edition'])}</p>`+vids('ae');}};
+
+// videos
+R.videos={f:()=>{const T=C.videos||[];const n=T.reduce((a,t)=>a+t.videos.length,0);
+ return sec('Videos',`${n} guide videos for ${T.filter(t=>t.videos.length).length} topics, picked by a search rule (see <a href="#sources">Sources</a>), not watched: treat them as opinions.`)+
+ T.map(t=>`<div class="sec"><h3>${esc(t.label)} <span class="tiny muted">searched ${esc(t.searched||M.videos_searched)}</span></h3></div>${t.videos.length?`<div class="grid wide">${t.videos.map(vidCard).join('')}</div>`:`<p class="muted">No video matched the rule for this topic.</p>`}`).join('');}};
+
+// sources
+R.sources={f:()=>{const P=C.no_pic||{};
+ return sec('Sources and method','Everything comes from these pulls. The raw pages are cached in data/raw/ next to the build script, with a fetch log of every URL and time.')+
+ table(['Source','Pulled','Count'],C.sources.map(s=>[`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`,esc(s.date),esc(s.count==null?'':s.count)]))+
+ sec('Counts','What the build produced from the cached pages.')+
+ `<div class="pills">${Object.entries(N).map(([k,v])=>`<span class="pill">${esc(k)}: ${esc(v)}</span>`).join('')}</div>`+
+ sec('Game version',`Newest patch for all platforms on the UESP patch page: <b>${esc(V.version)}</b>, released ${esc(V.date)}. ${esc(V.note)}${CON?` Newer, console only: ${CON}.`:''}`)+
+ table(['Version','Released','Note'],(V.recent||[]).map(r=>[esc(r.version),esc(r.date),esc(r.note)]))+
+ sec('How the checks work','The build stops (exit 1) if any of these fail.')+
+ `<ul class="card" style="padding-left:2em"><li>Every linked name in the hand-written how-tos, start path, builds, add-on lines and missables is a card in the pulled data. Every perk a how-to says to take is marked P in the perk list.</li><li>Every number in those lines appears in the UESP page the line cites, with the same unit (a multiplier as a multiplier, a percentage as a percentage).</li><li>A line that cites more than one UESP page carries, for each page, a phrase quoted word for word from it that backs the line, so no page is cited for something it does not say. A line that gives a reason ("so ...", "because ...", ": it raises ...") carries such a quote even when it cites one page.</li><li>A build's gear line for a leveled item says which level its stats are for.</li><li>Every Daedric artifact on UESP's Daedric quest table and its Creation list has a card, and the base-game count equals the number UESP states (nineteen). Every boss on the Bosses page comes from a UESP NPC or creature summary.</li><li>Each how-to, start and build step holds one action.</li><li>No wiki markup reaches a page, and shortened UESP text ends on a whole sentence.</li><li>No wiki-page pointer reaches a page: no "This article is about" note and no "(see bugs)", "see notes" or "See below". Where UESP points at an item's Bugs section, the card quotes that bug entry instead.</li><li>Every video is confirmed embeddable and its title fits its topic. A build page lists only the videos whose title names that build. A boss card lists every quest its own UESP text names.</li><li>Every missable quotes its UESP page word for word.</li><li>Every perk in a build exists, belongs to the named skill, and comes after the perk it needs.</li><li>Perk counts per skill equal the counts UESP states (180 perks, 251 ranks in total).</li><li>The game version in the header is the newest all-platform patch on the cached patch page; a newer patch whose note names only Xbox or PlayStation is listed beside it as "Console only".</li><li>No line repeats an in-game text that its cited UESP page calls misleading or wrong. Where a card shows such a text (an item's enchantment, a perk's description), UESP's correction is shown under it, and every such UESP note on a cached page must reach a card. No store credit or name of a Creation's maker is shown, and the cached UESP pages hold none either: credits are removed before a page is cached. Yes/no fields the page tests (follower, can marry) are true/false values, not the words "Yes"/"No".</li><li>Every picture a card points at is on disk, and every picture UESP names for a card was downloaded. A card shows "No UESP picture" only when UESP has none.</li></ul>`+
+ sec('What is not verified or is missing','')+
+ `<ul class="card" style="padding-left:2em"><li><b>No meta or tier ranking from players.</b> Skyrim has no stats site or ranked mode; no two dated community sources from the last 60 days that agree were found, so builds are plans and the perk list uses a stated rule. Marked "no recent source".</li>
+ <li><b>Perk grades</b> come from a text rule, not play-testing (see the <a href="#tiers">priority list</a>).</li>
+ <li><b>Videos</b> are chosen by a search rule and not watched or checked. Rule: the title names Skyrim and the topic, the upload is from ${esc(M.videos_min)} or later, it runs from 3 minutes to 3 hours (over an hour only if the title names a guide form such as tips, guide or ranked, so playthroughs are left out), has 3,000+ views, can be embedded, and does not look like a mod showcase, longplay, stream, sleep video or let's-play episode. Each topic also has its own title words. Newest first, one per channel. A build page shows only the build videos whose title names that build. When fewer than two recent videos qualify, the most-viewed guides uploaded since the Anniversary Edition release (2021-11-11) fill the topic and are marked "older upload". When a topic has two uploads from the 12 months before the search, its uploads over a year old are dropped; otherwise they stay and are marked "over a year old". Nothing is downloaded; they play from youtube-nocookie.com when you are online.</li>
+ <li><b>Bosses</b> are the unique Dragon Priests UESP lists plus six named bosses this guide picked (the final opponents of the main quest, Dawnguard, College and Thieves Guild lines, and two optional Dragonborn bosses). Generic enemies (dragons, draugr, giants) have no cards. Boss resistances are shown only where the UESP summary lists them.</li>
+ <li><b>Daedric artifacts.</b> The base-game count (19) is the item rewards in UESP's Daedric quest table; UESP notes that the Rueful Axe does not count for the Oblivion Walker achievement, and that Creation artifacts do not count either. Ruin's Edge is grouped as a Daedric artifact because its own UESP page calls it one, though the Daedric quest notes leave it out.</li>
+ <li><b>Prose is UESP's.</b> Item and quest text is shortened from UESP; where UESP is wrong, this guide is too.</li>
+ <li><b>Platform notes:</b> numbers are for the standard game; Survival Mode, Skyrim VR and mods change some of them.</li>
+ <li><b>No picture on UESP:</b> ${Object.entries(P).filter(([k,v])=>v.length).map(([k,v])=>`${esc(k)} (${v.length}): ${esc(v.slice(0,12).join(', '))}${v.length>12?'...':''}`).join('; ')||'none'}.</li></ul>`+
+ sec('UESP pages cited by the hand-written steps',`${C.cited.length} pages.`)+`<p class="small">${C.cited.map(c=>`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title.replace(/^Skyrim:/,''))}</a>`).join(' &middot; ')}</p>`+
+ `<details class="more card"><summary>All ${C.pages.length} cached UESP pages</summary><p class="small">${C.pages.map(t=>`<a href="${pageUrl(t)}" target="_blank" rel="noopener">${esc(t.replace(/^Skyrim:/,''))}</a>`).join(' &middot; ')}</p></details>`+
+ `<p class="small muted" style="margin-top:16px">Fan-made, not affiliated with Bethesda. Text and pictures come from the UESP wiki (CC BY-SA 2.5); game images belong to Bethesda Softworks. Picture sources are listed in assets/manifest.json. The heading font is Cinzel (SIL Open Font License, assets/fonts/OFL.txt).</p>`;}};
+
+function notFound(back){return `<p class="note warn">Not found. <a href="#${back}">Back to the list</a></p>`;}
+
+// ---------- modal cards: route type -> [parent page, packs, finder, renderer]
+const MODAL=dict(Object.entries({
+ race:['races',[],s=>C.races.find(r=>r.slug===s),raceCard],
+ stone:['stones',[],s=>C.stones.find(r=>r.slug===s),stoneCard],
+ shout:['shouts',[],s=>C.shouts.find(r=>r.slug===s),shoutCard],
+ item:['gear',['gear'],s=>SK.gear.items.find(r=>r.slug===s),itemCard],
+ arms:['arsenal',['gear'],s=>SK.gear.gear.find(r=>r.slug===s),gearCard],
+ quest:[null,['quests'],s=>Object.prototype.hasOwnProperty.call(SK.quests.quests,s)?SK.quests.quests[s]:null,questCard],
+ boss:['bosses',['quests'],s=>SK.quests.bosses.find(r=>r.slug===s),bossCard],
+ follower:['followers',['world'],s=>SK.world.followers.find(r=>r.slug===s),followerCard],
+ house:['houses',['world'],s=>SK.world.houses.find(r=>r.slug===s),houseCard],
+ ingredient:['alchemy',['craft'],s=>SK.craft.ingredients.find(r=>r.slug===s),ingCard],
+}));
+
+// ---------- search
+const IDX=(C.search||[]).concat(NAV.flatMap(([g,l])=>l.map(([id,t])=>({t,k:'Section',go:id,x:g}))));
+const norm=s=>String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9 ]/g,'');
+let hits=[],sel=0;
+function doSearch(q){const r=$('#res');q=norm(q).trim();if(!q){r.classList.remove('on');return;}
+ const words=q.split(/\s+/);
+ hits=IDX.map(e=>{const t=norm(e.t),x=norm(e.x||'');let sc=0;if(t===q)sc=100;else if(t.startsWith(q))sc=60;else if(t.includes(q))sc=40;else if(words.every(w=>t.includes(w)||x.includes(w)))sc=10;if(sc&&e.k==='Section')sc+=5;return [sc,e];}).filter(a=>a[0]>0).sort((a,b)=>b[0]-a[0]||a[1].t.localeCompare(b[1].t)).slice(0,16).map(a=>a[1]);
+ sel=0;r.innerHTML=hits.length?hits.map((e,i)=>`<div class="${i===0?'sel':''}" data-i="${i}" role="option"><span>${esc(e.t)}</span><i>${esc(e.k)}</i></div>`).join(''):'<div class="none">No match. Try a perk, quest, item, shout or person.</div>';r.classList.add('on');}
+function goHit(e){if(!e)return;$('#res').classList.remove('on');$('#q').value='';$('#q').blur();$('#side').classList.remove('open');location.hash=e.go;}
+$('#q').addEventListener('input',e=>doSearch(e.target.value));
+$('#q').addEventListener('keydown',e=>{const r=$('#res');if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!hits.length)return;sel=(sel+(e.key==='ArrowDown'?1:hits.length-1))%hits.length;[...r.children].forEach((c,i)=>c.classList.toggle('sel',i===sel));}else if(e.key==='Enter'){goHit(hits[sel]);}else if(e.key==='Escape'){r.classList.remove('on');}});
+$('#res').addEventListener('mousedown',e=>{const d=e.target.closest('[data-i]');if(d){e.preventDefault();goHit(hits[+d.dataset.i]);}});
+document.addEventListener('click',e=>{if(!e.target.closest('.search'))$('#res').classList.remove('on');});
+
+// ---------- modal
+let modalFrom=null;
+function openModal(html,wide){$('#mbody').innerHTML=html;$('#modal .box').classList.toggle('wide',!!wide);$('#modal').classList.add('on');$('#modal .box').scrollTop=0;$('#modal .x').focus();}
+function closeModal(){if(!$('#modal').classList.contains('on'))return;$('#modal').classList.remove('on');$('#mbody').innerHTML='';
+ const h=location.hash.slice(1).split('/');if(MODAL[h[0]]){history.replaceState(null,'','#'+(modalFrom||MODAL[h[0]][0]||'home'));}}
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal'||e.target.closest('.x'))closeModal();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+// YouTube refuses to play an embed on a page opened from a file (no referrer: "Error 153"), so there the dialog
+// offers the YouTube link instead of a player that cannot start.
+function playVideo(id,title){if(location.protocol==='file:'){openModal(`<h3 style="margin-right:36px">${esc(title)}</h3><p>YouTube does not play embedded videos in a guide opened from a file on your computer. Open it on YouTube instead, or open the guide from its web address.</p><p><a class="lk" href="https://www.youtube.com/watch?v=${encodeURIComponent(id)}" target="_blank" rel="noopener">Open on YouTube</a> <span class="muted small">(needs internet)</span></p>`,true);return;}
+ openModal(`<h3 style="margin-right:36px">${esc(title)}</h3><div style="position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><p class="small"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(id)}" target="_blank" rel="noopener">Open on YouTube</a> <span class="muted">(needs internet)</span></p>`,true);}
+
+// ---------- clicks + routing
+document.addEventListener('click',e=>{
+ const v=e.target.closest('[data-vid]');if(v){playVideo(v.dataset.vid,v.dataset.title);return;}
+ const b=e.target.closest('.tabs[data-set] button');if(b){const set=b.parentNode.dataset.set,val=b.dataset.v;
+  if(set==='ak'){AF.k=val;AF.s='all';}else if(GF[set]!==undefined)GF[set]=val;render(false);}
+});
+main.addEventListener('input',e=>{const id=e.target.id;const map={gq:[GF,'q'],aq:[AF,'q'],xq:[XF,'q']};
+ if(map[id]){map[id][0][map[id][1]]=e.target.value.toLowerCase();const pos=e.target.selectionStart;render(false).then(()=>{const n=document.getElementById(id);if(n){n.focus();try{n.setSelectionRange(pos,pos);}catch(_){}}});}});
+main.addEventListener('change',e=>{const id=e.target.id;if(id==='as'){AF.s=e.target.value;render(false);}else if(id==='xe'){XF.e=e.target.value;render(false);}else if(id==='fg'){FF.g=e.target.value;render(false);}else if(id==='gk'){GF.k=e.target.value;render(false);}else if(id==='gd'){GF.d=e.target.value;render(false);}});
+$('#menuBtn').addEventListener('click',()=>$('#side').classList.toggle('open'));
+$('#nav').addEventListener('click',e=>{if(e.target.closest('a'))$('#side').classList.remove('open');});
+
+const FOOT=()=>`<footer>${$('#checked').innerHTML}<br>Fan-made guide, not affiliated with Bethesda &middot; data from the UESP wiki &middot; <a href="#sources">sources and method</a></footer>`;
+let lastPage='home';
+async function draw(name,args,top){const P=R[name];
+ try{await Promise.all((P.packs||[]).map(need));main.innerHTML=P.f(...args)+FOOT();if(P.after)P.after(...args);}
+ catch(err){main.innerHTML=`<p class="note warn">This section failed to draw (${esc(err.message)}). <a href="#home">Home</a></p>`+FOOT();console.error(err);}
+ $('#nav').innerHTML=navHtml(name==='skill'?'skills':name==='build'?'builds':name==='line'?'quests':name);
+ if(top)window.scrollTo(0,0);}
+async function render(top=true){
+ const raw=decodeURIComponent(location.hash.slice(1))||'home';const parts=raw.split('/');const r=parts[0];
+ if(r==='effect'){XF.e='';try{await need('craft');const ef=SK.craft.effects.find(x=>x.slug===parts[1]);if(ef)XF.e=ef.name;}catch(_){}
+  closeModal();history.replaceState(null,'','#alchemy');return draw('alchemy',[],true);}
+ const md=MODAL[r];
+ if(md){try{await Promise.all(md[1].map(need));}catch(err){main.innerHTML=`<p class="note warn">Could not load data (${esc(err.message)}).</p>`;return;}
+  const rec=md[2](parts[1]);let parent=md[0];
+  if(r==='quest'&&rec)parent='line/'+rec.line;if(!parent)parent='quests';
+  const pp=parent.split('/');modalFrom=(lastPage&&lastPage!==parent&&R[lastPage.split('/')[0]])?lastPage:parent;
+  const showPage=modalFrom.split('/');
+  if(main.dataset.page!==modalFrom){await draw(showPage[0],showPage.slice(1),false);main.dataset.page=modalFrom;}
+  if(rec){openModal(md[3](rec));document.title=(rec.name||'')+' · Skyrim Field Guide';}else{openModal(notFound(pp[0]));}
+  return;}
+ const own=typeof R[r]==='object';const name=own?r:'home';
+ closeModal();
+ lastPage=own?raw:'home';main.dataset.page=lastPage;
+ await draw(name,own?parts.slice(1):[],top);
+ document.title=(name==='home'?'':(document.querySelector('main h2')?document.querySelector('main h2').textContent.trim()+' · ':''))+'Skyrim Field Guide';}
+window.addEventListener('hashchange',()=>render());
+render();
+if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js').catch(()=>{});}
+})();
+</script>
+</body>
+</html>

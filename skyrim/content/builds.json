@@ -1,0 +1,1383 @@
+{
+ "note": "Build plans assembled from UESP data: race bonuses (Skyrim:Races), stone effects (Skyrim:Standing Stone), perk text and requirements (each skill page) and item stats (each item page). They are plans, not rankings: a search on 2026-11-19 found no two dated community sources from the last 60 days that agree on a 'best build', so no such claim is made. build.py checks every name and every perk prerequisite.",
+ "label": "Built from UESP data. Not a ranking: no two dated community sources from the last 60 days agree on a best build (searched 2026-11-19).",
+ "builds": [
+  {
+   "id": "stealth-archer",
+   "video_words": ["stealth archer", "archer", "archery"],
+   "name": "Stealth archer",
+   "pitch": "Stay hidden, open every fight with a sneak-attack arrow, and finish it before the enemy finds you.",
+   "style": "Stealth",
+   "races": [
+    {
+     "name": "Wood Elf",
+     "why": "+10 Archery, +5 to five skills, including Sneak, Light Armor and Alchemy."
+    },
+    {
+     "name": "Khajiit",
+     "why": "+10 Sneak, +5 to five skills, including Archery; Night Eye power."
+    }
+   ],
+   "stones": [
+    {
+     "name": "The Thief Stone",
+     "why": "Early: all stealth skills, including Archery and Alchemy, improve 20% faster."
+    },
+    {
+     "name": "The Shadow Stone",
+     "why": "Later: a power that makes you invisible for 60 seconds."
+    }
+   ],
+   "skills": [
+    "Archery",
+    "Sneak",
+    "Light Armor",
+    "Smithing",
+    "Alchemy"
+   ],
+   "perks": [
+    {
+     "skill": "Archery",
+     "perk": "Overdraw"
+    },
+    {
+     "skill": "Sneak",
+     "perk": "Stealth"
+    },
+    {
+     "skill": "Archery",
+     "perk": "Eagle Eye"
+    },
+    {
+     "skill": "Archery",
+     "perk": "Steady Hand"
+    },
+    {
+     "skill": "Sneak",
+     "perk": "Muffled Movement"
+    },
+    {
+     "skill": "Sneak",
+     "perk": "Backstab"
+    },
+    {
+     "skill": "Sneak",
+     "perk": "Deadly Aim"
+    },
+    {
+     "skill": "Archery",
+     "perk": "Critical Shot"
+    },
+    {
+     "skill": "Light Armor",
+     "perk": "Agile Defender"
+    },
+    {
+     "skill": "Light Armor",
+     "perk": "Custom Fit"
+    },
+    {
+     "skill": "Archery",
+     "perk": "Power Shot"
+    },
+    {
+     "skill": "Archery",
+     "perk": "Quick Shot"
+    },
+    {
+     "skill": "Smithing",
+     "perk": "Steel Smithing"
+    },
+    {
+     "skill": "Smithing",
+     "perk": "Elven Smithing"
+    },
+    {
+     "skill": "Smithing",
+     "perk": "Advanced Armors"
+    },
+    {
+     "skill": "Smithing",
+     "perk": "Glass Smithing"
+    },
+    {
+     "skill": "Light Armor",
+     "perk": "Unhindered"
+    }
+   ],
+   "gear": [
+    {
+     "name": "Zephyr",
+     "why": "A Dwarven bow that draws faster: as fast as a Long Bow, and twice as fast as a Daedric Bow. It rests inside Arkngthamz.",
+     "src": [
+      "Skyrim:Zephyr"
+     ],
+     "says": {
+      "Skyrim:Zephyr": "it has the same speed as a long bow, and is 100% faster than a daedric bow"
+     }
+    },
+    {
+     "name": "Nightingale Bow",
+     "why": "Reward for Blindsighted: frost and shock damage (best version at level 46+; its stats are fixed at your level when you get it).",
+     "src": [
+      "Skyrim:Nightingale Bow",
+      "Skyrim:Leveled Items"
+     ],
+     "says": {
+      "Skyrim:Nightingale Bow": "reward for completing the quest blindsighted",
+      "Skyrim:Leveled Items": "nightingale bow leveled artifact"
+     }
+    },
+    {
+     "name": "Auriel's Bow",
+     "why": "Dawnguard: sun damage, and undead take triple damage.",
+     "src": [
+      "Skyrim:Auriel's Bow"
+     ]
+    },
+    {
+     "name": "Glass Bow",
+     "why": "A standard bow you can forge once you have Glass Smithing.",
+     "src": [
+      "Skyrim:Weapons"
+     ]
+    },
+    {
+     "name": "Nightingale Armor",
+     "why": "Light armor: Fortify Stamina 40 and Resist Frost 50 (best version, at level 32+).",
+     "src": [
+      "Skyrim:Nightingale Armor"
+     ]
+    }
+   ],
+   "shouts": [
+    "Slow Time",
+    "Aura Whisper",
+    "Throw Voice"
+   ],
+   "followers": [],
+   "plan": [
+    {
+     "t": "Put your first perks into [[Overdraw]] and [[Stealth]]; both have five ranks.",
+     "src": [
+      "Skyrim:Archery",
+      "Skyrim:Sneak"
+     ],
+     "says": {
+      "Skyrim:Archery": "overdraw 1 bows do 20% more damage",
+      "Skyrim:Sneak": "stealth 1 you are 20% harder to detect when sneaking"
+     }
+    },
+    {
+     "t": "Take [[Deadly Aim]] at Sneak 40 so sneak-attack arrows do three times damage.",
+     "src": [
+      "Skyrim:Sneak"
+     ],
+     "says": {
+      "Skyrim:Sneak": "sneak attacks with bows now do three times damage"
+     }
+    },
+    {
+     "t": "Take [[Steady Hand]] at Archery 40 to slow time while you zoom in.",
+     "src": [
+      "Skyrim:Archery"
+     ]
+    },
+    {
+     "t": "Join the Thieves Guild with [[A Chance Arrangement]].",
+     "src": [
+      "Skyrim:A Chance Arrangement"
+     ]
+    },
+    {
+     "t": "Finish [[Blindsighted]]: Karliah gives you the [[Nightingale Bow]] as its reward.",
+     "src": [
+      "Skyrim:Nightingale Bow"
+     ]
+    },
+    {
+     "t": "Raise Smithing on the light-armor side up to [[Glass Smithing]] at 70 to forge and improve glass bows and armor.",
+     "src": [
+      "Skyrim:Smithing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-handed-warrior",
+   "video_words": ["two-handed", "two handed", "greatsword", "battleaxe", "warhammer"],
+   "name": "Two-handed warrior",
+   "pitch": "Heavy armor and a big weapon: power attacks that stagger, armor that shrugs off hits.",
+   "style": "Warrior",
+   "races": [
+    {
+     "name": "Nord",
+     "why": "+10 Two-handed, +5 to five skills, including Smithing and Block; Battle Cry power."
+    },
+    {
+     "name": "Orc",
+     "why": "+10 Heavy Armor, +5 to five skills, including Two-handed and Smithing; Berserker Rage power."
+    }
+   ],
+   "stones": [
+    {
+     "name": "The Warrior Stone",
+     "why": "Early: all combat skills except Archery, including Smithing, improve 20% faster."
+    },
+    {
+     "name": "The Lord Stone",
+     "why": "Later: +50 armor and 25% magic resistance."
+    }
+   ],
+   "skills": [
+    "Two-handed",
+    "Heavy Armor",
+    "Smithing",
+    "Enchanting"
+   ],
+   "perks": [
+    {
+     "skill": "Two-handed",
+     "perk": "Barbarian"
+    },
+    {
+     "skill": "Heavy Armor",
+     "perk": "Juggernaut"
+    },
+    {
+     "skill": "Two-handed",
+     "perk": "Champion's Stance"
+    },
+    {
+     "skill": "Smithing",
+     "perk": "Steel Smithing"
+    },
+    {
+     "skill": "Heavy Armor",
+     "perk": "Well Fitted"
+    },
+    {
+     "skill": "Two-handed",
+     "perk": "Devastating Blow"
+    },
+    {
+     "skill": "Two-handed",
+     "perk": "Great Critical Charge"
+    },
+    {
+     "skill": "Smithing",
+     "perk": "Dwarven Smithing"
+    },
+    {
+     "skill": "Smithing",
+     "perk": "Orcish Smithing"
+    },
+    {
+     "skill": "Heavy Armor",
+     "perk": "Tower of Strength"
+    },
+    {
+     "skill": "Two-handed",
+     "perk": "Sweep"
+    },
+    {
+     "skill": "Heavy Armor",
+     "perk": "Matching Set"
+    },
+    {
+     "skill": "Smithing",
+     "perk": "Arcane Blacksmith"
+    },
+    {
+     "skill": "Smithing",
+     "perk": "Ebony Smithing"
+    },
+    {
+     "skill": "Smithing",
+     "perk": "Daedric Smithing"
+    },
+    {
+     "skill": "Enchanting",
+     "perk": "Enchanter"
+    }
+   ],
+   "gear": [
+    {
+     "name": "Volendrung",
+     "why": "Daedric warhammer from The Cursed Tribe; absorbs 50 Stamina on each hit.",
+     "src": [
+      "Skyrim:Volendrung"
+     ]
+    },
+    {
+     "name": "Wuuthrad",
+     "why": "Companions battleaxe; 1.2x damage to elves and Falmer.",
+     "src": [
+      "Skyrim:Wuuthrad"
+     ]
+    },
+    {
+     "name": "Ebony Mail",
+     "why": "Daedric heavy cuirass from Boethiah's Calling: muffles your steps and poisons nearby enemies for 5 points per second.",
+     "src": [
+      "Skyrim:Ebony Mail"
+     ]
+    },
+    {
+     "name": "Daedric Armor",
+     "why": "Standard heavy armor you can forge with Daedric Smithing.",
+     "src": [
+      "Skyrim:Armor"
+     ]
+    }
+   ],
+   "shouts": [
+    "Elemental Fury",
+    "Become Ethereal",
+    "Unrelenting Force"
+   ],
+   "followers": [
+    "Lydia"
+   ],
+   "plan": [
+    {
+     "t": "Put your first perks into [[Barbarian]] and [[Juggernaut]]: each rank adds 20% to weapon damage or armor rating.",
+     "src": [
+      "Skyrim:Two-handed",
+      "Skyrim:Heavy Armor"
+     ],
+     "says": {
+      "Skyrim:Two-handed": "barbarian 1 two-handed weapons do 20% more damage",
+      "Skyrim:Heavy Armor": "juggernaut 1 increases armor rating for heavy armor by 20%"
+     }
+    },
+    {
+     "t": "Take [[Champion's Stance]] at Two-handed 20 so power attacks cost 25% less Stamina.",
+     "src": [
+      "Skyrim:Two-handed"
+     ],
+     "says": {
+      "Skyrim:Two-handed": "power attacks with two-handed weapons cost 25% less stamina"
+     }
+    },
+    {
+     "t": "Join the Companions with [[Take Up Arms]].",
+     "src": [
+      "Skyrim:Take Up Arms"
+     ]
+    },
+    {
+     "t": "In [[Glory of the Dead]], take [[Wuuthrad]] back from Ysgramor's statue at the tomb entrance.",
+     "src": [
+      "Skyrim:Wuuthrad"
+     ]
+    },
+    {
+     "t": "Raise Smithing on the heavy side (Dwarven, Orcish, Ebony, Daedric).",
+     "src": [
+      "Skyrim:Smithing"
+     ]
+    },
+    {
+     "t": "Improve your armor at a workbench after each new Smithing perk.",
+     "src": [
+      "Skyrim:Smithing"
+     ]
+    },
+    {
+     "t": "Do [[Boethiah's Calling]] at level 30 or higher for the [[Ebony Mail]].",
+     "src": [
+      "Skyrim:Daedric Quests"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sword-and-board",
+   "video_words": ["sword and shield", "sword and board", "shield", "knight"],
+   "name": "Sword and shield knight",
+   "pitch": "One-handed weapon, shield and heavy armor: block, bash, then strike. The safest melee style to learn.",
+   "style": "Warrior",
+   "races": [
+    {
+     "name": "Redguard",
+     "why": "+10 One-handed, +5 to five skills, including Block and Smithing; Adrenaline Rush power."
+    },
+    {
+     "name": "Imperial",
+     "why": "+5 to five skills, including Block, Heavy Armor and One-handed; Voice of the Emperor power."
+    }
+   ],
+   "stones": [
+    {
+     "name": "The Warrior Stone",
+     "why": "Early: all combat skills except Archery, including Smithing, improve 20% faster."
+    },
+    {
+     "name": "The Lord Stone",
+     "why": "Later: +50 armor and 25% magic resistance."
+    }
+   ],
+   "skills": [
+    "One-handed",
+    "Block",
+    "Heavy Armor",
+    "Smithing",
+    "Restoration"
+   ],
+   "perks": [
+    {
+     "skill": "One-handed",
+     "perk": "Armsman"
+    },
+    {
+     "skill": "Block",
+     "perk": "Shield Wall"
+    },
+    {
+     "skill": "Heavy Armor",
+     "perk": "Juggernaut"
+    },
+    {
+     "skill": "One-handed",
+     "perk": "Fighting Stance"
+    },
+    {
+     "skill": "Block",
+     "perk": "Power Bash"
+    },
+    {
+     "skill": "Block",
+     "perk": "Quick Reflexes"
+    },
+    {
+     "skill": "Smithing",
+     "perk": "Steel Smithing"
+    },
+    {
+     "skill": "Block",
+     "perk": "Deadly Bash"
+    },
+    {
+     "skill": "Heavy Armor",
+     "perk": "Well Fitted"
+    },
+    {
+     "skill": "One-handed",
+     "perk": "Bladesman"
+    },
+    {
+     "skill": "One-handed",
+     "perk": "Savage Strike"
+    },
+    {
+     "skill": "Block",
+     "perk": "Deflect Arrows"
+    },
+    {
+     "skill": "Block",
+     "perk": "Elemental Protection"
+    },
+    {
+     "skill": "Heavy Armor",
+     "perk": "Tower of Strength"
+    },
+    {
+     "skill": "Block",
+     "perk": "Disarming Bash"
+    },
+    {
+     "skill": "Restoration",
+     "perk": "Novice Restoration"
+    }
+   ],
+   "gear": [
+    {
+     "name": "Dawnbreaker",
+     "why": "Meridia's sword from The Break of Dawn: 10 fire damage, and it can burst undead into flames.",
+     "src": [
+      "Skyrim:Dawnbreaker"
+     ]
+    },
+    {
+     "name": "Chillrend",
+     "why": "Glass sword found during The Pursuit: 30 frost damage (best version, at level 46+) and a chance to paralyze.",
+     "src": [
+      "Skyrim:Chillrend"
+     ]
+    },
+    {
+     "name": "Spellbreaker",
+     "why": "Peryite's heavy shield from The Only Cure: a ward that stops up to 50 points of spell damage while you block.",
+     "src": [
+      "Skyrim:Spellbreaker",
+      "Skyrim:Daedric Quests"
+     ],
+     "says": {
+      "Skyrim:Spellbreaker": "it negates up to 50 points of magical damage",
+      "Skyrim:Daedric Quests": "the only cure peryite 12 spellbreaker"
+     }
+    },
+    {
+     "name": "Shield of Ysgramor",
+     "why": "Companions shield: Resist Magic 20 and Fortify Health 20.",
+     "src": [
+      "Skyrim:Shield of Ysgramor"
+     ]
+    }
+   ],
+   "shouts": [
+    "Unrelenting Force",
+    "Become Ethereal",
+    "Marked for Death"
+   ],
+   "followers": [
+    "Lydia"
+   ],
+   "plan": [
+    {
+     "t": "Put your first perks into [[Armsman]] and [[Shield Wall]].",
+     "src": [
+      "Skyrim:One-handed",
+      "Skyrim:Block"
+     ],
+     "says": {
+      "Skyrim:One-handed": "armsman 1 one-handed weapons do 20% more damage",
+      "Skyrim:Block": "shield wall 1 blocking is 20% more effective"
+     }
+    },
+    {
+     "t": "Take [[Power Bash]] at Block 30.",
+     "src": [
+      "Skyrim:Block"
+     ]
+    },
+    {
+     "t": "Take [[Quick Reflexes]] at Block 30: time slows when you block an enemy power attack.",
+     "src": [
+      "Skyrim:Block"
+     ]
+    },
+    {
+     "t": "Take [[Elemental Protection]] at Block 50 to cut fire, frost and shock damage by 50% while you block with a shield.",
+     "src": [
+      "Skyrim:Block"
+     ]
+    },
+    {
+     "t": "Do [[The Break of Dawn]] for [[Dawnbreaker]].",
+     "src": [
+      "Skyrim:Daedric Quests"
+     ]
+    },
+    {
+     "t": "Do [[The Only Cure]] for [[Spellbreaker]].",
+     "src": [
+      "Skyrim:Daedric Quests"
+     ]
+    },
+    {
+     "t": "Take [[Novice Restoration]] so novice healing spells cost half Magicka.",
+     "src": [
+      "Skyrim:Restoration"
+     ],
+     "says": {
+      "Skyrim:Restoration": "cast novice level restoration spells for half magicka"
+     }
+    }
+   ]
+  },
+  {
+   "id": "destruction-mage",
+   "video_words": ["destruction"],
+   "name": "Destruction mage",
+   "pitch": "Fire, frost and shock spells from range, with Alteration for protection and Restoration for healing.",
+   "style": "Mage",
+   "races": [
+    {
+     "name": "Dark Elf",
+     "why": "+10 Destruction, +5 to five skills, including Alteration, Illusion and Alchemy; 50% fire resistance."
+    },
+    {
+     "name": "High Elf",
+     "why": "+10 Illusion, +5 Destruction, Alteration, Conjuration, Enchanting and Restoration."
+    },
+    {
+     "name": "Breton",
+     "why": "25% magic resistance; +5 to five skills, including Alteration, Illusion and Restoration."
+    }
+   ],
+   "stones": [
+    {
+     "name": "The Mage Stone",
+     "why": "Early: all magic skills improve 20% faster."
+    },
+    {
+     "name": "The Atronach Stone",
+     "why": "Later: +50 Magicka and 50% spell absorption, but 50% slower Magicka regeneration."
+    }
+   ],
+   "skills": [
+    "Destruction",
+    "Alteration",
+    "Restoration",
+    "Enchanting"
+   ],
+   "perks": [
+    {
+     "skill": "Destruction",
+     "perk": "Novice Destruction"
+    },
+    {
+     "skill": "Destruction",
+     "perk": "Augmented Flames"
+    },
+    {
+     "skill": "Destruction",
+     "perk": "Apprentice Destruction"
+    },
+    {
+     "skill": "Destruction",
+     "perk": "Destruction Dual Casting"
+    },
+    {
+     "skill": "Alteration",
+     "perk": "Novice Alteration"
+    },
+    {
+     "skill": "Alteration",
+     "perk": "Apprentice Alteration"
+    },
+    {
+     "skill": "Alteration",
+     "perk": "Mage Armor"
+    },
+    {
+     "skill": "Destruction",
+     "perk": "Impact"
+    },
+    {
+     "skill": "Destruction",
+     "perk": "Augmented Frost"
+    },
+    {
+     "skill": "Destruction",
+     "perk": "Adept Destruction"
+    },
+    {
+     "skill": "Restoration",
+     "perk": "Novice Restoration"
+    },
+    {
+     "skill": "Restoration",
+     "perk": "Recovery"
+    },
+    {
+     "skill": "Destruction",
+     "perk": "Augmented Shock"
+    },
+    {
+     "skill": "Destruction",
+     "perk": "Expert Destruction"
+    },
+    {
+     "skill": "Alteration",
+     "perk": "Magic Resistance"
+    },
+    {
+     "skill": "Enchanting",
+     "perk": "Enchanter"
+    },
+    {
+     "skill": "Destruction",
+     "perk": "Master Destruction"
+    }
+   ],
+   "gear": [
+    {
+     "name": "Archmage's Robes",
+     "why": "Reward for The Eye of Magnus: all spells cost 15% less, +50 Magicka, Magicka regenerates 100% faster.",
+     "src": [
+      "Skyrim:Archmage's Robes"
+     ]
+    },
+    {
+     "name": "Morokei",
+     "why": "Dragon priest mask from Labyrinthian: Magicka regenerates 100% faster.",
+     "src": [
+      "Skyrim:Morokei (item)"
+     ]
+    },
+    {
+     "name": "Mage's Circlet",
+     "why": "Reward for Good Intentions: +70 Magicka (best version, at level 25+).",
+     "src": [
+      "Skyrim:Mage's Circlet",
+      "Skyrim:Leveled Items"
+     ],
+     "says": {
+      "Skyrim:Mage's Circlet": "in the quest good intentions",
+      "Skyrim:Leveled Items": "value 1069 enchantment increases your magicka by 70 points"
+     }
+    },
+    {
+     "name": "Ring of the Erudite",
+     "why": "Dawnguard: +100 Magicka and faster Magicka regeneration.",
+     "src": [
+      "Skyrim:Ring of the Erudite"
+     ]
+    }
+   ],
+   "shouts": [
+    "Unrelenting Force",
+    "Become Ethereal",
+    "Storm Call"
+   ],
+   "followers": [
+    "Marcurio"
+   ],
+   "plan": [
+    {
+     "t": "Put your first perks into [[Novice Destruction]] and [[Augmented Flames]]; cost perks make each spell rank cast for half Magicka.",
+     "src": [
+      "Skyrim:Destruction"
+     ]
+    },
+    {
+     "t": "Take [[Destruction Dual Casting]] at Destruction 20.",
+     "src": [
+      "Skyrim:Destruction"
+     ]
+    },
+    {
+     "t": "Take [[Impact]] at Destruction 40 so most dual-cast Destruction spells stagger.",
+     "src": [
+      "Skyrim:Destruction"
+     ],
+     "says": {
+      "Skyrim:Destruction": "most destruction spells will stagger an opponent when dual cast"
+     }
+    },
+    {
+     "t": "Take [[Mage Armor]] at Alteration 30: protection spells are twice as strong if you wear no armor.",
+     "src": [
+      "Skyrim:Alteration"
+     ]
+    },
+    {
+     "t": "Join the College of Winterhold with [[First Lessons]].",
+     "src": [
+      "Skyrim:First Lessons"
+     ]
+    },
+    {
+     "t": "Finish [[The Eye of Magnus]] for the [[Archmage's Robes]].",
+     "src": [
+      "Skyrim:Archmage's Robes"
+     ]
+    },
+    {
+     "t": "Get [[Morokei]] from the dragon priest in Labyrinthian: Magicka regenerates 100% faster.",
+     "src": [
+      "Skyrim:Morokei (item)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conjurer",
+   "video_words": ["conjurer", "conjuration", "summoner", "necromancer"],
+   "name": "Conjurer (summoner)",
+   "pitch": "Let atronachs and raised dead fight for you while you stay back; bound weapons for close range.",
+   "style": "Mage",
+   "races": [
+    {
+     "name": "Breton",
+     "why": "+10 Conjuration, +5 to five skills, including Alteration, Illusion and Restoration; 25% magic resistance."
+    },
+    {
+     "name": "High Elf",
+     "why": "+5 to five skills, including Conjuration, Alteration and Destruction; +10 Illusion."
+    }
+   ],
+   "stones": [
+    {
+     "name": "The Mage Stone",
+     "why": "Early: all magic skills improve 20% faster."
+    },
+    {
+     "name": "The Ritual Stone",
+     "why": "Later: a power that raises nearby corpses to fight for you."
+    }
+   ],
+   "skills": [
+    "Conjuration",
+    "Alteration",
+    "Restoration",
+    "Enchanting"
+   ],
+   "perks": [
+    {
+     "skill": "Conjuration",
+     "perk": "Novice Conjuration"
+    },
+    {
+     "skill": "Conjuration",
+     "perk": "Summoner"
+    },
+    {
+     "skill": "Conjuration",
+     "perk": "Apprentice Conjuration"
+    },
+    {
+     "skill": "Conjuration",
+     "perk": "Mystic Binding"
+    },
+    {
+     "skill": "Conjuration",
+     "perk": "Conjuration Dual Casting"
+    },
+    {
+     "skill": "Conjuration",
+     "perk": "Necromancy"
+    },
+    {
+     "skill": "Conjuration",
+     "perk": "Atromancy"
+    },
+    {
+     "skill": "Conjuration",
+     "perk": "Adept Conjuration"
+    },
+    {
+     "skill": "Alteration",
+     "perk": "Novice Alteration"
+    },
+    {
+     "skill": "Alteration",
+     "perk": "Apprentice Alteration"
+    },
+    {
+     "skill": "Alteration",
+     "perk": "Mage Armor"
+    },
+    {
+     "skill": "Conjuration",
+     "perk": "Dark Souls"
+    },
+    {
+     "skill": "Conjuration",
+     "perk": "Expert Conjuration"
+    },
+    {
+     "skill": "Conjuration",
+     "perk": "Elemental Potency"
+    },
+    {
+     "skill": "Conjuration",
+     "perk": "Master Conjuration"
+    },
+    {
+     "skill": "Conjuration",
+     "perk": "Twin Souls"
+    }
+   ],
+   "gear": [
+    {
+     "name": "Necromancer Amulet",
+     "why": "+50 Magicka and Conjuration spells cost 25% less, but Health and Stamina regenerate 75% slower.",
+     "src": [
+      "Skyrim:Necromancer Amulet"
+     ]
+    },
+    {
+     "name": "Archmage's Robes",
+     "why": "All spells cost 15% less, +50 Magicka, Magicka regenerates 100% faster.",
+     "src": [
+      "Skyrim:Archmage's Robes"
+     ]
+    },
+    {
+     "name": "Ahzidal's Ring of Necromancy",
+     "why": "Dragonborn: your reanimated creatures explode for 50 frost damage when hurt.",
+     "src": [
+      "Skyrim:Ahzidal's Ring of Necromancy"
+     ]
+    },
+    {
+     "name": "Morokei",
+     "why": "Magicka regenerates 100% faster.",
+     "src": [
+      "Skyrim:Morokei (item)"
+     ]
+    }
+   ],
+   "shouts": [
+    "Become Ethereal",
+    "Unrelenting Force",
+    "Kyne's Peace"
+   ],
+   "followers": [
+    "Serana"
+   ],
+   "plan": [
+    {
+     "t": "Take [[Novice Conjuration]] so novice Conjuration spells cost half Magicka.",
+     "src": [
+      "Skyrim:Conjuration"
+     ],
+     "says": {
+      "Skyrim:Conjuration": "cast novice level conjuration spells for half magicka"
+     }
+    },
+    {
+     "t": "Summon a familiar or atronach at the start of every fight.",
+     "src": [
+      "Skyrim:Conjuration"
+     ]
+    },
+    {
+     "t": "Take [[Mystic Binding]] at Conjuration 20 if you use bound weapons up close.",
+     "src": [
+      "Skyrim:Conjuration"
+     ]
+    },
+    {
+     "t": "Take [[Elemental Potency]] at Conjuration 80: conjured atronachs are 50% more powerful.",
+     "src": [
+      "Skyrim:Conjuration"
+     ]
+    },
+    {
+     "t": "Finish with [[Twin Souls]] at Conjuration 100 to keep two atronachs or two raised undead at once.",
+     "src": [
+      "Skyrim:Conjuration"
+     ]
+    },
+    {
+     "t": "Bring [[Serana]] from Dawnguard: she raises the dead and fights with magic.",
+     "src": [
+      "Skyrim:Serana"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "assassin",
+   "video_words": ["assassin", "dagger"],
+   "name": "Dagger assassin",
+   "pitch": "Sneak up, kill with one dagger strike, and use Illusion to stay unseen.",
+   "style": "Stealth",
+   "races": [
+    {
+     "name": "Khajiit",
+     "why": "+10 Sneak, +5 to five skills, including One-handed, Archery and Alchemy; Night Eye power."
+    },
+    {
+     "name": "Dark Elf",
+     "why": "+5 to five skills, including Sneak, Illusion, Light Armor and Alchemy; +10 Destruction."
+    }
+   ],
+   "stones": [
+    {
+     "name": "The Thief Stone",
+     "why": "Early: all stealth skills improve 20% faster."
+    },
+    {
+     "name": "The Shadow Stone",
+     "why": "Later: a power that makes you invisible for 60 seconds."
+    }
+   ],
+   "skills": [
+    "Sneak",
+    "One-handed",
+    "Illusion",
+    "Light Armor",
+    "Alchemy"
+   ],
+   "perks": [
+    {
+     "skill": "Sneak",
+     "perk": "Stealth"
+    },
+    {
+     "skill": "Sneak",
+     "perk": "Backstab"
+    },
+    {
+     "skill": "Sneak",
+     "perk": "Muffled Movement"
+    },
+    {
+     "skill": "One-handed",
+     "perk": "Armsman"
+    },
+    {
+     "skill": "Sneak",
+     "perk": "Deadly Aim"
+    },
+    {
+     "skill": "Sneak",
+     "perk": "Assassin's Blade"
+    },
+    {
+     "skill": "Illusion",
+     "perk": "Novice Illusion"
+    },
+    {
+     "skill": "Illusion",
+     "perk": "Animage"
+    },
+    {
+     "skill": "Illusion",
+     "perk": "Kindred Mage"
+    },
+    {
+     "skill": "Illusion",
+     "perk": "Quiet Casting"
+    },
+    {
+     "skill": "Light Armor",
+     "perk": "Agile Defender"
+    },
+    {
+     "skill": "Sneak",
+     "perk": "Light Foot"
+    },
+    {
+     "skill": "Sneak",
+     "perk": "Silent Roll"
+    },
+    {
+     "skill": "Alchemy",
+     "perk": "Alchemist"
+    },
+    {
+     "skill": "Alchemy",
+     "perk": "Physician"
+    },
+    {
+     "skill": "Alchemy",
+     "perk": "Poisoner"
+    },
+    {
+     "skill": "Sneak",
+     "perk": "Silence"
+    }
+   ],
+   "gear": [
+    {
+     "name": "Blade of Woe",
+     "why": "Dark Brotherhood dagger: absorbs 10 Health per hit.",
+     "src": [
+      "Skyrim:Blade of Woe"
+     ]
+    },
+    {
+     "name": "Mehrunes' Razor",
+     "why": "Daedric dagger from Pieces of the Past: a small chance to kill instantly.",
+     "src": [
+      "Skyrim:Mehrunes' Razor"
+     ]
+    },
+    {
+     "name": "Shrouded Gloves",
+     "why": "Dark Brotherhood gloves: Backstab does double damage, so dagger sneak attacks reach x30 with Assassin's Blade.",
+     "src": [
+      "Skyrim:Shrouded Gloves",
+      "Skyrim:Sneak"
+     ],
+     "says": {
+      "Skyrim:Shrouded Gloves": "these gloves cause backstabs to do twice the normal damage",
+      "Skyrim:Sneak": "sneak attacks with daggers now do a total of fifteen times normal damage"
+     }
+    },
+    {
+     "name": "Ancient Shrouded Armor",
+     "why": "Light armor found in Hag's End: 100% poison resistance.",
+     "src": [
+      "Skyrim:Ancient Shrouded Armor"
+     ]
+    }
+   ],
+   "shouts": [
+    "Aura Whisper",
+    "Throw Voice",
+    "Slow Time"
+   ],
+   "followers": [],
+   "plan": [
+    {
+     "t": "Put your first perks into [[Stealth]] (five ranks).",
+     "src": [
+      "Skyrim:Sneak"
+     ]
+    },
+    {
+     "t": "Take [[Backstab]] at Sneak 30 for x6 one-handed sneak attacks.",
+     "src": [
+      "Skyrim:Sneak"
+     ]
+    },
+    {
+     "t": "Take [[Assassin's Blade]] at Sneak 50: dagger sneak attacks do fifteen times damage.",
+     "src": [
+      "Skyrim:Sneak"
+     ]
+    },
+    {
+     "t": "Join the Dark Brotherhood through [[Innocence Lost]].",
+     "src": [
+      "Skyrim:Innocence Lost"
+     ]
+    },
+    {
+     "t": "Take the [[Blade of Woe]] at the end of [[Death Incarnate]].",
+     "src": [
+      "Skyrim:Blade of Woe"
+     ]
+    },
+    {
+     "t": "Take [[Quiet Casting]] at Illusion 50: every spell you cast, from any school, is silent to others.",
+     "src": [
+      "Skyrim:Illusion"
+     ]
+    },
+    {
+     "t": "Brew poisons at an alchemy lab.",
+     "src": [
+      "Skyrim:Alchemy"
+     ]
+    },
+    {
+     "t": "Apply a poison to your dagger before a hard target.",
+     "src": [
+      "Skyrim:Alchemy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thief-merchant",
+   "video_words": ["thief", "pickpocket", "lockpicking", "merchant"],
+   "name": "Thief and merchant",
+   "pitch": "Pick every lock, lift what you want from pockets, and sell it all back at better prices: Lockpicking, Pickpocket and Speech carry the plan.",
+   "style": "Stealth",
+   "races": [
+    {
+     "name": "Khajiit",
+     "why": "+10 Sneak, +5 Lockpicking, Pickpocket, One-handed, Archery and Alchemy; Night Eye power."
+    },
+    {
+     "name": "Wood Elf",
+     "why": "+5 Lockpicking, Pickpocket, Sneak, Light Armor and Alchemy; +10 Archery."
+    }
+   ],
+   "stones": [
+    {
+     "name": "The Thief Stone",
+     "why": "Early: all stealth skills improve 20% faster."
+    },
+    {
+     "name": "The Tower Stone",
+     "why": "Once a day, opens an Expert or lower lock for you."
+    }
+   ],
+   "skills": [
+    "Lockpicking",
+    "Pickpocket",
+    "Speech",
+    "Sneak",
+    "Light Armor"
+   ],
+   "perks": [
+    {
+     "skill": "Pickpocket",
+     "perk": "Light Fingers"
+    },
+    {
+     "skill": "Speech",
+     "perk": "Haggling"
+    },
+    {
+     "skill": "Lockpicking",
+     "perk": "Novice Locks"
+    },
+    {
+     "skill": "Sneak",
+     "perk": "Stealth"
+    },
+    {
+     "skill": "Lockpicking",
+     "perk": "Apprentice Locks"
+    },
+    {
+     "skill": "Pickpocket",
+     "perk": "Night Thief"
+    },
+    {
+     "skill": "Speech",
+     "perk": "Allure"
+    },
+    {
+     "skill": "Sneak",
+     "perk": "Muffled Movement"
+    },
+    {
+     "skill": "Lockpicking",
+     "perk": "Quick Hands"
+    },
+    {
+     "skill": "Pickpocket",
+     "perk": "Cutpurse"
+    },
+    {
+     "skill": "Pickpocket",
+     "perk": "Extra Pockets"
+    },
+    {
+     "skill": "Speech",
+     "perk": "Merchant"
+    },
+    {
+     "skill": "Lockpicking",
+     "perk": "Adept Locks"
+    },
+    {
+     "skill": "Lockpicking",
+     "perk": "Golden Touch"
+    },
+    {
+     "skill": "Speech",
+     "perk": "Investor"
+    },
+    {
+     "skill": "Light Armor",
+     "perk": "Agile Defender"
+    },
+    {
+     "skill": "Speech",
+     "perk": "Fence"
+    }
+   ],
+   "gear": [
+    {
+     "name": "Thieves Guild Gloves",
+     "why": "Given by Tonilia after Taking Care of Business; fortifies Lockpicking by fifteen percent, more once improved.",
+     "src": [
+      "Skyrim:Thieves Guild Gloves"
+     ]
+    },
+    {
+     "name": "Thieves Guild Boots",
+     "why": "Same set; fortifies Pickpocket by fifteen percent, more once improved.",
+     "src": [
+      "Skyrim:Thieves Guild Boots"
+     ]
+    },
+    {
+     "name": "Guild Master's Gloves",
+     "why": "Reward for Under New Management: Lockpicking 35% easier.",
+     "src": [
+      "Skyrim:Guild Master's Gloves"
+     ]
+    },
+    {
+     "name": "Guild Master's Hood",
+     "why": "Same reward: prices are 20% better.",
+     "src": [
+      "Skyrim:Guild Master's Hood"
+     ]
+    },
+    {
+     "name": "Masque of Clavicus Vile",
+     "why": "Reward for A Daedra's Best Friend: prices are 20% better.",
+     "src": [
+      "Skyrim:Masque of Clavicus Vile"
+     ]
+    }
+   ],
+   "shouts": [
+    "Throw Voice",
+    "Aura Whisper"
+   ],
+   "followers": [],
+   "plan": [
+    {
+     "t": "Put your first perks into [[Light Fingers]] and [[Haggling]]; both have five ranks.",
+     "src": [
+      "Skyrim:Pickpocket",
+      "Skyrim:Speech"
+     ],
+     "says": {
+      "Skyrim:Pickpocket": "light fingers 1 pickpocketing bonus of 20%",
+      "Skyrim:Speech": "haggling 1 buying and selling prices are 10% better"
+     }
+    },
+    {
+     "t": "Join the Thieves Guild with [[A Chance Arrangement]].",
+     "src": [
+      "Skyrim:A Chance Arrangement"
+     ]
+    },
+    {
+     "t": "Finish [[Taking Care of Business]]: Tonilia then gives you the Thieves Guild armor set.",
+     "src": [
+      "Skyrim:Thieves Guild Gloves"
+     ],
+     "says": {
+      "Skyrim:Thieves Guild Gloves": "tonilia upon successfully skyrim:taking care of business"
+     }
+    },
+    {
+     "t": "Take [[Quick Hands]] at Lockpicking 40 to pick locks without being noticed.",
+     "src": [
+      "Skyrim:Lockpicking"
+     ]
+    },
+    {
+     "t": "Take [[Extra Pockets]] at Pickpocket 50 for 100 more carrying capacity.",
+     "src": [
+      "Skyrim:Pickpocket"
+     ]
+    },
+    {
+     "t": "Take [[Investor]] at Speech 70.",
+     "src": [
+      "Skyrim:Speech"
+     ]
+    },
+    {
+     "t": "Invest 500 gold with each shopkeeper you sell to often, to raise their gold for good.",
+     "src": [
+      "Skyrim:Speech"
+     ],
+     "says": {
+      "Skyrim:Speech": "can invest 500 gold with a shopkeeper to increase his available gold permanently"
+     }
+    },
+    {
+     "t": "Take [[Fence]] at Speech 90 to sell stolen goods to any merchant you have invested in.",
+     "src": [
+      "Skyrim:Speech"
+     ],
+     "says": {
+      "Skyrim:Speech": "can barter stolen goods with any merchant you have invested in"
+     }
+    },
+    {
+     "t": "Finish [[Under New Management]] for the [[Guild Master's Gloves]] and the rest of the Guild Master's set.",
+     "src": [
+      "Skyrim:Guild Master's Gloves"
+     ]
+    },
+    {
+     "t": "Wear the [[Masque of Clavicus Vile]] whenever you trade.",
+     "src": [
+      "Skyrim:Masque of Clavicus Vile"
+     ]
+    }
+   ]
+  }
+ ]
+}

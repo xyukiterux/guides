@@ -256,7 +256,7 @@ footer{margin-top:44px;color:var(--dim);font-size:.85rem;border-top:1px solid va
 </div>
 </div>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Details"><div class="box" tabindex="-1"><button class="x" aria-label="Close">&times;</button><div id="mbody"></div></div></div>
-<script src="data/core.js?v=2026-11-18-790201"></script>
+<script src="data/core.js?v=2026-11-18-790325"></script>
 <script>
 "use strict";
 const D=window.CP;let C=null;const CB=Object.create(null);
@@ -509,7 +509,7 @@ window.addEventListener('hashchange',()=>{closeModal();render();});
 render();
 buildIndex();
 /* cards load after the first screen */
-(function(){const s=document.createElement('script');s.src='data/cards.js?v=2026-11-18-790201';s.onload=()=>{C=window.CPC;C.forEach(c=>CB[c.id]=c);buildIndex();render(false);if(pendingCard){const p=pendingCard;pendingCard=null;openCard(p);}};s.onerror=()=>{main.insertAdjacentHTML('afterbegin','<p class="note r">The card data (data/cards.js) did not load. Check that the data folder is next to index.html.</p>');};document.body.appendChild(s);})();
+(function(){const s=document.createElement('script');s.src='data/cards.js?v=2026-11-18-790325';s.onload=()=>{C=window.CPC;C.forEach(c=>CB[c.id]=c);buildIndex();render(false);if(pendingCard){const p=pendingCard;pendingCard=null;openCard(p);}};s.onerror=()=>{main.insertAdjacentHTML('afterbegin','<p class="note r">The card data (data/cards.js) did not load. Check that the data folder is next to index.html.</p>');};document.body.appendChild(s);})();
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
 </body>

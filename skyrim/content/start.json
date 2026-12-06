@@ -1,0 +1,195 @@
+{
+ "note": "Start here / come back after a break. Same rules as howto.json: every step cites its UESP page; names in [[ ]] must be cards.",
+ "parts": [
+  {
+   "id": "new",
+   "title": "How to play your first ten hours",
+   "intro": "The main quest opens the game up: it gives you shouts, a follower and a house. Do these in order, then branch out.",
+   "steps": [
+    {
+     "t": "Escape Helgen in [[Unbound]] with either Ralof or Hadvar.",
+     "src": [
+      "Skyrim:Unbound"
+     ]
+    },
+    {
+     "t": "Loot containers and bodies in Helgen Keep for basic weapons, armor and equipment.",
+     "src": [
+      "Skyrim:Unbound"
+     ]
+    },
+    {
+     "t": "Follow your companion to Riverwood ([[Before the Storm]]).",
+     "src": [
+      "Skyrim:Before the Storm"
+     ]
+    },
+    {
+     "t": "Pick one of the three Guardian Stones on the road near Lake Ilinalta.",
+     "src": [
+      "Skyrim:Standing Stone"
+     ]
+    },
+    {
+     "t": "Walk north from Riverwood to Whiterun ([[Before the Storm]]).",
+     "src": [
+      "Skyrim:Before the Storm"
+     ]
+    },
+    {
+     "t": "Speak with Jarl Balgruuf the Greater in Dragonsreach about the dragon attack on Helgen.",
+     "src": [
+      "Skyrim:Before the Storm"
+     ]
+    },
+    {
+     "t": "Fetch the Dragonstone from Bleak Falls Barrow for Farengar Secret-Fire ([[Bleak Falls Barrow]]).",
+     "src": [
+      "Skyrim:Bleak Falls Barrow (quest)"
+     ]
+    },
+    {
+     "t": "Learn the first word of [[Unrelenting Force]] from the word wall inside Bleak Falls Barrow.",
+     "src": [
+      "Skyrim:Dragon Shouts"
+     ]
+    },
+    {
+     "t": "Kill the dragon Mirmulnir at the Western Watchtower ([[Dragon Rising]]).",
+     "src": [
+      "Skyrim:Dragon Rising"
+     ]
+    },
+    {
+     "t": "Return to Jarl Balgruuf in Dragonsreach: he makes you Thane of Whiterun and gives you [[Lydia]] as your housecarl.",
+     "src": [
+      "Skyrim:Dragon Rising"
+     ],
+     "says": {
+      "Skyrim:Dragon Rising": "the jarl will appoint you thane of whiterun, which entitles you to a personal housecarl, lydia"
+     }
+    },
+    {
+     "t": "Buy [[Breezehome]] for 5,000 gold when you can afford it, so you have a safe place to store loot.",
+     "src": [
+      "Skyrim:Breezehome"
+     ],
+     "says": {
+      "Skyrim:Breezehome": "all other containers are safe and non-respawning"
+     }
+    },
+    {
+     "t": "Climb the 7,000 Steps from Ivarstead to High Hrothgar.",
+     "src": [
+      "Skyrim:The Way of the Voice"
+     ]
+    },
+    {
+     "t": "Speak to the Greybeards ([[The Way of the Voice]]).",
+     "src": [
+      "Skyrim:The Way of the Voice"
+     ]
+    },
+    {
+     "t": "Join one guild that fits your plan: the Companions at Jorrvaskr in Whiterun ([[Take Up Arms]]), the College of Winterhold ([[First Lessons]]) or the Thieves Guild in Riften ([[A Chance Arrangement]]).",
+     "src": [
+      "Skyrim:Take Up Arms",
+      "Skyrim:First Lessons",
+      "Skyrim:A Chance Arrangement"
+     ],
+     "says": {
+      "Skyrim:Take Up Arms": "point you towards kodlak whitemane in jorrvaskr",
+      "Skyrim:First Lessons": "approach the bridge to college of winterhold",
+      "Skyrim:A Chance Arrangement": "a chance to join the thieves guild"
+     }
+    },
+    {
+     "t": "From level 10, talk to Durak, the Orc who comes to recruit you, to start the Dawnguard add-on; a city guard's rumor about the Dawnguard can start it first.",
+     "src": [
+      "Skyrim:Dawnguard (quest)"
+     ],
+     "says": {
+      "Skyrim:Dawnguard (quest)": "if your level is 10 or above an orc named durak will find and approach you with a proposal to join the dawnguard"
+     }
+    }
+   ]
+  },
+  {
+   "id": "back",
+   "title": "How to pick up a save after a long break",
+   "intro": "Check what changed in the game, then re-learn your character before you leave town.",
+   "steps": [
+    {
+     "t": "Check your version: Special Edition includes Dawnguard, Hearthfire and Dragonborn, and four free Creations; Anniversary Edition includes all 74 Creations.",
+     "src": [
+      "Skyrim:Special Edition",
+      "Skyrim:Creation Club"
+     ],
+     "says": {
+      "Skyrim:Special Edition": "special edition includes all three official add-ons, dawnguard, hearthfire, and dragonborn",
+      "Skyrim:Creation Club": "all 74 creations are included in the anniversary edition. special edition and switch users also receive free access to four creations"
+     }
+    },
+    {
+     "t": "Read the newest patch notes (listed on the Sources & method page) to see what changed since you last played.",
+     "src": [
+      "Skyrim:Special Edition Patch"
+     ]
+    },
+    {
+     "t": "Compare your perks in the Skills menu with your plan on the Builds page.",
+     "src": [
+      "Skyrim:Skills"
+     ]
+    },
+    {
+     "t": "Spend any banked perk points; unused points are kept until you spend them.",
+     "src": [
+      "Skyrim:Leveling"
+     ]
+    },
+    {
+     "t": "If a skill is at 100 and its perks no longer fit your plan, open that skill in the Skills menu.",
+     "src": [
+      "Skyrim:Skills"
+     ]
+    },
+    {
+     "t": "Choose Legendary: the skill goes back to 15 and you get its perk points back.",
+     "src": [
+      "Skyrim:Skills"
+     ],
+     "says": {
+      "Skyrim:Skills": "allows a skill at level 100 to be made legendary, which will reset the skill to level 15 and refund all perk points"
+     }
+    },
+    {
+     "t": "Use your training sessions for this level before you level up again: up to five, and unused ones are lost.",
+     "src": [
+      "Skyrim:Trainers"
+     ]
+    },
+    {
+     "t": "Turn on Survival Mode only if you want cold, hunger and fatigue: it is a Creation you can switch on or off in the Settings menu.",
+     "src": [
+      "Skyrim:Creation Club"
+     ],
+     "says": {
+      "Skyrim:Creation Club": "creation can be turned on or off in settings menu"
+     }
+    },
+    {
+     "t": "Check the Missables page before you finish a questline that ends in a choice.",
+     "src": [
+      "Skyrim:Daedric Quests",
+      "Skyrim:Civil War"
+     ],
+     "says": {
+      "Skyrim:Daedric Quests": "must also choose the quest endings that give you daedric artifacts",
+      "Skyrim:Civil War": "either choice allows you to start a series of quests"
+     }
+    }
+   ]
+  }
+ ]
+}

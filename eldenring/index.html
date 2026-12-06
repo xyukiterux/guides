@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noai, noimageai, noarchive"><meta name="googlebot" content="noarchive"><meta name="last-updated" content="2026-12-06">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elden Ring Guide: Lands Between and Shadow of the Erdtree</title>
+<meta name="description" content="Elden Ring guide for patch 1.17.2: boss order and strategies, NPC questlines, builds, every weapon, talisman, spell and spirit ash with where to find it, Scadutree Fragments, endings, and videos.">
+<meta name="theme-color" content="#0b0a08">
+<meta property="og:title" content="Elden Ring Guide">
+<meta property="og:description" content="Boss order and strategies, questlines with missable steps, builds, every item card with where to find it, Scadutree Fragments and endings. Works offline.">
+<meta property="og:image" content="card.jpg">
+<script>if(location.protocol!=='file:'){const l=document.createElement('link');l.rel='manifest';l.href='manifest.webmanifest';document.head.appendChild(l);}  // from disk the browser blocks the manifest (CORS) and logs an error</script>
+<link rel="icon" href="icon-192.png">
+<style>
+@font-face{font-family:"Cinzel";src:url("assets/fonts/Cinzel.ttf") format("truetype");font-weight:400 900;font-display:swap}
+:root{
+  --bg:#0b0a08;--ink:#100e0b;--panel:#16130f;--panel2:#1e1a14;--well:#0d0c09;
+  --line:rgba(216,178,90,.13);--line2:rgba(216,178,90,.26);
+  --paper:#ebe3cf;--muted:#ada38c;--dim:#857c69;
+  --gold:#d8b25a;--gold2:#f1d48a;--goldd:#9c7a32;--ember:#d9774b;--blood:#c2544a;--frost:#8fb8d6;--rot:#c98a4e;--holy:#f0e3a6;--shadow:#9f8fc4;
+  --head:"Cinzel","Trajan Pro","Optima","Palatino Linotype","Book Antiqua",Georgia,serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --lore:Georgia,"Palatino Linotype","Book Antiqua",serif;
+  --r:6px;
+}
+*{box-sizing:border-box}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;color:var(--paper);font:17px/1.6 var(--body);
+  background:
+    radial-gradient(1200px 520px at 70% -180px,rgba(216,178,90,.16),transparent 70%),
+    radial-gradient(900px 700px at 0% 120%,rgba(110,90,50,.12),transparent 70%),var(--bg);background-attachment:fixed}
+a{color:var(--gold2)}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4{font-family:var(--head);font-weight:600;letter-spacing:.04em;margin:0 0 .45em;line-height:1.25;color:#f4ead2}
+h2{font-size:1.65rem;text-shadow:0 0 18px rgba(216,178,90,.18)}
+h3{font-size:1.15rem}
+h4{font-size:1rem}
+p{margin:.4em 0}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:10px;z-index:99;background:var(--gold);color:#1a1408;padding:6px 12px}
+.shell{display:grid;grid-template-columns:286px minmax(0,1fr);min-height:100vh}
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:20px 16px 40px;border-right:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(22,19,15,.96),rgba(11,10,8,.96))}
+.brand{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--paper)}
+.brand svg{flex:none}
+.brand b{display:block;font:600 1.18rem/1.15 var(--head);letter-spacing:.12em;color:#f6e7bf}
+.brand small{display:block;color:var(--gold);letter-spacing:.2em;font-size:.68rem;text-transform:uppercase}
+#checked{font-size:.8rem;color:var(--muted);margin:12px 2px 14px;line-height:1.5}
+#checked a{color:var(--gold)}
+.search{position:relative}
+.search input{width:100%;padding:11px 12px 11px 36px;border-radius:var(--r);border:1px solid var(--line2);background:rgba(5,4,3,.7);color:var(--paper);font:inherit;font-size:16px;outline:none}
+.search input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(216,178,90,.16)}
+.search svg{position:absolute;left:12px;top:14px;opacity:.65}
+.results{position:absolute;left:0;right:0;top:50px;background:#18150f;border:1px solid var(--line2);border-radius:var(--r);max-height:64vh;overflow:auto;z-index:40;display:none;box-shadow:0 18px 40px rgba(0,0,0,.6)}
+.results.on{display:block}
+.results div{padding:8px 12px;cursor:pointer;font-size:.92rem;display:flex;align-items:center;gap:9px}
+.results div img{width:28px;height:28px;object-fit:contain;flex:none}
+.results div i{margin-left:auto;font-style:normal;color:var(--dim);font-size:.76rem;white-space:nowrap}
+.results div:hover,.results div.sel{background:rgba(216,178,90,.1)}
+.results .none{color:var(--muted);cursor:default}
+nav{margin-top:14px;display:flex;flex-direction:column;gap:1px}
+nav .grp{font:600 .7rem var(--head);letter-spacing:.22em;color:var(--gold);margin:16px 8px 4px;text-transform:uppercase;opacity:.85}
+nav a{display:flex;gap:10px;align-items:center;padding:7px 10px;border-radius:4px;color:var(--paper);text-decoration:none;font-size:.95rem}
+nav a:hover{background:rgba(216,178,90,.07)}
+nav a.on{background:linear-gradient(90deg,rgba(216,178,90,.2),rgba(216,178,90,.03));box-shadow:inset 3px 0 0 var(--gold)}
+nav a .n{margin-left:auto;font-size:.75rem;color:var(--dim)}
+main{min-width:0;padding:26px clamp(16px,2.6vw,44px) 90px}
+.topbar{display:none}
+/* engraved panels */
+.card{background:linear-gradient(180deg,rgba(255,240,200,.035),rgba(255,240,200,.01)),var(--panel);border:1px solid var(--line2);border-radius:var(--r);padding:16px 18px;min-width:0;position:relative}
+.card::before{content:"";position:absolute;inset:4px;border:1px solid rgba(216,178,90,.07);border-radius:3px;pointer-events:none}
+.hero{position:relative;overflow:hidden;border-radius:var(--r);padding:clamp(22px,4vw,48px);margin-bottom:22px;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid var(--line2);isolation:isolate}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;z-index:-2;filter:saturate(.9)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(11,10,8,.97) 6%,rgba(11,10,8,.6) 55%,rgba(11,10,8,.2)),linear-gradient(90deg,rgba(11,10,8,.85),transparent 75%)}
+.hero .k{color:var(--gold);font:600 .78rem var(--head);letter-spacing:.3em;text-transform:uppercase}
+.hero h1{font-size:clamp(2.1rem,5.5vw,4rem);margin:.15em 0 .2em;font-weight:500;letter-spacing:.1em;color:#f8ecc8;text-shadow:0 2px 0 rgba(0,0,0,.6),0 0 30px rgba(216,178,90,.45)}
+.hero p{max-width:820px;color:#e2d7bc;font-size:1.05rem;margin:0}
+.rule{display:flex;align-items:center;gap:12px;margin:34px 0 14px}
+.rule h2{margin:0}
+.rule::before,.rule::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--goldd),transparent)}
+.rule::before{max-width:40px}
+.sec{margin:30px 0 12px}
+.sec h2{display:flex;align-items:center;gap:14px}
+.sec h2::after{content:"";flex:1;height:1px;min-width:24px;background:linear-gradient(90deg,var(--goldd),transparent)}
+.sec>p{margin:.25em 0 0;color:var(--muted)}
+.lede{font-size:1.06rem;color:#e7dcc1;max-width:980px}
+.muted{color:var(--muted)}.small{font-size:.9rem} /* meta lines only (dates, channels, counts); content text stays at body size */
+blockquote.wq{margin:.5em 0;padding:6px 12px;border-left:2px solid var(--goldd);color:#e2d7bc}blockquote.wq .lbl{color:var(--muted);font-style:italic}.tiny{font-size:.8rem}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr))}
+.grid.tiles{grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:2px 9px;border-radius:3px;font-size:.78rem;border:1px solid var(--line2);background:rgba(5,4,3,.5);color:#e2d7bc;white-space:nowrap}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.pill.dlc{color:var(--shadow);border-color:rgba(159,143,196,.5)}
+.pill.tp{color:#9fd0b0;border-color:rgba(159,208,176,.45)}
+.pill.main{background:var(--gold);color:#1a1408;border-color:var(--gold);font-weight:700}
+.pill.skippable{color:#d9cfb5;border-style:dashed}
+.pill.miss{color:#ffb4a8;border-color:rgba(194,84,74,.7);background:rgba(194,84,74,.14)}
+.note{border-left:3px solid var(--gold);background:rgba(216,178,90,.07);padding:10px 14px;border-radius:0 4px 4px 0;color:#e2d7bc;margin:12px 0}
+.note.warn{border-left-color:var(--blood);background:rgba(194,84,74,.09)}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:4px;border:1px solid var(--line2);background:rgba(216,178,90,.06);cursor:pointer;font-size:.92rem;color:var(--paper);text-decoration:none}
+.btn:hover{border-color:var(--gold);background:rgba(216,178,90,.13)}
+.btn.gold{background:var(--gold);color:#1a1408;border-color:var(--gold);font-weight:700}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+.tabs button,.tabs a{padding:7px 14px;border-radius:3px;border:1px solid var(--line2);background:rgba(22,19,15,.8);cursor:pointer;font-size:.92rem;text-decoration:none;color:var(--paper)}
+.tabs .on{background:var(--gold);color:#1a1408;border-color:var(--gold);font-weight:700}
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0 14px}
+.filters input,.filters select{background:rgba(5,4,3,.7);color:var(--paper);border:1px solid var(--line2);border-radius:4px;padding:8px 11px;font:inherit;font-size:16px;min-width:0}
+.filters input{flex:1 1 220px;max-width:420px}
+.filters label{display:inline-flex;gap:6px;align-items:center;font-size:.92rem;color:var(--muted);cursor:pointer}
+.tablewrap{overflow-x:auto;border:1px solid var(--line2);border-radius:var(--r);background:rgba(13,12,9,.75)}
+.tablewrap.scrolls:not(.end){-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),rgba(0,0,0,.25));mask-image:linear-gradient(90deg,#000 calc(100% - 56px),rgba(0,0,0,.25))}
+.scrollhint{display:none;margin:4px 0;color:var(--gold);font-size:.85rem}.scrollhint.on{display:block}
+.vtopic{margin-top:18px}
+table{width:100%;border-collapse:collapse;font-size:.94rem}
+th,td{padding:8px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#1a1712;font:600 .74rem var(--head);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);white-space:nowrap;position:sticky;top:0}
+tr:hover td{background:rgba(216,178,90,.03)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+/* item tiles */
+.igrid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.tile{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 8px 10px;cursor:pointer;text-align:center;font-size:.88rem;line-height:1.25;border:1px solid var(--line);border-radius:var(--r);background:radial-gradient(circle at 50% 30%,rgba(216,178,90,.08),transparent 70%),var(--panel);transition:border-color .15s,box-shadow .15s;position:relative;color:var(--paper)}
+.tile:hover,.tile:focus-visible{border-color:var(--gold);box-shadow:0 0 18px rgba(216,178,90,.18)}
+.tile img{width:84px;height:84px;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(0,0,0,.7))}
+.tile .t{color:var(--muted);font-size:.76rem}
+.tile .d{position:absolute;top:6px;right:7px;font-size:.66rem;color:var(--shadow);letter-spacing:.06em}
+.more{margin:14px 0;text-align:center}
+/* lists of bosses / npcs */
+.row{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:14px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);cursor:pointer;text-decoration:none;color:var(--paper)}
+.row:hover{border-color:var(--gold)}
+.homeq{display:none;margin:0 0 14px}.homeq input{width:100%;box-sizing:border-box;font:inherit;padding:11px 14px;border-radius:4px;border:1px solid var(--line2);background:var(--well);color:var(--paper)}
+.steps input.qt{width:18px;height:18px;vertical-align:-3px;margin:0 4px 0 0;accent-color:var(--gold)}
+.steps li.done{opacity:.55}
+.steps li.done{text-decoration:line-through}
+.row img{width:72px;height:72px;object-fit:cover;border-radius:4px;background:var(--well)}
+.row>div>b:first-child{font-family:var(--head);font-weight:600;letter-spacing:.03em;display:block}
+.row .m{font-size:.84rem;color:var(--muted)}
+.row .o{font:600 1.3rem var(--head);color:var(--goldd);min-width:2.2ch;text-align:right}
+.rows{display:flex;flex-direction:column;gap:8px}
+/* steps */
+.steps{counter-reset:s;list-style:none;padding:0;margin:10px 0;display:flex;flex-direction:column;gap:7px}
+.steps li{position:relative;padding:10px 14px 10px 54px;background:rgba(255,240,200,.025);border:1px solid var(--line);border-radius:4px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:12px;top:9px;width:28px;height:28px;border-radius:50%;border:1px solid var(--gold);color:var(--gold2);display:grid;place-items:center;font:600 .9rem var(--head)}
+.steps li.miss{border-color:rgba(194,84,74,.55);background:rgba(194,84,74,.07)}
+.steps li.miss::before{border-color:var(--blood);color:#ffb4a8}
+.tips{list-style:none;padding:0;margin:8px 0;display:flex;flex-direction:column;gap:6px}
+.tips li{padding:8px 12px 8px 30px;position:relative;border-bottom:1px solid var(--line)}
+.tips li::before{content:"";position:absolute;left:10px;top:17px;width:7px;height:7px;transform:rotate(45deg);background:var(--gold)}
+.src{font-size:.86rem;color:var(--muted);margin-left:4px}
+.src a{color:var(--muted)}
+details.acc{border:1px solid var(--line2);border-radius:var(--r);background:var(--panel);margin:8px 0}
+details.acc>summary{cursor:pointer;padding:12px 16px;list-style:none;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+details.acc>summary::-webkit-details-marker{display:none}
+details.acc>summary::before{content:"+";font:600 1.1rem var(--head);color:var(--gold);width:1ch}
+details.acc[open]>summary::before{content:"\2212"}
+details.acc>summary h3{margin:0;font-size:1.06rem}
+details.acc>summary .s{color:var(--muted);font-size:.9rem}
+details.acc>.in{padding:0 16px 14px}
+a.lk,.lk{color:var(--gold2);cursor:pointer;text-decoration:underline;text-decoration-color:rgba(216,178,90,.45);text-underline-offset:2px}
+.lk:hover{color:#fff1c4}
+.pl{color:#efe3c4}
+.quote{font-family:var(--lore);font-style:italic;color:#cfc4a8;border-left:2px solid var(--goldd);padding:4px 0 4px 14px;margin:10px 0;font-size:.98rem}
+.kv{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;font-size:.94rem;margin:8px 0}
+.kv dt{color:var(--muted)}.kv dd{margin:0}.kv .mnote{display:block;color:var(--muted);font-size:.86rem;margin-top:2px}
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:6px;margin:8px 0}
+.stats div{border:1px solid var(--line);border-radius:4px;padding:6px 8px;text-align:center;background:rgba(5,4,3,.4)}
+.stats b{display:block;font:600 1.15rem var(--head);color:var(--gold2)}
+.stats .wide{grid-column:span 2}.stats span{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.head{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:22px;align-items:start}
+.head img.big{width:100%;border-radius:var(--r);border:1px solid var(--line2);background:var(--well)}
+.tierrow{display:grid;grid-template-columns:64px minmax(0,1fr);border:1px solid var(--line2);border-radius:var(--r);overflow:hidden;margin-bottom:10px;background:var(--panel)}
+.tierrow .lab{display:flex;align-items:center;justify-content:center;font:600 2rem var(--head);color:#1a1408}
+.tierrow .lab.sm{font:600 .95rem var(--body,system-ui);text-align:center;letter-spacing:0}
+.tS .lab{background:linear-gradient(180deg,#f1d48a,#c99a3c)}.tA .lab{background:linear-gradient(180deg,#d8c39a,#9e8656)}.tU .lab{background:#5c5546;color:#e9dfc6;font-size:1.1rem}
+.tierrow .its{display:flex;flex-wrap:wrap;gap:8px;padding:10px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:5px 10px 5px 5px;border-radius:4px;background:rgba(5,4,3,.55);border:1px solid var(--line);cursor:pointer;font-size:.92rem;color:var(--paper)}
+.chip:hover{border-color:var(--gold)}
+.chip img{width:40px;height:40px;object-fit:contain}
+.chip i{font-style:normal;font-size:.76rem;color:var(--muted)}
+.vid{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;padding:12px}
+.vid .play{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--gold);background:radial-gradient(circle,rgba(216,178,90,.25),rgba(216,178,90,.05));cursor:pointer}
+.vid b{display:block;font-size:.95rem;line-height:1.3}
+.vframe{position:relative;aspect-ratio:16/9;margin-top:10px;grid-column:1/-1}
+.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:4px}
+.modal{position:fixed;inset:0;background:rgba(4,3,2,.78);display:none;align-items:center;justify-content:center;z-index:60;padding:14px}
+.modal.on{display:flex}
+.modal .box{background:linear-gradient(180deg,#1f1b14,#13110d);border:1px solid var(--line2);border-radius:var(--r);max-width:820px;width:100%;max-height:92vh;overflow:auto;padding:22px;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.7)}
+.modal .x{position:absolute;right:10px;top:6px;background:none;border:0;font-size:1.9rem;cursor:pointer;color:var(--muted);line-height:1;padding:6px}
+.ic{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:start;padding-right:28px}
+.ic img{width:120px;height:120px;object-fit:contain;border:1px solid var(--line2);border-radius:var(--r);background:radial-gradient(circle,rgba(216,178,90,.12),transparent 70%),var(--well);padding:6px}
+.isec{border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.isec h4{font:600 .78rem var(--head);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+.isec ul{margin:4px 0;padding-left:20px}
+.isec ul.pieces{list-style:none;padding-left:0}.isec ul.pieces li{min-height:60px;margin:0 0 10px;overflow:hidden}
+.pimg{float:left;width:56px;height:56px;object-fit:contain;margin:0 12px 4px 0;background:#15130f;border:1px solid var(--line);border-radius:4px}
+.srcbox{margin-top:8px;font-size:.86rem}
+.srcbox summary{cursor:pointer;color:var(--gold);display:inline-block}
+footer{margin-top:44px;color:var(--dim);font-size:.82rem;border-top:1px solid var(--line);padding-top:14px}
+@media (max-width:980px){
+  .shell{grid-template-columns:1fr}
+  aside{position:fixed;inset:0 auto 0 0;width:min(320px,88vw);z-index:50;transform:translateX(-102%);transition:transform .2s;visibility:hidden;
+    background:linear-gradient(180deg,#16130f,#0b0a08)}  /* opaque: page text must not show through the phone menu */
+  aside.open{transform:none;visibility:visible;box-shadow:20px 0 50px rgba(0,0,0,.6)}
+  #route-base,#route-dlc{scroll-margin-top:64px}
+  .topbar{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:30;padding:10px 14px;background:rgba(11,10,8,.95);border-bottom:1px solid var(--line)}
+  .topbar button{background:rgba(22,19,15,.9);border:1px solid var(--line2);border-radius:4px;padding:7px 12px;cursor:pointer}
+  .topbar b{font:600 1rem var(--head);letter-spacing:.1em;color:#f6e7bf}
+  main{padding:16px 14px 80px}
+  .head{grid-template-columns:1fr}.head img.big{max-width:300px}
+  .igrid{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+  .tile img{width:64px;height:64px}
+  .row{grid-template-columns:56px minmax(0,1fr)}.row img{width:56px;height:56px}.row .o{display:none}
+  .ic{grid-template-columns:1fr}.ic img{width:96px;height:96px}
+  table{font-size:.86rem}
+  .tierrow{grid-template-columns:44px minmax(0,1fr)}.tierrow .lab{font-size:1.4rem}
+  .steps li{padding-left:48px}
+  .homeq{display:block}
+  .tabs a,.tabs button{white-space:normal}  /* tabs wrap onto more rows on a phone: every tab stays on screen */
+}
+@media (max-width:600px){
+  .sec h2::after{display:none} /* a wrapped heading leaves the rule as a stray dash */
+  details.acc>summary{display:grid;grid-template-columns:1ch minmax(0,1fr);column-gap:10px;align-items:baseline}
+  details.acc>summary>*{grid-column:2}details.acc>summary::before{grid-column:1;grid-row:1}
+}
+#lg>.empty{grid-column:1/-1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><button id="menuBtn" aria-label="Open sections" aria-controls="side" aria-expanded="false">Sections</button><b>Elden Ring Guide</b></div>
+<div class="shell">
+<aside id="side">
+  <a class="brand" href="#home" aria-label="Elden Ring Guide home">
+    <svg width="40" height="48" viewBox="0 0 40 48" aria-hidden="true"><g fill="none" stroke="#d8b25a" stroke-width="1.6"><path d="M20 2v44"/><circle cx="20" cy="17" r="8"/><circle cx="20" cy="27" r="8"/><circle cx="20" cy="22" r="13"/></g></svg>
+    <span><b>Elden Ring</b><small>Guide to the Lands Between</small></span>
+  </a>
+  <div id="checked"></div>
+  <div class="search" role="search">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Search bosses, items, NPCs…" autocomplete="off" aria-label="Search the guide" aria-controls="res">
+    <div class="results" id="res" role="listbox"></div>
+  </div>
+  <nav id="nav" aria-label="Sections"></nav>
+</aside>
+<main id="main" tabindex="-1"><p class="muted">Loading the guide…</p></main>
+</div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Card"><div class="box"><button class="x" aria-label="Close">×</button><div id="mbody"></div></div></div>
+<noscript><p style="padding:20px">This guide needs JavaScript.</p></noscript>
+<script src="data/er-core.js?v=2026-11-20-3889776"></script>
+<script>
+(function(){
+'use strict';
+const D=window.ER||{meta:{},index:[],bosses:[],npcs:[],classes:[],howto:[],border:[],quests:[],endings:[],builds:[],tiers:{rows:[],sources:[]},videos:{},route:[],route_dlc:[],softcaps:[],scadu:{levels:[],spots:[]},revered:{levels:[],spots:[]},smithing:[],sources:[],counts:{}};
+const $=s=>document.querySelector(s), main=$('#main');
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const M=D.meta||{};
+const dict=pairs=>Object.assign(Object.create(null),Object.fromEntries(pairs)); // no prototype: URL text cannot reach 'constructor'
+const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
+const BOSS=dict(D.bosses.map(b=>[b.k,b])), NPC=dict(D.npcs.map(n=>[n.k,n])), CLS=dict(D.classes.map(c=>[c.k,c]));
+const IDX=dict(D.index.map(r=>[r[0],r]));
+let ITEMS=null; const ITEM=Object.create(null);
+const KIND={weapon:['Weapons','Weapon'],shield:['Shields','Shield'],talisman:['Talismans','Talisman'],aow:['Ashes of War','Ash of War'],spirit:['Spirit Ashes','Spirit Ash'],
+  sorcery:['Sorceries','Sorcery'],incantation:['Incantations','Incantation'],consumable:['Consumables & crafted items','Consumable'],craftmat:['Crafting materials','Crafting material'],
+  cookbook:['Cookbooks','Cookbook'],upgrade:['Upgrade materials','Upgrade material'],bell:['Bell Bearings','Bell Bearing'],key:['Key items','Key item'],tear:['Crystal Tears','Crystal Tear'],greatrune:['Great Runes','Great Rune'],armor:['Armor','Armor'],boss:['Bosses','Boss'],npc:['NPCs','NPC'],class:['Classes','Class']};
+const IMGERR="this.onerror=null;this.src='icon-192.png'";
+const HEROERR="this.style.display='none'";
+const img=(src,cls='',alt='')=>`<img class="${cls}" src="${esc(src)}" alt="${esc(alt)}" loading="lazy" onerror="${IMGERR}">`;
+const dlcPill=c=>c.dlc==='SotE'?'<span class="pill dlc">Shadow of the Erdtree</span>':c.dlc?`<span class="pill tp">${esc(c.dlc)}</span>`:'';
+const srcs=a=>(a&&a.length)?`<span class="src">(${a.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join(', ')})</span>`:'';
+const checked=()=>`Game version <b>${esc(M.version)}</b> (regulation ${esc(M.regulation)}${(M.regulation_src||[])[0]?`, per <a href="${esc(M.regulation_src[0].url)}" target="_blank" rel="noopener">${esc(M.regulation_src[0].name.split(',')[0])}</a>`:''}). Last checked against <a href="${esc(M.wiki)}" target="_blank" rel="noopener">the Elden Ring Wiki</a> on ${esc(M.pulled_oldest||M.pulled)}${M.pulled_oldest&&M.pulled_oldest!==M.pulled?` (some pages re-pulled on ${esc(M.pulled)})`:''} and <a href="${esc((M.version_src||[{}])[0].url)}" target="_blank" rel="noopener">Bandai Namco's ${esc(M.version)} patch page</a>.`;
+$('#checked').innerHTML=checked();
+
+function loadItems(){
+  if(ITEMS) return Promise.resolve(ITEMS);
+  if(window.ERI){ITEMS=window.ERI.items;ITEMS.forEach(i=>ITEM[i.k]=i);return Promise.resolve(ITEMS);}
+  return new Promise((ok,bad)=>{const s=document.createElement('script');s.src='data/er-items.js?v=2026-11-20-3889776';
+    s.onload=()=>{ITEMS=(window.ERI||{items:[]}).items;ITEMS.forEach(i=>ITEM[i.k]=i);ok(ITEMS);};s.onerror=()=>bad(new Error('items file missing'));document.head.appendChild(s);});
+}
+const card=k=>own(ITEM,k)?ITEM[k]:own(BOSS,k)?BOSS[k]:own(NPC,k)?NPC[k]:own(CLS,k)?CLS[k]:null;
+
+// ---------------------------------------------------------------- navigation
+// with fewer than 2 counted recent lists there is no tier list, only one site's picks: the name says so
+const TIERNAME=D.tiers.counted?'Weapon tier list':D.tiers.sources.length?'Weapon picks (no recent consensus)':'Weapon tier list (no recent source)';
+const NAV=[
+ ['Start',[['home','Home'],['start','Start here / back after a break'],['classes','Classes and stat soft caps']]],
+ ['Play well',[['howto','How to play well'],['route','Region progression route'],['bosses','Boss order and strategy'],['quests','NPC questlines'],['endings','Endings']]],
+ ['Get stronger',[['builds','Builds by archetype'],['tiers',TIERNAME],['upgrades','Upgrades and bell bearings'],['crafting','Crafting'],['dlc','Scadutree and DLC']]],
+ ['All cards',[['ref/weapon','Weapons'],['ref/shield','Shields'],['ref/talisman','Talismans'],['ref/aow','Ashes of War'],['ref/spirit','Spirit Ashes'],['ref/sorcery','Sorceries'],['ref/incantation','Incantations'],
+   ['ref/consumable','Consumables'],['ref/upgrade','Upgrade materials'],['ref/bell','Bell Bearings'],['ref/key','Key items'],['ref/tear','Crystal Tears'],['ref/greatrune','Great Runes'],['ref/cookbook','Cookbooks'],['ref/craftmat','Crafting materials'],['ref/armor','Armor'],['allbosses','All bosses'],['npcs','All NPCs']]],
+ ['More',[['videos','Videos'],['sources','Sources and method']]],
+];
+const cnt=k=>{const m=k.match(/^ref\/(\w+)/);if(m)return D.counts[m[1]];if(k==='allbosses')return D.counts.boss;if(k==='npcs')return D.counts.npc;if(k==='bosses')return D.border.length;if(k==='quests')return D.quests.length;return '';};
+$('#nav').innerHTML=NAV.map(([g,l])=>`<div class="grp">${esc(g)}</div>`+l.map(([k,t])=>`<a href="#${k}" data-r="${k}">${esc(t)}<span class="n">${cnt(k)||''}</span></a>`).join('')).join('');
+const side=$('#side'), menuBtn=$('#menuBtn');
+menuBtn.onclick=()=>{const o=side.classList.toggle('open');menuBtn.setAttribute('aria-expanded',o);};
+$('#nav').addEventListener('click',()=>{side.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');});
+
+// ---------------------------------------------------------------- shared renderers
+const lines=(arr,cls='steps',tick)=>`<ol class="${cls}">${(arr||[]).map((s,i)=>`<li class="${s.miss?'miss':''}">${tick?`<input type="checkbox" class="qt" data-qt="${esc(tick)}:${i}" aria-label="Step ${i+1} done"> `:''}${s.miss?'<span class="pill miss">Missable</span> ':''}${s.h} ${srcs(s.src)}</li>`).join('')}</ol>`;
+const tipsList=arr=>`<ul class="tips">${(arr||[]).map(s=>`<li>${s.h} ${srcs(s.src)}</li>`).join('')}</ul>`;
+function vids(topicIds){
+  const out=[];
+  const none=[];
+  topicIds.forEach(t=>{const T=D.videos[t];if(T&&T.videos&&T.videos.length)T.videos.forEach(v=>out.push({...v,topic:T.label}));else if(T)none.push(T.label);});
+  const nr=none.length?`<p class="muted small">No recent video${topicIds.length>1?' for '+none.map(esc).join(', '):''}: the search on ${esc(M.videos_searched||'')} found none from the last 12 months, so none is shown.</p>`:'';
+  if(!out.length) return nr||'<p class="muted small">No recent video.</p>';
+  return `<div class="grid">${out.map(v=>`<div class="card vid" data-vid="${esc(v.id)}"><button class="play" aria-label="Play ${esc(v.title)}"><svg width="20" height="20" viewBox="0 0 24 24" fill="#f1d48a" aria-hidden="true"><path d="M7 4l14 8-14 8z"/></svg></button>
+    <div><b>${esc(v.title)}</b><span class="small muted">${esc(v.channel)} · ${esc(v.date)}${v.dur?' · '+Math.round(v.dur/60)+' min':''}</span><br><a class="small" href="${esc(v.url)}" target="_blank" rel="noopener">Open on YouTube</a></div></div>`).join('')}</div>`+nr;
+}
+document.addEventListener('click',e=>{
+  const p=e.target.closest('.vid .play');
+  if(p){const c=p.closest('.vid'),id=c.dataset.vid;if(!c.querySelector('iframe')){const f=document.createElement('div');f.className='vframe';
+    f.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1" title="YouTube video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;c.appendChild(f);}return;}
+  const l=e.target.closest('.lk[data-k],[data-card]');
+  const g=e.target.closest('[data-go]');
+  if(g&&!l){location.hash=g.dataset.go.slice(1);return;}
+  if(l){e.preventDefault();openCard(l.dataset.k||l.dataset.card);}
+});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.lk[data-k],[data-card]')){e.preventDefault();openCard(e.target.dataset.k||e.target.dataset.card);}
+  else if(e.key==='Enter'&&e.target.matches('[data-go]')){location.hash=e.target.dataset.go.slice(1);}});
+function sec(title,sub){return `<div class="sec"><h2>${esc(title)}</h2>${sub?`<p>${sub}</p>`:''}</div>`;}
+function foot(){return `<footer>${checked()} Pictures and wiki text belong to their owners (FromSoftware, Bandai Namco, the wiki's editors); used here for a personal, non-commercial guide. <a href="#sources">Sources and method</a>.</footer>`;}
+
+// ---------------------------------------------------------------- the card (modal)
+const modal=$('#modal'), mbody=$('#mbody');
+let lastFocus=null;
+function openCard(k){
+  if(!k) return;
+  const kind=k.split('/')[0];
+  if(kind==='boss'){location.hash='boss/'+k.slice(5);return;}
+  if(kind==='npc'){location.hash='npc/'+k.slice(4);return;}
+  if(kind==='class'){location.hash='classes';return;}
+  loadItems().then(()=>{
+    const c=card(k);
+    lastFocus=document.activeElement;
+    mbody.innerHTML=c?itemCard(c):`<h2>Not found</h2><p class="muted">No card for ${esc(k)}.</p>`;
+    modal.classList.add('on');focusable(mbody);modal.querySelector('.x').focus();
+  }).catch(()=>{mbody.innerHTML='<h2>Item data missing</h2><p>data/er-items.js could not be loaded.</p>';modal.classList.add('on');});
+}
+function closeCard(){modal.classList.remove('on');if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+modal.addEventListener('click',e=>{if(e.target===modal||e.target.closest('.x'))closeCard();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('on'))closeCard();});
+// the card intro is the wiki page's own first paragraph, so it is shown as the wiki's words, not this guide's
+const wikiIntro=u=>u?`<blockquote class="wq"><span class="lbl">The wiki page says:</span> ${u}</blockquote>`:'';
+const fmt=v=>v==null||v===''?'—':(typeof v==='number'?(+v.toFixed(1)).toLocaleString('en-US'):esc(v));
+// a balance patch newer than the wiki page a card was built from: say so on the card (numbers may be the old ones)
+const patchNote=c=>(c.patch||[]).map(p=>`<div class="note warn pnote"><b>Changed in patch ${esc(p.v)} (${esc(p.date)})${p.pvp?', against other players only':''}:</b> ${p.changes.map(esc).join(' ')} ${p.pvp?'':p.before?`The numbers on this card come from the wiki page as last edited on ${esc(p.edited)}, before this patch, so they may be the old values.`:`The wiki page was last edited on ${esc(p.edited)}, after this patch.`} <a href="#start/patch">What else changed</a></div>`).join('');
+const patchCount=()=>D.patch?[D.patch.n_before,D.patch.n_cards]:[0,0];  // [cards whose wiki page predates the patch, cards it changed]
+function patchBlock(){
+  const P=D.patch; if(!P) return '';
+  const lk=(n,k)=>k?`<a class="lk" data-k="${esc(k)}">${esc(n)}</a>`:esc(n);
+  const [nOld,nAll]=patchCount();
+  return `<details class="acc" id="start-patch" open><summary><h3>What changed in patch ${esc(P.v)}${P.later.length?' and later':''}</h3><span class="s">The last balance patch is ${esc(P.v)} (${esc(P.date)}).</span></summary><div class="in">
+   <p>${nOld} of the ${nAll} cards it changed are built from wiki pages last edited before it, so their numbers may be the old values; each of those cards says so.</p>
+   <ul>${P.general.map(g=>`<li>${esc(g)}</li>`).join('')}${P.rows.map(r=>`<li>${r.pvp?'<b>Against other players only:</b> ':''}${r.names.map((n,i)=>lk(n,r.keys[i])).join(', ')}: ${r.changes.map(esc).join(' ')}</li>`).join('')}</ul>
+   ${P.later.map(l=>`<p><b>After it:</b> <a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)}</a> (${esc(l.date)}) says: "${esc(l.says)}"</p>`).join('')}
+   <p class="src">Source: the wiki's copy of the ${esc(P.v)} notes (<a href="${esc(M.wiki)}Patch+Notes" target="_blank" rel="noopener">Patch Notes</a> on the Elden Ring Wiki). Bandai Namco's own ${esc(P.v)} page, as saved for this guide, gives only the headline and the date, so every line above comes from the wiki's copy.</p></div></details>`;
+}
+// boss HP: the wiki gives one value per place the boss is fought (Margit: Stormveil Castle, then Capital Outskirts)
+const hpLong=c=>c.hp_by?c.hp_by.map(([l,h])=>`${esc(h)} <span class="muted small">(${esc(l)})</span>`).join('<br>'):c.hp&&/ \/ /.test(c.hp)?`${esc(c.hp)} <span class="muted small">(the wiki lists one value per fight or phase)</span>`:esc(c.hp||'—');
+function hpShort(c,area){
+  if(c.hp_by){const m=c.hp_by.find(([l])=>area&&(area.includes(l)||l.includes(area)))||c.hp_by[0];return `HP ${esc(m[1])} (${esc(m[0])})`;}
+  return /\n| \/ /.test(c.hp)?`HP ${esc(c.hp.split(/ \/ |\n/)[0])} (first of ${c.hp.split(/ \/ |\n/).length} values on the wiki)`:'HP '+esc(c.hp);
+}
+function itemCard(c){
+  const K=KIND[c.kind]||[c.kind,c.kind];
+  let st='';
+  if(c.kind==='weapon'||c.kind==='shield'){
+    const a=Object.entries(c.atk||{}).filter(([,v])=>v);
+    st=`<div class="isec"><h4>Attack and scaling</h4><div class="stats">${a.map(([k,v])=>`<div><b>${fmt(v)}</b><span>${esc(k)}</span></div>`).join('')}${c.crit?`<div><b>${fmt(c.crit)}</b><span>Critical</span></div>`:''}</div>
+      <div class="tablewrap"><table><tr><th></th>${['Str','Dex','Int','Fai','Arc'].map(s=>`<th>${s}</th>`).join('')}</tr>
+      <tr><td>Needs</td>${['Str','Dex','Int','Fai','Arc'].map(s=>`<td>${c.req[s]||'—'}</td>`).join('')}</tr>
+      <tr><td>Scaling</td>${['Str','Dex','Int','Fai','Arc'].map(s=>`<td>${esc(c.scale[s]||'—')}</td>`).join('')}</tr></table></div>
+      <dl class="kv">${c.skill?`<dt>Skill</dt><dd>${c.skill} ${c.fp&&c.fp!=='-'?`<span class="muted small">FP ${esc(c.fp)}</span>`:''}</dd>`:''}${c.dmg?`<dt>Damage type</dt><dd>${esc(c.dmg)}</dd>`:''}
+      ${c.passive&&c.passive.length?`<dt>Passive</dt><dd>${c.passive.map(esc).join(', ')}</dd>`:''}<dt>Weight</dt><dd>${fmt(c.wt)}</dd>
+      ${c.mat?`<dt>Upgrade with</dt><dd>${esc(c.mat)}${c.mat_note?`<span class="mnote">${esc(c.mat_note)}</span>`:''}</dd>`:''}${c.infuse?`<dt>Can change Ash of War</dt><dd>${esc(c.infuse)}</dd>`:''}${c.buff?`<dt>Buffable</dt><dd>${esc(c.buff)}</dd>`:''}
+      ${c.range?`<dt>Range</dt><dd>${fmt(c.range)}</dd>`:''}${c.boost?`<dt>Guard boost</dt><dd>${fmt(c.boost)}</dd>`:''}</dl></div>`;
+  } else if(c.kind==='sorcery'||c.kind==='incantation'){
+    st=`<div class="isec"><h4>Casting</h4><dl class="kv"><dt>Type</dt><dd>${esc(c.school)}</dd><dt>FP</dt><dd>${esc(c.fp)}</dd><dt>Slots</dt><dd>${esc(c.slots)}</dd>
+      <dt>Needs</dt><dd>${Object.entries(c.req).filter(([,v])=>v).map(([k,v])=>`${k} ${v}`).join(', ')||'—'}</dd></dl><p>${c.eff||''}</p></div>`;
+  } else if(c.kind==='spirit'){
+    st=`<div class="isec"><h4>Summon</h4><dl class="kv"><dt>Type</dt><dd>${esc(c.type)}</dd><dt>FP cost</dt><dd>${esc(c.fp||'—')}</dd><dt>HP cost</dt><dd>${esc(c.hp||'—')}</dd><dt>Upgrade with</dt><dd>${esc(c.mat||'—')}</dd></dl><p>${c.eff||''}</p></div>`;
+  } else if(c.kind==='talisman'){
+    st=`<div class="isec"><h4>Effect</h4><p>${c.eff||''}</p><dl class="kv"><dt>Weight</dt><dd>${fmt(c.wt)}</dd></dl></div>`;
+  } else if(c.kind==='aow'){
+    st=`<div class="isec"><h4>Grants</h4><dl class="kv"><dt>Affinity</dt><dd>${esc(c.aff)}</dd><dt>Skill</dt><dd>${c.skill||'—'}</dd></dl><p>${c.eff||''}</p></div>`;
+  } else if(c.kind==='consumable'){
+    st=`<div class="isec"><h4>Effect</h4><p>${c.eff||''}</p>${c.recipe&&c.recipe.length?`<h4>Crafting recipe</h4><ul>${c.recipe.map(r=>`<li>${r.k?`<a class="lk" data-k="${esc(r.k)}">${esc(r.n)}</a>`:esc(r.n)} x${r.x}</li>`).join('')}</ul>`:''}</div>`;
+  } else if(c.kind==='cookbook'){
+    st=`<div class="isec"><h4>Unlocks recipes for</h4><ul>${(c.unlocks||[]).map(u=>`<li>${u.k?`<a class="lk" data-k="${esc(u.k)}">${esc(u.n)}</a>`:esc(u.n)}</li>`).join('')}</ul></div>`;
+  } else if(c.kind==='bell'){
+    st=`<div class="isec"><h4>Give to the Twin Maiden Husks to unlock</h4><ul>${(c.unlocks||[]).map(u=>`<li>${u.k?`<a class="lk" data-k="${esc(u.k)}">${esc(u.n)}</a>`:esc(u.n)}</li>`).join('')||'<li class="muted">Not listed on the wiki page.</li>'}</ul></div>`;
+  } else if(c.kind==='armor'){
+    const nv=o=>Object.entries(o||{}).filter(([,v])=>v!=null);
+    st=`<div class="isec"><h4>${c.pieces?'Whole set':'Defense'}</h4><div class="stats">${nv(c.neg).map(([k,v])=>`<div><b>${fmt(v)}</b><span>${esc(k)}</span></div>`).join('')}</div>
+      <dl class="kv">${nv(c.res).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${fmt(v)}</dd>`).join('')}<dt>Poise</dt><dd>${fmt(c.poise)}</dd><dt>Weight</dt><dd>${fmt(c.wt)}</dd></dl></div>
+      ${c.pieces&&c.pieces.length?`<div class="isec"><h4>Pieces</h4><ul class="pieces">${c.pieces.map(x=>`<li>${x.img?img(x.img,'pimg',x.n):''}<b>${esc(x.n)}</b> <span class="muted small">${esc(x.type||'')}${x.wt!=null?' · weight '+fmt(x.wt):''}${x.poise!=null?' · poise '+fmt(x.poise):''}${x.phys!=null?' · physical '+fmt(x.phys):''}</span>${x.where&&x.where.length?`<br><span>${x.where.join(' ')}</span>`:''}</li>`).join('')}</ul></div>`:''}`;
+  } else if(c.kind==='tear'||c.kind==='greatrune'){
+    st=`<div class="isec"><h4>Effect</h4><p>${c.eff||''}</p>${c.kind==='tear'?'<p class="muted small">Mix two tears into the <a class="lk" data-k="consumable/flask-of-wondrous-physick">Flask of Wondrous Physick</a> at a site of grace.</p>':''}</div>${c.notes&&c.notes.length?`<div class="isec"><h4>The wiki's notes</h4><ul>${c.notes.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}`;
+  } else if(c.kind==='craftmat'){
+    st=`<div class="isec"><h4>Gathering</h4><p>${c.how||''}</p>${c.crafts?`<h4>Used to craft</h4><p>${c.crafts}</p>`:''}</div>`;
+  } else {
+    st=c.eff?`<div class="isec"><h4>Effect</h4><p>${c.eff}</p></div>`:'';
+  }
+  const used=usedBy(c.k);
+  return `<div class="ic">${img(c.img,'',c.n)}<div><h2 style="margin-bottom:.2em">${esc(c.n)}</h2><div class="pills"><span class="pill">${esc(K[1])}</span>${c.type&&c.kind!=='spirit'?`<span class="pill">${esc(c.type)}</span>`:''}${dlcPill(c)}${c.region?`<span class="pill">${esc(c.region)}</span>`:''}</div>
+    ${wikiIntro(c.use)}</div></div>
+    ${patchNote(c)}${st}
+    <div class="isec"><h4>How to get it</h4>${c.where&&c.where.length?`<ul>${c.where.map(w=>`<li>${w}</li>`).join('')}</ul>`:c.loc?`<p>${esc(c.loc)}</p>`:'<p class="muted">The wiki page lists no location.</p>'}</div>
+    ${used}
+    ${c.q?`<div class="quote">${c.q}</div>`:''}
+    <p class="small muted">Source: <a href="${esc(c.src)}" target="_blank" rel="noopener">${esc(c.page)} on the Elden Ring Wiki</a></p>`;
+}
+function usedBy(k){
+  const b=D.builds.filter(b=>['weapons','aow','talismans','spells','spirit'].some(f=>(b[f]||[]).includes(k)));
+  const t=D.tiers.rows.find(r=>r.k===k);
+  if(!b.length&&!t) return '';
+  return `<div class="isec"><h4>Used in this guide</h4><ul>${b.map(x=>`<li><a href="#builds/${esc(x.id)}">${esc(x.name)}</a> build</li>`).join('')}${t?`<li><a href="#tiers">${esc(TIERNAME)}</a>: ${t.t==='U'?'one recent list only (not confirmed)':esc(t.t)+' tier'}</li>`:''}</ul></div>`;
+}
+
+// ---------------------------------------------------------------- pages
+const R=Object.create(null);
+R.home=()=>{
+  const c=D.counts;
+  return `<div class="homeq"><input id="hq" type="search" placeholder="Search bosses, NPCs, items, pages…" aria-label="Search the guide"></div><div class="hero"><img class="bg" src="assets/keyart.webp" alt="" onerror="${HEROERR}"><div class="k">Patch ${esc(M.version)} · Shadow of the Erdtree · Tarnished Pack</div><h1>Elden Ring</h1>
+  <p>A field guide for coming back and getting better: where to go next, how to beat each major boss, every questline with its missable steps, builds, and a card for every weapon, talisman, spell and spirit ash with where to find it.</p></div>
+  <div class="note">${checked()} Updated ${esc(M.built)}.</div>
+  <div class="grid">
+   ${[['start','Start here','Pick a class, or pick up a save after a long break.'],['route','Where to go next','Regions in order, base game and Land of Shadow, with the level or blessing the wiki suggests.'],
+      ['bosses','Boss order',`${D.border.length} bosses in play order, each with strategy steps.`],['quests','Questlines',`${D.quests.length} NPC questlines, step by step, missable steps in red.`],
+      ['builds','Builds',`${D.builds.length} archetype builds with where to get every piece.`],['howto','How to play well',`${D.howto.filter(s=>s.group==='How to play well').length} how-tos: soft caps, upgrades, parries, spirit ashes.`],
+      ['dlc','Scadutree Fragments',`All ${D.scadu.total} fragments by area, and the blessing table.`],['endings','Endings',`All ${D.endings.length} endings and how to reach each.`],
+      ['ref/weapon','Every card',`${(c.weapon||0)+(c.shield||0)} weapons and shields, ${c.armor||0} armor sets and pieces, ${c.talisman||0} talismans, ${(c.sorcery||0)+(c.incantation||0)} spells, ${c.spirit||0} spirit ashes, more.`]]
+     .map(([h,t,s])=>`<a class="card" href="#${h}" style="text-decoration:none;color:inherit"><h3>${esc(t)}</h3><p class="muted">${esc(s)}</p></a>`).join('')}
+  </div>
+  ${sec('Search')}<p class="muted">Use the search box (top left on a computer, at the top of this page on a phone). It finds bosses, NPCs, items, spells and pages; press Enter to open the first hit.</p>${foot()}`;
+};
+R.start=()=>{
+  const S=D.howto.filter(s=>s.group==='Start here');
+  return sec('Start here','New character, or back after a break: answer first, steps behind each heading.')+
+   S.map((s,i)=>howtoBlock(s,i<2)).join('')+patchBlock()+
+   `<p><a class="btn" href="#classes">Compare the classes</a> <a class="btn" href="#route">Where to go next</a> <a class="btn" href="#bosses">Boss order</a></p>`+
+   sec('Videos')+vids(['returning','beginner','classes','tarnished-pack','patch-117'])+foot();
+};
+function howtoBlock(s,open){
+  return `<details class="acc" id="h-${esc(s.id)}" ${open?'open':''}><summary><h3>${esc(s.title)}</h3>${s.need?`<span class="s">You'll need: ${s.need}</span>`:''}</summary><div class="in">
+   ${lines(s.steps)}${s.check?`<p class="note"><b>Check:</b> ${s.check}</p>`:''}</div></details>`;
+}
+R.howto=()=>{
+  const S=D.howto.filter(s=>s.group!=='Start here');
+  return sec('How to play well','How-tos, one action per step. Open one at a time.')+
+   S.map(s=>howtoBlock(s,false)).join('')+
+   sec('Videos')+vids(['parry','rune-farm','spirit-ashes','talismans'])+foot();
+};
+R.classes=()=>{
+  const st=['Vigor','Mind','Endurance','Strength','Dexterity','Intelligence','Faith','Arcane'];
+  const real=D.classes.filter(c=>!c.net).sort((a,b)=>a.n.localeCompare(b.n)), net=D.classes.filter(c=>c.net);
+  return sec('Starting classes','Starting level and stats from the class pages. The class sets where you start: per the Rebirth page, you cannot make any attribute lower than its starting level.')+
+   `<div class="tablewrap"><table><tr><th>Class</th><th class="num">Level</th>${st.map(s=>`<th class="num">${s.slice(0,3)}</th>`).join('')}<th>Note</th></tr>
+   ${real.map(c=>`<tr><td><b>${esc(c.n)}</b></td><td class="num">${c.lvl}</td>${st.map(s=>`<td class="num">${c.stats[s]==null?'—':c.stats[s]}</td>`).join('')}<td class="small">${c.dlc?dlcPill(c):''} <a href="${esc(c.src)}" target="_blank" rel="noopener">wiki</a></td></tr>`).join('')}</table></div>
+   <p class="small muted">Not in the released game: ${net.map(c=>esc(c.n)).join(', ')} (Closed Network Test classes; listed on the wiki).</p>
+   <div class="grid tiles" style="margin-top:14px">${real.map(c=>`<div class="card"><div style="display:flex;gap:12px;align-items:center">${img(c.img,'',c.n).replace('<img','<img style="width:72px;height:96px;object-fit:cover;border-radius:4px"')}<div><h3>${esc(c.n)}</h3><p class="small muted">Level ${c.lvl}</p></div></div>${wikiIntro(c.use)}</div>`).join('')}</div>
+   ${sec('Stat soft caps','Past a soft cap, each point gives less. Numbers from the wiki Stats page.')}
+   <div class="tablewrap"><table><tr><th>Stat</th><th>Soft caps</th><th>Gain per point between caps</th></tr>${D.softcaps.map(r=>`<tr><td><b>${esc(r.stat)}</b></td><td>${esc(r.caps)}</td><td>${esc(r.gain)}</td></tr>`).join('')}</table></div>
+   <p><a href="#howto">How to level your stats</a> uses these numbers.</p>`+foot();
+};
+R.route=()=>{
+  const acc=(r,i,meta)=>`<details class="acc"><summary><h3>${i+1}. ${esc(r.title||r.area)}</h3><span class="s">${meta}</span></summary><div class="in">${lines(r.steps)}</div></details>`;
+  const dl=D.route_dlc||[];
+  return sec('Region progression route','The wiki\'s suggested order: the Lands Between first, then the Land of Shadow (Shadow of the Erdtree). Open an area for its steps, one action each, written from the wiki\'s Game Progress Route pages.')+
+  `<p><a class="btn" href="#route/base">Lands Between (${D.route.length} areas)</a> <a class="btn" href="#route/dlc">Land of Shadow (${dl.length} areas)</a></p>`+
+  `<div id="route-base"></div>`+sec('Lands Between (base game)','Each area shows the level and weapon-upgrade range the wiki suggests.')+
+  `<div class="note">The wiki notes that the level range is a guide, not a lock. If an area is too hard, do another area at the same level first.</div>`+
+  D.route.map((r,i)=>acc(r,i,`Level ${esc(r.level)} · weapon ${esc(r.up)}`)).join('')+
+  `<div id="route-dlc"></div>`+sec('Land of Shadow (Shadow of the Erdtree)','Each area shows the Scadutree Blessing and Revered Spirit Ash Blessing the wiki suggests for it. The wiki writes "6~" or "9+"; both are shown as "or more".')+
+  `<div class="note">The DLC opens after <a class="lk" data-k="boss/mohg-lord-of-blood">Mohg, Lord of Blood</a> and <a class="lk" data-k="boss/starscourge-radahn">Starscourge Radahn</a>. The wiki suggests level 150 or more (100 to 120 can work). Blessings come from <a href="#dlc">Scadutree Fragments and Revered Spirit Ash</a>; the wiki's order does not follow every NPC or side boss.</div>`+
+  dl.map((r,i)=>acc(r,i,`Scadutree Blessing ${esc(r.bless)} · Revered Spirit Ash ${esc(r.revered)}`)).join('')+
+  `<p class="small muted">Source: <a href="${esc(M.wiki)}Shadow+Lands+Game+Progress+Route" target="_blank" rel="noopener">Shadow Lands Game Progress Route</a> (Elden Ring Wiki). See also the DLC part of the <a href="#bosses">boss order</a>.</p>`+
+  sec('Videos')+vids(['dlc-route'])+foot();
+};
+const TAGS={main:'Main path','optional':'Optional','dlc-main':'Shadow of the Erdtree: main path','dlc-optional':'Shadow of the Erdtree: optional'};
+R.bosses=()=>{
+  const groups=['main','optional','dlc-main','dlc-optional'];
+  return sec('Boss order and strategy','Main path in the order you meet it, then optional bosses. Open a boss for strategy, drops and weaknesses.')+
+   groups.map(g=>{const L=D.border.filter(b=>b.tag===g);if(!L.length)return '';return `<div class="rule"><h2>${TAGS[g]}</h2></div><div class="rows">${L.map((b,i)=>{const c=BOSS[b.k];
+     return `<div class="row" role="link" tabindex="0" data-go="#boss/${esc(b.k.slice(5))}">${img(c.img,'',c.n)}<div><b>${esc(c.n)}</b>${b.skip?' <span class="pill skippable">Can be skipped</span>':''}<span class="m">${esc(b.area||c.region||'')}${c.hp?' · '+hpShort(c,b.area):''}${c.weak?' · weak to '+esc(c.weak.replace(/\n/g,', ')):''}</span>${b.note?`<div class="small">${b.note}</div>`:''}</div><span class="o">${i+1}</span></div>`;}).join('')}</div>`;}).join('')+
+   `<p style="margin-top:16px"><a class="btn" href="#allbosses">All ${D.bosses.length} boss pages</a></p>`+foot();
+};
+R.boss=slug=>{
+  const k='boss/'+slug; if(!own(BOSS,k)) return sec('Boss not found')+`<p><a href="#bosses">Back to the boss order</a></p>`;
+  const c=BOSS[k], b=D.border.find(x=>x.k===k);
+  const vmap={'margit':'boss-margit','godrick':'boss-godrick','rennala':'boss-rennala','starscourge-radahn':'boss-radahn','morgott':'boss-morgott','mohg-lord':'boss-mohg','malenia':'boss-malenia','maliketh':'boss-maliketh','hoarah':'boss-godfrey','godfrey-first':'boss-godfrey','elden-beast':'boss-eldenbeast','radagon':'boss-eldenbeast','messmer':'boss-messmer','rellana':'boss-rellana','bayle':'boss-bayle','midra':'boss-midra','consort':'boss-consort'};
+  const vt=Object.keys(vmap).filter(x=>slug.includes(x)).map(x=>vmap[x]);
+  return `<p><a href="#bosses">← Boss order</a></p><div class="head">${img(c.img,'big',c.n)}<div><h2>${esc(c.n)}</h2><div class="pills">${b?`<span class="pill main">${esc(TAGS[b.tag])}</span>${b.skip?'<span class="pill skippable">Can be skipped</span>':''}`:''}<span class="pill">${esc(c.type)}</span>${dlcPill(c)}</div>
+   <dl class="kv"><dt>Where</dt><dd>${c.locs.map(esc).join('; ')||'—'}</dd><dt>HP</dt><dd>${hpLong(c)}</dd><dt>Weak to (per the wiki)</dt><dd>${esc((c.weak||'—').replace(/\n/g,', '))}</dd><dt>Strong against</dt><dd>${esc((c.strong||'—').replace(/\n/g,', '))}</dd>
+   <dt>Drops</dt><dd>${c.drops.join('<br>')||'—'}</dd></dl>${b&&b.note?`<p>${b.note}</p>`:''}${wikiIntro(c.use)}</div></div>
+   ${sec('How to beat it')}${c.tips&&c.tips.length?tipsList(c.tips):'<p class="muted">No hand-written strategy for this boss; see the wiki page below.</p>'}
+   ${sec('How to get there')}${c.where&&c.where.length?`<ul>${c.where.map(w=>`<li>${w}</li>`).join('')}</ul>`:'<p class="muted">See the wiki page.</p>'}
+   ${c.q?`<div class="quote">${c.q}</div>`:''}
+   ${vt.length?sec('Videos')+vids(vt):''}
+   <p class="small muted">Source: <a href="${esc(c.src)}" target="_blank" rel="noopener">${esc(c.page)} on the Elden Ring Wiki</a></p>`+foot();
+};
+R.allbosses=()=>listPage('boss',D.bosses,'All bosses','Every boss page on the wiki (bosses that appear in several places share a page).');
+R.npcs=()=>listPage('npc',D.npcs,'All NPCs','Every NPC page on the wiki. Questlines are on the NPC questlines page.');
+R.npc=slug=>{
+  const k='npc/'+slug; if(!own(NPC,k)) return sec('NPC not found')+`<p><a href="#quests">Back to questlines</a></p>`;
+  const c=NPC[k], q=D.quests.find(x=>x.k===k);
+  return `<p><a href="#quests">← Questlines</a></p><div class="head">${img(c.img,'big',c.n)}<div><h2>${esc(c.n)}</h2><div class="pills">${c.role?`<span class="pill">${esc(c.role)}</span>`:''}${dlcPill(c)}${q&&q.ending?`<span class="pill main">Ending: ${esc(q.ending)}</span>`:''}</div>
+   <dl class="kv"><dt>Found at</dt><dd>${esc(c.at||c.loc||'—')}</dd></dl>${q?`<p>${q.why}</p><p><b>Starts:</b> ${q.start}</p>`:''}${wikiIntro(c.use)}</div></div>
+   ${q?sec('Questline, step by step','Red steps are missable: do them before the point named, or you lose the rest of the quest. Tick the steps you have done; ticks are saved in this browser only.')+QKEY+lines(q.steps,'steps',q.k)+`<p class="small"><label><input type="checkbox" id="qhide"> Hide ticked steps</label> · <button class="btn" id="qclear" type="button">Clear ticks for this questline</button></p>`+
+     (q.rewards.length?`<div class="isec"><h4>Rewards</h4><div class="pills">${q.rewards.map(r=>`<a class="chip lk" data-k="${esc(r)}">${esc((IDX[r]||[])[1]||r)}</a>`).join('')}</div></div>`:''):'<p class="muted">No hand-written questline for this NPC.</p>'}
+   ${c.where&&c.where.length?sec('Where to find '+c.n)+`<ul>${c.where.map(w=>`<li>${w}</li>`).join('')}</ul>`:''}
+   <p class="small muted">Source: <a href="${esc(c.src)}" target="_blank" rel="noopener">${esc(c.page)} on the Elden Ring Wiki</a></p>`+foot();
+};
+const QKEY=`<div class="note qkey"><b>Words used in the steps.</b><ul>${(D.qkey||[]).map(x=>`<li>${x.h} ${srcs(x.src)}</li>`).join('')}</ul></div>`;
+R.quests=()=>{
+  const L=D.quests;
+  const block=(t,arr)=>arr.length?`<div class="rule"><h2>${t}</h2></div><div class="rows">${arr.map(q=>{const c=NPC[q.k];const nm=q.steps.filter(s=>s.miss).length;
+    return `<div class="row" role="link" tabindex="0" data-go="#npc/${esc(q.k.slice(4))}">${img(c.img,'',c.n)}<div><b>${esc(c.n)}</b><span class="m">${q.steps.length} steps${nm?` · ${nm} missable`:''}${q.ending?' · ending: '+esc(q.ending):''}</span><div class="small">${q.why}</div></div><span class="o"></span></div>`;}).join('')}</div>`:'';
+  return sec('NPC questlines','Step by step. Missable steps are marked; the most common lock-outs are killing an NPC, reaching the Ashen Capital, and choosing a branch. Open a questline to tick the steps you have done.')+QKEY+
+   block('Lands Between',L.filter(q=>!q.dlc))+block('Shadow of the Erdtree',L.filter(q=>q.dlc))+sec('Videos')+vids(['quest-all','quest-ranni','quest-fia','quest-millicent'])+foot();
+};
+R.endings=()=>sec('Endings','Six endings. The last choice is made after the final boss; some need a questline finished first.')+
+  D.endings.map((e,i)=>`<details class="acc" ${i===0?'open':''}><summary><h3>${esc(e.name)}</h3><span class="s">${e.needs}</span></summary><div class="in">${lines(e.steps)}</div></details>`).join('')+
+  sec('Videos')+vids(['endings'])+foot();
+R.builds=sel=>{
+  const B=D.builds;
+  return sec('Builds by archetype','Example builds for each damage type, with where to get every piece. These are starting points, not a ranking; each lists its sources and their dates.')+
+   `<div class="tabs">${B.map(b=>`<a href="#builds/${esc(b.id)}" class="${(sel||B[0]&&B[0].id)===b.id?'on':''}">${esc(b.name)}</a>`).join('')}</div>`+
+   B.filter(b=>b.id===(sel||(B[0]&&B[0].id))).map(buildBlock).join('')+
+   sec('Videos',(B.find(b=>b.id===(sel||(B[0]&&B[0].id)))||{}).video_topics?'Recent videos for this build\'s archetype only.':'')+vids((B.find(b=>b.id===(sel||(B[0]&&B[0].id)))||{}).video_topics||[])+foot();
+};
+function chips(keys){return `<div class="pills">${keys.map(k=>{const r=IDX[k]||[k,k,''];return `<a class="chip lk" data-k="${esc(k)}">${img(r[2],'',r[1])}<span>${esc(r[1])}${r[3]?`<br><i>${esc(r[3])}</i>`:''}</span></a>`;}).join('')}</div>`;}
+function buildBlock(b){
+  const st=Object.entries(b.stats||{});
+  return `<div class="card"><h2>${esc(b.name)}</h2><p class="lede">${b.summary||''}</p><div class="pills">${(b.tags||[]).map(t=>`<span class="pill">${esc(t)}</span>`).join('')}</div>
+   <div class="isec"><h4>Stats needed</h4>${/^\d/.test(b.level||'')?`<p class="muted small">The wiki build page plans for level ${esc(b.level)}.</p>`:''}<div class="stats">${st.map(([k,v])=>{const s=(b.stats_show||{})[k]||[v,k];return `<div${(b.stats_show||{})[k]?' class="wide"':''}><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div>`;}).join('')}</div></div>
+   ${b.weapons.length?`<div class="isec"><h4>Weapons</h4>${chips(b.weapons)}</div>`:''}${b.aow.length?`<div class="isec"><h4>Ashes of War</h4>${chips(b.aow)}</div>`:''}
+   ${b.spells.length?`<div class="isec"><h4>Spells</h4>${chips(b.spells)}</div>`:''}${b.talismans.length?`<div class="isec"><h4>Talismans</h4>${chips(b.talismans)}</div>`:''}
+   ${b.spirit.length?`<div class="isec"><h4>Spirit Ash</h4>${chips(b.spirit)}</div>`:''}
+   ${b.armor_txt?`<div class="isec"><h4>Armor</h4><p>${b.armor_txt}</p>${b.armor.length?chips(b.armor):''}</div>`:''}
+   <div class="isec"><h4>How to put it together</h4>${lines(b.how)}</div>
+   <p>${b.recent>=2?`<span class="pill">${b.recent} recent videos (not checked)</span> ${b.recent} videos from the last ${D.build_window||60} days build around this weapon. They were matched by title only: nobody checked that their stats and talismans agree with this loadout.`:`<span class="pill miss">No recent source</span> Fewer than 2 videos from the last ${D.build_window||60} days build around this weapon, so this is a starting point from the wiki build page, not a current pick.`}</p>
+   <details class="srcbox"><summary>Sources (${b.sources.length})</summary><ul>${b.sources.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>, ${esc(s.date)}${s.recent?' (recent)':''}</li>`).join('')}</ul></details>
+   <p class="small muted">Click any piece for its card: stats, requirements and where to get it.</p></div>`;
+}
+R.tiers=()=>{
+  const T=D.tiers, S=dict(T.sources.map(s=>[s.id,s])), n=T.sources.length;
+  const row=(t,lab,desc)=>{const L=T.rows.filter(r=>r.t===t);if(!L.length)return '';return `<div class="tierrow t${t}"><div class="lab${lab.length>1?' sm':''}">${esc(lab)}</div><div class="its">${L.map(r=>{const x=IDX[r.k]||[r.k,r.k,''];
+    return `<a class="chip lk" data-k="${esc(r.k)}">${img(x[2],'',x[1])}<span>${esc(x[1])}<br><i>${Object.entries(r.v).map(([s,v])=>esc(S[s]?S[s].short:s)+' '+v).join(' · ')}</i></span></a>`;}).join('')}</div></div><p class="small muted" style="margin:-4px 0 12px">${desc}</p>`;};
+  const status=T.counted?'':!n?`<div class="note"><span class="pill miss">No recent source</span> No tier list from the last ${T.window} days qualifies (checked ${esc(T.as_of)}), so <b>no weapon gets a letter</b>.</div>`:`<div class="note"><span class="pill miss">No recent source</span> On ${esc(T.as_of)} only one counted list is from the last ${T.window} days, so <b>no weapon has a confirmed letter</b>. ${n?'The weapons below are that one list\'s S and A picks (except the weapon classes named below the legend): one site\'s opinion, not a ranking.':''}</div>`;
+  return sec(T.counted?TIERNAME+' (PvE)':n?'Weapon picks (PvE, no recent consensus)':TIERNAME,`A weapon gets a letter only when 2 dated tier lists from the last ${T.window} days agree (counted from ${esc(T.as_of)}, the day this guide was built). Sites that sell runes or boosting are not counted. Whose rating: the sites below, not this guide.`)+
+   status+
+   (n?`<div class="note"><b>What the letters mean.</b> <b>S</b>: rated S by at least 2 counted lists. <b>A</b>: rated S or A by at least 2 counted lists. <b>1 src</b>: only one counted list rates it S or A, so it is not confirmed. A weapon missing here is not bad: these lists cover a few dozen of the ${(D.counts.weapon||0)} weapons.</div>`+
+   (T.sources.some(s=>(s.skipped||[]).length)?`<p class="muted">Left off the board: ${T.sources.flatMap(s=>(s.skipped||[]).map(x=>`${esc(x.n)} (${esc(x.tier)} on ${esc(s.short||s.name)}), ${esc(x.why)}`)).join('; ')}.</p>`:'')+
+   row('S','S','Rated S by 2 or more lists.')+row('A','A','Rated S or A by 2 or more lists.')+row('U','1 src','One counted list only; no second recent list agrees.'):'')+
+   `<details class="srcbox" open><summary>Sources (${n} counted)</summary><ul>${T.sources.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>, dated ${esc(s.date)}</li>`).join('')||'<li class="muted">None.</li>'}</ul>
+   ${T.sellers.length?`<p class="small muted">Not counted because the site sells game services (not linked): ${T.sellers.map(o=>`${esc(o.name)} (${esc(o.date)}; sells ${esc(o.what)}: "${esc(o.quote)}")`).join('; ')}.</p>`:''}
+   <p class="small muted">Not counted (older than ${T.window} days or inconsistent): ${T.outside.map(o=>`<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.name)}</a> (${esc(o.date)}, ${esc(o.why)})`).join('; ')}.</p><p class="small muted">How lists are chosen and checked: <a href="#sources">Sources and method</a>.</p></details>`+
+   `<p>Spirit Ashes and talismans: no recent source; this guide gives no ranking for them.</p>`+sec('Videos')+vids(['weapons-tier'])+foot();
+};
+R.upgrades=()=>{
+  const bells=D.index.filter(r=>r[0].startsWith('bell/'));
+  return sec('Upgrades and bell bearings','Weapon upgrade costs, then every bell bearing. Give a bell bearing to the Twin Maiden Husks in the Roundtable Hold to buy what it unlocks.')+
+   D.smithing.map(t=>`<h3>${esc(t.page)}</h3><div class="tablewrap"><table>${t.rows.map((r,i)=>`<tr>${r.map(c=>i?`<td>${esc(c)}</td>`:`<th>${esc(c)}</th>`).join('')}</tr>`).join('')}</table></div><p class="src">Source: <a href="${esc(t.u)}" target="_blank" rel="noopener">${esc(t.page)}</a></p>`).join('')+
+   sec('Bell Bearings',`${bells.length} bell bearings. Open one for what it unlocks and where it is.`)+`<div class="igrid">${bells.map(r=>tileIdx(r)).join('')}</div>`+
+   sec('Spirit Ash upgrades')+`<p>Spirit Ashes are upgraded with Grave Gloveworts, or Ghost Gloveworts for legendary ashes, by <a class="lk" data-k="npc/roderika">Roderika</a> once her questline brings her to the Roundtable Hold. <a href="#ref/upgrade">All upgrade materials</a>.</p>`+
+   sec('Videos')+vids(['bell-bearings','spirit-ashes'])+foot();
+};
+R.crafting=()=>{
+  return loadItems().then(()=>{
+    const crafted=ITEMS.filter(i=>i.kind==='consumable'&&i.recipe&&i.recipe.length).sort((a,b)=>a.n.localeCompare(b.n));
+    const books=ITEMS.filter(i=>i.kind==='cookbook');
+    return sec('Crafting','Buy the Crafting Kit, find cookbooks to learn recipes, gather materials, then craft from the menu. Every recipe below comes from the item\'s wiki page.')+
+     `<div class="filters"><input id="cf" type="search" placeholder="Filter recipes…" aria-label="Filter recipes"></div>`+
+     `<div class="tablewrap"><table id="ct"><tr><th>Item</th><th>Materials</th><th>Effect</th></tr>${crafted.map(c=>`<tr data-n="${esc(c.n.toLowerCase())}"><td><a class="lk" data-k="${esc(c.k)}">${esc(c.n)}</a></td><td>${c.recipe.map(r=>`${r.k?`<a class="lk" data-k="${esc(r.k)}">${esc(r.n)}</a>`:esc(r.n)} x${r.x}`).join(', ')}</td><td class="small">${c.eff||''}</td></tr>`).join('')}</table></div>`+
+     sec('Cookbooks',`${books.length} cookbooks; each card lists the recipes it unlocks and where to find it.`)+`<div class="igrid">${books.map(tile).join('')}</div>`+foot();
+  });
+};
+R.dlc=()=>{
+  const S=D.scadu, areas=[...new Set(S.spots.map(s=>s.area))], rareas=[...new Set(D.revered.spots.map(s=>s.area))];
+  return sec('Scadutree Fragments and Revered Spirit Ash',`In the Land of Shadow, Scadutree Fragments raise your attack and defense there; Revered Spirit Ash does the same for spirit ashes and Torrent. ${S.total} fragments are listed by area below.`)+
+   `<p><a class="btn" href="#route/dlc">Land of Shadow route: the blessing to have in each area</a></p>`+
+   `<div class="grid two"><div class="card"><h3>Scadutree Blessing levels</h3><div class="tablewrap"><table><tr><th class="num">Level</th><th class="num">Fragments</th><th class="num">Total</th><th class="num">Damage dealt</th><th class="num">Damage taken</th></tr>
+    ${S.levels.map(l=>`<tr><td class="num">${l.lvl}</td><td class="num">${esc(l.need)}</td><td class="num">${esc(l.total)}</td><td class="num">${esc(l.dealt)}</td><td class="num">${esc(l.taken)}</td></tr>`).join('')}</table></div><p class="src">Source: <a href="${esc(M.wiki)}Scadutree+Fragment" target="_blank" rel="noopener">Scadutree Fragment</a> (values as of patch 1.12.2 per the wiki). None of the later patch notes cached for this guide (${(S.patch_checked||[]).map(esc).join('; ')}) mentions the Scadutree Blessing.</p></div>
+    <div class="card"><h3>Revered Spirit Ash levels</h3><div class="tablewrap"><table><tr><th class="num">Level</th><th class="num">Ash</th><th class="num">Total</th><th class="num">Melee dealt</th><th class="num">Magic dealt</th><th class="num">Taken</th></tr>
+    ${D.revered.levels.map(l=>`<tr><td class="num">${l.lvl}</td><td class="num">${esc(l.need)}</td><td class="num">${esc(l.total)}</td><td class="num">${esc(l.melee)}</td><td class="num">${esc(l.magic)}</td><td class="num">${esc(l.taken)}</td></tr>`).join('')}</table></div><p class="src">Source: <a href="${esc(M.wiki)}Revered+Spirit+Ash" target="_blank" rel="noopener">Revered Spirit Ash</a></p></div></div>`+
+   sec('All Scadutree Fragment locations')+`<div class="filters"><select id="sa" aria-label="Area"><option value="">All areas (${S.total})</option>${areas.map(a=>`<option>${esc(a)}</option>`).join('')}</select><label><input type="checkbox" id="sdone"> Hide ticked</label></div>
+   <div class="tablewrap"><table id="st"><tr><th>Got</th><th class="num">#</th><th>Area</th><th>Location</th><th>Notes</th></tr>${S.spots.map((s,i)=>`<tr data-a="${esc(s.area)}" data-i="${i}"><td><input type="checkbox" aria-label="Got it" data-sf="${i}"></td><td class="num">${s.n}</td><td>${esc(s.area)}</td><td>${esc(s.where)}</td><td>${s.note}</td></tr>`).join('')}</table></div>
+   <p class="small muted">Ticks are saved in this browser only.</p>`+
+   sec('Revered Spirit Ash locations',`${D.revered.total} ashes at ${D.revered.spots.length} spots (some spots give 2), the ${D.revered.total} that blessing level 10 needs.`)+
+   `<div class="filters"><select id="ra" aria-label="Area"><option value="">All areas (${D.revered.spots.length} spots)</option>${rareas.map(a=>`<option>${esc(a)}</option>`).join('')}</select><label><input type="checkbox" id="rdone"> Hide ticked</label></div>
+   <div class="tablewrap"><table id="rt"><tr><th>Got</th><th class="num">Ash</th><th>Area</th><th>Location</th></tr>${D.revered.spots.map((s,i)=>`<tr data-a="${esc(s.area)}" data-i="${i}"><td><input type="checkbox" aria-label="Got it" data-sf="${i}"></td><td class="num">${s.x}</td><td>${esc(s.area)}</td><td>${s.where}</td></tr>`).join('')}</table></div>
+   <p class="small muted">Ticks are saved in this browser only. Source: <a href="${esc(M.wiki)}Revered+Spirit+Ash" target="_blank" rel="noopener">Revered Spirit Ash</a>.</p>`+
+   sec('Videos')+vids(['scadutree','revered','dlc-route'])+foot();
+};
+R.videos=()=>{
+  const g={};Object.entries(D.videos).forEach(([id,T])=>{(g[T.group]=g[T.group]||[]).push(id);});
+  return sec('Videos',`Found by a YouTube search on ${esc(M.videos_searched||'—')}: only videos from the last 12 months, newest first, one per channel, titles must name the topic, and each video is listed once. A topic with no recent video says so. Nothing is downloaded; a video loads from youtube-nocookie.com only when you press play.`)+
+   Object.entries(g).map(([grp,ids])=>`<div class="rule"><h2>${esc(grp)}</h2></div>`+ids.map(id=>`<h3 class="vtopic">${esc(D.videos[id].label)}</h3>`+vids([id])).join('')).join('')+foot();
+};
+R.sources=()=>{
+  const c=D.counts;
+  return sec('Sources and method')+`<div class="card"><h3>Counts</h3><div class="stats">${Object.entries(KIND).filter(([k])=>c[k]).map(([k,v])=>`<div><b>${c[k]}</b><span>${esc(v[0])}</span></div>`).join('')}
+   <div><b>${D.border.length}</b><span>Boss order</span></div><div><b>${D.border.filter(b=>(BOSS[b.k].tips||[]).length).length}</b><span>Boss strategies</span></div><div><b>${D.quests.length}</b><span>Questlines</span></div><div><b>${D.builds.length}</b><span>Builds</span></div><div><b>${D.howto.length}</b><span>How-tos</span></div><div><b>${c.dlc}</b><span>DLC cards</span></div><div><b>${c.pages}</b><span>Wiki pages cached</span></div></div></div>
+   <div class="card" style="margin-top:14px"><h3>Every source</h3><ul>${D.sources.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a> (${esc(s.date)})</li>`).join('')}</ul></div>
+   <div class="card" style="margin-top:14px"><h3>How it is made</h3><ul>
+   <li>Every card (stats, location, drops, recipe, picture) is parsed from the wiki's page templates pulled through its MediaWiki api.php and cached with the pull date; the build is reproducible offline.</li>
+   <li>Boss strategies, questline steps, how-tos, endings and builds are written for this guide. A build check refuses any name that is not a card, place or wiki page in the pulled data, and any number that does not appear in the wiki page the line cites.</li>
+   <li>The tier list counts only dated lists from the last ${D.tiers.window} days (counted from the build date) from sites that do not sell game services, and shows a weapon as S or A only when 2 counted lists agree. Each list's page is cached as text with its fetch date, and the build checks every letter against it. The game version is checked the same way against the cached patch pages.</li>
+   <li>A build counts as recently sourced only when 2 videos from different channels, from the last ${D.build_window} days, build around its key weapon. Otherwise it is marked "No recent source": its stats and pieces still come from the wiki build page.</li>
+   <li>Videos are picked by a search rule, not hand-reviewed: only videos from the last 12 months, newest first, one per channel, each video under one topic only. A topic with none says "No recent video".</li></ul></div>
+   <div class="card" style="margin-top:14px"><h3>Not verified or not covered</h3><ul>
+   <li>Armor: every armor set has a card listing its pieces (weight, poise, where to find each); pieces that belong to no set have their own card. Each piece inside a set is shown on the set's card with its own small picture.</li>
+   <li>Wiki text can lag a patch. The version (${esc(M.version)}) comes from Bandai Namco's ${esc(M.version)} patch page; the balance changes come from the wiki's copy of the notes. ${D.patch?`The last balance patch, ${esc(D.patch.v)} (${esc(D.patch.date)}), changed ${patchCount()[1]} cards; ${patchCount()[0]} of them are built from wiki pages last edited before it, and each of those says its numbers may be the old values (<a href="#start/patch">list</a>). ${D.patch.later.map(l=>`${esc(l.name)}: "${esc(l.says)}"`).join(' ')}`:''} The regulation number (${esc(M.regulation)}) is stated by ${esc(((M.regulation_src||[])[0]||{name:'no cached page'}).name.split(',')[0])}; the official page this guide caches does not print it.</li>
+   <li>Tier ratings are the opinion of the cited sites. Spirit Ash and talisman rankings: no recent source, so none is given.</li>
+   <li>Boss HP values are the wiki's numbers for the first playthrough.</li></ul></div>`+foot();
+};
+// ---- item lists
+function tileIdx(r){return `<button class="tile" data-card="${esc(r[0])}">${img(r[2],'',r[1])}<span>${esc(r[1])}</span>${r[3]?`<span class="t">${esc(r[3])}</span>`:''}</button>`;}
+function tile(c){return `<button class="tile" data-card="${esc(c.k)}">${c.dlc?`<span class="d">${c.dlc==='SotE'?'DLC':'TP'}</span>`:''}${img(c.img,'',c.n)}<span>${esc(c.n)}</span><span class="t">${esc(c.type||c.school||c.aff||'')}</span></button>`;}
+function listPage(kind,arr,title,sub){
+  const types=[...new Set(arr.map(c=>c.type||c.school||c.aff||'').filter(Boolean))].sort();
+  setTimeout(()=>wireList(kind,arr),0);
+  return sec(title,sub)+`<div class="filters"><input id="lf" type="search" placeholder="Filter by name, place or effect…" aria-label="Filter">
+   ${types.length>1?`<select id="lt" aria-label="Type"><option value="">All types</option>${types.map(t=>`<option>${esc(t)}</option>`).join('')}</select>`:''}
+   <select id="ld" aria-label="Game part"><option value="">Base game + DLC</option><option value="base">Base game only</option><option value="SotE">Shadow of the Erdtree only</option><option value="Tarnished Pack">Tarnished Pack only</option></select>
+   ${kind==='weapon'||kind==='shield'?`<select id="ls" aria-label="Sort"><option value="">Sort: name</option><option value="phy">Sort: physical attack</option><option value="wt">Sort: weight</option></select>`:''}
+   <span class="small muted" id="lc"></span></div><div class="igrid" id="lg"></div><div class="more" id="lm"></div>`+foot();
+}
+function wireList(kind,arr){
+  const lf=$('#lf'),lt=$('#lt'),ld=$('#ld'),ls=$('#ls'),lg=$('#lg'),lc=$('#lc'),lm=$('#lm');if(!lg)return;
+  let lim=120;
+  const go=()=>{
+    const q=(lf.value||'').toLowerCase().trim(),t=lt?lt.value:'',d=ld.value,s=ls?ls.value:'';
+    let L=arr.filter(c=>(!t||(c.type||c.school||c.aff)===t)&&(!d||(d==='base'?!c.dlc:c.dlc===d))&&(!q||(c.n+' '+(c.loc||'')+' '+(c.region||'')+' '+(c.eff||'')+' '+(c.role||'')).toLowerCase().includes(q)));
+    if(s==='phy')L=L.slice().sort((a,b)=>((b.atk||{}).Physical||0)-((a.atk||{}).Physical||0));
+    else if(s==='wt')L=L.slice().sort((a,b)=>(a.wt||0)-(b.wt||0));
+    else L=L.slice().sort((a,b)=>a.n.localeCompare(b.n));
+    lc.textContent=L.length+' shown';
+    if(!L.length){lg.innerHTML='<p class="muted empty">Nothing matches. <button class="btn" id="lclear" type="button">Clear the filter</button></p>';lm.innerHTML='';
+      $('#lclear').onclick=()=>{lf.value='';if(lt)lt.value='';ld.value='';go();lf.focus();};return;}
+    lg.innerHTML=L.slice(0,lim).map(c=>kind==='boss'||kind==='npc'?`<a class="tile" href="#${kind}/${esc(c.k.split('/')[1])}">${c.dlc?'<span class="d">DLC</span>':''}${img(c.img,'',c.n)}<span>${esc(c.n)}</span><span class="t">${esc(c.region||c.role||c.type||'')}</span></a>`:tile(c)).join('');
+    lm.innerHTML=L.length>lim?`<button class="btn" id="lmore">Show all ${L.length}</button>`:'';
+    const b=$('#lmore');if(b)b.onclick=()=>{lim=1e9;go();};
+  };
+  [lf,lt,ld,ls].forEach(x=>x&&x.addEventListener('input',go));go();
+}
+R.ref=kind=>{
+  if(!own(KIND,kind)||['boss','npc','class'].includes(kind)) return sec('Unknown list')+'<p><a href="#home">Home</a></p>';
+  return loadItems().then(()=>listPage(kind,ITEMS.filter(i=>i.kind===kind),KIND[kind][0],kindNote(kind)));
+};
+function kindNote(k){return {armor:'An armor set card lists every piece with its weight, poise and where to find it. Pieces that belong to no set have their own card.',weapon:'Click a weapon for attack, scaling, requirements, skill and where to find it.',spirit:'Upgrade with Grave or Ghost Gloveworts at Roderika.',bell:'Give to the Twin Maiden Husks in the Roundtable Hold.',consumable:'Crafted items show their recipe on the card.',talisman:'Effect and weight on every card.'}[k]||'Click a card for details and where to get it.';}
+
+// ---------------------------------------------------------------- router
+function route(){
+  const h=decodeURIComponent((location.hash||'#home').slice(1));
+  const [a,...rest]=h.split('/'); const b=rest.join('/');
+  document.querySelectorAll('nav a').forEach(x=>x.classList.toggle('on',x.dataset.r===h||x.dataset.r===a||(a==='boss'&&x.dataset.r==='bosses')||(a==='npc'&&x.dataset.r==='quests')));
+  if(a==='item'){openCard(b);if(!main.dataset.ok)render('home','');return;}
+  if(modal.classList.contains('on'))modal.classList.remove('on');  // a new section closes an open card
+  render(a,b);
+}
+function render(a,b){
+  let out;
+  try{out=own(R,a)?R[a](b):(a==='main'?null:sec('Page not found')+'<p><a href="#home">Home</a></p>');}catch(err){out=sec('This page failed to draw')+`<p class="muted">${esc(err.message)}</p>`;}
+  if(out==null) return;
+  Promise.resolve(out).then(html=>{main.innerHTML=html;main.dataset.ok=1;wirePage();window.scrollTo(0,0);const j=b&&document.getElementById(a+'-'+b);if(j)j.scrollIntoView();}).catch(err=>{main.innerHTML=sec('This page failed to draw')+`<p class="muted">${esc(err.message)}</p>`;});
+}
+function focusable(root){root.querySelectorAll('a.lk:not([href])').forEach(a=>{a.tabIndex=0;a.setAttribute('role','button');});}
+function wirePage(){
+  focusable(main);
+  main.querySelectorAll('.tablewrap').forEach(w=>{
+    if(w.scrollWidth<=w.clientWidth+4)return;
+    w.classList.add('scrolls');
+    const h=document.createElement('p');h.className='scrollhint on';h.textContent='Swipe the table sideways for more columns →';w.before(h);
+    w.addEventListener('scroll',()=>w.classList.toggle('end',w.scrollLeft+w.clientWidth>=w.scrollWidth-4),{passive:true});
+  });
+  const cf=$('#cf');if(cf)cf.addEventListener('input',()=>{const q=cf.value.toLowerCase();document.querySelectorAll('#ct tr[data-n]').forEach(r=>r.style.display=r.dataset.n.includes(q)?'':'none');});
+  const hq=$('#hq');if(hq)hq.addEventListener('focus',()=>{side.classList.add('open');menuBtn.setAttribute('aria-expanded','true');q.focus();});
+  const qt=main.querySelectorAll('[data-qt]');
+  if(qt.length){let got={};try{got=JSON.parse(localStorage.getItem('er-quests')||'{}')||{};}catch(e){got={};}
+    const hide=$('#qhide'),save=()=>{try{localStorage.setItem('er-quests',JSON.stringify(got));}catch(e){}};
+    const apply=()=>qt.forEach(x=>{const li=x.closest('li');li.classList.toggle('done',x.checked);li.style.display=hide&&hide.checked&&x.checked?'none':'';});
+    qt.forEach(x=>{x.checked=!!got[x.dataset.qt];x.addEventListener('change',()=>{if(x.checked)got[x.dataset.qt]=1;else delete got[x.dataset.qt];save();apply();});});
+    if(hide)hide.addEventListener('change',apply);
+    const cl=$('#qclear');if(cl)cl.onclick=()=>{qt.forEach(x=>{x.checked=false;delete got[x.dataset.qt];});save();apply();};
+    apply();}
+  tickTable('#sa','#sdone','#st','er-scadu');
+  tickTable('#ra','#rdone','#rt','er-revered');
+}
+function tickTable(selQ,hideQ,tableQ,store){ // area filter + "got it" ticks saved in this browser
+  const sa=$(selQ);if(!sa)return;
+  let got={};try{got=JSON.parse(localStorage.getItem(store)||'{}')||{};}catch(e){got={};}
+  const hide=$(hideQ);
+  const apply=()=>document.querySelectorAll(tableQ+' tr[data-a]').forEach(r=>{const i=r.dataset.i;r.style.display=((!sa.value||r.dataset.a===sa.value)&&!(hide.checked&&got[i]))?'':'none';});
+  document.querySelectorAll(tableQ+' [data-sf]').forEach(x=>{x.checked=!!got[x.dataset.sf];x.addEventListener('change',()=>{if(x.checked)got[x.dataset.sf]=1;else delete got[x.dataset.sf];try{localStorage.setItem(store,JSON.stringify(got));}catch(e){}apply();});});
+  sa.addEventListener('input',apply);hide.addEventListener('input',apply);apply();
+}
+window.addEventListener('hashchange',route);
+
+// ---------------------------------------------------------------- search
+const PAGES=[];NAV.forEach(([g,l])=>l.forEach(([k,t])=>PAGES.push([k,t,'Page'])));
+D.howto.forEach(s=>PAGES.push([(s.group==='Start here'?'start':'howto'),s.title,'How-to']));
+D.endings.forEach(e=>PAGES.push(['endings',e.name+' (ending)','Ending']));
+D.builds.forEach(b=>PAGES.push(['builds/'+b.id,b.name+' build','Build']));
+const q=$('#q'),res=$('#res');let hits=[],selI=0;
+const KN=k=>(KIND[k.split('/')[0]]||['',''])[1];
+function doSearch(){
+  const s=q.value.toLowerCase().trim();
+  if(!s){res.classList.remove('on');return;}
+  const words=s.split(/\s+/);
+  const score=n=>{const l=n.toLowerCase();if(!words.every(w=>l.includes(w)))return -1;return (l.startsWith(s)?0:l.includes(s)?1:2)+l.length/200;};
+  const A=[];
+  PAGES.forEach(p=>{const sc=score(p[1]);if(sc>=0)A.push({sc:sc-.5,t:p[1],i:'',k:'#'+p[0],tag:p[2]});});
+  D.index.forEach(r=>{const sc=score(r[1]);if(sc>=0)A.push({sc,t:r[1],i:r[2],card:r[0],tag:KN(r[0])});});
+  A.sort((x,y)=>x.sc-y.sc);hits=A.slice(0,40);selI=0;
+  res.innerHTML=hits.length?hits.map((h,i)=>`<div role="option" data-i="${i}" class="${i?'':'sel'}">${h.i?img(h.i):''}<span>${esc(h.t)}</span><i>${esc(h.tag)}</i></div>`).join(''):'<div class="none">Nothing found.</div>';
+  res.classList.add('on');
+}
+function pick(h){if(!h)return;res.classList.remove('on');q.blur();side.classList.remove('open');if(h.card)openCard(h.card);else location.hash=h.k;}
+q.addEventListener('input',doSearch);
+q.addEventListener('keydown',e=>{
+  if(e.key==='Enter'){e.preventDefault();pick(hits[selI]);}
+  else if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!hits.length)return;selI=(selI+(e.key==='ArrowDown'?1:hits.length-1))%hits.length;res.querySelectorAll('[data-i]').forEach(d=>d.classList.toggle('sel',+d.dataset.i===selI));}
+  else if(e.key==='Escape'){res.classList.remove('on');}
+});
+res.addEventListener('mousedown',e=>{const d=e.target.closest('[data-i]');if(d){e.preventDefault();pick(hits[+d.dataset.i]);}});
+q.addEventListener('blur',()=>setTimeout(()=>res.classList.remove('on'),150));
+
+route();
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+})();
+</script>
+</body>
+</html>

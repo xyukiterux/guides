@@ -1,0 +1,31 @@
+{
+ "note": "How to get each home that is not in the UESP city-house price table. Each line cites one UESP page and quotes it: build.py fails if a quote is not found word for word in the cited page, if a number in the line is not on that page, or if a listed house has no line.",
+ "houses": {
+  "Heljarchen Hall": {"price": "5,000", "t": "Buy the plot of land at The White Hall in Dawnstar for 5,000 gold, then build the house on it yourself.", "src": ["Skyrim:Heljarchen Hall"],
+   "quote": ["you may purchase this plot of land at The White Hall in Dawnstar", "It will cost 5,000 gold"]},
+  "Lakeview Manor": {"price": "5,000", "t": "Buy the plot of land at the Jarl's Longhouse in Falkreath for 5,000 gold, then build the house on it yourself.", "src": ["Skyrim:Lakeview Manor"],
+   "quote": ["you may purchase this plot of land at the Jarl's Longhouse in Falkreath", "It will cost 5,000 gold"]},
+  "Windstad Manor": {"price": "5,000", "t": "Buy the plot of land at Highmoon Hall in Morthal for 5,000 gold, then build the house on it yourself.", "src": ["Skyrim:Windstad Manor"],
+   "quote": ["you may purchase this plot of land at Highmoon Hall in Morthal", "It will cost 5,000 gold"]},
+  "Severin Manor": {"price": "Free", "t": "Finish the Raven Rock quest Served Cold: Councilor Morvayn gives you the house and everything in it.", "src": ["Skyrim:Served Cold"],
+   "quote": ["I hereby award you Severin Manor and everything contained within"]},
+  "Bloodchill Cavern": {"t": "From level 12 a courier brings you a dinner invitation; read it to start the quest Guests for Dinner, which leads to this home.", "src": ["Skyrim:Creation Club"],
+   "quote": ["starts by reading the Dinner Invitation delivered by courier upon reaching level 12"]},
+  "Dead Man's Dread": {"t": "Read the book The Restless at the Winking Skeever in Solitude to start the quest. Clear the island of its undead to claim the ship as your home.", "src": ["Skyrim:Dead Man's Dread"],
+   "quote": ["starts by reading the book The Restless at the Winking Skeever in Solitude", "After you have cleared the island of its undead inhabitants, you can claim the ship as your player home"]},
+  "Gallows Hall": {"t": "Read Naara's Journal in the abandoned fort on the northern edge of Mara's Eye Pond to start the quest Dreams of the Dead.", "src": ["Skyrim:Gallows Hall"],
+   "quote": ["starts by reading Naara's Journal within the abandoned fort on the northern edge of Mara's Eye Pond"]},
+  "Goldenhills Plantation": {"t": "Go to the farm east of Rorikstead and put its spirits to rest in the quest The Unquiet Dead to claim it.", "src": ["Skyrim:Goldenhills Plantation"],
+   "quote": ["you will be able to claim it as your own once you've put the spirits to rest as part of the quest The Unquiet Dead"]},
+  "Hendraheim": {"t": "From level 10 a courier brings you the Warrior's Challenge; read it to start the quest Hendraheim. The key is won in combat, not bought.", "src": ["Skyrim:Hendraheim"],
+   "quote": ["starts by reading the Warrior's Challenge delivered by courier upon reaching level 10", "The key to such a home is not bought with coin, but courage in combat"]},
+  "Myrwatch": {"price": "Free", "t": "Go to the tower east of Morthal and read Hans's Journal nearby. A short quest unseals the tower as a free home.", "src": ["Skyrim:Myrwatch"],
+   "quote": ["starts by traveling to the tower east of Morthal, and reading \"Hans's Journal\" nearby", "can be unsealed by completing a short quest. It can then be used as a free player home"]},
+  "Nchuanthumz": {"t": "Enter it through the passage in Frostroot Cave. Bring its Manufactory back online to renovate and furnish the house.", "src": ["Skyrim:Nchuanthumz"],
+   "quote": ["It can be entered via the passage in Frostroot Cave", "Bringing the Manufactory back online will allow you to renovate and furnish the house"]},
+  "Shadowfoot Sanctum": {"price": "7,500", "t": "Buy it from Vekel the Man in the Ragged Flagon, in the Riften Ratway. The asking price is 7,500 gold.", "src": ["Skyrim:Shadowfoot Sanctum"],
+   "quote": ["House can be purchased from Vekel the Man in the Ragged Flagon in the Riften Ratway", "The asking price in gold (7,500)"]},
+  "Tundra Homestead": {"price": "7,500", "t": "Buy it from the Jarl's Steward in Dragonsreach for 7,500 gold. No quest is needed first.", "src": ["Skyrim:Tundra Homestead"],
+   "quote": ["House outside the city is purchased from the Jarl's Steward in Dragonsreach", "There is no prerequisite quest", "at 7,500 gold"]}
+ }
+}

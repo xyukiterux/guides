@@ -1,0 +1,191 @@
+{
+ "note": "Choices and rewards you can lose. Each line cites a UESP page and quotes it: build.py fails if a quote is not found word for word in the cited page.",
+ "items": [
+  {
+   "kind": "Locked at your level",
+   "t": "Leveled rewards such as [[Chillrend]], [[Dragonbane]] and the [[Nightingale Bow]] are scaled to your level when you receive them and do not improve later. The Leveled items list shows the level each one needs for its best version (for example 46+).",
+   "src": [
+    "Skyrim:Leveled Items"
+   ],
+   "quote": [
+    "The item is scaled in power based on the player's level at the time the reward is given",
+    "The items do not improve in quality when your character levels up"
+   ]
+  },
+  {
+   "kind": "One reward only",
+   "t": "[[The Black Star]] ends with a choice: Azura's Star or the Black Star. You get one of them.",
+   "src": [
+    "Skyrim:Daedric Quests"
+   ],
+   "quote": [
+    "Azura's Star or The Black Star"
+   ]
+  },
+  {
+   "kind": "One reward only",
+   "t": "[[A Daedra's Best Friend]] gives [[The Rueful Axe]] or the [[Masque of Clavicus Vile]], not both.",
+   "src": [
+    "Skyrim:Daedric Quests"
+   ],
+   "quote": [
+    "The Rueful Axe or Masque of Clavicus Vile"
+   ]
+  },
+  {
+   "kind": "One reward only",
+   "t": "[[Pieces of the Past]] gives [[Mehrunes' Razor]] or gold.",
+   "src": [
+    "Skyrim:Daedric Quests"
+   ],
+   "quote": [
+    "Mehrunes' Razor or gold"
+   ]
+  },
+  {
+   "kind": "One reward only",
+   "t": "[[Waking Nightmare]] gives the [[Skull of Corruption]] or a follower.",
+   "src": [
+    "Skyrim:Daedric Quests"
+   ],
+   "quote": [
+    "Skull of Corruption or a Follower"
+   ]
+  },
+  {
+   "kind": "One reward only",
+   "t": "[[The Taste of Death]] ends with a choice: side with Namira for the [[Ring of Namira]] (and gold), or with Brother Verulus for the Amulet of Arkay.",
+   "src": [
+    "Skyrim:The Taste of Death"
+   ],
+   "quote": [
+    "Ring of Namira and leveled gold (if main quest completed)",
+    "Amulet of Arkay (if favor quest completed)",
+    "hand you his Amulet of Arkay as a reward"
+   ]
+  },
+  {
+   "kind": "Pick a side",
+   "t": "The Civil War: you can join the Imperial Legion or the Stormcloaks, not both. The Jagged Crown is your last chance to switch.",
+   "src": [
+    "Skyrim:Civil War"
+   ],
+   "quote": [
+    "You can only choose one side",
+    "At the end of this quest, you have a final opportunity to keep or change sides in the Civil War"
+   ]
+  },
+  {
+   "kind": "Pick a side",
+   "t": "Dawnguard: during [[Bloodline]] you join the Dawnguard or the vampires, and each side gets different quests.",
+   "src": [
+    "Skyrim:Dawnguard Quests"
+   ],
+   "quote": [
+    "Join the Dawnguard.",
+    "Join the Vampires."
+   ]
+  },
+  {
+   "kind": "Pick a side",
+   "t": "Dark Brotherhood: killing Astrid instead of a hostage in [[With Friends Like These...]] fails that quest and starts [[Destroy the Dark Brotherhood!]] instead.",
+   "src": [
+    "Skyrim:Dark Brotherhood"
+   ],
+   "quote": [
+    "kill Astrid instead of a hostage when you arrive in the shack during the quest With Friends Like These"
+   ]
+  },
+  {
+   "kind": "Lose a service",
+   "t": "If you kill Paarthurnax in [[Paarthurnax]], Arngeir will no longer tell you where word walls are, and Paarthurnax can no longer give meditation bonuses.",
+   "src": [
+    "Skyrim:Paarthurnax (quest)"
+   ],
+   "quote": [
+    "it is no longer possible to ask him for the locations of word walls"
+   ]
+  },
+  {
+   "kind": "Use them or lose them",
+   "t": "Training sessions do not carry over: you get five per level, and unused ones are gone after you level up.",
+   "src": [
+    "Skyrim:Trainers"
+   ],
+   "quote": [
+    "you cannot save these \"trainer points\""
+   ]
+  },
+  {
+   "kind": "Permanent",
+   "t": "The +10 Health, Magicka or Stamina you pick at each level-up cannot be changed later.",
+   "src": [
+    "Skyrim:Leveling"
+   ],
+   "quote": [
+    "the attribute choice is permanent"
+   ]
+  },
+  {
+   "kind": "One reward only",
+   "t": "[[Ill Met By Moonlight]]: kill Sinding and the [[Ring of Hircine]] is replaced by [[Savior's Hide]]; help him kill the hunters and you keep the ring, with its curse removed.",
+   "src": [
+    "Skyrim:Ring of Hircine"
+   ],
+   "quote": [
+    "If you kill Sinding, you will lose the Ring of Hircine, only to receive Savior's Hide in its place",
+    "If you help Sinding kill the hunters pursuing him, you will be rewarded by Hircine by being allowed to keep the ring, with the curse removed"
+   ]
+  },
+  {
+   "kind": "One reward only",
+   "t": "[[Lost to the Ages]]: the Aetherium Forge makes only one of the [[Aetherial Crown]], the [[Aetherial Shield]] or the [[Aetherial Staff]], because it uses up the Aetherium Crest.",
+   "src": [
+    "Skyrim:Lost to the Ages"
+   ],
+   "quote": [
+    "you can craft three different, and very powerful, objects, although only one can be made, as it will consume the Aetherium Crest in the process"
+   ],
+   "says": {
+    "Skyrim:Lost to the Ages": "only one can be made, as it will consume the aetherium crest"
+   }
+  },
+  {
+   "kind": "One reward only",
+   "t": "[[Darkness Returns]]: at the end you choose one of the three Agents of Nocturnal (Shadow, Subterfuge or Strife). The quest also takes the Skeleton Key from you for good.",
+   "src": [
+    "Skyrim:Darkness Returns"
+   ],
+   "quote": [
+    "Now you are able to select either of the three Agents of Nocturnal",
+    "The completion of this quest will remove the Skeleton Key from your inventory permanently"
+   ]
+  },
+  {
+   "kind": "Pick a side",
+   "t": "[[The Cure for Madness]]: you choose to kill or spare [[Cicero]]. Only the spared Cicero can become your follower later.",
+   "src": [
+    "Skyrim:The Cure for Madness",
+    "Skyrim:Cicero"
+   ],
+   "quote": [
+    "Choose to either kill or spare Cicero",
+    "this is the version who you have the choice to kill or leave in The Cure for Madness quest, and the version who can become your follower"
+   ],
+   "says": {
+    "Skyrim:The Cure for Madness": "Choose to either kill or spare Cicero",
+    "Skyrim:Cicero": "the version who can become your follower"
+   }
+  },
+  {
+   "kind": "One reward only",
+   "t": "[[Discerning the Transmundane]]: reading the Oghma Infinium makes you choose one path (might, shadow or magic) for +5 to that path's skills.",
+   "src": [
+    "Skyrim:Discerning the Transmundane"
+   ],
+   "quote": [
+    "you can choose from three different paths: magic, shadow, or might, and receive +5 permanent points in the following skills"
+   ]
+  }
+ ]
+}

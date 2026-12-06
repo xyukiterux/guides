@@ -1,0 +1,713 @@
+{
+ "note": "Hand-written how-to guides. Every step cites the UESP page(s) it comes from (src). build.py checks that every [[Name]] is a card in the pulled data and that every number appears in the cited page.",
+ "sections": [
+  {
+   "id": "howto-character",
+   "title": "How to pick a race and a Standing Stone",
+   "kind": "How-to",
+   "short": "Race and stone",
+   "need": {
+    "t": "You'll need: a new character. Race is set once at the start; the stone can be changed at any time.",
+    "src": [
+     "Skyrim:Races",
+     "Skyrim:Standing Stone"
+    ],
+    "says": {
+     "Skyrim:Races": "race is the only choice during the character creation process",
+     "Skyrim:Standing Stone": "you can change which stone is active at any time"
+    }
+   },
+   "steps": [
+    {
+     "t": "Pick the one skill you will use most: a weapon type, a spell school or a stealth skill.",
+     "src": [
+      "Skyrim:Skills"
+     ]
+    },
+    {
+     "t": "Choose the race that gives +10 to that skill (each race gives +10 to one skill and +5 to five others).",
+     "src": [
+      "Skyrim:Races"
+     ]
+    },
+    {
+     "t": "Check the race's once-per-day power on its card, for example [[Nord]] Battle Cry or [[Breton]] Dragonskin.",
+     "src": [
+      "Skyrim:Races"
+     ]
+    },
+    {
+     "t": "Stop at the three Guardian Stones on the road from Helgen to Riverwood, near Lake Ilinalta.",
+     "src": [
+      "Skyrim:Standing Stone"
+     ]
+    },
+    {
+     "t": "Activate [[The Warrior Stone]] if you fight in melee: all combat skills except Archery, including Smithing, improve 20% faster.",
+     "src": [
+      "Skyrim:Standing Stone"
+     ]
+    },
+    {
+     "t": "Activate [[The Mage Stone]] instead if you cast spells, or [[The Thief Stone]] if you sneak or use a bow (it covers Archery and Alchemy). Each speeds up its skills by 20%.",
+     "src": [
+      "Skyrim:Standing Stone"
+     ]
+    },
+    {
+     "t": "Later, switch to a stone with a permanent bonus, such as [[The Lord Stone]] for a fighter or [[The Atronach Stone]] for a mage. Only one stone works at a time.",
+     "src": [
+      "Skyrim:Standing Stone"
+     ]
+    },
+    {
+     "t": "If you own Dawnguard, wear the [[Aetherial Crown]] to keep two stones active at once.",
+     "src": [
+      "Skyrim:Standing Stone"
+     ]
+    }
+   ],
+   "check": {
+    "t": "Check: most skills start at 15; your race's bonus skills start higher in the Skills menu.",
+    "src": [
+     "Skyrim:Skills"
+    ]
+   },
+   "why": "races"
+  },
+  {
+   "id": "howto-level",
+   "title": "How to level up and spend perk points",
+   "kind": "How-to",
+   "short": "Leveling and perks",
+   "need": {
+    "t": "You'll need: nothing. Skills rise as you use them, and every skill level-up counts toward your next character level.",
+    "src": [
+     "Skyrim:Leveling"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Use the skills you want to grow. Successful use gives more skill experience than failed use.",
+     "src": [
+      "Skyrim:Leveling"
+     ]
+    },
+    {
+     "t": "When you level up, add 10 points to Health, Magicka or Stamina. This choice is permanent.",
+     "src": [
+      "Skyrim:Leveling"
+     ]
+    },
+    {
+     "t": "Spend your perk point on the next perk of your main skill, or keep it: unused perk points are saved.",
+     "src": [
+      "Skyrim:Leveling"
+     ]
+    },
+    {
+     "t": "Pay a trainer for lessons, up to five per character level. Trainers cannot raise a skill past 90.",
+     "src": [
+      "Skyrim:Trainers"
+     ]
+    },
+    {
+     "t": "Read every skill book you find: each one raises its skill by one point, and there are 90 in total.",
+     "src": [
+      "Skyrim:Skill Books"
+     ],
+     "says": {
+      "Skyrim:Skill Books": "permanently increase a skill by one point"
+     }
+    },
+    {
+     "t": "When a skill reaches 100, open it in the Skills menu.",
+     "src": [
+      "Skyrim:Skills"
+     ]
+    },
+    {
+     "t": "Choose Legendary: this resets the skill to 15 and refunds the perk points spent in it.",
+     "src": [
+      "Skyrim:Skills"
+     ],
+     "says": {
+      "Skyrim:Skills": "allows a skill at level 100 to be made legendary, which will reset the skill to level 15 and refund all perk points"
+     }
+    },
+    {
+     "t": "If you own Dragonborn, spend dragon souls to reset perks once you have finished At the Summit of Apocrypha.",
+     "src": [
+      "Skyrim:Leveling"
+     ]
+    },
+    {
+     "t": "If a fight is too hard, lower the difficulty from Journal > System > Settings > Gameplay. You can change it at any time, even in combat.",
+     "src": [
+      "Skyrim:Difficulty"
+     ]
+    }
+   ],
+   "check": {
+    "t": "Check: you can bank unspent perk points; the most you can hold is 255.",
+    "src": [
+     "Skyrim:Skills"
+    ]
+   },
+   "why": "skills"
+  },
+  {
+   "id": "howto-fight",
+   "title": "How to win melee and bow fights",
+   "kind": "How-to",
+   "short": "Fighting",
+   "need": {
+    "t": "You'll need: a weapon, and Stamina for power attacks.",
+    "src": [
+     "Skyrim:Combat"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Hold the attack button for a power attack: it deals extra damage and can stagger or break a block.",
+     "src": [
+      "Skyrim:Combat"
+     ],
+     "says": {
+      "Skyrim:Combat": "power attacks can be used to deal extra damage or break through an opponent's block"
+     }
+    },
+    {
+     "t": "Keep at least one point of Stamina; with none, a power attack becomes a normal attack.",
+     "src": [
+      "Skyrim:Combat"
+     ]
+    },
+    {
+     "t": "Raise your shield or weapon to block an attack.",
+     "src": [
+      "Skyrim:Block"
+     ]
+    },
+    {
+     "t": "Take [[Power Bash]] at Block 30 to add a power bash that staggers.",
+     "src": [
+      "Skyrim:Block",
+      "Skyrim:Combat"
+     ],
+     "says": {
+      "Skyrim:Block": "it carries a chance of staggering an opponent",
+      "Skyrim:Combat": "the impact, power shot, and power bash perks will add staggering effects"
+     }
+    },
+    {
+     "t": "Take [[Armsman]], [[Barbarian]] or [[Overdraw]] first: each rank adds 20% damage to its weapon type.",
+     "src": [
+      "Skyrim:One-handed",
+      "Skyrim:Two-handed",
+      "Skyrim:Archery"
+     ],
+     "says": {
+      "Skyrim:One-handed": "armsman 1 one-handed weapons do 20% more damage",
+      "Skyrim:Two-handed": "barbarian 1 two-handed weapons do 20% more damage",
+      "Skyrim:Archery": "overdraw 1 bows do 20% more damage"
+     }
+    },
+    {
+     "t": "Open each fight with a sneak attack while crouched: bows do x2, one-handed weapons x3.",
+     "src": [
+      "Skyrim:Sneak"
+     ]
+    },
+    {
+     "t": "Take [[Deadly Aim]] (bows x3), [[Backstab]] (one-handed x6) or [[Assassin's Blade]] (daggers x15) to multiply sneak attacks.",
+     "src": [
+      "Skyrim:Sneak"
+     ],
+     "says": {
+      "Skyrim:Sneak": "sneak attacks with bows now do three times damage"
+     }
+    },
+    {
+     "t": "Improve your weapon at a grindstone before a hard dungeon.",
+     "src": [
+      "Skyrim:Smithing"
+     ]
+    },
+    {
+     "t": "Improve your armor at a workbench.",
+     "src": [
+      "Skyrim:Smithing"
+     ]
+    },
+    {
+     "t": "Learn all three words of [[Unrelenting Force]] to knock an enemy off its feet.",
+     "src": [
+      "Skyrim:Combat"
+     ]
+    }
+   ],
+   "check": {
+    "t": "Check: in sneak mode the crosshair changes to a reticle that shows whether you are hidden.",
+    "src": [
+     "Skyrim:Sneak"
+    ]
+   },
+   "why": "skills"
+  },
+  {
+   "id": "howto-craft",
+   "title": "How to run the crafting loop (smithing, enchanting, alchemy)",
+   "kind": "How-to",
+   "short": "Crafting loop",
+   "need": {
+    "t": "You'll need: a forge, an arcane enchanter and an alchemy lab. Warmaiden's in Whiterun has every smithing station.",
+    "src": [
+     "Skyrim:Smithing",
+     "Skyrim:Enchanting",
+     "Skyrim:Alchemy"
+    ],
+    "says": {
+     "Skyrim:Smithing": "warmaiden's in whiterun because there is access to all smithing equipment",
+     "Skyrim:Enchanting": "you will first need access to an arcane enchanter",
+     "Skyrim:Alchemy": "using an alchemy lab"
+    }
+   },
+   "steps": [
+    {
+     "t": "Smelt ore into ingots at a smelter.",
+     "src": [
+      "Skyrim:Smithing"
+     ]
+    },
+    {
+     "t": "Turn hides into leather at a tanning rack.",
+     "src": [
+      "Skyrim:Smithing"
+     ]
+    },
+    {
+     "t": "Forge many cheap items, such as iron daggers or jewelry, to level Smithing: each crafted item gives a flat 25 extra experience.",
+     "src": [
+      "Skyrim:Smithing"
+     ],
+     "says": {
+      "Skyrim:Smithing": "because of the flat 25 xp for each item created"
+     }
+    },
+    {
+     "t": "Take one material perk at a time, such as [[Steel Smithing]], so you can forge that material and improve it twice as much.",
+     "src": [
+      "Skyrim:Smithing"
+     ],
+     "says": {
+      "Skyrim:Smithing": "can create steel armor and weapons at forges, and improve them twice as much"
+     }
+    },
+    {
+     "t": "Disenchant every magic item with an effect you do not know yet. The item is destroyed and you learn the effect.",
+     "src": [
+      "Skyrim:Enchanting"
+     ]
+    },
+    {
+     "t": "Enchant an item with a learned effect and a filled soul gem; the enchantment's strength scales with the size of the soul.",
+     "src": [
+      "Skyrim:Enchanting"
+     ]
+    },
+    {
+     "t": "Eat an ingredient to learn its first effect.",
+     "src": [
+      "Skyrim:Alchemy"
+     ]
+    },
+    {
+     "t": "Mix two or three ingredients that share an effect at an alchemy lab: a good shared effect makes a potion, a harmful one a poison.",
+     "src": [
+      "Skyrim:Alchemy"
+     ]
+    },
+    {
+     "t": "Take [[Alchemist]], [[Physician]], [[Benefactor]] and [[Poisoner]] early: each raises the value of the potions or poisons it affects, and Alchemy experience grows with the gold value of what you make.",
+     "src": [
+      "Skyrim:Alchemy",
+      "Skyrim:Leveling"
+     ],
+     "says": {
+      "Skyrim:Alchemy": "perks all increase the value of potions",
+      "Skyrim:Leveling": "1 base xp per gold value created"
+     }
+    },
+    {
+     "t": "Take [[Arcane Blacksmith]] so you can also improve enchanted weapons and armor.",
+     "src": [
+      "Skyrim:Smithing"
+     ],
+     "says": {
+      "Skyrim:Smithing": "you can improve magical weapons and armor"
+     }
+    }
+   ],
+   "check": {
+    "t": "Check: an improved item shows its quality after its name: Fine, Superior, Exquisite, Flawless, Epic or Legendary.",
+    "src": [
+     "Skyrim:Smithing"
+    ]
+   },
+   "why": "craft"
+  },
+  {
+   "id": "howto-shouts",
+   "title": "How to learn and use Dragon Shouts",
+   "kind": "How-to",
+   "short": "Shouts",
+   "need": {
+    "t": "You'll need: the main quest started. Most words of power are on word walls in dragon lairs and dungeons.",
+    "src": [
+     "Skyrim:Dragon Shouts"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Walk up to a word wall to learn its word of power.",
+     "src": [
+      "Skyrim:Dragon Shouts",
+      "Skyrim:Word Wall"
+     ],
+     "says": {
+      "Skyrim:Dragon Shouts": "discover and approach a word wall to learn a word of power",
+      "Skyrim:Word Wall": "learn a word of power from a word wall"
+     }
+    },
+    {
+     "t": "Kill a dragon.",
+     "src": [
+      "Skyrim:Dragon Shouts"
+     ]
+    },
+    {
+     "t": "Walk to its body to absorb its soul.",
+     "src": [
+      "Skyrim:Dragon Shouts"
+     ]
+    },
+    {
+     "t": "In the Magic menu, select the shout that has a new word.",
+     "src": [
+      "Skyrim:Dragon Shouts"
+     ]
+    },
+    {
+     "t": "Spend one dragon soul to unlock the word.",
+     "src": [
+      "Skyrim:Dragon Shouts"
+     ]
+    },
+    {
+     "t": "Tap the shout button for the first word, or hold it to use all the words you have unlocked.",
+     "src": [
+      "Skyrim:Dragon Shouts"
+     ]
+    },
+    {
+     "t": "Wait for the blue outline around the compass to empty before you shout again.",
+     "src": [
+      "Skyrim:Dragon Shouts"
+     ]
+    },
+    {
+     "t": "After [[The Horn of Jurgen Windcaller]], ask Arngeir at High Hrothgar where to find more words; he marks a word wall on your map.",
+     "src": [
+      "Skyrim:Dragon Shouts"
+     ]
+    },
+    {
+     "t": "Shout in a town: a courier may later find you outdoors with a Letter from a Friend that points to another word wall.",
+     "src": [
+      "Skyrim:Dragon Shouts"
+     ]
+    }
+   ],
+   "check": {
+    "t": "Check: the main questline teaches 15 words; you need 44 more dragon souls to unlock every remaining word.",
+    "src": [
+     "Skyrim:Dragon Shouts"
+    ]
+   },
+   "why": "shouts"
+  },
+  {
+   "id": "howto-home",
+   "title": "How to get a follower, a house and a spouse",
+   "kind": "How-to",
+   "short": "Follower, house, spouse",
+   "need": {
+    "t": "You'll need: 5,000 gold for the first house and 200 gold for an Amulet of Mara.",
+    "src": [
+     "Skyrim:Breezehome",
+     "Skyrim:Marriage"
+    ],
+    "says": {
+     "Skyrim:Breezehome": "purchase the house from proventus avenicci for 5,000 gold",
+     "Skyrim:Marriage": "buy one from maramal for 200"
+    }
+   },
+   "steps": [
+    {
+     "t": "Finish [[Dragon Rising]]: the Jarl of Whiterun makes you Thane, and [[Lydia]] becomes your housecarl and follower.",
+     "src": [
+      "Skyrim:Lydia"
+     ]
+    },
+    {
+     "t": "Buy [[Breezehome]] from Proventus Avenicci in Dragonsreach for 5,000 gold after you finish [[Bleak Falls Barrow]].",
+     "src": [
+      "Skyrim:Breezehome"
+     ],
+     "says": {
+      "Skyrim:Breezehome": "purchase the house from proventus avenicci for 5,000 gold"
+     }
+    },
+    {
+     "t": "Talk to your follower to exchange items with them, for example to hand over heavy loot.",
+     "src": [
+      "Skyrim:Followers"
+     ]
+    },
+    {
+     "t": "Hold the activate button while you point at your follower to give an order, such as wait, open a lock or pick something up.",
+     "src": [
+      "Skyrim:Followers"
+     ]
+    },
+    {
+     "t": "Buy an Amulet of Mara from Maramal at the Temple of Mara in Riften for 200 gold.",
+     "src": [
+      "Skyrim:Marriage"
+     ]
+    },
+    {
+     "t": "Talk to Maramal about marriage; you cannot marry before you do.",
+     "src": [
+      "Skyrim:Marriage"
+     ]
+    },
+    {
+     "t": "If the person you want to marry has a task, finish it first.",
+     "src": [
+      "Skyrim:Marriage"
+     ]
+    },
+    {
+     "t": "Talk to them while you wear the amulet.",
+     "src": [
+      "Skyrim:Marriage"
+     ]
+    },
+    {
+     "t": "Arrange the wedding with Maramal at the Temple of Mara.",
+     "src": [
+      "Skyrim:Marriage"
+     ]
+    },
+    {
+     "t": "Wait 24 hours outside the temple, until the objective \"Attend your wedding ceremony\" appears.",
+     "src": [
+      "Skyrim:Marriage"
+     ],
+     "says": {
+      "Skyrim:Marriage": "wait 24 hours and leave the temple then wait for the objective \"attend your wedding ceremony\" to be displayed"
+     }
+    },
+    {
+     "t": "Enter the Temple of Mara again to start the wedding.",
+     "src": [
+      "Skyrim:Marriage"
+     ],
+     "says": {
+      "Skyrim:Marriage": "head back into the temple of mara and the wedding will begin"
+     }
+    },
+    {
+     "t": "Ask your spouse for a home-cooked meal each day: it raises Health, Magicka and Stamina regeneration by 25% for 600 seconds.",
+     "src": [
+      "Skyrim:Marriage"
+     ],
+     "says": {
+      "Skyrim:Marriage": "magicka regeneration by 25% for 600 seconds"
+     }
+    }
+   ],
+   "check": {
+    "t": "Check: from the next day, your spouse gives you a daily income of about 100 gold, and a spouse who lives in your house also trades with you as a merchant.",
+    "src": [
+     "Skyrim:Marriage"
+    ],
+    "says": {
+     "Skyrim:Marriage": "accumulating daily income of about 100 gold from your spouse"
+    }
+   },
+   "why": "followers"
+  },
+  {
+   "id": "howto-daedric",
+   "title": "How to collect the Daedric artifacts",
+   "kind": "How-to",
+   "short": "Daedric artifacts",
+   "need": {
+    "t": "You'll need: the character level each quest asks for. The table under these steps lists every Daedric quest with its level and start.",
+    "src": [
+     "Skyrim:Daedric Quests"
+    ]
+   },
+   "steps": [
+    {
+     "t": "Use the Daedric quest table below, sorted by level: [[The Black Star]] starts at level 1, [[Boethiah's Calling]] at level 30.",
+     "src": [
+      "Skyrim:Daedric Quests"
+     ]
+    },
+    {
+     "t": "Start each quest from the place in the Start column; some, like [[A Daedra's Best Friend]], cannot be started at the shrine.",
+     "src": [
+      "Skyrim:Daedric Quests"
+     ]
+    },
+    {
+     "t": "Decide before the last step when a quest gives a choice of rewards: [[A Daedra's Best Friend]] gives [[The Rueful Axe]] or the [[Masque of Clavicus Vile]], not both.",
+     "src": [
+      "Skyrim:Daedric Quests"
+     ]
+    },
+    {
+     "t": "Do [[The Black Star]] early: its reward (Azura's Star or the Black Star) lets you recharge a Soul Trap weapon after every kill without spare soul gems.",
+     "src": [
+      "Skyrim:Daedric Quests",
+      "Skyrim:Enchanting"
+     ],
+     "says": {
+      "Skyrim:Daedric Quests": "azura's star or the black star",
+      "Skyrim:Enchanting": "using azura's star or the black star and a weapon with a soul trap effect"
+     }
+    },
+    {
+     "t": "Open any artifact card in Gear for its stats, enchantment and how to improve it.",
+     "src": [
+      "Skyrim:Artifacts"
+     ]
+    }
+   ],
+   "check": {
+    "t": "Check: none of these artifacts can be disenchanted, so keep the one you want to use.",
+    "src": [
+     "Skyrim:Artifacts"
+    ],
+    "says": {
+     "Skyrim:Artifacts": "none of these artifacts can be disenchanted to learn the enchantment"
+    }
+   },
+   "why": "artifacts"
+  },
+  {
+   "id": "howto-dlc",
+   "title": "How to start Dawnguard and Dragonborn",
+   "kind": "How-to",
+   "short": "Start the add-ons",
+   "need": {
+    "t": "You'll need: Skyrim Special Edition or Anniversary Edition (both add-ons are included). Dawnguard starts at level 10.",
+    "src": [
+     "Skyrim:Special Edition",
+     "Skyrim:Dawnguard (quest)"
+    ],
+    "says": {
+     "Skyrim:Special Edition": "special edition includes all three official add-ons",
+     "Skyrim:Dawnguard (quest)": "reach level 10 and be approached by durak"
+    }
+   },
+   "steps": [
+    {
+     "t": "Reach level 10.",
+     "src": [
+      "Skyrim:Dawnguard (quest)"
+     ]
+    },
+    {
+     "t": "Wait for the orc Durak to find you; he tells you about the Dawnguard vampire hunters.",
+     "src": [
+      "Skyrim:Dawnguard (quest)"
+     ]
+    },
+    {
+     "t": "Travel to Fort Dawnguard, southeast of Riften.",
+     "src": [
+      "Skyrim:Dawnguard (quest)"
+     ]
+    },
+    {
+     "t": "Speak to Isran to start [[Dawnguard]].",
+     "src": [
+      "Skyrim:Dawnguard (quest)"
+     ]
+    },
+    {
+     "t": "Choose a side during [[Bloodline]]: join the Dawnguard or the vampires. Each side has its own quests.",
+     "src": [
+      "Skyrim:Dawnguard Quests"
+     ]
+    },
+    {
+     "t": "For Dragonborn, finish [[The Way of the Voice]] first.",
+     "src": [
+      "Skyrim:Dragonborn (quest)"
+     ]
+    },
+    {
+     "t": "Enter a city or town: two cultists stop you there.",
+     "src": [
+      "Skyrim:Dragonborn (quest)"
+     ],
+     "says": {
+      "Skyrim:Dragonborn (quest)": "you will be approached by a pair of hostile cultists at the first city or town you enter"
+     }
+    },
+    {
+     "t": "Survive the cultists' attack.",
+     "src": [
+      "Skyrim:Dragonborn (quest)"
+     ]
+    },
+    {
+     "t": "Read the note on a cultist's body.",
+     "src": [
+      "Skyrim:Dragonborn (quest)"
+     ]
+    },
+    {
+     "t": "Speak to Gjalund Salt-Sage at the Windhelm docks to sail to Solstheim on the Northern Maiden.",
+     "src": [
+      "Skyrim:Dragonborn (quest)"
+     ]
+    },
+    {
+     "t": "Ask the people of Raven Rock about Miraak.",
+     "src": [
+      "Skyrim:Dragonborn (quest)"
+     ]
+    }
+   ],
+   "check": {
+    "t": "Check: both questlines and their quest cards are in Quests > Dawnguard and Quests > Dragonborn.",
+    "src": [
+     "Skyrim:Dawnguard Quests",
+     "Skyrim:Dragonborn Quests"
+    ],
+    "says": {
+     "Skyrim:Dawnguard Quests": "dawnguard (quest); awakening",
+     "Skyrim:Dragonborn Quests": "dragonborn (quest)"
+    }
+   },
+   "why": "dlc"
+  }
+ ]
+}

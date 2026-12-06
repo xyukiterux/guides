@@ -1,0 +1,11 @@
+{
+ "_about": "Named bosses besides the unique Dragon Priests (those are read from Skyrim:Dragon Priest). Each name is a UESP page; every fact on a boss card (level, health, place, resistances, drops, quests) is read from that page. The build fails if a name here has no boss card.",
+ "bosses": [
+  {"name": "Alduin"},
+  {"name": "Harkon"},
+  {"name": "Ancano"},
+  {"name": "Mercer Frey"},
+  {"name": "Karstaag"},
+  {"name": "Ebony Warrior"}
+ ]
+}
