@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noai, noimageai, noarchive"><meta name="googlebot" content="noarchive"><meta name="last-updated" content="2026-12-07">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shop Titans Guide</title>
+<meta name="description" content="Shop Titans guide: every blueprint from the official data, hero classes, champions, workers, quests and bosses, furniture costs, events and how to play well.">
+<meta name="theme-color" content="#17100c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+@font-face{font-family:"Cinzel";src:url("assets/fonts/cinzel-latin.woff2") format("woff2");font-weight:400 900;font-display:swap}
+:root{
+  --ink:#17100c;--panel:#241811;--panel2:#2f2016;--well:#110b08;--line:rgba(240,215,170,.11);--line2:rgba(240,215,170,.2);
+  --paper:#f3e6cc;--muted:#c4b293;--dim:#9a8a70;--gold:#e8b04a;--gold2:#f6d27a;--wood:#7a4b2a;--wood2:#a0683b;
+  --purple:#9b6ad6;--purple2:#6a3fa3;--purpled:#2a1840;--green:#93c56d;--red:#e57a62;--blue:#78b0e0;
+  --head:"Cinzel","Trajan Pro","Palatino Linotype",Palatino,Georgia,serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --r:10px;
+}
+*{box-sizing:border-box}
+html{background:var(--ink)}
+body{margin:0;min-height:100vh;color:var(--paper);font:16px/1.6 var(--body);
+  background:
+   radial-gradient(1100px 520px at 92% -8%,rgba(232,176,74,.13),transparent 60%),
+   radial-gradient(900px 600px at -8% 108%,rgba(155,106,214,.15),transparent 62%),
+   repeating-linear-gradient(90deg,rgba(0,0,0,.0) 0 118px,rgba(0,0,0,.22) 118px 121px),
+   linear-gradient(180deg,#1b120d,#140d0a);background-attachment:fixed}
+a{color:var(--gold2)}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4{font-family:var(--head);font-weight:700;letter-spacing:.02em;margin:0 0 .45em;line-height:1.2;color:#fbeed2}
+h2{font-size:1.7rem}h3{font-size:1.15rem;font-family:var(--body);font-weight:700;letter-spacing:.01em}
+.shell{display:grid;grid-template-columns:280px minmax(0,1fr);min-height:100vh}
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:16px 14px 40px;border-right:2px solid rgba(232,176,74,.25);
+  background:linear-gradient(180deg,rgba(47,32,22,.96),rgba(23,16,12,.97))}
+.brand{display:flex;gap:11px;align-items:center;text-decoration:none;color:var(--paper)}
+.brand .mk{width:42px;height:42px;border-radius:8px;display:grid;place-items:center;flex:none;
+  background:linear-gradient(180deg,var(--purple),var(--purple2));border:2px solid var(--gold);box-shadow:0 4px 14px rgba(0,0,0,.45)}
+.brand .mk svg{width:24px;height:24px}
+.brand b{display:block;font-family:var(--head);font-size:1.2rem;letter-spacing:.04em}
+.brand small{color:var(--gold);letter-spacing:.16em;font-size:.8125rem;text-transform:uppercase}
+#checked{font-size:.875rem;color:var(--muted);margin:12px 2px;line-height:1.5}
+#checked a{color:var(--gold2)}
+.search{position:relative}
+.search input{width:100%;padding:11px 12px 11px 36px;border-radius:8px;border:1px solid var(--line2);background:rgba(10,6,4,.7);color:var(--paper);font:inherit;outline:none}
+.search input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(232,176,74,.18)}
+.search svg{position:absolute;left:12px;top:14px;opacity:.65}
+.results{position:absolute;left:0;right:0;top:50px;background:#2a1c13;border:1px solid var(--line2);border-radius:8px;max-height:64vh;overflow:auto;z-index:40;display:none;box-shadow:0 18px 40px rgba(0,0,0,.55)}
+.results.on{display:block}
+.results div{padding:8px 12px;cursor:pointer;font-size:.92rem;display:flex;align-items:center;gap:9px}
+.results div img{width:26px;height:26px;object-fit:contain;flex:none}
+.results div i{margin-left:auto;font-style:normal;color:var(--dim);font-size:.8125rem;white-space:nowrap;padding-left:8px}
+.results div:hover,.results div.sel{background:rgba(232,176,74,.12)}
+.results .none{color:var(--muted);cursor:default}
+nav{margin-top:12px;display:flex;flex-direction:column;gap:1px}
+nav .grp{font-family:var(--head);font-size:.8125rem;letter-spacing:.18em;color:var(--gold);margin:16px 8px 4px;text-transform:uppercase}
+nav a{display:flex;gap:10px;align-items:center;padding:7px 10px;border-radius:6px;color:var(--paper);text-decoration:none;font-size:.95rem}
+nav a:hover{background:rgba(232,176,74,.08)}
+nav a.on{background:linear-gradient(90deg,rgba(155,106,214,.32),rgba(155,106,214,.06));box-shadow:inset 3px 0 0 var(--gold)}
+nav a .n{margin-left:auto;font-size:.8125rem;color:var(--dim)}
+main{min-width:0;padding:24px clamp(16px,2.6vw,44px) 90px}
+.topbar{display:none}
+.card,.tile,.ccard{background:linear-gradient(180deg,rgba(58,39,26,.75),rgba(36,24,17,.82));border:1px solid var(--line2);border-radius:var(--r);box-shadow:inset 0 1px 0 rgba(255,236,200,.06),0 8px 22px rgba(0,0,0,.32)}
+.card{padding:16px 18px;min-width:0}
+.card p{margin:.35em 0}
+.banner{position:relative;overflow:hidden;border-radius:14px;margin-bottom:22px;min-height:290px;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(20px,3.5vw,42px);padding-top:40px;border:2px solid rgba(232,176,74,.45);isolation:isolate}
+.banner img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.banner::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(23,16,12,.97) 10%,rgba(23,16,12,.55) 60%,rgba(23,16,12,.2)),linear-gradient(90deg,rgba(23,16,12,.85),transparent 75%)}
+.awning{position:absolute;top:0;left:0;right:0;height:16px;background:repeating-linear-gradient(90deg,var(--purple2) 0 34px,var(--gold) 34px 68px);opacity:.9;
+  -webkit-mask:radial-gradient(17px 10px at 17px 16px,transparent 98%,#000) 0 0/34px 16px repeat-x;mask:radial-gradient(17px 10px at 17px 16px,transparent 98%,#000) 0 0/34px 16px repeat-x}
+.banner .k{color:var(--gold2);font-size:.8125rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+.banner h1{font-size:clamp(2.3rem,5.5vw,4.2rem);margin:.1em 0 .15em;text-shadow:0 3px 0 rgba(0,0,0,.6),0 0 30px rgba(232,176,74,.35);color:#fff3d6}
+.banner p{max-width:820px;color:#ead9b8;font-size:1.05rem;margin:0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.sec{margin:28px 0 12px}
+.sec h2{display:flex;align-items:center;gap:14px}
+.sec h2::after{content:"";flex:1;height:2px;min-width:30px;background:linear-gradient(90deg,var(--gold),rgba(155,106,214,.5),transparent)}
+.sec p{margin:.25em 0 0;color:var(--muted)}
+.muted{color:var(--muted)}.small{font-size:.9rem}.tiny{font-size:.875rem}
+.pill{font-family:var(--body);font-weight:500;display:inline-flex;align-items:center;gap:5px;padding:2px 10px;border-radius:999px;font-size:.875rem;border:1px solid var(--line2);background:rgba(10,6,4,.5);color:#ead9b8;white-space:nowrap}
+.pill.gold{background:var(--gold);color:#241405;border-color:var(--gold);font-weight:700}
+.pill.purple{background:rgba(155,106,214,.25);border-color:rgba(155,106,214,.6);color:#e7d6ff}
+.pill.warn{border-color:rgba(229,122,98,.7);color:#f3c1b3;background:rgba(229,122,98,.12)}
+.pill.dim{color:var(--dim)}
+.nw{white-space:nowrap}
+blockquote.q{margin:6px 0;padding-left:12px;border-left:3px solid var(--purple)}
+blockquote.q p{margin:.3em 0}
+.pill.k-research,.pill.k-start,.pill.k-line{border-color:rgba(147,197,109,.6);color:#cfe9b9}
+.pill.k-pack{border-color:rgba(155,106,214,.6);color:#e1cdfb}
+.pill.k-chest{border-color:rgba(232,176,74,.6);color:var(--gold2)}
+.pill.k-special{border-color:rgba(120,176,224,.6);color:#cfe3f6}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.note{border-left:4px solid var(--gold);background:rgba(232,176,74,.08);padding:11px 15px;border-radius:0 8px 8px 0;color:#ead9b8;margin:12px 0}
+.note.purple{border-left-color:var(--purple);background:rgba(155,106,214,.1)}
+.note.warn{border-left-color:var(--red);background:rgba(229,122,98,.09)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 12px}
+.tabs button{padding:7px 14px;border-radius:6px;border:1px solid var(--line2);background:rgba(36,24,17,.8);cursor:pointer;font-size:.92rem}
+.tabs button.on{background:var(--gold);color:#241405;border-color:var(--gold);font-weight:700}
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0 14px}
+.filters input,.filters select{background:rgba(10,6,4,.7);color:var(--paper);border:1px solid var(--line2);border-radius:6px;padding:9px 11px;font:inherit;min-width:0}
+.filters input{flex:1 1 220px;max-width:420px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line2);border-radius:8px;background:rgba(17,11,8,.7)}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{padding:8px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:rgba(74,46,28,.9);font-family:var(--body);font-weight:700;letter-spacing:.04em;font-size:.8125rem;text-transform:uppercase;color:var(--gold2);white-space:nowrap;position:sticky;top:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr:hover td{background:rgba(232,176,74,.04)}
+td.l{cursor:pointer;color:var(--gold2)}
+/* item tiles: goods on a shelf with a price tag */
+.igrid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.tile{display:flex;flex-direction:column;align-items:center;gap:5px;padding:12px 8px 10px;cursor:pointer;text-align:center;font-size:.86rem;line-height:1.25;position:relative;border-bottom:4px solid var(--wood2);transition:transform .12s,border-color .12s}
+.tile:hover,.tile:focus-visible{border-color:var(--gold);transform:translateY(-2px);outline:none}
+.tile img{width:64px;height:64px;object-fit:contain;filter:drop-shadow(0 4px 6px rgba(0,0,0,.6))}
+.tile b{font-weight:600}
+.tile .tag{position:absolute;top:6px;left:6px;font:700 .8125rem var(--body);background:var(--purple2);color:#fff;border:1px solid var(--gold);border-radius:4px;padding:0 5px}
+.tile .val{color:var(--gold2);font-size:.875rem;font-variant-numeric:tabular-nums}
+.tile .src{font-size:.8125rem;color:var(--dim)}
+.ccard{display:flex;gap:14px;padding:14px;cursor:pointer;text-decoration:none;color:var(--paper);align-items:flex-start;min-width:0}
+.ccard:hover,.ccard:focus-visible{border-color:var(--gold);outline:none}
+.ccard img{width:76px;height:76px;object-fit:contain;flex:none;border-radius:10px;background:radial-gradient(circle at 40% 30%,rgba(155,106,214,.35),rgba(10,6,4,.6));padding:4px;border:1px solid var(--line2)}
+.ccard.wideimg img{width:132px;height:74px;object-fit:cover;padding:0}
+.noart{flex:none;width:132px;height:74px;border-radius:10px;display:grid;place-items:center;font:700 1.6rem var(--head);color:var(--gold2);border:1px solid var(--line2);background:radial-gradient(circle at 40% 30%,rgba(155,106,214,.4),rgba(10,6,4,.6))}
+.ccard b{font-family:var(--head);font-size:1.05rem;display:block}
+.steps{counter-reset:s;list-style:none;padding:0;margin:10px 0;display:flex;flex-direction:column;gap:8px}
+.steps li{position:relative;padding:12px 14px 12px 58px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:11px;width:30px;height:30px;border-radius:6px;background:var(--gold);color:#241405;display:grid;place-items:center;font:800 1rem var(--body);box-shadow:0 0 0 2px var(--purple2)}
+.srcbtn{background:none;border:1px solid var(--line2);border-radius:4px;color:var(--muted);font-size:.8125rem;padding:1px 7px;cursor:pointer;margin-left:6px;vertical-align:middle}
+.srcbtn:hover{color:var(--gold2);border-color:var(--gold)}
+.srcline{display:none;font-size:.875rem;color:var(--muted);margin-top:6px}
+.srcline.on{display:block}
+.lk{color:var(--gold2);cursor:pointer;text-decoration:underline;text-decoration-color:rgba(246,210,122,.4)}
+.kv{display:grid;grid-template-columns:max-content 1fr;gap:3px 16px;font-size:.92rem;margin:8px 0}
+.kv dt{color:var(--muted)}.kv dd{margin:0}
+.stat{padding:10px 14px;min-width:120px}
+.stat b{display:block;font:800 1.35rem var(--body);color:var(--gold2);font-variant-numeric:tabular-nums}
+.stat span{font-size:.8125rem;color:var(--muted)}
+.statrow{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.starsv{color:var(--gold);letter-spacing:2px}
+.modal{position:fixed;inset:0;background:rgba(8,4,2,.72);display:none;align-items:center;justify-content:center;z-index:60;padding:14px}
+.modal.on{display:flex}
+.modal .box{background:linear-gradient(180deg,#34231a,#1d140e);border:2px solid rgba(232,176,74,.45);border-radius:12px;max-width:760px;width:100%;max-height:90vh;overflow:auto;padding:22px;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.65)}
+.modal .box.wide{max-width:980px}
+.modal .x{position:absolute;right:10px;top:6px;background:none;border:0;font-size:1.8rem;cursor:pointer;color:var(--muted);line-height:1;padding:6px}
+.ic-head{display:flex;gap:14px;align-items:center;margin-bottom:8px;padding-right:34px}
+.ic-head img{width:84px;height:84px;object-fit:contain;border-radius:12px;background:radial-gradient(circle at 40% 30%,rgba(155,106,214,.4),rgba(10,6,4,.6));padding:6px;border:1px solid var(--gold);flex:none}
+.ic-head .pill img{width:20px;height:20px;padding:0;border:0;background:none;border-radius:0}
+.isec{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
+.isec h4{font-family:var(--body);font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:4px 10px 4px 4px;border-radius:6px;background:rgba(10,6,4,.5);border:1px solid var(--line);font-size:.88rem;text-decoration:none;color:var(--paper)}
+.chip.go{cursor:pointer}.chip.go:hover{border-color:var(--gold)}
+.chip img{width:30px;height:30px;object-fit:contain}
+.ml{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.ml li{display:flex;gap:10px;font-size:.92rem}
+.ml li span{flex:none;min-width:54px;text-align:right;color:var(--gold2);font-variant-numeric:tabular-nums}
+.vid{display:flex;gap:12px;align-items:center;padding:12px;cursor:pointer;color:var(--paper)}
+.vid .play{flex:none;width:52px;height:52px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(180deg,var(--purple),var(--purple2));border:1px solid var(--gold)}
+.vid b{display:block;font-size:.95rem;line-height:1.3}
+.vgrid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));align-items:start}
+.vtopic h3{margin:0 0 8px}
+.vid .older{display:flex;width:max-content;max-width:100%;margin-top:6px;white-space:normal}
+.vtopic .vid{margin-bottom:10px}
+.more{display:block;margin:16px auto;padding:10px 22px;border-radius:6px;border:1px solid var(--gold);background:rgba(232,176,74,.12);cursor:pointer}
+details.card summary{cursor:pointer;font-weight:600}
+footer{margin-top:40px;color:var(--dim);font-size:.875rem;border-top:1px solid var(--line);padding-top:14px}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+@media (max-width:900px){
+  .shell{grid-template-columns:1fr}
+  aside{position:fixed;inset:0 auto 0 0;width:min(310px,88vw);z-index:50;transform:translateX(-102%);transition:transform .2s}
+  aside.open{transform:none;box-shadow:20px 0 50px rgba(0,0,0,.6)}
+  .topbar{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:30;padding:10px 14px;background:rgba(23,16,12,.96);border-bottom:2px solid rgba(232,176,74,.3)}
+  .topbar button{background:rgba(58,39,26,.9);border:1px solid var(--line2);border-radius:6px;padding:7px 12px;cursor:pointer}
+  .topbar b{font-family:var(--head)}
+  main{padding:14px 14px 80px}
+  .igrid{grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}
+  .tile img{width:54px;height:54px}
+  table{font-size:.84rem}
+  th,td{padding:7px 8px}
+  .banner{min-height:240px}
+  .ccard.wideimg img,.noart{width:96px;height:54px}
+  .steps li{padding:12px 12px 12px 52px}
+  .card{padding:12px}
+}
+@media (max-width:600px){.sec h2::after{display:none}}
+/* phones: a table too wide for the screen (class stk, set in JS) has each row become a small card of "label: value" pairs (labels come from the header, set in JS) */
+@media (max-width:500px){
+  .tablewrap.stk{overflow:visible}
+  .tablewrap.stk table,.tablewrap.stk tbody,.tablewrap.stk tr,.tablewrap.stk td{display:block;width:100%}
+  .tablewrap.stk thead{display:none}
+  .tablewrap.stk tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:7px 0;border-bottom:1px solid var(--line2)}
+  .tablewrap.stk td{border:0;padding:3px 11px;text-align:left!important;white-space:normal!important;overflow-wrap:anywhere}
+  .tablewrap.stk td::before{content:attr(data-l);display:block;font-size:.8125rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--gold2)}
+  .tablewrap.stk td[data-l=""]::before{display:none}
+  .tablewrap.stk td.full{grid-column:1/-1}
+  .tablewrap:not(.allcols) .opt{display:none}
+  /* a table of short cells first tries to fit with wrapped headers and tighter cells before it turns into cards (round-5 review) */
+  .tablewrap.cmp th{white-space:normal}
+  .tablewrap.cmp th,.tablewrap.cmp td{padding:7px 4px}
+  .tablewrap.cmp th{letter-spacing:0}
+  .tablewrap.cmp td:first-child{white-space:normal}
+}
+.morecols{display:none}
+@media (max-width:500px){.morecols{display:inline-block;margin:6px 0 10px;background:transparent;border:1px solid var(--line2);color:var(--gold2);border-radius:8px;padding:6px 12px;font:inherit;font-size:.875rem;cursor:pointer}}
+ul.mentions{padding-left:18px}ul.mentions li{margin:6px 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+::selection{background:var(--gold);color:#241405}
+*{scrollbar-color:rgba(232,176,74,.45) transparent}
+</style>
+</head>
+<body>
+<div class="topbar"><button id="menuBtn" aria-label="Open sections" aria-expanded="false">Sections</button><b>Shop Titans Guide</b></div>
+<div class="shell">
+<aside id="side">
+  <a class="brand" href="#home"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="#f6d27a" stroke-width="2"><path d="M3 9l2-5h14l2 5"/><path d="M4 9v11h16V9"/><path d="M3 9h18"/><path d="M10 20v-6h4v6"/></svg></span><span><b>Shop Titans</b><small>Shopkeeper's Guide</small></span></a>
+  <div id="checked"></div>
+  <div class="search">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Search the guide…" autocomplete="off" aria-label="Search the guide">
+    <div class="results" id="res" role="listbox"></div>
+  </div>
+  <nav id="nav"></nav>
+</aside>
+<main id="main"><p class="muted">Loading the guide…</p></main>
+</div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Details"><div class="box"><button class="x" aria-label="Close">&times;</button><div id="mbody"></div></div></div>
+<noscript><p style="padding:20px">This guide needs JavaScript.</p></noscript>
+<script src="data/core.js?v=2026-12-07-2943049"></script>
+<script>
+(function(){
+'use strict';
+const D=window.ST||{meta:{},howto:{sections:[],explain:[],tables:[]},classes:[],skills:[],champions:[],workers:[],quests:[],furniture:[],specials:[],events:[],notes:[],videos:{},prio:[],itemindex:[],names:{},cites:{},sources:[],counts:{}};
+const $=s=>document.querySelector(s), main=$('#main');
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const n0=x=>x==null||x===''?'—':Number(x).toLocaleString('en-US');
+const dict=pairs=>Object.assign(Object.create(null),Object.fromEntries(pairs));
+const M=D.meta||{};
+const NOIMG="this.style.visibility='hidden'";
+const img=(src,cls='')=>`<img class="${cls}" src="${esc(src)}" alt="" loading="lazy" onerror="${NOIMG}">`;
+// events with no official art get a lettered tile instead of a borrowed picture
+const noArt=t=>`<span class="noart" aria-hidden="true">${esc(String(t).split(' ').map(w=>w[0]).join('').slice(0,2))}</span>`;
+const short=(v,d,u)=>{const s=v/d;return (s<10?+s.toFixed(2):s<100?+s.toFixed(1):Math.round(s))+u;};
+const gold=x=>{if(x==null||x==='')return '—';x=+x;const a=Math.abs(x);return a>=1e9?short(x,1e9,'B'):a>=1e6?short(x,1e6,'M'):a>=1e4?short(x,1e3,'K'):n0(x);};
+const lvTxt=v=>(!v||v==='None'||v==='N/A'||v==='—')?'start':v;
+const numTxt=v=>/^\d+$/.test(String(v||''))?n0(+v):(v||'—');
+const dur=s=>{if(!s)return '—';s=Math.round(s);const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60;return [d?d+'d':'',h?h+'h':'',m?m+'m':'',(!d&&!h&&x)?x+'s':''].filter(Boolean).join(' ')||'0s';};
+const starsTxt=n=>n==null?'':'<span class="starsv" aria-label="'+n+' of 3">'+'&#9733;'.repeat(n)+'<span style="opacity:.25">'+'&#9733;'.repeat(Math.max(0,3-n))+'</span></span>';
+const SK=dict((D.skills||[]).map(x=>[x.slug,x]));
+const NOW='not on the wiki';
+// a value the wiki leaves blank (it had "---", "?" or "XX" there; the build blanks those) is shown as "not on the wiki"
+const wv=v=>(v==null||v==='')?`<span class="muted">${NOW}</span>`:esc(v);
+const CL=dict(D.classes.map(c=>[c.slug,c])), CH=dict(D.champions.map(c=>[c.slug,c])), WK=dict(D.workers.map(w=>[w.code,w])), QU=dict(D.quests.map(q=>[q.slug,q])),
+      FU=dict(D.furniture.map(f=>[f.id,f])), SP=dict(D.specials.map(s=>[s.uid,s])), NM=dict(Object.entries(D.names||{})), IX=dict(D.itemindex.map(r=>[r[0],r]));
+const SECS=(D.howto&&D.howto.sections)||[], SB=dict(SECS.map(s=>[s.id,s])), EXP=dict(((D.howto&&D.howto.explain)||[]).map(e=>[e.id,e]));
+const TABLES=dict(((D.howto&&D.howto.tables)||[]).map(t=>[t.id,t]));
+const CAT={weapons:'Weapons',armor:'Armor',accessories:'Accessories',stones:'Stones',enchantments:'Enchantments'};
+const HOWK=dict(Object.entries({research:'Research line',start:'Research line',line:'Research line',pack:'Pack / event',chest:'Chest drop',special:'Special'}));
+
+// ---------- lazy blueprint data
+let IT=null,IB=null,loading=null;
+function needItems(){if(IT)return Promise.resolve();if(loading)return loading;
+ loading=new Promise((ok,bad)=>{const s=document.createElement('script');s.src='data/items.js?v=2026-12-07-2943049';s.onload=()=>{IT=window.ST_ITEMS||[];IB=dict(IT.map(i=>[i.uid,i]));ok();};s.onerror=()=>bad(new Error('data/items.js could not be loaded'));document.head.appendChild(s);});
+ return loading;}
+
+// ---------- header line
+{const C=M.checked||{};$('#checked').innerHTML=`Last checked against <a href="https://playshoptitans.com/news/category/updates" target="_blank" rel="noopener">playshoptitans.com</a> (official) on ${esc(C.official||M.pulled)}, <a href="https://st-central.net/" target="_blank" rel="noopener">ST Central</a> on ${esc(C.stc||M.pulled)}${C.wiki?', the wiki on '+esc(C.wiki):''}${C.videos?' and YouTube on '+esc(C.videos):''}, game version <a href="${esc(M.version_url)}" target="_blank" rel="noopener">${esc(M.version)}</a> (release notes of ${esc(M.version_date)}${M.version_title&&M.version_title!==M.version?', "'+esc(M.version_title)+'"':''}).`;}
+
+// ---------- navigation
+const howGroup=g=>SECS.filter(s=>s.group===g).map(s=>[s.id,s.title.replace(/^How to /,'').replace(/^./,c=>c.toUpperCase())]);
+const NAV=[
+ ['Start',[['home','Home'],['comeback','Come back after a break'],['about','How the game fits together']]],
+ ['How to play well',howGroup('How to play well').concat([['energy','About Energy'],['milestones','Merchant level milestones']])],
+ ['Reference',[['blueprints','Blueprints',D.counts.items],['classes','Hero classes',D.classes.length],['skills','Hero skills',(D.skills||[]).length],['champions','Champions',D.champions.length],['workers','Workers',D.workers.length],['quests','Quests & bosses',D.quests.length],['furniture','Furniture costs',D.furniture.length],['specials','Special items',D.specials.length],['tables','Numbers & tables']]],
+ ['Priorities',[['priority','Priorities'],['progression','Progression path']]],
+ ['Events',[['events','Event calendar']].concat(howGroup('Events'))],
+ ['More',[['videos','Videos'],['notes','Release notes',D.notes.length],['sources','Sources & method']]],
+];
+function navHtml(cur){return NAV.map(([g,l])=>`<div class="grp">${g}</div>`+l.map(([id,t,n])=>`<a href="#${id}" class="${cur===id?'on':''}"${cur===id?' aria-current="page"':''}>${esc(t)}${n?`<span class="n">${n}</span>`:''}</a>`).join('')).join('');}
+
+// ---------- prose: [[name]] -> link
+function linkName(n){const e=NM[n];if(!e)return esc(n);const [k,id]=e;
+ if(k==='item')return `<span class="lk" data-item="${esc(id)}" tabindex="0">${esc(n)}</span>`;
+ const r={class:'class/',champion:'champion/',worker:'worker/',quest:'quest/',furniture:'furniture/',special:'special/',skill:'skill/'}[k];return `<a class="lk" href="#${r}${esc(id)}">${esc(n)}</a>`;}
+function prose(t){return esc(t).replace(/\[\[([^\]]+)\]\]/g,(m,n)=>linkName(n.replace(/&#39;/g,"'").replace(/&amp;/g,'&')));}
+let SRCN=0;
+function srcBtn(keys){const id='s'+(++SRCN);const L=(keys||[]).map(k=>{const c=D.cites[k];if(!c)return esc(k);return `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a> (${esc(c.site)}${c.date?', updated '+esc(c.date):''})`;}).join('; ');
+ return `<button class="srcbtn" data-src="${id}" aria-expanded="false">Source</button><div class="srcline" id="${id}">${L}</div>`;}
+
+// age of the advice: "one source" when a meta line has one community source from the last 60 days, "no recent source" when it has
+// none; "source from" when its newest source is over 2 years old. Official data never gets an opinion label.
+function lab(x){const L=x&&x.label;if(!L)return '';
+ if(L.k==='one')return ` <span class="pill warn" title="Needs two sources from the last 60 days that agree; only one recent source says this.">one source · ${esc(L.date)}</span>`;
+ if(L.k==='norecent')return ` <span class="pill warn" title="Needs two sources from the last 60 days that agree; ${L.fresh} of ${L.n} cited source(s) are that recent.">no recent source${L.date?' · newest '+esc(L.date):''}</span>`;
+ return ` <span class="pill dim" title="The newest source for this line is more than two years old.">source from ${esc(L.date)}</span>`;}
+
+const edited=(r,pre=', page last edited ')=>r?pre+esc(r)+((new Date(M.pulled)-new Date(r))/864e5>730?' <span class="pill dim" title="This wiki page has not been edited for more than two years; its numbers may not match the current game.">may be outdated</span>':''):'';
+// ---------- pages
+const R=Object.create(null);
+R.home=()=>{const up=upcoming();
+ const newest=D.itemindex.length;
+ return `<section class="banner"><span class="awning"></span><img class="bg" src="assets/events/dragon.webp" alt="" onerror="${NOIMG}">
+ <span class="k">Kabam's fantasy shopkeeper RPG · Player's guide</span><h1>Shop Titans</h1>
+ <p>All ${n0(D.counts.items)} blueprints (tiers 1-${D.counts.tiers}) from the official data, ${D.classes.length} hero classes, ${D.champions.length} champions, ${D.quests.length} quests and their bosses, furniture costs to level 25, every recurring event, and how to play each part well. Game version ${esc(M.version)}; updated ${esc(Object.values(M.checked||{}).filter(Boolean).sort().pop()||M.pulled)} (official data ${esc(M.pulled)}; each source's check date is in the header).</p></section>
+ <div class="note purple"><b>Coming back?</b> Start with <a href="#comeback">Come back after a break</a> (${SB.comeback?SB.comeback.steps.length:0} steps, about 15 minutes), then check the <a href="#events">event calendar</a>.</div>
+ ${up.length?`<div class="sec"><h2>On now and next</h2><p>From the ${esc((schedNote()||{}).ver)} release notes.</p></div><div class="grid wide">${up.slice(0,9).map(e=>`<a class="ccard wideimg" href="#${e.how||'events'}">${e.img?img(e.img):noArt(e.event)}<span><b>${esc(e.event)}</b><span class="small muted">${esc(e.when)}</span></span></a>`).join('')}</div>`:''}
+ <div class="sec"><h2>What is here</h2></div>
+ <div class="grid">${[['comeback','Start here','Back after a break: what to claim, fill and check first.'],['selling','Sell for more gold','Energy, Small Talk, Surcharge and the King.'],['crafting','What to craft','Rotation, rare resources, research and ascension.'],['heroes','Build your roster','When skills start to matter and which classes to add.'],['blueprints','Every blueprint',`${n0(D.counts.items)} cards: resources, workers, milestones, ascensions.`],['quests','Quests & bosses',`${D.quests.length} dungeons with power needs, drops and boss stats.`],['furniture','Furniture costs','Gold, gems, Dragonmarks and time for each level.'],['priority','Priority lists','Gold per craft-hour by tier, and community views with their dates.'],['events','Events','Lost City of Gold, Dragon Invasion, King\'s Caprice, Tower, Tomb, Caravan.'],['classes','Hero classes',`${D.classes.length} classes: stats, setup, the skills each can learn.`],['progression','Progression path','What to do at merchant levels 1-40, 40-53 and 53+.'],['videos','Videos','Creator guides by topic, newest first, played in the page.']].map(([r,t,s])=>`<a class="card" href="#${r}" style="text-decoration:none;color:inherit"><h3>${t}</h3><p class="muted small">${s}</p><span class="lk small">Open</span></a>`).join('')}</div>`;};
+
+function schedNote(){return (D.notes||[]).find(n=>(n.schedule||[]).length)||(D.notes||[])[0];}
+// Compared by calendar day (the reader's own date, never earlier than the build date): an event is "on now" from its start day
+// to the last of its days, so a 5-day event starting November 20 is on now on November 20-24.
+const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function dayNum(y,m,d){return Date.UTC(y,m,d)/864e5;}
+function todayNum(){const t=new Date();const own=dayNum(t.getFullYear(),t.getMonth(),t.getDate());const p=(M.pulled||'').split('-').map(Number);const built=p.length===3?dayNum(p[0],p[1]-1,p[2]):own;return Math.max(own,built);}
+function schedule(all){const n=schedNote();if(!n)return [];const year=+(n.date||'').slice(0,4),nm=+(n.date||'').slice(5,7)-1;
+ const HOW={"Lost City of Gold":'ev-goldcity',"Dragon Invasion":'ev-dragon',"King's Caprice":'ev-king',"Tower of Titans":'ev-tower',"Pharoway Caravan":'ev-pharoway'};
+ const IMG=D.event_art||{};
+ const today=todayNum();
+ const rows=(n.schedule||[]).map(s=>{const m=/^([A-Z][a-z]+) (\d{1,2})$/.exec(s.start);const mi=m?MONTHS.indexOf(m[1]):-1;
+  // a December note can list January dates: a month before the note's month is in the next year
+  const st=mi>=0?dayNum(mi<nm?year+1:year,mi,+m[2]):NaN;const last=st+s.days-1;
+  const state=isNaN(st)?'':(last<today?'ended':st>today?'starts':'on now');
+  const ch=s.champion&&D.champions.find(c=>c.name===s.champion);
+  return {event:s.event,how:ch?'champion/'+ch.slug:HOW[s.event],img:ch?ch.img:s.art?'assets/events/'+s.art+'.webp':IMG[s.event]?'assets/events/'+IMG[s.event]+'.webp':'',start:s.start,days:s.days,st,when:state==='on now'?`On now · started ${s.start} · runs ${s.days} days`:state==='ended'?`Ended · started ${s.start} · ran ${s.days} days`:`Starts ${s.start} · runs ${s.days} days`,status:state==='on now'?'On now':state==='ended'?'Ended':'Starts',state};});
+ // every listed date of a recurring event has passed: show when the next run is expected, from the cadence its source states
+ const nxt=[];for(const [ev,c] of Object.entries(D.cadence||{})){const r=rows.filter(e=>e.event===ev&&!isNaN(e.st));if(!r.length||r.some(e=>e.state!=='ended'))continue;
+  const k=r[0];let st=Math.max(...r.map(e=>e.st));while(st+k.days-1<today)st+=c.days;const d=new Date(st*864e5),day=`${MONTHS[d.getUTCMonth()]} ${d.getUTCDate()}`;
+  nxt.push({event:ev,how:k.how,img:k.img,start:'about '+day,days:k.days,st,when:`Next run expected about ${day} · ${c.quote} (${c.src.startsWith('stc:')?'ST Central':'the wiki'})`,status:'Expected',state:'expected'});}
+ return rows.concat(nxt).filter(e=>all||e.state!=='ended').sort((a,b)=>(isNaN(a.st)?1e9:a.st)-(isNaN(b.st)?1e9:b.st));}
+function upcoming(){return schedule(false);}
+
+function howtoPage(s){
+ let h=`<div class="sec"><span class="pill purple">${esc(s.kind)}</span><h2 style="margin-top:8px">${esc(s.title)}</h2></div>`;
+ if(s.need)h+=`<p class="note">${prose(s.need)}</p>`;
+ h+=`<ol class="steps">${s.steps.map(p=>`<li class="card">${prose(p.t)}${lab(p)} ${srcBtn(p.src)}</li>`).join('')}</ol>`;
+ if(s.check)h+=`<p class="note purple">${prose(s.check)}</p>`;
+ if(s.event)h+=eventHistory(s.event);
+ const W={energy:['energy','About Energy'],priority:['priority','Priority lists'],buildings:['quests','Quests and buildings'],classes:['classes','Hero classes']}[s.why];
+ if(W)h+=`<p class="small muted">Why: <a href="#${W[0]}">${W[1]}</a></p>`;
+ const v=vidsFor(s.id);if(v)h+=v;
+ return h;}
+SECS.forEach(s=>{R[s.id]=()=>howtoPage(s);});
+function explainPage(id){const e=EXP[id];if(!e)return '';return `<div class="sec"><span class="pill purple">Explanation</span><h2 style="margin-top:8px">${esc(e.title)}</h2></div>${e.paras.map(p=>`<div class="card" style="margin-bottom:10px"><p>${prose(p.t)}${lab(p)} ${srcBtn(p.src)}</p></div>`).join('')}`;}
+R.about=()=>explainPage('about')+`<p class="small muted">Next: <a href="#comeback">Come back after a break</a> · <a href="#daily">Run a play session</a></p>`;
+R.energy=()=>explainPage('energy')+`<p class="small muted">How-to: <a href="#selling">Sell for the most gold</a> · <a href="#furniture">Furniture costs and rack Energy</a></p>`;
+
+function tableHtml(t){return `<div class="sec" id="t-${t.id}"><h3>${esc(t.title)}</h3></div><div class="tablewrap"><table><thead><tr>${t.cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${t.note?`<p class="small muted">${prose(t.note.t)}${sameSrc(t.note.src,t.src.split('|'))?'':' '+srcBtn(t.note.src)}</p>`:''}<p class="small">${srcBtn(t.src.split('|'))}</p>`;}
+const sameSrc=(a,b)=>a.length===b.length&&a.every(k=>b.includes(k));
+R.milestones=()=>`<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Merchant level milestones</h2><p>What opens at each merchant level. Hero-class hire levels are on <a href="#classes">Hero classes</a>; quest unlock levels on <a href="#quests">Quests</a>.</p></div>${tableHtml(TABLES.levels)}${tableHtml(TABLES.herotiers)}`;
+R.tables=()=>`<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Numbers &amp; tables</h2><p>Each table names its source under it.</p></div>`+['quality','fusionodds','boosters','kingfavor','lcog','tower'].map(k=>TABLES[k]?tableHtml(TABLES[k]):'').join('');
+
+// progression path: stages from data/raw/howto.json (checked by the build) + class/quest unlock levels from the wiki data
+R.progression=()=>{const cls=D.classes.slice().sort((a,b)=>(+a.lvl||0)-(+b.lvl||0));
+ const chips=(L,pre,lo,hi)=>L.filter(x=>/^\d+$/.test(String(x.lvl||'').trim())&&+x.lvl>=lo&&+x.lvl<hi).map(x=>`<a class="chip go" href="#${pre}/${x.slug}">${img(x.img)}${esc(x.name)} <span class="tiny muted">lv ${esc(lvTxt(x.lvl))}</span></a>`).join('')||'<span class="muted small">none</span>';
+ return `<div class="sec"><span class="pill">Reference</span><h2 style="margin-top:8px">Progression path by merchant level</h2><p>Three stages, using the level bands of ST Central's Newbie Corner. Each line links to its how-to page; the class and quest lists come from the wiki data.</p></div>
+ ${(D.howto.progression||[]).map(st=>`<div class="card" style="margin-bottom:12px"><h3>${esc(st.title)} <span class="pill">${esc(st.band)}</span></h3><ol class="small">${st.items.map(x=>`<li>${prose(x.t)}${lab(x)} <a href="#${esc(x.go)}">how-to</a> ${srcBtn(x.src)}</li>`).join('')}</ol>
+ <p class="small muted">Classes you can hire with gold in this band:</p><div class="chips">${chips(cls,'class',st.lo,st.hi)}</div><p class="small muted" style="margin-top:8px">Quests that open in this band:</p><div class="chips">${chips(D.quests,'quest',st.lo,st.hi)}</div></div>`).join('')}`;};
+
+// ---------- blueprints
+let BCAT='all',BTYPE='all',BTIER='all',BHOW='all',BQ='',BSORT='tier',BSHOW=120,BLV='';
+R.blueprints=()=>{if(!IT){needItems().then(()=>render(false)).catch(e=>{main.innerHTML=`<p class="note warn">${esc(e.message)}</p>`;});return '<p class="muted">Loading blueprints…</p>';}
+ const types=[...new Set(IT.filter(i=>BCAT==='all'||i.cat===BCAT).map(i=>i.tname))].sort();
+ if(BTYPE!=='all'&&!types.includes(BTYPE))BTYPE='all';
+ let L=IT.filter(i=>(BCAT==='all'||i.cat===BCAT)&&(BTYPE==='all'||i.tname===BTYPE)&&(BTIER==='all'||String(i.tier)===BTIER)&&(BHOW==='all'||HOWK[i.how.k]===BHOW)&&(!BLV||i.lvl<=+BLV)&&(!BQ||(i.name+' '+i.tname+' '+i.desc).toLowerCase().includes(BQ)));
+ const S={tier:(a,b)=>a.tier-b.tier||a.tname.localeCompare(b.tname)||a.name.localeCompare(b.name),lvl:(a,b)=>a.lvl-b.lvl||a.tier-b.tier||a.name.localeCompare(b.name),value:(a,b)=>b.value-a.value,gph:(a,b)=>(b.gph||0)-(a.gph||0),name:(a,b)=>a.name.localeCompare(b.name),new:(a,b)=>String(b.new||'').localeCompare(String(a.new||''))};
+ L=L.slice().sort(S[BSORT]||S.tier);
+ const shown=L.slice(0,BSHOW);
+ return `<div class="sec"><h2>Blueprints</h2><p>Every blueprint in the official data (${n0(IT.length)}): ${n0(D.counts.research)} research-line, ${n0(D.counts.pack)} pack or event, ${n0(D.counts.chest)} chest drops, ${n0(D.counts.special)} special. Tap a card for resources, workers, milestones and ascensions.</p></div>
+ <div class="tabs" data-set="BCAT" role="tablist">${['all','weapons','armor','accessories','enchantments','stones'].map(c=>`<button data-v="${c}" class="${BCAT===c?'on':''}">${c==='all'?'All':CAT[c]}</button>`).join('')}</div>
+ <div class="filters"><input id="bq" type="search" placeholder="Filter by name or type" value="${esc(BQ)}" aria-label="Filter blueprints">
+ <select data-f="BTYPE" aria-label="Item type"><option value="all">Any type</option>${types.map(t=>`<option ${BTYPE===t?'selected':''}>${esc(t)}</option>`).join('')}</select>
+ <select data-f="BTIER" aria-label="Tier"><option value="all">Any tier</option>${Array.from({length:D.counts.tiers},(_, k)=>k+1).map(t=>`<option value="${t}" ${BTIER===String(t)?'selected':''}>Tier ${t}</option>`).join('')}</select>
+ <select data-f="BLV" aria-label="Craftable at my Merchant level"><option value="">Any Merchant level</option>${Array.from({length:D.counts.maxlvl},(_, k)=>k+1).map(v=>`<option value="${v}" ${BLV===String(v)?'selected':''}>Craftable at level ${v}</option>`).join('')}</select>
+ <select data-f="BHOW" aria-label="How to get"><option value="all">Any source</option>${['Research line','Pack / event','Chest drop','Special'].map(t=>`<option ${BHOW===t?'selected':''}>${t}</option>`).join('')}</select>
+ <select data-f="BSORT" aria-label="Sort"><option value="tier" ${BSORT==='tier'?'selected':''}>Sort: tier</option><option value="lvl" ${BSORT==='lvl'?'selected':''}>Sort: Merchant level</option><option value="value" ${BSORT==='value'?'selected':''}>Sort: value</option><option value="gph" ${BSORT==='gph'?'selected':''}>Sort: gold per craft-hour</option><option value="new" ${BSORT==='new'?'selected':''}>Sort: newest</option><option value="name" ${BSORT==='name'?'selected':''}>Sort: name</option></select>
+ <span class="small muted">${n0(L.length)} ${L.length===1?'match':'matches'}</span></div>
+ <div class="igrid">${shown.map(itemTile).join('')}</div>
+ ${L.length>BSHOW?`<button class="more" data-more="1">Show ${Math.min(240,L.length-BSHOW)} more (${n0(L.length-BSHOW)} left)</button>`:''}`;};
+function itemTile(i){return `<div class="tile" data-item="${esc(i.uid)}" tabindex="0" role="button" aria-label="${esc(i.name)}"><span class="tag">T${i.tier}</span>${img(i.img)}<b>${esc(i.name)}</b><span class="tiny muted">${esc(i.tname)} · lv ${i.lvl}</span><span class="val">${i.value?gold(i.value)+' gold':'no sale value'}</span><span class="src">${esc(HOWK[i.how.k])}</span></div>`;}
+function itemCard(uid){const i=IB[uid];if(!i)return '<p>Blueprint not found.</p>';
+ const w=i.workers.map(x=>{const k=WK[x.w];return `<a class="chip go" href="#worker/${esc(x.w)}">${img('assets/workers/'+x.w+'.webp')}${esc(k?k.title:x.w)} <span class="tiny muted">building lv ${x.lv}</span></a>`;}).join('');
+ const res=i.res.map(r=>`<span class="chip">${img('assets/resources/'+r.r+'.webp')}${n0(r.q)} ${esc(r.n)}</span>`).join('');
+ const comp=i.comps.map(c=>c.item?`<span class="chip go" data-item="${esc(c.uid)}" tabindex="0">${img(c.img)}${n0(c.q)} x ${esc(c.n)}${c.quality&&c.quality!=='common'?' ('+esc(c.quality)+')':''}</span>`:`<span class="chip">${img(c.img)}${n0(c.q)} x ${esc(c.n)}</span>`).join('');
+ const from=(i.how.from||[]).map(x=>IB[x.uid]?`<span class="lk" data-item="${esc(x.uid)}" tabindex="0">${esc(IB[x.uid].name)}</span> ${x.crafts} times`:'').filter(Boolean).join(' or ');
+ const st=Object.entries(i.stats).map(([k,v])=>`<dt>${k}</dt><dd>${k==='EVA'||k==='CRIT'?Math.round(v*100)+'%':n0(v)}</dd>`).join('');
+ return `<div class="ic-head">${img(i.img)}<div><h2 style="margin:0">${esc(i.name)}</h2><div class="pills"><span class="pill gold">Tier ${i.tier}</span><span class="pill">${esc(i.tname)}</span><span class="pill" title="The blueprint's level in the official data: the Merchant level it needs.">Merchant level ${i.lvl}</span><span class="pill k-${i.how.k}">${esc(HOWK[i.how.k])}</span>${i.el?`<span class="pill">${img('assets/elements/'+i.el+'.webp')} ${esc(i.el)} affinity</span>`:''}${i.new?`<span class="pill purple">Released ${esc(i.new)}</span>`:''}</div></div></div>
+ ${i.desc?`<p class="muted small"><i>${esc(i.desc)}</i></p>`:''}
+ <div class="statrow"><div class="stat card"><b>${i.value?gold(i.value):'none'}</b><span>base value (gold)${i.value?'':': 0 in the official data'}</span></div><div class="stat card"><b>${dur(i.time)}</b><span>base craft time</span></div><div class="stat card"><b>${gold(i.gph)}</b><span>gold per craft-hour (computed)</span></div><div class="stat card"><b>${n0(i.xp)}</b><span>merchant XP</span></div></div>
+ <div class="isec"><h4>How to get it</h4><p class="small">Needs Merchant level ${i.lvl}. ${from?'Unlocked by crafting '+from+'. ':''}${i.how.k==='research'?'Research cost: '+n0(+((i.how.t.match(/\d+/)||[])[0]))+' Research Scrolls.':esc(i.how.t)+'.'}</p></div>
+ <div class="isec"><h4>Crafting</h4><div class="chips">${res}${comp}</div><p class="small muted" style="margin-top:6px">Workers (building level needed):</p><div class="chips">${w}</div><p class="tiny muted">Worker XP per craft: ${n0(i.wxp)}.</p></div>
+ ${st?`<div class="isec"><h4>Hero stats</h4><dl class="kv">${st}</dl></div>`:''}
+ ${i.miles.length?`<div class="isec"><h4>Crafting milestones</h4><ul class="ml">${i.miles.map(m=>`<li><span>${n0(m.at)}</span><div>${m.bp&&IB[m.bp]?`Unlocks blueprint: <span class="lk" data-item="${esc(m.bp)}" tabindex="0">${esc(IB[m.bp].name)}</span>`:esc(m.t)}</div></li>`).join('')}</ul><p class="tiny muted">Number = total crafts needed.</p></div>`:''}
+ ${i.asc.length?`<div class="isec"><h4>Ascensions</h4><ul class="ml">${i.asc.map(m=>`<li><span>${n0(m.cost)}</span><div>${esc(m.t)}</div></li>`).join('')}</ul><p class="tiny muted">Number = Ascension Shards for that step.</p></div>`:''}
+ <div class="isec"><h4>Energy in the shop</h4><dl class="kv">${Object.entries(i.energy).filter(([k,v])=>v).map(([k,v])=>`<dt>${k}</dt><dd>${n0(v)}</dd>`).join('')}</dl>${i.favor?`<p class="tiny muted">King's Caprice favor: ${n0(i.favor)}.</p>`:''}</div>
+ <p class="tiny muted">Source: official blueprint data, playshoptitans.com (pulled ${esc(M.pulled)}). Gold per craft-hour = base value / base craft time, before boosts.</p>`;}
+
+// ---------- hero classes
+let CARCH='all';
+R.classes=()=>{const L=D.classes.filter(c=>CARCH==='all'||c.arch===CARCH);
+ return `<div class="sec"><h2>Hero classes</h2><p>${D.classes.length} base classes from the Shop Titans Wiki, each with its Titan Soul promotion. Stars are the wiki's 0-3 rating of each base stat. Tap a class for its innate skill ranks, gear slots, the skills it can learn and ST Central's notes on how to build it.</p></div>
+ <p class="note warn small">Class stats come from wiki pages last edited ${esc((M.class_revs||[])[0])} to ${esc((M.class_revs||[])[1])}; they may predate later rebalances. Each card shows its own page date.</p>
+ <div class="tabs" data-set="CARCH">${['all','Fighter','Rogue','Spellcaster'].map(a=>`<button data-v="${a}" class="${CARCH===a?'on':''}">${a==='all'?'All':a+'s'}</button>`).join('')}</div>
+ <div class="tablewrap"><table><thead><tr><th>Class</th><th>Type</th><th class="opt">Promotes to</th><th class="num">Merchant lv</th><th class="num">Gold</th><th class="opt">Health</th><th class="opt">Attack</th><th class="opt">Defense</th><th class="opt">Evasion</th><th class="opt">Innate skill</th></tr></thead><tbody>
+ ${L.slice().sort((a,b)=>(+a.lvl||0)-(+b.lvl||0)).map(c=>`<tr><td class="l" data-go="class/${c.slug}">${esc(c.name)}</td><td>${esc(c.arch)}</td><td>${esc(c.promoted)}</td><td class="num">${esc(lvTxt(c.lvl))}</td><td class="num">${c.gold?esc(numTxt(c.gold)):wv('')}</td>${['Health','Attack','Defense','Evasion'].map(k=>`<td>${starsTxt(c.stats[k].s)}</td>`).join('')}<td class="small">${esc(c.innate&&c.innate!=='-'?c.innate:(c.innates[0]?c.innates[0].skill+': '+c.innates[0].t:'—'))}</td></tr>`).join('')}</tbody></table></div>
+ <div class="grid wide" style="margin-top:14px">${L.map(c=>`<a class="ccard" href="#class/${c.slug}">${img(c.img)}<span><b>${esc(c.name)}</b><span class="small muted">${esc(c.arch)} · merchant lv ${esc(lvTxt(c.lvl))} · promotes to ${esc(c.promoted)}</span><span class="small" style="display:block">${esc(c.desc)}</span></span></a>`).join('')}</div>`;};
+function classCard(c){return `<div class="ic-head">${img(c.img)}<div><h2 style="margin:0">${esc(c.name)}</h2><div class="pills"><span class="pill gold">${esc(c.arch)}</span><span class="pill">Merchant level ${esc(lvTxt(c.lvl))}</span><span class="pill">${c.gold||c.gems?esc(numTxt(c.gold))+' gold / '+esc(numTxt(c.gems))+' gems':'Hire price not on the wiki'}</span><span class="pill purple">Promotes to ${esc(c.promoted)}</span></div></div></div>
+ <p>${esc(c.desc)}</p>
+ <div class="isec"><h4>Base stats</h4><dl class="kv">${Object.entries(c.stats).map(([k,v])=>`<dt>${k}</dt><dd>${v.v?esc(v.v):`<span class="muted">value ${NOW}</span>`} ${starsTxt(v.s)}</dd>`).join('')}<dt>Crit chance</dt><dd>${wv(c.crit)}</dd><dt>Crit damage</dt><dd>${wv(c.critd)}</dd><dt>Threat</dt><dd>${wv(c.threat)}</dd></dl></div>
+ <div class="isec"><h4>Innate skill</h4><p class="small">${esc(c.innate)}</p>${c.innates.length?`<div class="tablewrap"><table><thead><tr><th>Skill</th><th class="num">Rank</th><th class="num">Element needed</th><th>Effect</th></tr></thead><tbody>${c.innates.map(r=>`<tr><td>${esc(r.skill)}</td><td class="num">${esc(r.rank)}</td><td class="num">${wv(r.el)}</td><td>${wv(r.t)}</td></tr>`).join('')}</tbody></table></div>`:''}</div>
+ ${classSetup(c)}
+ <div class="isec"><h4>Gear slots</h4><ol class="small">${c.slots.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><p class="tiny muted">"(Titan Soul)" = only after the Titan Soul promotion.</p></div>
+ <p class="tiny muted">Source: <a href="https://shoptitans.fandom.com/wiki/${encodeURIComponent(c.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">Shop Titans Wiki: ${esc(c.wiki)}</a>${edited(c.rev)}. Wiki numbers may lag behind the game.</p>
+ ${classNotes(c)}
+ <p class="small"><a href="#heroes">How to build your roster</a> · <a href="#gear">How to gear and enchant</a></p>`;}
+// setup: element and weapons (wiki facts), skills it can learn (wiki skill pages), and the skills and spirits ST Central's
+// text names for it (each with its sentence, labelled as a view)
+const RAR=['Common','Rare','Epic'];
+function skChip(x){return `<a class="chip go" href="#skill/${esc(x.slug)}">${esc(x.name)}</a>`;}
+function classSetup(c){const L=(c.skills||[]).map(s=>SK[s]).filter(Boolean);const st=c.setup;
+ const bySent={};(st?st.mentions:[]).forEach(m=>{(bySent[m.q]=bySent[m.q]||{q:m.q,src:m.src,h:m.h,L:[]}).L.push(m);});
+ const ment=Object.values(bySent).map(g=>`<li>${g.L.map(m=>m.kind==='skill'&&SK[m.ref]?skChip(SK[m.ref]):`<span class="chip go" data-item="${esc(m.ref)}" tabindex="0">${esc(m.n)}</span>`).join(' ')} <blockquote class="q small"><p>"${esc(g.q)}"</p></blockquote><span class="tiny muted">${esc(g.src==='stc:tombdex'?'TombDex':'Hero Academia')}, section "${esc(g.h)}"</span></li>`).join('');
+ return `<div class="isec"><h4>Setup</h4><dl class="kv"><dt>Element</dt><dd>${c.element?esc(c.element)+' <span class="tiny muted">(ST Central Hero Academia)</span>':wv('')}</dd><dt>Weapons</dt><dd>${c.slots[0]?esc(c.slots[0]):wv('')} <span class="tiny muted">(wiki gear slot 1)</span></dd></dl>
+ <p class="small">Enchant the weapon and armor with the hero's own element: that is what ranks up its skills (${citeK('wiki:Hero Skills')}). The innate skill table above shows how much element each rank needs.</p>
+ <p class="small" style="margin-bottom:4px"><b>Skills it can learn</b> (${L.length}, from the wiki's skill pages):</p>
+ ${L.length?RAR.map(r=>{const X=L.filter(x=>x.rarity===r);return X.length?`<p class="tiny muted" style="margin:6px 0 3px">${r}</p><div class="chips">${X.map(skChip).join('')}</div>`:'';}).join(''):`<p class="small muted">None listed: the wiki's skill pages (edited ${esc((M.skill_revs||[])[0])} to ${esc((M.skill_revs||[])[1])}) predate this class.</p>`}
+ ${st?`<p class="small" style="margin:12px 0 4px"><b>Named in ST Central's notes for this class</b>${lab(st)} ${srcBtn(st.src)}</p><p class="tiny muted">The skills and spirits the build text mentions, with the sentence each is in. One author's choice, not a ranking.</p><ul class="small mentions">${ment}</ul>`:''}</div>`;}
+// community notes on a class: quoted word for word, each with its page date and its age label ("one source" or "no recent source")
+function classNotes(c){const N=c.notes||[];if(!N.length)return '';const H={role:'How ST Central rates it (Hero Academia)',type:`What a ${esc(c.arch)} wants (Hero Academia)`,tomb:'Terror Tomb of Titans build notes (TombDex)'};
+ return `<div class="isec"><h4>Community notes: views, not facts</h4><p class="tiny muted">Quoted from ST Central. A rating or build is one author's view; this guide treats it as current only when two sources from the last 60 days agree.${c.element?` Element (Hero Academia): ${esc(c.element)}.`:''}</p>
+ ${N.map(n=>`<div style="margin-top:8px"><p class="small" style="margin:0"><b>${H[n.k]}${n.h&&n.k==='tomb'?': '+esc(n.h):''}</b>${lab(n)} ${srcBtn(n.src)}</p><blockquote class="q small">${n.q.map(q=>`<p>"${esc(q)}"</p>`).join('')}</blockquote></div>`).join('')}</div>`;}
+
+// ---------- hero skills (wiki skill pages)
+let SRAR='all',SCLS='all';
+R.skills=()=>{const L=(D.skills||[]).filter(x=>(SRAR==='all'||x.rarity===SRAR)&&(SCLS==='all'||x.learn.includes(SCLS)));
+ return `<div class="sec"><h2>Hero skills</h2><p>${(D.skills||[]).length} hero skills from the Shop Titans Wiki's skill pages: rarity, which classes can learn each one, and what each rank does. A skill ranks up when the hero's gear carries enough of its element (the number in the element column). Innate class skills are on each <a href="#classes">class card</a>; champion skills on each <a href="#champions">champion card</a>.</p></div>
+ <p class="note warn small">These pages were last edited ${esc((M.skill_revs||[])[0])} to ${esc((M.skill_revs||[])[1])}. Skills or classes added since (for example Dark Knight, Velite and Chronomancer) are not listed on them, and numbers may have changed.</p>
+ <div class="tabs" data-set="SRAR">${['all'].concat(RAR).map(a=>`<button data-v="${a}" class="${SRAR===a?'on':''}">${a==='all'?'All':a}</button>`).join('')}</div>
+ <div class="filters"><select data-f="SCLS" aria-label="Class"><option value="all">Any class</option>${D.classes.map(c=>`<option value="${esc(c.slug)}" ${SCLS===c.slug?'selected':''}>${esc(c.name)}</option>`).join('')}</select><span class="small muted">${L.length} ${L.length===1?'skill':'skills'}</span></div>
+ <div class="tablewrap"><table><thead><tr><th>Skill</th><th>Rarity</th><th>Rank 1</th><th>Top rank</th><th class="num">Classes</th></tr></thead><tbody>
+ ${L.map(x=>{const a=x.ranks[0]||{},z=x.ranks[x.ranks.length-1]||{};return `<tr><td class="l" data-go="skill/${esc(x.slug)}">${esc(x.name)}</td><td>${esc(x.rarity)}</td><td class="small">${wv(a.t)}</td><td class="small"><b>${esc(z.name)}</b> (rank ${esc(z.rank)}${z.el?', element '+esc(z.el):''}): ${wv(z.t)}</td><td class="num">${x.learn.length}</td></tr>`;}).join('')}</tbody></table></div>`;};
+function skillCard(x){const C=x.learn.map(s=>CL[s]).filter(Boolean);
+ return `<div class="ic-head">${img('assets/classes/'+(C[0]?C[0].slug:'')+'.webp')}<div><h2 style="margin:0">${esc(x.name)}</h2><div class="pills"><span class="pill gold">${esc(x.rarity)} skill</span><span class="pill">${C.length} classes</span></div></div></div>
+ <div class="isec"><h4>Ranks</h4><div class="tablewrap"><table><thead><tr><th>Name</th><th class="num">Rank</th><th class="num">Element needed</th><th>Effect</th></tr></thead><tbody>${x.ranks.map(r=>`<tr><td>${esc(r.name)}</td><td class="num">${esc(r.rank)}</td><td class="num">${wv(r.el)}</td><td>${wv(r.t)}</td></tr>`).join('')}</tbody></table></div></div>
+ <div class="isec"><h4>Classes that can learn it</h4><div class="chips">${C.map(c=>`<a class="chip go" href="#class/${c.slug}">${img(c.img)}${esc(c.name)}</a>`).join('')}</div></div>
+ <p class="tiny muted">Source: <a href="https://shoptitans.fandom.com/wiki/${encodeURIComponent(x.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">Shop Titans Wiki: ${esc(x.wiki)}</a>${edited(x.rev)}. Wiki numbers may lag behind the game.</p>`;}
+
+// ---------- champions
+const champSub=c=>[c.guest?'Guest champion':'',c.lvl?'Merchant lv '+c.lvl:'',c.element?c.element+' element':'',c.stc?c.stc.type:''].filter(Boolean).join(' · ');
+R.champions=()=>{const L=D.champions.filter(c=>!c.guest),G=D.champions.filter(c=>c.guest);const tile=c=>`<a class="ccard" href="#champion/${c.slug}">${img(c.img)}<span><b>${esc(c.name)}</b><span class="small muted">${esc(champSub(c))}</span><span class="small" style="display:block">${esc((c.leader[0]||{}).t||(c.stc||{}).power||(c.roles&&c.roles.effects.length?c.roles.innate+': '+c.roles.effects.join(', '):'')||c.skill||'')}</span></span></a>`;
+ return `<div class="sec"><h2>Champions</h2><p>${D.champions.length} champions: every champion coin in the official item data. ${L.length} stay with you and rank up with their own coins; ${G.length} are guest champions who visit for limited events. Leader skills apply to the whole party. Stats: Shop Titans Wiki; type, power, max-rank innates and use-cases: ST Central.</div>
+ <div class="grid wide">${L.map(tile).join('')}</div>
+ <div class="sec"><h3>Guest champions</h3><p>Their coins say "empower the Guest Champion". Visit dates come from the release notes or ST Central.</p></div><div class="grid wide">${G.map(tile).join('')}</div>
+ <p class="small" style="margin-top:12px">How to use champions: <a href="#heroes">How to build your hero roster</a> · <a href="#ev-goldcity">Lost City of Gold</a> · <a href="#quests-how">Quests</a></p>`;};
+function champCard(c){const cite=k=>{const x=D.cites[k];return x?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a> (${esc(x.site)}${x.date?', updated '+esc(x.date):''})`:esc(k);};const r=c.roles;
+ return `<div class="ic-head">${img(c.img)}<div><h2 style="margin:0">${esc(c.name)}</h2><div class="pills"><span class="pill gold">${c.guest?'Guest champion':'Champion'}</span>${c.lvl?`<span class="pill">Merchant level ${esc(c.lvl)}</span>`:''}${c.element?`<span class="pill">${esc(c.element)} element</span>`:''}${c.cost?`<span class="pill">Cost: ${esc(c.cost)}</span>`:''}<span class="pill">${img(c.coin_img)} ${esc(c.coin)}</span></div></div></div>
+ ${c.intro?`<p class="small">${esc(c.intro)}</p>`:''}
+ ${r&&r.effects.length?`<div class="isec"><h4>Max-rank innate: ${esc(r.innate)}</h4><ul class="small">${r.effects.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="tiny muted">Source: ${cite('stc:champion-roles')}.</p></div>`:''}
+ ${c.stc?`<div class="isec"><h4>Type and power</h4><p class="small"><b>${esc(c.stc.type)}.</b> ${esc(c.stc.power)}</p><p class="tiny muted">Source: ${cite(c.stc.src)}.</p></div>`:''}
+ ${Object.values(c.stats||{}).some(v=>v)?`<div class="isec"><h4>Base stats</h4><dl class="kv">${Object.entries(c.stats).filter(([k,v])=>v).map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div>`:''}
+ ${c.leader.length?`<div class="isec"><h4>Leader skill by rank</h4><div class="tablewrap"><table><thead><tr><th>Skill</th><th class="num">Rank</th><th>Effect</th></tr></thead><tbody>${c.leader.map(r=>`<tr><td>${esc(r.name)}</td><td class="num">${wv(r.rank)}</td><td>${wv(r.t)}</td></tr>`).join('')}</tbody></table></div>${c.leader_src?`<p class="tiny muted">Source: ${cite(c.leader_src)}.</p>`:''}</div>`:''}
+ ${c.ranks.length?`<div class="isec"><h4>Rank-up coins</h4><div class="tablewrap"><table><thead><tr><th class="num">Rank</th><th class="num">Coins</th><th>Reward</th></tr></thead><tbody>${c.ranks.map(r=>`<tr><td class="num">${wv(r.rank)}</td><td class="num">${wv(r.coins)}</td><td>${r.t?esc(r.t):'<span class="muted">none listed</span>'}</td></tr>`).join('')}</tbody></table></div>${c.ranks.some(r=>!r.coins)?`<p class="tiny muted">"${NOW}": the wiki page has no number there yet.</p>`:''}</div>`:''}
+ <div class="isec"><h4>How to get it</h4><ul class="small">${c.lvl?`<li>Unlocks at Merchant level ${esc(c.lvl)}${c.lvl_src?' ('+cite(c.lvl_src)+')':' (Shop Titans Wiki)'}.</li>`:''}${c.cost?`<li>Hire cost: ${esc(c.cost)}${/^\d+$/.test(c.cost)?' of its own coins':''}.</li>`:''}${(c.how||[]).map(x=>`<li>"${esc(x.q)}" <span class="tiny muted">(${cite(x.src)})</span></li>`).join('')}${!c.guest?`<li>Rank it up with ${esc(c.coin)}s.</li>`:''}</ul></div>
+ ${c.visits.length?`<div class="isec"><h4>${c.guest?'Guest visits':'Visits'}</h4><ul class="small">${c.visits.map(v=>`<li>${esc(v.from)} to ${esc(v.to)}${v.what?' ('+esc(v.what)+')':''} <span class="tiny muted">(${v.ver?'release notes '+esc(v.ver):cite(v.src)})</span></li>`).join('')}</ul></div>`:''}
+ ${r&&r.uses.length?`<div class="isec"><h4>What it is used for</h4><p class="small" style="margin:0 0 4px">ST Central's recommended use-cases${lab(r)} ${srcBtn(r.src)}</p><ul class="small">${r.uses.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${r.about.length?`<details class="small"><summary>ST Central's notes on ${esc(c.name.replace('King ',''))}</summary><blockquote class="q small">${r.about.map(x=>`<p>"${esc(x)}"</p>`).join('')}</blockquote></details>`:''}</div>`:''}
+ <p class="tiny muted">${c.wiki?`Stats: <a href="https://shoptitans.fandom.com/wiki/${encodeURIComponent(c.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">Shop Titans Wiki: ${esc(c.wiki)}</a>${edited(c.rev)}. Ranks above 11 and Paragon (26.11) may be missing there.`:'No wiki champion page, so no base stats; this card is built from ST Central and the release notes. The coin is from the official item data (playshoptitans.com).'}${c.element?' Element: ST Central.':''}</p>`;}
+
+// ---------- workers
+function citeK(k){const x=D.cites[k];return x?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a> (${esc(x.site)}${x.date?', '+esc(x.date):''})`:esc(k);}
+R.workers=()=>`<div class="sec"><h2>Workers</h2><p>The ${D.workers.length} workers that appear on blueprints in the official data. A blueprint needs each listed worker's building at the shown level. Unlock details come from the wiki unless a newer page or the release notes say otherwise (each card names its source).</p></div>
+ <div class="grid wide">${D.workers.map(w=>`<a class="ccard" href="#worker/${w.code}">${img(w.img)}<span><b>${esc(w.title)}</b><span class="small muted">${esc(w.name)}${w.lvl?' · merchant lv '+esc(w.lvl):''}${w.pack?' · premium ('+esc(w.pack)+')':''}</span><span class="small" style="display:block">${n0(w.n_bp)} blueprints: ${esc(w.makes.slice(0,6).join(', '))}${w.makes.length>6?'…':''}</span></span></a>`).join('')}</div>`;
+function workerCard(w){const F=w.fsrc||{};const notes=[];
+ if(F.lvl)notes.push(`Merchant level ${esc(w.lvl)}: ${citeK(F.lvl)}${w.was_lvl?` (the wiki says ${esc(w.was_lvl)})`:''}.`);
+ if(F.gold)notes.push(`Price as lowered in ${citeK(F.gold)}.`);
+ if(F.name&&!w.wiki)notes.push(`Name and title: ${citeK(F.name)}.`);
+ if(w.lvl_note)notes.push(`Release notes ${esc(w.lvl_note)} lowered the unlock level of several workers without listing them, so this wiki level may be higher than in the game now.`);
+ return `<div class="ic-head">${img(w.img)}<div><h2 style="margin:0">${esc(w.title)}</h2><div class="pills"><span class="pill gold">${esc(w.name)}</span>${w.building?`<span class="pill">${esc(w.building)}</span>`:''}${w.lvl?`<span class="pill">Merchant level ${esc(w.lvl)}</span>`:''}${w.gold?`<span class="pill">${n0(w.gold)} gold${w.gems?' or '+n0(w.gems)+' gems':''}</span>`:''}${w.pack?`<span class="pill purple">Premium: ${esc(w.pack)}</span>`:''}</div></div></div>
+ <div class="isec"><h4>Crafts (${n0(w.n_bp)} blueprints)</h4><p class="small">${esc(w.makes.join(', '))}</p><p class="small"><a class="lk" href="#blueprints" data-wf="${esc(w.code)}">Show the blueprint list</a></p></div>
+ ${notes.length?`<div class="isec"><h4>Newer than the wiki</h4><ul class="small">${notes.map(n=>`<li>${n}</li>`).join('')}</ul></div>`:''}
+ <p class="tiny muted">${w.wiki?`Source: <a href="https://shoptitans.fandom.com/wiki/${encodeURIComponent(w.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">Shop Titans Wiki: ${esc(w.wiki)}</a>${edited(w.rev,', edited ')}; blueprint list: official data.`:'No wiki page yet; blueprint list from the official data.'}</p>`;}
+
+// ---------- quests
+const qSub=q=>[q.lvl?'Merchant lv '+q.lvl:'',q.kind==='event'?'Tower of Titans event':'',q.chest?q.chest.replace(/\n/g,', '):''].filter(Boolean).join(' · ');
+R.quests=()=>`<div class="sec"><h2>Quests &amp; bosses</h2><p>${D.quests.length} quest areas in unlock order: ${D.quests.filter(q=>q.wiki).length} from the Shop Titans Wiki, plus ${D.quests.filter(q=>!q.wiki).map(q=>esc(q.name)).join(', ')} from the official release notes and ST Central (the wiki has no page for them yet). Each has Easy/Medium/Hard and a boss version; tap one for minimum power, rewards, boss health and damage, and times. Unlock prices follow the newest release notes.</p></div>
+ <div class="grid wide">${D.quests.map(q=>`<a class="ccard wideimg" href="#quest/${q.slug}">${img(q.img)}<span><b>${esc(q.name)}</b><span class="small muted">${esc(qSub(q))}</span><span class="small" style="display:block">${esc(q.rewards.slice(0,3).join(', '))}</span></span></a>`).join('')}</div>
+ <p class="small" style="margin-top:12px"><a href="#quests-how">How to farm quests and beat bosses</a> · <a href="#ev-tomb">How to dive the Tomb of Titans</a></p>`;
+function tbl(t){if(!t)return '';const blank=t.slice(1).some(r=>r.some(c=>c===''));return `<div class="tablewrap"><table><thead><tr>${t[0].map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${t.slice(1).map(r=>`<tr>${r.map(c=>`<td>${c===''?'<span class="muted">not listed</span>':esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${blank?'<p class="tiny muted">"not listed": the wiki leaves this cell blank.</p>':''}`;}
+function questCard(q){const T=q.tables||{},F=q.fsrc||{};const notes=[];
+ if(F.gold)notes.push(`Unlock price as lowered in ${citeK(F.gold)}${q.was_gold?` (the wiki still says ${gold(+q.was_gold)} gold)`:''}.`);
+ if(F.chest)notes.push(`Chest: the official chest text names this area${q.was_chest?` (the wiki says ${esc(q.was_chest.replace(/\n/g,', '))})`:''}.`);
+ if(F.lvl)notes.push(`Merchant level: ${citeK(F.lvl)}.`);
+ return `<div class="ic-head">${img(q.img)}<div><h2 style="margin:0">${esc(q.name)}</h2><div class="pills">${q.lvl?`<span class="pill gold">Merchant level ${esc(q.lvl)}</span>`:''}${q.kind==='event'?'<span class="pill gold">Tower of Titans event</span>':''}${q.max?`<span class="pill">Up to ${esc(q.max)} heroes</span>`:''}${q.chest?`<span class="pill">${esc(q.chest.replace(/\n/g,', '))}</span>`:''}${q.gold?`<span class="pill">Unlock ${gold(+q.gold)} gold${q.gems?' / '+n0(q.gems)+' gems':''}</span>`:''}</div></div></div>
+ ${q.needs?`<p class="small">Opens after: ${esc(q.needs)}</p>`:''}
+ ${(q.paras||[]).map(p=>`<p class="small">${prose(p.t)}${lab(p)} ${srcBtn(p.src)}</p>`).join('')}
+ ${q.rewards.length?`<div class="isec"><h4>Components it drops</h4><p class="small">${esc(q.rewards.join(', '))}</p></div>`:''}
+ ${T.power?`<div class="isec"><h4>Minimum power and hero XP</h4>${tbl(T.power)}</div>`:''}
+ ${T.monsters?`<div class="isec"><h4>Monsters and bosses</h4>${tbl(T.monsters)}</div>`:''}
+ ${T.drops?`<div class="isec"><h4>Drops per run</h4>${tbl(T.drops)}</div>`:''}
+ ${T.times?`<div class="isec"><h4>Quest and rest times</h4>${tbl(T.times)}</div>`:''}
+ ${!T.power&&!T.monsters?`<p class="note small">${q.nostats?prose(q.nostats.t)+' '+srcBtn(q.nostats.src):'No stat tables for this area in the cached sources yet.'}${q.slug==='lost-city-of-gold'?' See <a href="#ev-goldcity">How to do Lost City of Gold</a> and the <a href="#tables">difficulty table</a>.':q.slug==='tomb-of-titans'?' See <a href="#ev-tomb">How to dive the Tomb of Titans</a>.':''}</p>`:''}
+ ${T.progress?`<details class="isec"><summary class="small">Progression rewards (${T.progress.length-1} levels)</summary>${tbl(T.progress)}</details>`:''}
+ ${notes.length?`<div class="isec"><h4>Newer than the wiki</h4><ul class="small">${notes.map(n=>`<li>${n}</li>`).join('')}</ul></div>`:''}
+ <p class="tiny muted">${q.wiki?`Source: <a href="https://shoptitans.fandom.com/wiki/${encodeURIComponent(q.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">Shop Titans Wiki: ${esc(q.wiki)}</a>${edited(q.rev)}.`:'Not on the wiki yet: each line above names its source.'}</p>`;}
+
+// ---------- furniture
+let FTYPE='all';
+R.furniture=()=>{const L=D.furniture.filter(f=>FTYPE==='all'||f.type===FTYPE);
+ return `<div class="sec"><h2>Furniture costs</h2><p>Every counter, rack, trunk and resource bin from the official data, levels 1-25: the cost to reach each level (level 1 = buying it), the time and the Dragonmarks needed. Racks also show their Energy. Order to upgrade in: <a href="#furniture-how">How to pick the next furniture upgrade</a>.</p></div>
+ <div class="tabs" data-set="FTYPE">${[['all','All'],['counter','Counter'],['rack','Racks'],['chest','Trunk'],['bin','Bins']].map(([v,t])=>`<button data-v="${v}" class="${FTYPE===v?'on':''}">${t}</button>`).join('')}</div>
+ <div class="grid wide">${L.map(f=>`<a class="ccard" href="#furniture/${f.id}">${img(f.img)}<span><b>${esc(f.name)}</b><span class="small muted">${esc(f.tname)} · ${f.levels.length} levels</span><span class="small" style="display:block">${esc(f.desc)}</span></span></a>`).join('')}</div>`;};
+function furnCard(f){const has=k=>f.levels.some(l=>l[k]!=null);
+ return `<div class="ic-head">${img(f.img)}<div><h2 style="margin:0">${esc(f.name)}</h2><div class="pills"><span class="pill gold">${esc(f.tname)}</span>${(f.sizes&&f.sizes.length>1)?f.sizes.map(z=>`<span class="pill">Size ${esc(z.size)} (levels ${z.from}${z.to>z.from?'-'+z.to:''})</span>`).join(''):`<span class="pill">Size ${esc(f.size)}</span>`}</div></div></div>
+ <p class="small">${esc(f.desc)}</p>
+ <div class="tablewrap"><table><thead><tr><th class="num">Lv</th><th class="num">Gold</th><th class="num">Time</th>${has('energy')?`<th class="num">${f.type==='counter'?'Energy bonus':'Energy'}</th>`:''}${has('storage')?`<th class="num${has('energy')?' opt':''}">Capacity</th>`:''}<th class="num opt">Dragonmarks</th><th class="num opt">Gems</th>${has('regen')?'<th class="num opt">Regen +%</th>':''}</tr></thead><tbody>
+ ${f.levels.map(l=>`<tr><td class="num">${l.lv}</td><td class="num">${gold(l.gold)}</td><td class="num">${l.time?dur(l.time):'—'}</td>${has('energy')?`<td class="num">${l.energy!=null?n0(l.energy):'—'}</td>`:''}${has('storage')?`<td class="num">${l.storage!=null?n0(l.storage):'—'}</td>`:''}<td class="num">${l.dm?n0(l.dm):'—'}</td><td class="num">${l.gems?n0(l.gems):'—'}</td>${has('regen')?`<td class="num">${l.regen!=null?l.regen:'—'}</td>`:''}</tr>`).join('')}</tbody></table></div>
+ <p class="tiny muted">Source: official furniture data (playshoptitans.com, fields gold1-5, demblem1-5, time1-5 per 5-level step). Dragonmarks come from Dragon Invasion. Row = cost of the upgrade that reaches that level; level 1 is the purchase price. Gems = the gems1-5 field (not verified in game whether this is the rush price). Times are before guild help (up to 50% off). Energy is read from the game fields energyCap/energyCapLvl${f.type==='counter'?' (counter: energyBonus)':''}.</p>`;}
+
+// ---------- specials
+R.specials=()=>{const g={};D.specials.forEach(s=>{(g[s.type]=g[s.type]||[]).push(s);});
+ return `<div class="sec"><h2>Special items</h2><p>${D.specials.length} consumables, chests, keys, coins and souls from the official data.</p></div>`+Object.entries(g).map(([t,L])=>`<div class="sec"><h3>${esc(t)}</h3></div><div class="grid">${L.map(s=>`<a class="ccard" href="#special/${s.uid}">${img(s.img)}<span><b>${esc(s.name)}</b><span class="small muted">${esc(s.desc)}</span></span></a>`).join('')}</div>`).join('');};
+function specialCard(s){return `<div class="ic-head">${img(s.img)}<div><h2 style="margin:0">${esc(s.name)}</h2><div class="pills"><span class="pill gold">${esc(s.tname)}</span></div></div></div><p>${esc(s.desc)}</p><p class="tiny muted">Source: official special-item data (playshoptitans.com).</p>`;}
+
+// ---------- events
+function eventHistory(type){const L=D.events.filter(e=>e.type===type).slice(0,6);if(!L.length)return '';
+ return `<div class="sec"><h3>Recent runs (official event pages)</h3></div><div class="tablewrap"><table><thead><tr><th>Event</th><th>Started</th></tr></thead><tbody>${L.map(e=>`<tr><td>${esc(e.title)}</td><td>${esc((e.start||'').slice(0,10))}</td></tr>`).join('')}</tbody></table></div>`;}
+R.events=()=>{const up=schedule(true);const n=schedNote()||{};
+ const H=[['ev-goldcity','goldcity','Lost City of Gold','Guild event: send teams for Pure Gold. Every 4 weeks, 96 hours.'],['ev-dragon','dragon','Dragon Invasion','Guild event: crew the airship and donate 40 items. Five days.'],['ev-king','king',"King's Caprice",'Guild event: craft what the King asks for favor and Antique Tokens.'],['ev-tower','tower','Tower of Titans','Solo: 30 floors, ends with a Titan Soul.'],['ev-tomb','tower','Tomb of Titans','Below the Tower: endless depths, Tomb-Bound Keys on Terror.'],['ev-pharoway','pharoway','Pharoway Caravan','Solo, 5 days: fill the caravan grid for vouchers.'],['ev-paragon','contentpass','Paragon Flash Quest','New in 26.11: Paragon Dust for Paragon Souls.']];
+ return `<div class="sec"><h2>Event calendar</h2><p>Every event dated in the ${esc(n.ver)} release notes (${esc(n.date)}), including the ones that have ended; start times follow the game's server schedule.</p></div>
+ ${up.length?`<div class="tablewrap"><table><thead><tr><th>Event</th><th>Status</th><th>Start date</th><th class="num">Days</th><th>Guide</th></tr></thead><tbody>${up.map(e=>`<tr${e.state==='ended'?' class="muted"':''}><td>${esc(e.event)}</td><td>${esc(e.status)}</td><td>${esc(e.start)}</td><td class="num">${esc(e.days)}</td><td class="nw">${e.how?`<a href="#${e.how}">${e.how.startsWith('champion/')?'card':'how-to'}</a>`:''}</td></tr>`).join('')}</tbody></table></div>`:'<p class="muted">No dates in the latest notes.</p>'}
+ <div class="sec"><h2>The recurring events</h2></div><div class="grid wide">${H.map(([id,img_,t,s])=>`<a class="ccard wideimg" href="#${id}">${img_?img('assets/events/'+img_+'.webp'):noArt(t)}<span><b>${t}</b><span class="small muted">${s}</span></span></a>`).join('')}</div>
+ <div class="sec"><h2>Recent event pages</h2><p>From the official events list.</p></div>
+ <div class="tablewrap"><table><thead><tr><th>Event</th><th>Type</th><th>Start</th></tr></thead><tbody>${D.events.slice(0,24).map(e=>`<tr><td>${esc(e.title)}</td><td>${esc(e.tname)}</td><td>${esc((e.start||'').slice(0,10))}</td></tr>`).join('')}</tbody></table></div>`;};
+
+// ---------- priority / tier lists
+let PTIER=0;
+R.priority=()=>{const P=D.prio||[];if(!P.some(p=>p.tier===PTIER))PTIER=(P.find(p=>p.tier===9)||P[0]||{}).tier;const pt=P.find(p=>p.tier===PTIER)||{lines:[]};
+ const it=t=>{const r=IX[t.uid];return `<span class="lk" data-item="${esc(t.uid)}" tabindex="0">${esc(r?r[1]:t.uid)}</span> <span class="tiny muted">${gold(t.gph)}/h${t.gpr?' · '+gold(t.gpr)+' per resource':''}</span>`;};
+ const rows=pt.lines.map(l=>`<tr><td>${esc(l.line)}</td><td>${l.top.map(it).join(' · ')}</td><td class="num">${l.n}</td></tr>`).join('');
+ return `<div class="sec"><h2>Priorities</h2><p>Two kinds of list, kept apart: rankings computed from the official numbers (facts), and community tier lists (opinions), which this guide only shows when two dated sources from the last 60 days agree.</p></div>
+ ${(D.howto.opinions||[]).map(o=>`<div class="card" style="margin-bottom:12px"><h3>${esc(o.title)}${lab(o)}</h3><p class="small">${prose(o.t)}</p><blockquote class="q small">"${esc(o.quote)}"</blockquote><p class="small">${prose(o.after)} ${srcBtn(o.src)}</p></div>`).join('')}
+ <p class="small muted">Each hero class card also quotes ST Central's notes on that class, with the page date. No letter-grade tier list is given: none from the last 60 days was found.${D.cites['stc:tombdex']?` For per-class builds, ST Central's <a href="${esc(D.cites['stc:tombdex'].url)}" target="_blank" rel="noopener">TombDex</a> (updated ${esc(D.cites['stc:tombdex'].date)}) lists one player's Tomb builds; it is a single source, so this guide quotes it on the class cards but does not rank classes from it.`:''}</p>
+ <div class="sec"><h2>Blueprint value by tier and item line</h2><p>Computed from the official data, research-line blueprints only (no packs), before boosts, mastery and multicraft. Pick a tier; for each item line (weapons, armor, accessories, enchantments) it shows the three with the most gold per craft-hour (base value / base craft time). Ties are broken by <b>gold per resource</b>: base value / all the resource units (iron, wood, leather...) the craft takes. Gold per hour shows what keeps your workers busiest; gold per resource shows what stretches a resource that runs short. Neither is profit: components and Energy cost something too (see <a href="#crafting">How to choose what to craft</a>).</p></div>
+ <div class="tabs" data-set="PTIER">${P.map(p=>`<button data-v="${p.tier}" class="${p.tier===PTIER?'on':''}">T${p.tier}</button>`).join('')}</div>
+ ${IT?`<div class="tablewrap"><table><thead><tr><th>Tier ${PTIER} item line</th><th>Top research-line blueprints</th><th class="num">Compared</th></tr></thead><tbody>${rows}</tbody></table></div>`:(needItems().then(()=>render(false)),'<p class="muted">Loading…</p>')}
+`;};
+
+// ---------- videos
+const VT={start:'Getting started',blueprints:'Blueprints and crafting',heroes:'Heroes and classes',tier:'Tier lists',champions:'Champions',guild:'Guilds',furniture:'Furniture and shop',gold:'Making gold',enchant:'Enchanting and fusion',market:'Market trading',goldcity:'Lost City of Gold',dragon:'Dragon Invasion',king:"King's Caprice",tower:'Tower of Titans',paragon:'Paragon and Titan Souls',official:'What is new (official Titan Talk videos)'};
+const VFOR={comeback:'start',daily:'start',crafting:'blueprints',heroes:'heroes',gear:'enchant',fusion:'enchant',market:'market',selling:'gold','furniture-how':'furniture',guild:'guild','ev-goldcity':'goldcity','ev-dragon':'dragon','ev-king':'king','ev-tower':'tower','ev-paragon':'paragon'};
+function vidCard(v){return `<div class="vid card" data-vid="${esc(v.videoId)}" data-title="${esc(v.title)}" tabindex="0" role="button"><span class="play"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span><span><b>${esc(v.title)}</b><span class="tiny muted">${esc(v.channel)} · ${esc(v.date)}${v.duration?' · '+Math.round(v.duration/60)+' min':''}</span>${v.older?'<span class="pill warn older" title="No guide on this topic was uploaded in the last 12 months; this older one may show outdated numbers. Check it against the release notes.">older video: mechanics only</span>':''}</span></div>`;}
+function vidsFor(id){const t=VFOR[id];const L=(D.videos||{})[t]||[];if(!L.length)return '';return `<div class="sec"><h3>Video guides</h3><p class="small">Found by search, newest first; checked by title, length and description, not watched end to end.${L.some(v=>v.older)?' An <b>older video</b> is shown only where no guide from the last 12 months was found: trust its mechanics, not its numbers.':''}</p></div><div class="grid wide">${L.map(vidCard).join('')}</div>`;}
+R.videos=()=>{const T=Object.entries(D.videos||{});const has=T.filter(([k,v])=>v.length),none=T.filter(([k,v])=>!v.length);
+ const dd=x=>esc(String(x||'').replace(/(\d{4})(\d\d)(\d\d)/,'$1-$2-$3'));const W=M.video_windows||{};const nOld=has.filter(([k,v])=>v.some(x=>x.older)).length;
+ return `<div class="sec"><h2>Videos</h2><p>${has.reduce((a,[k,v])=>a+v.length,0)} creator guides in ${has.length} topics, newest first; tap one to play it here (needs internet, youtube-nocookie.com).${nOld?` ${nOld} topics had no guide from the last 12 months and show an older one, marked <b>older video: mechanics only</b>.`:''}</p>
+ <details class="small"><summary>How these were picked</summary><p>Found by a YouTube search on ${esc(M.videos_searched||'?')}: the title names Shop Titans and the topic, English only, longer than 2 minutes and at most an hour, no "gameplay" or "stream" titles, one per channel, newest first.${M.video_review&&M.video_review.reviewed?` Hand-reviewed on ${esc(M.video_review.reviewed)}: ${esc(M.video_review.method)} ${M.video_review.dropped} were dropped this way.`:''} Topics that change with patches (hero builds, tier lists, Paragon, patch videos) only take uploads since ${dd(M.videos_min)}; mechanics that rarely change (blueprints, enchanting, the Market, guilds and the recurring events) take uploads from the last 12 months (since ${dd(M.videos_evergreen)}). ${nOld?` Where a recurring topic (guilds, furniture, the Market, the four events) found nothing in its window, the search ${M.video_fallback_searched?'on '+esc(M.video_fallback_searched)+' ':''}took the newest English video since ${dd(M.video_fallback_floor)} whose title says guide, advice, tips, 101 or tutorial; patch topics never get an older video.`:''} Check each upload date against the <a href="#notes">release notes</a>.</p></details></div>
+ <div class="vgrid">${has.map(([k,v])=>`<section class="vtopic"><h3>${esc(VT[k]||k)} <span class="pill dim">${v.every(x=>x.older)?'none since '+dd(W[k]||M.videos_min):'since '+dd(W[k]||M.videos_min)}</span></h3>${v.map(vidCard).join('')}</section>`).join('')}</div>
+ ${none.length?`<p class="note small">No video in the search window for: ${none.map(([k])=>esc(VT[k]||k)+' (since '+dd(W[k]||M.videos_min)+')').join(', ')}. Search YouTube yourself, and check the upload date against the release notes.</p>`:''}`;};
+
+// ---------- release notes
+R.notes=()=>`<div class="sec"><h2>Release notes</h2><p>The official notes cached for this build, newest first. The guide's version line uses the newest one.</p></div>
+ ${((D.videos||{}).official||[]).length?`<div class="grid wide" style="margin-bottom:14px">${D.videos.official.map(vidCard).join('')}</div>`:''}
+ ${D.notes.map(n=>`<details class="card" style="margin-bottom:10px"><summary>Version ${esc(n.ver)} · ${esc(n.title)} <span class="muted small">${esc(n.date)}</span></summary><p class="small" style="white-space:pre-line">${esc(n.summary)}…</p><p class="small"><a href="${esc(n.url)}" target="_blank" rel="noopener">Read the full notes on playshoptitans.com</a></p></details>`).join('')}`;
+
+// ---------- sources
+R.sources=()=>`<div class="sec"><h2>Sources &amp; method</h2><p>Everything here comes from these pulls, cached in data/raw/ next to the build script (fetch log: data/raw/_fetch_log.json).</p></div>
+ <div class="tablewrap"><table><thead><tr><th>Source</th><th>Pulled</th></tr></thead><tbody>${(D.sources||[]).map(s=>`<tr><td><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td class="nw">${esc(s.date)}</td></tr>`).join('')}</tbody></table></div>
+ <div class="card" style="margin-top:14px"><h3>Counts</h3><ul class="small"><li>${n0(D.counts.items)} blueprints (tiers 1-${D.counts.tiers}), ${D.classes.length} hero classes, ${D.champions.length} champions, ${D.workers.length} workers, ${D.quests.length} quests, ${D.furniture.length} furniture families, ${D.specials.length} special items, ${D.events.length} event pages, ${D.notes.length} release notes.</li>
+ <li>${SECS.length} how-to sections with ${SECS.reduce((a,s)=>a+s.steps.length,0)} steps; every step has a Source button.</li></ul></div>
+ <div class="card" style="margin-top:14px"><h3>How it is checked</h3><ul class="small"><li>The build fails if any number in a step is not in the page that step cites, or if a linked name is not in the game data.</li><li>It also fails if a line that reads like a best-build, priority or opinion call is not marked for the 60-day rule, if a term like "seeds" is used on a page without its short explanation, if a game term is spelled differently from its sources, if a step holds two actions, if a card would show a placeholder such as "---", or if any file holds a token or key.</li><li>Every blueprint, worker, component and unlock link must resolve to a card; every picture must exist and be in assets/manifest.json.</li></ul></div>
+ <div class="card" style="margin-top:14px"><h3>What is not verified or missing</h3><ul class="small">
+ <li><b>Hero classes, champions, workers and quests</b> come from the community wiki (page edits ${esc(M.wiki_oldest)} to ${esc(M.wiki_newest)}). ST Central itself warns the wiki is often outdated. Newer classes, champion ranks, Paragon details and the newest dungeons may be missing there; each card shows its page's edit date.</li>
+ <li><b>Tier lists and builds:</b> no two class rankings from the last 60 days were found, so no class tier list is given. Advice that ranks or recommends (builds, perks, boosts, champions) carries a label unless two of its sources are from the last 60 days: "one source" (with its date) when only one recent community source says it, "no recent source" when every community source is older than 60 days. Lines backed only by the official data or release notes get no opinion label. Advice whose newest source is over two years old says "source from" with that date.</li>
+ <li><b>"Gold per craft-hour"</b> is computed from base values before boosts; it is not profit.</li>
+ <li><b>Furniture:</b> reading the level costs as "cost to reach this level" is an interpretation of the official fields (level 1 has no time, which fits a purchase).</li>
+ <li><b>Partly covered:</b> hero builds. Each class card has a setup block (element, weapons, the skills it can learn from the wiki's ${(D.skills||[]).length} skill pages, and the skills and spirits ST Central's text names for it) and quotes ST Central's notes (Hero Academia, TombDex). ST Central's full gear loadouts are pictures and cannot be quoted as text. The wiki's skill pages were last edited ${esc((M.skill_revs||[])[0])} to ${esc((M.skill_revs||[])[1])}, so newer skills (and the classes Dark Knight, Velite and Chronomancer) are missing there.</li>
+ <li><b>Not covered:</b> Collection Book, talent-tree point plans, pets and cosmetics.</li>
+ <li><b>Quest areas:</b> Ancient Jungle, Meteor Zone and the Tomb of Titans have no wiki page; their cards hold only what the release notes and ST Central state (no stat tables). Unlock prices use the newest release notes.</li>
+ ${(D.unavailable||[]).length?`<li><b>Requested but empty:</b> ${D.unavailable.map(u=>esc(u.replace(/^https:\/\/st-central\.net\/wp-json\/wp\/v2\/\w+\?slug=([^&]+).*$/,'ST Central page "$1"'))).join(', ')} (the site returned nothing).</li>`:''}
+ ${(D.nopic||[]).length?`<li>${D.nopic.length} small pictures were not on the official site and show blank.</li>`:''}</ul></div>
+ <p class="small muted">Fan-made. Not affiliated with Kabam. Game art from playshoptitans.com and the Shop Titans Wiki (sources in assets/manifest.json). Heading font: Cinzel (SIL Open Font License).</p>`;
+
+// ---------- detail routes (open the list page with a card on top)
+const DETAIL=dict(Object.entries({skill:['skills',s=>SK[s],skillCard],class:['classes',s=>CL[s],classCard],champion:['champions',s=>CH[s],champCard],worker:['workers',s=>WK[s],workerCard],quest:['quests',s=>QU[s],questCard],furniture:['furniture',s=>FU[s],furnCard],special:['specials',s=>SP[s],specialCard]}));
+
+// ---------- search
+const IDX=[];
+NAV.forEach(([g,l])=>l.forEach(([id,t])=>IDX.push({t,k:'Section',go:id,x:g})));
+SECS.forEach(s=>IDX.push({t:s.title,k:s.group,go:s.id,x:s.steps.map(p=>p.t).join(' ')}));
+D.classes.forEach(c=>IDX.push({t:c.name,k:'Hero class · '+c.arch,go:'class/'+c.slug,img:c.img,x:c.promoted+' '+c.innate}));
+(D.skills||[]).forEach(x=>IDX.push({t:x.name,k:x.rarity+' skill',go:'skill/'+x.slug,x:x.ranks.map(r=>r.name+' '+r.t).join(' ')}));
+D.champions.forEach(c=>IDX.push({t:c.name,k:'Champion',go:'champion/'+c.slug,img:c.img,x:c.skill}));
+D.workers.forEach(w=>IDX.push({t:w.title+' ('+w.name+')',k:'Worker',go:'worker/'+w.code,img:w.img,x:w.makes.join(' ')}));
+D.quests.forEach(q=>IDX.push({t:q.name,k:'Quest',go:'quest/'+q.slug,img:q.img,x:q.rewards.join(' ')+' boss'}));
+D.furniture.forEach(f=>IDX.push({t:f.name,k:'Furniture',go:'furniture/'+f.id,img:f.img,x:f.tname}));
+D.specials.forEach(s=>IDX.push({t:s.name,k:'Special item',go:'special/'+s.uid,img:s.img,x:s.type}));
+D.itemindex.forEach(r=>IDX.push({t:r[1],k:'T'+r[2]+' '+r[3],item:r[0],img:'assets/items/'+r[0]+'.webp',x:r[3]+' '+r[4]}));
+(D.howto.tables||[]).forEach(t=>IDX.push({t:t.title,k:'Table',go:t.id==='levels'||t.id==='herotiers'?'milestones':'tables',x:t.rows.map(r=>r.join(' ')).join(' ')}));
+const norm=s=>String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+IDX.forEach(e=>{e.nt=norm(e.t);e.nx=norm(e.x||'');});
+let hits=[],sel=0;
+function doSearch(q){const r=$('#res');q=norm(q);if(!q){r.classList.remove('on');return;}
+ const words=q.split(' ');
+ hits=IDX.map(e=>{let sc=0;const t=e.nt;if(t===q)sc=100;else if(t.startsWith(q))sc=60;else if(t.includes(q))sc=40;else if(words.every(w=>t.includes(w)||e.nx.includes(w)))sc=10;if(sc&&e.k==='Section')sc+=5;return [sc,e];}).filter(a=>a[0]>0).sort((a,b)=>b[0]-a[0]||a[1].t.length-b[1].t.length).slice(0,16).map(a=>a[1]);
+ sel=0;r.innerHTML=hits.length?hits.map((e,i)=>`<div class="${i===0?'sel':''}" data-i="${i}" role="option">${e.img?img(e.img):''}<span>${esc(e.t)}</span><i>${esc(e.k)}</i></div>`).join(''):'<div class="none">No match. Try a blueprint, class, quest or section name.</div>';r.classList.add('on');}
+function goHit(e){if(!e)return;$('#res').classList.remove('on');$('#q').value='';$('#q').blur();closeSide();if(e.item)openItem(e.item);else location.hash=e.go;}
+$('#q').addEventListener('input',e=>doSearch(e.target.value));
+$('#q').addEventListener('keydown',e=>{const r=$('#res');if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!hits.length)return;sel=(sel+(e.key==='ArrowDown'?1:hits.length-1))%hits.length;[...r.children].forEach((c,i)=>c.classList.toggle('sel',i===sel));}else if(e.key==='Enter'){goHit(hits[sel]);}else if(e.key==='Escape'){r.classList.remove('on');}});
+$('#res').addEventListener('mousedown',e=>{const d=e.target.closest('[data-i]');if(d){e.preventDefault();goHit(hits[+d.dataset.i]);}});
+document.addEventListener('click',e=>{if(!e.target.closest('.search'))$('#res').classList.remove('on');});
+
+// ---------- modal
+let lastFocus=null;
+function openModal(h,wide){lastFocus=document.activeElement;$('#mbody').innerHTML=h;$('#modal .box').classList.toggle('wide',!!wide);$('#modal').classList.add('on');labelTables($('#mbody'));$('#modal .box').scrollTop=0;$('#modal .x').focus();}
+function closeModal(){if(!$('#modal').classList.contains('on'))return;$('#modal').classList.remove('on');$('#mbody').innerHTML='';if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+function openItem(uid){needItems().then(()=>openModal(itemCard(uid),true)).catch(e=>openModal(`<p>${esc(e.message)}</p>`));}
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal'||e.target.closest('.x'))closeModal();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[data-item],[data-vid]')){e.preventDefault();e.target.click();}});
+function playVideo(id,title){openModal(`<h3 style="margin-right:34px">${esc(title)}</h3><div style="position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><p class="small"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(id)}" target="_blank" rel="noopener">Open on YouTube</a> <span class="muted">(needs internet)</span></p>`,true);}
+
+// ---------- clicks + routing
+function closeSide(){$('#side').classList.remove('open');$('#menuBtn').setAttribute('aria-expanded','false');}
+document.addEventListener('click',e=>{
+ const sb=e.target.closest('.srcbtn');if(sb){const l=document.getElementById(sb.dataset.src);const on=l.classList.toggle('on');sb.setAttribute('aria-expanded',on);return;}
+ if(e.target.closest('#modal .x'))return;
+ const it=e.target.closest('[data-item]');if(it){e.preventDefault();openItem(it.dataset.item);return;}
+ const v=e.target.closest('[data-vid]');if(v){playVideo(v.dataset.vid,v.dataset.title);return;}
+ const g=e.target.closest('[data-go]');if(g){location.hash=g.dataset.go;return;}
+ const mo=e.target.closest('[data-more]');if(mo){BSHOW+=240;render(false);return;}
+ const wf=e.target.closest('[data-wf]');if(wf){const w=WK[wf.dataset.wf];BCAT='all';BTYPE='all';BQ='';BHOW='all';BTIER='all';closeModal();if(w&&w.makes.length===1)BTYPE=w.makes[0];else if(w)BQ=w.makes[0].toLowerCase();}
+ const b=e.target.closest('.tabs[data-set] button');if(b){const set=b.parentNode.dataset.set,val=b.dataset.v;
+  if(set==='BCAT'){BCAT=val;BSHOW=120;}else if(set==='CARCH')CARCH=val;else if(set==='SRAR')SRAR=val;else if(set==='FTYPE')FTYPE=val;else if(set==='PTIER')PTIER=+val;render(false);}
+});
+main.addEventListener('change',e=>{const f=e.target.dataset&&e.target.dataset.f;if(!f)return;const v=e.target.value;if(f==='BTYPE')BTYPE=v;else if(f==='BTIER')BTIER=v;else if(f==='BHOW')BHOW=v;else if(f==='BSORT')BSORT=v;else if(f==='BLV')BLV=v;else if(f==='SCLS')SCLS=v;BSHOW=120;render(false);});
+main.addEventListener('input',e=>{if(e.target.id==='bq'){BQ=e.target.value.toLowerCase();BSHOW=120;const pos=e.target.selectionStart;render(false);const n=$('#bq');if(n){n.focus();n.setSelectionRange(pos,pos);}}});
+$('#menuBtn').addEventListener('click',()=>{const o=$('#side').classList.toggle('open');$('#menuBtn').setAttribute('aria-expanded',o);});
+$('#nav').addEventListener('click',e=>{if(e.target.closest('a'))closeSide();});
+
+// header text of each column on every cell, for the phone layout; long cells take the full card width
+// On phones a column whose header has class "opt" is hidden behind a "More columns" button (round-3 review: long tables).
+function labelTables(root){root.querySelectorAll('.tablewrap table').forEach(t=>{const TH=[...t.querySelectorAll('thead th')],h=TH.map(x=>x.textContent.trim()),opt=TH.map(x=>x.classList.contains('opt'));
+ t.querySelectorAll('tbody tr').forEach(tr=>[...tr.children].forEach((td,i)=>{td.dataset.l=h[i]||'';if(opt[i])td.classList.add('opt');if(i===0||td.textContent.trim().length>22)td.classList.add('full');}));
+ const w=t.parentNode;
+ if(opt.some(Boolean)&&!(w.nextElementSibling&&w.nextElementSibling.classList.contains('morecols'))){const b=document.createElement('button');b.className='morecols';b.type='button';
+  const n=opt.filter(Boolean).length;const set=()=>{b.textContent=w.classList.contains('allcols')?'Fewer columns':`More columns (${n})`;};set();
+  b.addEventListener('click',()=>{w.classList.toggle('allcols');set();labelTables(w.parentNode);});w.after(b);}
+ w.classList.remove('stk','cmp');if(window.innerWidth>500||w.scrollWidth<=w.clientWidth+1)return;
+ if([...t.querySelectorAll('tbody tr')].every(tr=>[...tr.children].slice(1).every(td=>td.textContent.trim().length<=12))){w.classList.add('cmp');if(w.scrollWidth<=w.clientWidth+1)return;w.classList.remove('cmp');}
+ w.classList.add('stk');});}
+window.addEventListener('resize',()=>{labelTables(main);});
+function render(top=true){const h=decodeURIComponent(location.hash.slice(1))||'home';const i=h.indexOf('/');const r=i<0?h:h.slice(0,i),arg=i<0?'':h.slice(i+1);
+ let html_='',cur='home',title='',card=null;
+ try{
+  if(r==='item'){cur='blueprints';html_=R.blueprints();if(arg)openItem(arg);}
+  else if(DETAIL[r]&&arg){const [list,get,fn]=DETAIL[r];cur=list;const o=get(arg);html_=o?`<p class="small"><a href="#${list}">Back to the list</a></p>`+`<div class="card">${fn(o)}</div>`:`<p class="note warn">Not found. <a href="#${list}">Back to the list</a></p>`;title=o?(o.name||o.title):'';}
+  else{const own=typeof R[r]==='function';cur=own?r:'home';html_=(own?R[r]:R.home)(arg);title=SB[cur]?SB[cur].title:'';}
+  main.innerHTML=html_+`<footer>${$('#checked').innerHTML}<br>Fan-made guide · not affiliated with Kabam · <a href="#sources">sources &amp; method</a></footer>`;
+ }catch(err){main.innerHTML=`<p class="note warn">This section failed to draw: ${esc(err.message)}. <a href="#home">Home</a></p>`;console.error(err);}
+ labelTables(main);
+ $('#nav').innerHTML=navHtml(cur);
+ if(top)window.scrollTo(0,0);
+ document.title=(title?title+' · ':'')+'Shop Titans Guide';}
+window.addEventListener('hashchange',()=>{closeModal();render();});
+render();
+if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js').catch(()=>{});}
+})();
+</script>
+</body>
+</html>
