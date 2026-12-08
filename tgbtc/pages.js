@@ -727,10 +727,10 @@ function enNote(r,id,tab){const L=window.TGI18N,f=EN_NOTE[r];if(!L||L.lang==='en
     const newer = mine > book ? 'The character pages of this guide use newer game data (build ' + mine + '). Where the two differ, the character pages are current.' : null;
     return built || newer ? el('p', { class: 'subtle book-stamp' }, built ? 'Data book built ' + M.built + ' from game data ' + M.game_data + '.' : null, built && newer ? ' ' : null, newer) : null;
   }
-  /* A table that lists characters the guide's own list does not have says which list is the current one. */
+  /* A table that lists characters the guide's own list does not have says why: they are newer than the character pages (12-07). */
   function bookRosterNote(names) {
     return el('p', { class: 'notice book-note' }, names.length + (names.length === 1 ? ' character in this table is not in the guide’s own character list:' : ' characters in this table are not in the guide’s own character list:'), ' ',
-      el('span', { 'data-no-i18n': '' }, names.join(', ')), '. ', 'The guide’s own list is the current one.', ' ', link('Browse characters →', '#characters'));
+      el('span', { 'data-no-i18n': '' }, names.join(', ')), '. ', 'They came out after the guide’s character pages were built; this table has their game data.', ' ', link('Browse characters →', '#characters'));
   }
   function bookTable(B, M, page, raw) {
     const info = page || raw, id = info.id;
@@ -823,7 +823,7 @@ function enNote(r,id,tab){const L=window.TGI18N,f=EN_NOTE[r];if(!L||L.lang==='en
     title('DATA BOOK', B.title, B.intro);
     main.append(...[bookStamp(M, false), text(B.open_note, 'muted')].filter(Boolean));
     main.append(el('div', { class: 'mini-grid' }, [['Characters', M.characters], ['Pages', B.pages.length + 1], ['Rows of data', M.rows_total.toLocaleString('en-US')], ['Game data version', M.game_data]].map(([l, v]) => el('div', { class: 'metric' }, el('small', {}, l), el('strong', {}, v)))));
-    if (M.characters !== heroes.length) main.append(el('p', { class: 'notice book-note' }, 'The data book counts ' + M.characters + ' characters; the guide’s own character list has ' + heroes.length + ' and is the current one.', ' ', link('Browse characters →', '#characters')));
+    if (M.characters !== heroes.length) main.append(el('p', { class: 'notice book-note' }, 'The data book counts ' + M.characters + ' characters; the guide’s own character list has ' + heroes.length + '. The newer ones are only in the data book for now.', ' ', link('Browse characters →', '#characters')));
     main.append(el('h2', {}, B.questions_title), el('div', { class: 'book-cards' }, B.questions.map(x => el('a', { class: 'panel book-card', href: '#data/' + x.page }, el('small', {}, pageTitle(x.page)), el('strong', {}, x.q), el('span', {}, x.what)))));
     main.append(el('div', { class: 'actions' }, link('Calculate your pull budget →', '#spend', 'button')));
     main.append(el('h2', {}, B.words_title), el('dl', { class: 'book-defs' }, B.words.map(([w, d]) => el('div', {}, el('dt', {}, w), el('dd', {}, d)))));
@@ -835,7 +835,43 @@ function enNote(r,id,tab){const L=window.TGI18N,f=EN_NOTE[r];if(!L||L.lang==='en
   function spendPage() { title('TOOLS', 'Diamond and pull calculators.', 'Enter the numbers from your game. Nothing is assumed.'); howto('spend'); const tools = el('div'); main.append(tools); window.Economy.mount(tools, profile); }
 
   /* ---------- registration ---------- */
-  Object.assign(TG.pages, { new: newUnit, start: startHere, 'best-teams': id => bestTeams(id), meta: id => metaPage(id), challenges: id => challenges(id), run: recommender, buy,
+  /* Coaching guide (12-07): what to do next, by account stage. Text comes from data/platform/coach.json in all three
+     languages (so it is marked data-no-i18n); every step has a link to the page with the details, its source and the date
+     it was checked. A step below the 99% bar is shown with an "Unconfirmed" tag, never as fact. */
+  function coach(id) {
+    const C = G.coach, L = window.TGI18N.lang in C.title ? window.TGI18N.lang : 'en', t = o => (o && (o[L] || o.en)) || '';
+    /* A profile nobody set up (region not set and day 1) has no known stage: no "You are here", and a prompt to set the day. */
+    const known = !(profile.region === 'Unspecified' && profile.serverDay === 1), day = profile.serverDay || 1;
+    const mine = known ? (C.stages.find(s => day >= s.days[0] && (s.days[1] == null || day <= s.days[1])) || C.stages[0]).id : null;
+    let pick = C.stages.some(s => s.id === id) ? id : (mine || C.stages[0].id);
+    const wrap = el('div', { 'data-no-i18n': '', lang: L });
+    main.append(el('p', { class: 'eyebrow' }, t(C.eyebrow)), el('h1', {}, t(C.title)), wrap);
+    wrap.append(text(t(C.intro), 'section-intro'));
+    const you = el('p', { class: 'coach-you' }, known ? t(C.your_day).replace('{day}', day) + ' ' : t(C.no_day) + ' ', link(t(known ? C.change_day : C.set_day), '#account'));
+    const bar = el('div', { class: 'switch coach-stages', role: 'group', 'aria-label': t(C.stage_label) });
+    const out = el('div', { class: 'coach-stage' });
+    const draw = () => {
+      const s = C.stages.find(x => x.id === pick);
+      [...bar.children].forEach(b => b.setAttribute('aria-pressed', String(b.dataset.id === pick)));
+      out.replaceChildren(
+        el('div', { class: 'coach-head' }, el('h2', {}, t(s.name)), tag(s.days[1] == null ? t(C.day_from).replace('{a}', s.days[0]) : t(C.day_range).replace('{a}', s.days[0]).replace('{b}', s.days[1]), s.id === mine ? 'cyan' : ''),
+          s.id === mine ? tag(t(C.you_are_here), 'gold') : null),
+        text(t(s.goal), 'coach-goal'),
+        el('ol', { class: 'steps coach-steps' }, s.steps.map(st => el('li', {},
+          el('strong', {}, t(st.do)),
+          st.status === 'unconfirmed' ? tag(t(C.unconfirmed), 'gold') : null,
+          st.why ? text(t(st.why)) : null,
+          st.if ? el('p', { class: 'coach-if' }, t(st.if)) : null,
+          el('div', { class: 'coach-src' }, link(t(C.details) + ' →', st.link),
+            el('details', { class: 'more' }, el('summary', {}, t(C.source)), el('p', { class: 'subtle' }, el('span', { lang: 'en' }, st.source), ' · ' + t(C.checked) + ' ' + new Date(st.checked + 'T12:00:00').toLocaleDateString(L === 'pt' ? 'pt-BR' : L, { day: 'numeric', month: 'short', year: 'numeric' }))))))));
+    };
+    /* Picking a stage from the sticky bar starts its steps at the top (it kept the old scroll position, 12-07 judge M6). */
+    const toTop = () => { const r = out.getBoundingClientRect(), bar_ = bar.getBoundingClientRect(); if (r.top < bar_.bottom) window.scrollBy({ top: r.top - bar_.bottom - 8, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+    for (const s of C.stages) bar.append(el('button', { type: 'button', 'data-id': s.id, 'aria-label': t(s.short) + ' (' + t(s.tiny) + ')', on: { click: () => { pick = s.id; history.replaceState(null, '', '#coach/' + s.id); draw(); toTop(); } } }, el('span', { class: 'lab-long' }, t(s.short)), el('span', { class: 'lab-tiny' }, t(s.tiny))));
+    wrap.append(you, bar, out);
+    draw();
+  }
+  Object.assign(TG.pages, { coach: id => coach(id), new: newUnit, start: startHere, 'best-teams': id => bestTeams(id), meta: id => metaPage(id), challenges: id => challenges(id), run: recommender, buy,
     tiers: tierList, characters: codex, hero: (id, tab) => heroDetail(id, tab), teams: id => teams(id), bosses: id => bosses(id), banners, spend: spendPage, modes: id => modeLibrary(id),
     cells, coffee, videos: id => videos(id), progression, account, sources, plan, stronghold, sim, rules, talents, data: dataBook });
   TG.after = (r, id, tab) => { enNote(r, id, tab); if (r === 'hero' && id) statsPanel(id); };

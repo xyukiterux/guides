@@ -13,7 +13,7 @@ const T = [
 ['Team builder','Montador de equipes','Creador de equipos'],['Boss Lab','Boss Lab','Boss Lab'],['Tools','Ferramentas','Herramientas'],
 ['More','Mais','Más'],['Teams','Equipes','Equipos'],['Buy','Comprar','Comprar'],['Tiers','Tiers','Tiers'],['Meta','Meta','Meta'],
 ['My account','Minha conta','Mi cuenta'],['Skip to content','Pular para o conteúdo','Saltar al contenido'],
-['GUIDE UPDATED','GUIA ATUALIZADO','GUÍA ACTUALIZADA'],['DECEMBER 6, 2026','6 DE DEZEMBRO DE 2026','6 DE DICIEMBRE DE 2026'],
+['GUIDE UPDATED','GUIA ATUALIZADO','GUÍA ACTUALIZADA'],['DECEMBER 7, 2026','7 DE DEZEMBRO DE 2026','7 DE DICIEMBRE DE 2026'],
 ['Set your server →','Defina seu servidor →','Elige tu servidor →'],
 ['UNOFFICIAL FAN PROJECT · LOCAL-FIRST','PROJETO DE FÃ NÃO OFICIAL · SEUS DADOS FICAM NO APARELHO','PROYECTO DE FANS NO OFICIAL · TUS DATOS SE QUEDAN EN TU DISPOSITIVO'],
 ['Sources and full articles ↗','Fontes e artigos completos ↗','Fuentes y artículos completos ↗'],
@@ -39,7 +39,7 @@ const T = [
 ['A guide for every player: what to do first, which teams to build and what to buy.','Um guia para todo jogador: o que fazer primeiro, quais equipes montar e o que comprar.','Una guía para cada jugador: qué hacer primero, qué equipos armar y qué comprar.'],
 ['Search characters, bosses, guides…','Buscar personagens, chefes, guias…','Buscar personajes, jefes, guías…'],['Search the guide','Buscar no guia','Buscar en la guía'],
 ['Search →','Buscar →','Buscar →'],['Teams by faction','Equipes por facção','Equipos por facción'],['TOKYO / 20TH WARD','TÓQUIO / 20º DISTRITO','TOKIO / DISTRITO 20'],
-['Six steps for a new account','Seis passos para uma conta nova','Seis pasos para una cuenta nueva'],
+['Six steps for a new account','Seis passos para uma conta nova','Seis pasos para una cuenta nueva'],['Coaching guide','Guia de treino','Guía de entrenamiento'],['Tokyo Ghoul Field Guide: home','Tokyo Ghoul Field Guide: início','Tokyo Ghoul Field Guide: inicio'],['What to do next at your stage','O que fazer agora na sua etapa','Qué hacer ahora en tu etapa'],
 ['Pick your faction: a team for every fight','Escolha sua facção: uma equipe para cada luta','Elige tu facción: un equipo para cada pelea'],
 ['What should I run?','O que devo usar?','¿Qué debo usar?'],['Tick what you own, get teams','Marque o que você tem e receba equipes','Marca lo que tienes y recibe equipos'],
 ['The team for each mode and boss','A equipe para cada modo e chefe','El equipo para cada modo y jefe'],
@@ -59,7 +59,7 @@ const T = [
 ['Your collection','Sua coleção','Tu colección'],['Mark what you own','Marque o que você tem','Marca lo que tienes'],
 ['Mark your characters and stars, then build teams from them.','Marque seus personagens e estrelas e monte equipes com eles.','Marca tus personajes y estrellas y arma equipos con ellos.'],
 ['Open your account →','Abrir sua conta →','Abrir tu cuenta →'],
-['Guide updated December 6, 2026. Prices as of October 19: check the in-game shop before you spend.','Guia atualizado em 6 de dezembro de 2026. Preços de 19 de outubro: confira a loja do jogo antes de gastar.','Guía actualizada el 6 de diciembre de 2026. Precios del 19 de octubre: revisa la tienda del juego antes de gastar.'],
+['Guide updated December 7, 2026. Prices as of October 19: check the in-game shop before you spend.','Guia atualizado em 7 de dezembro de 2026. Preços de 19 de outubro: confira a loja do jogo antes de gastar.','Guía actualizada el 7 de diciembre de 2026. Precios del 19 de octubre: revisa la tienda del juego antes de gastar.'],
 ['Teams and boss tips: research of October 26, 2026. Game data: EU build of September 22, 2026.','Equipes e dicas de chefes: pesquisa de 26 de outubro de 2026. Dados do jogo: versão EU de 22 de setembro de 2026.','Equipos y consejos de jefes: investigación del 26 de octubre de 2026. Datos del juego: versión EU del 22 de septiembre de 2026.'],
 ['Banners, prices and availability change by server, so confirm them in your game.','Banners, preços e disponibilidade mudam por servidor; confirme no seu jogo.','Los banners, precios y disponibilidad cambian según el servidor; confírmalos en tu juego.'],
 ['The old full articles are on the','Os artigos completos antigos (em inglês) estão na','Los artículos completos antiguos (en inglés) están en la'],
@@ -496,6 +496,7 @@ const T = [
 ["Stronghold", "Stronghold", "Stronghold"],
 ["Game rules", "Regras do jogo", "Reglas del juego"],
 ["How she works and her teams", "Como ela funciona e as equipes dela", "Cómo funciona ella y sus equipos"],
+["Hinami [Halloween]: kit and teams", "Hinami [Halloween]: kit e equipes", "Hinami [Halloween]: kit y equipos"],["Newest units (SEA server)", "Unidades mais novas (servidor SEA)", "Unidades más nuevas (servidor SEA)"],["Game data SEA 13562. Your server gets them later: check your banner.", "Dados do jogo SEA 13562. Seu servidor recebe depois: confira o seu banner.", "Datos del juego SEA 13562. Tu servidor las recibe después: revisa tu banner."],["Their skills in the data book →", "As habilidades no livro de dados →", "Sus habilidades en el libro de datos →"],["Hinami [Halloween] write-up →", "Análise da Hinami [Halloween] →", "Análisis de Hinami [Halloween] →"],
 ["The tree in four pictures", "A árvore em quatro imagens", "El árbol en cuatro imágenes"],
 ["Game data only: characters, stats, skills, banners, shop prices and more.", "Só dados do jogo: personagens, atributos, habilidades, banners, preços das lojas e mais.", "Solo datos del juego: personajes, estadísticas, habilidades, banners, precios de las tiendas y más."],
 ["Loading…", "Carregando…", "Cargando…"],
@@ -825,7 +826,7 @@ const T = [
 ['ENDED','ENCERRADO EM','TERMINÓ EL'],['Ended','Encerrado em','Terminó el'],['November 8, 2026','8 de novembro de 2026','8 de noviembre de 2026'],
 ['Banner (ended Nov 8, 2026)','Banner (encerrado em 8 de nov. de 2026)','Banner (terminó el 8 de nov. de 2026)'],
 ['Search…','Buscar…','Buscar…'],
-['The guide’s own list is the current one.','A lista do próprio guia é a atual.','La lista de la propia guía es la actual.'],
+['They came out after the guide’s character pages were built; this table has their game data.','Eles saíram depois que as páginas de personagens do guia foram feitas; esta tabela tem os dados do jogo deles.','Salieron después de que se hicieran las páginas de personajes de la guía; esta tabla tiene sus datos del juego.'],
 ];
 const FIELDS = ['Stake','Total returned','Cost per pull','Guarantee threshold','Eligible pulls already made','Available diamonds','Eligible tickets','Target rate','Number of pulls','Pack price','Pack diamonds','Pack tickets','Assumed diamond value per ticket','Collection days','Purchase cap','Current balance','Net daily income','Target','Planned copies','Cash budget','Diamonds you get at once','Diamonds per claimed day','Days in the contract','Days you will claim','Diamonds per day','Pulls per chest','Chest chance','Pulls to the guarantee'].join('|');
 const pick = (pt, es) => lang === 'pt' ? pt : es;
@@ -1001,7 +1002,7 @@ const P = [
  [/^Data book built (\S+) from game data (.+)\.$/, 'Livro de dados gerado em $1 a partir dos dados do jogo $2.', 'Libro de datos generado el $1 a partir de los datos del juego $2.'],
  [/^The character pages of this guide use newer game data \(build (\d+)\)\. Where the two differ, the character pages are current\.$/, 'As páginas de personagens deste guia usam dados do jogo mais novos (build $1). Onde os dois divergem, valem as páginas de personagens.', 'Las páginas de personajes de esta guía usan datos del juego más nuevos (build $1). Donde no coinciden, valen las páginas de personajes.'],
  [/^(\d+) characters? in this table (?:is|are) not in the guide’s own character list:$/, m => m[1] === '1' ? pick('1 personagem desta tabela não está na lista de personagens do próprio guia:', '1 personaje de esta tabla no está en la lista de personajes de la propia guía:') : m[1] + pick(' personagens desta tabela não estão na lista de personagens do próprio guia:', ' personajes de esta tabla no están en la lista de personajes de la propia guía:')],
- [/^The data book counts (\d+) characters; the guide’s own character list has (\d+) and is the current one\.$/, 'O livro de dados conta $1 personagens; a lista de personagens do próprio guia tem $2 e é a atual.', 'El libro de datos cuenta $1 personajes; la lista de personajes de la propia guía tiene $2 y es la actual.'],
+ [/^The data book counts (\d+) characters; the guide’s own character list has (\d+)\. The newer ones are only in the data book for now\.$/, 'O livro de dados conta $1 personagens; a lista de personagens do próprio guia tem $2. Os mais novos estão só no livro de dados por enquanto.', 'El libro de datos cuenta $1 personajes; la lista de personajes de la propia guía tiene $2. Los más nuevos están solo en el libro de datos por ahora.'],
 ];
 return {T, P};
 };

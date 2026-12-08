@@ -89,7 +89,7 @@ const lead=s=>{if(!s)return'';let r=s.trim();
  return'';};
 const T=id=>{const t=topic(id)||{},b=BUILTIN_LEAD[(t.cards||[])[0]];return['rules/'+id,t.title||id,lead(b?window.TGI18N.t(b):t.intro)];};
 const NAV=[
- {id:'start',label:'Start',pages:[['start','Start here','Six steps for a new account'],['progression','Daily plan','Checklist and milestones'],T('daily'),['new','New unit','How she works and her teams'],['account','My account','Mark your characters and stars, then build teams from them.']]},
+ {id:'start',label:'Start',pages:[['start','Start here','Six steps for a new account'],['coach','Coaching guide','What to do next at your stage'],['progression','Daily plan','Checklist and milestones'],T('daily'),['new','New unit','Hinami [Halloween]: kit and teams'],['account','My account','Mark your characters and stars, then build teams from them.']]},
  {id:'teams',label:'Teams',pages:[['meta','Meta teams','Pick your faction: a team for every fight'],['best-teams','Best teams','The team for each mode and boss'],['challenges','Challenges','Events with entry rules.'],['run','What should I run?','Tick what you own, get teams'],['teams','Team builder','Build and save teams'],['sim','Battle replay','Watch the simulator play a boss fight, card by card']]},
  {id:'build',label:'Characters',pages:[['characters','Characters','All 143, with skills'],['tiers','Tier list','Spend or free? 122 rated units'],['talents','Force Talents','The tree in four pictures'],T('lr'),['cells','Cells','Cells and potential.'],T('leveling'),T('org-tech')]},
  {id:'modes',label:'Modes',pages:[['modes','Game modes','How to unlock and play each one.'],['bosses','Boss Lab','Boss skills and plans'],['stronghold','Stronghold','Maps, what each building pays, what top orgs earn'],T('arena'),T('weekly'),T('combat'),['rules','Game rules','RTA numbers, Weekly Challenge points calculator, Org Tech map']]},
@@ -97,7 +97,7 @@ const NAV=[
  {id:'library',label:'Library',pages:[['videos','Videos','Search by topic, creator or title.'],['data','Data book','Game data only: characters, stats, skills, banners, shop prices and more.'],['coffee','Coffee','24 coffee recipes.'],['sources','Sources','Sources and full articles.']]},
 ].map(g=>({...g,pages:g.pages.filter(p=>!p[0].startsWith('rules/')||topic(p[0].slice(6))).filter(p=>p[0]!=='data'||has('databook')).filter(p=>p[0]!=='talents'||has('force_talents'))}));
 /* Extra search words per page (English, Portuguese, Spanish), so a search finds the page by what it is about. */
-const KEYWORDS={talents:'force talent talents tree certificate certificates branch middle top bottom row node org talento talentos árvore árbol certificado certificados ramo rama força fuerza fileira fila nó nodo de linha do meio del medio',
+const KEYWORDS={coach:'coach coaching guide stage next steps new account first month mid game endgame what to do next treinador guia etapa próximos passos conta nova primeiro mês meio de jogo fim de jogo entrenador guía etapa próximos pasos cuenta nueva primer mes juego medio final',talents:'force talent talents tree certificate certificates branch middle top bottom row node org talento talentos árvore árbol certificado certificados ramo rama força fuerza fileira fila nó nodo de linha do meio del medio',
  start:'new account first steps beginner begin conta nova primeiros passos cuenta nueva primeros pasos comece aqui começar iniciante empieza aquí empezar principiante dias guia inicial días guía',progression:'daily checklist milestones routine diário diaria rotina rutina plano plan lista marcos hitos diária tarefas diárias metas dia do servidor diario tareas diarias día del',
  new:'hinami halloween anteiku support new unit unidade nova unidad nueva suporte personagem novo soporte apoyo personaje nuevo',account:'profile server collection backup export import perfil servidor coleção colección minha conta meus personagens exportar importar mi cuenta mis personajes copia de seguridad',
  meta:'meta teams faction anteiku aogiri ccg no org starter mid endgame equipes equipos facção facción times sem organização inicial intermediário sin organización intermedio','best-teams':'best teams pve arena guild war carnival boss world boss owl bin noro centipede weekly challenge organization capture melhores equipes mejores equipos chefe jefe guerra de guild melhor time equipe para cada modo chefes mundial mejor equipo jefes',
@@ -124,7 +124,7 @@ const SHOTS=['home',...NAV.flatMap(g=>g.pages.map(p=>p[0])),'search/talent','her
 const HERO=id=>{const k=byKey.has(id)?id:(heroes.find(x=>(x.legacy_keys||[]).includes(id))||{}).key;return k?['hero/'+k]:[];};
 const ROUTES={
  home:{t:'Home',deps:[]},search:{t:'Search',deps:['d-search']},
- start:{t:'Start here',deps:['g-start']},progression:{t:'Daily plan',deps:[]},new:{t:'New unit',deps:['g-units']},account:{t:'My account',deps:[]},
+ start:{t:'Start here',deps:['g-start']},coach:{t:'Coaching guide',deps:['d-coach']},progression:{t:'Daily plan',deps:[]},new:{t:'New unit',deps:['g-units']},account:{t:'My account',deps:[]},
  meta:{t:'Meta teams',deps:['g-meta']},'best-teams':{t:'Best teams',deps:['g-teams','g-meta']},challenges:{t:'Challenges',deps:['g-meta','d-videos']},
  run:{t:'What to run',deps:['g-meta']},teams:{t:'Team builder',deps:['d-teams']},sim:{t:'Battle replay',deps:['d-sim']},
  characters:{t:'Characters',deps:['g-units','d-herotext']},hero:{t:'Character',deps:(id,tab)=>[...HERO(id),'g-units','g-teams',...(tab==='videos'?['d-videos']:[])]},
@@ -165,7 +165,10 @@ function shell(r,id){
 /* ---------- Home ---------- */
 /* Home's "New unit" panel follows the data: the written panel when the newest unit is the one the guide has a page for,
    otherwise the newest unit's name and a link to its character page (no new wording). */
-function newUnitPanel(){const nu=newestUnit(),sp=D.spotlight_ids||[];
+function newUnitPanel(){const nu=newestUnit(),sp=D.spotlight_ids||[],N=D.newest_sea||[];
+ /* 12-07: the newest units straight from game data (build.py, data book 01_characters), so this panel cannot go stale. */
+ if(N.length)return panel(el('h3',{},'Newest units (SEA server)'),el('ul',{class:'list newest'},N.map(u=>el('li',{},u.page?link(fixName(u.name),'#hero/'+u.id):el('b',{'data-no-i18n':''},fixName(u.name)),el('span',{class:'muted'},' · ',el('span',{},u.org),' · ',el('span',{},u.role==='Balanced'?'Balance':u.role),' · '+day(u.release))))),
+  text('Game data SEA 13562. Your server gets them later: check your banner.','subtle'),link('Their skills in the data book →','#data/skills'),' ',link('Hinami [Halloween] write-up →','#new'));
  if(!nu||sp.includes(nu))return panel(el('h3',{},'New unit: Hinami [Halloween]'),text('The new Anteiku support. Meta for spenders; free players: only if you play Anteiku and can reach 300 pulls.','muted'),link('How she works and her teams →','#new'));
  return panel(el('h3',{},'New unit'),el('p',{'data-no-i18n':''},fixName(byKey.get(nu).name)),link('Character page →','#hero/'+nu));}
 function home(){
@@ -179,7 +182,7 @@ function home(){
  const picks=['1174','1102','1155','1173','1001','1169'].map(k=>byKey.get(k)).filter(Boolean);main.append(el('div',{class:'roster home-roster'},picks.map(card)));
  main.append(el('div',{class:'section-head'},el('h2',{},'More to explore')));
  main.append(grid(newUnitPanel(),panel(el('h3',{},'Coffee and cells'),text('24 coffee recipes and the equipment cells.','muted'),el('div',{class:'actions'},link('Coffee','#coffee','button'),link('Cells','#cells','button'))),panel(el('h3',{},D.counts.videos+' creator videos'),text('Search by topic, creator or title.','muted'),link('Video library →','#videos')),panel(el('h3',{},Object.keys(profile.owned).length?'Your collection':'Mark what you own'),text('Mark your characters and stars, then build teams from them.','muted'),link('Open your account →','#account'))));
- main.append(brief('Guide updated December 6, 2026. Prices as of October 19: check the in-game shop before you spend.',['Teams and boss tips: research of October 26, 2026. Game data: EU build of September 22, 2026.','Banners, prices and availability change by server, so confirm them in your game.',el('p',{},'The old full articles are on the ',link('Sources page','#sources'),'.')]));
+ main.append(brief('Guide updated December 7, 2026. Prices as of October 19: check the in-game shop before you spend.',['Teams and boss tips: research of October 26, 2026. Game data: EU build of September 22, 2026.','Banners, prices and availability change by server, so confirm them in your game.',el('p',{},'The old full articles are on the ',link('Sources page','#sources'),'.')]));
 }
 
 /* ---------- Search: pages, rule topics and cards, characters, bosses, modes, teams, recipes, tables, videos ---------- */
@@ -230,7 +233,7 @@ async function render(){
  try{await Promise.all([TG.pages[r]?null:window.TG_SCRIPT('pages.js'),...(route.code||[]).map(window.TG_SCRIPT),window.TG_LOAD(deps)]);}catch(e){failed=e;}
  clearTimeout(wait);if(mine!==turn)return;
  main.replaceChildren();
- try{if(failed)throw failed;(TG.pages[r]||home)(id,tab,p);TG.after&&TG.after(r,id,tab);}
+ try{if(failed)throw failed;(TG.pages[r]||home)(id,tab,p);TG.after&&TG.after(r,id,tab);checkedStamp(r,id);}
  catch(e){main.append(text('This section could not render. Your saved profile remains local. Try another section or export a backup.','notice'));console.error(e);}
  if(storageWarning)main.prepend(text('Storage unavailable: changes last for this tab only. Export a profile backup.','notice'));
  const target=main.querySelector('[data-scroll-here]');if(target)target.scrollIntoView({block:'start'});else window.scrollTo(0,0);
@@ -239,6 +242,20 @@ async function render(){
  document.body.dataset.route=r;
  main.dispatchEvent(new CustomEvent('tg:rendered',{detail:{route:p.join('/')}}));
  window.__tgRendered=(window.__tgRendered||0)+1;
+}
+/* "Checked" stamp under each page title (FRONTEND_STANDARD H5): when this page's content was last checked and against
+   what. One row per page in data/platform/page_dates.json (build.py refuses a page without one). A page whose content
+   is older than newer reports on its subject says so ("newer reports since ..."), so a stale page is never silent. */
+const MONTHS={en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],pt:['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'],es:['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic']};
+const STAMP_WORDS={en:['Checked','Newer reports since','not yet folded in'],pt:['Verificado','Relatos mais novos desde','ainda não incluídos'],es:['Revisado','Informes más nuevos desde','aún no incluidos']};
+function day(iso){const [y,m,d]=iso.split('-').map(Number),L=window.TGI18N.lang in MONTHS?window.TGI18N.lang:'en';return d+' '+MONTHS[L][m-1]+' '+y;}
+function checkedStamp(r,id){
+ const P=D.page_dates||{},k=r==='rules'&&id?'rules/'+id:r,row=P[k]||P[r];const h1=main.querySelector('h1');if(!row||!h1)return;
+ const L=window.TGI18N.lang in STAMP_WORDS?window.TGI18N.lang:'en',W=STAMP_WORDS[L],t=o=>o[L]||o.en;
+ const s=el('p',{class:'checked-stamp'+(row.newer?' stale':''),'data-no-i18n':''},el('time',{datetime:row.checked},W[0]+' '+day(row.checked)),
+  el('span',{class:'stamp-basis'},t(row.basis)));
+ if(row.newer)s.append(el('span',{class:'stamp-newer'},W[1]+' '+day(row.newer.date)+' ('+W[2]+'): '+t(row.newer.what)));
+ (h1.closest('.detail-hero,.hero')||h1).after(s);
 }
 /* Every table outside the data book gets the data book's sideways-scroll cue and edge fade, and its short cells (numbers,
    prices with their unit, dates) stay on one line (M-2, fix round 3). Two-column tables wrap instead of scrolling. A long text column gets a
