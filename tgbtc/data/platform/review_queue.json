@@ -1018,5 +1018,77 @@
     "key": "1180",
     "needed": "Dated current client evidence of region, pool/shop/event, price, odds, and unlock.",
     "priority": "P1"
+  },
+  {
+    "category": "kit",
+    "key": "1115",
+    "needed": "Kit is from a fan datamine of an established server; confirm the skill page and star preview in the NA client.",
+    "priority": "P1"
+  },
+  {
+    "category": "availability",
+    "key": "1115",
+    "needed": "Dated current client evidence of region, pool/shop/event, price, odds, and unlock.",
+    "priority": "P1"
+  },
+  {
+    "category": "kit",
+    "key": "1176",
+    "needed": "Kit is from a fan datamine of an established server; confirm the skill page and star preview in the NA client.",
+    "priority": "P1"
+  },
+  {
+    "category": "availability",
+    "key": "1176",
+    "needed": "Dated current client evidence of region, pool/shop/event, price, odds, and unlock.",
+    "priority": "P1"
+  },
+  {
+    "category": "kit",
+    "key": "1181",
+    "needed": "Kit is from a fan datamine of an established server; confirm the skill page and star preview in the NA client.",
+    "priority": "P1"
+  },
+  {
+    "category": "availability",
+    "key": "1181",
+    "needed": "Dated current client evidence of region, pool/shop/event, price, odds, and unlock.",
+    "priority": "P1"
+  },
+  {
+    "category": "kit",
+    "key": "1182",
+    "needed": "Kit is from a fan datamine of an established server; confirm the skill page and star preview in the NA client.",
+    "priority": "P1"
+  },
+  {
+    "category": "availability",
+    "key": "1182",
+    "needed": "Dated current client evidence of region, pool/shop/event, price, odds, and unlock.",
+    "priority": "P1"
+  },
+  {
+    "category": "kit",
+    "key": "1183",
+    "needed": "Kit is from a fan datamine of an established server; confirm the skill page and star preview in the NA client.",
+    "priority": "P1"
+  },
+  {
+    "category": "availability",
+    "key": "1183",
+    "needed": "Dated current client evidence of region, pool/shop/event, price, odds, and unlock.",
+    "priority": "P1"
+  },
+  {
+    "category": "kit",
+    "key": "1184",
+    "needed": "Kit is from a fan datamine of an established server; confirm the skill page and star preview in the NA client.",
+    "priority": "P1"
+  },
+  {
+    "category": "availability",
+    "key": "1184",
+    "needed": "Dated current client evidence of region, pool/shop/event, price, odds, and unlock.",
+    "priority": "P1"
   }
 ]

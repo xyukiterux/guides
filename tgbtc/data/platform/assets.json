@@ -2138,6 +2138,14 @@
   {
     "credit": "Tokyo Ghoul: Break the Chains artwork; source archive from tkgbtc.com",
     "license": "not established by archive; rights review required for public distribution",
+    "path": "assets/units/1115.png",
+    "present": true,
+    "sha256": "2db345c609c68e0f12409566adae921b023d44b60c27fc9ddbb7d75814821bfa",
+    "source_url": "https://gluttony.dev/characters/hero_db_files/p/1115.05bfbf8686.webp"
+  },
+  {
+    "credit": "Tokyo Ghoul: Break the Chains artwork; source archive from tkgbtc.com",
+    "license": "not established by archive; rights review required for public distribution",
     "path": "assets/units/1116.png",
     "present": true,
     "sha256": "1e585caf18662258fb63214b4293ddbb0a9609f6d5fdd182d148a597f8ec5e4a",
@@ -2498,6 +2506,14 @@
   {
     "credit": "Tokyo Ghoul: Break the Chains artwork; source archive from tkgbtc.com",
     "license": "not established by archive; rights review required for public distribution",
+    "path": "assets/units/1176.png",
+    "present": true,
+    "sha256": "7131a043e5b349d1c373d3ca658283d549097e5bf31c00f96b6eeab021c17f3e",
+    "source_url": "https://gluttony.dev/characters/hero_db_files/p/1176.7df1960284.webp"
+  },
+  {
+    "credit": "Tokyo Ghoul: Break the Chains artwork; source archive from tkgbtc.com",
+    "license": "not established by archive; rights review required for public distribution",
     "path": "assets/units/1177.png",
     "present": true,
     "sha256": "09530b46eb8fe851d8b7e9f3a5d00911c4d45325c65988c651249a710302cb95",
@@ -2526,5 +2542,37 @@
     "present": true,
     "sha256": "10455780d3e6e03e6d06029ef69d6885a38a4a4c4c7c36fe50ba2d1ae0845377",
     "source_url": "https://tkgbtc.com/pic_head/1180_head.png"
+  },
+  {
+    "credit": "Tokyo Ghoul: Break the Chains artwork; source archive from tkgbtc.com",
+    "license": "not established by archive; rights review required for public distribution",
+    "path": "assets/units/1181.png",
+    "present": true,
+    "sha256": "3e0baf604766a1893660a140f7c2d5bf98ae9e9137c3519db53c92c3c2eae27b",
+    "source_url": "https://gluttony.dev/characters/hero_db_files/p/1181.8f011a073f.webp"
+  },
+  {
+    "credit": "Tokyo Ghoul: Break the Chains artwork; source archive from tkgbtc.com",
+    "license": "not established by archive; rights review required for public distribution",
+    "path": "assets/units/1182.png",
+    "present": true,
+    "sha256": "bfe15736356ad156798fb23be545df934f890912f0d08bdef72bff31975c6322",
+    "source_url": "https://gluttony.dev/characters/hero_db_files/p/1182.5f1e6eece9.webp"
+  },
+  {
+    "credit": "Tokyo Ghoul: Break the Chains artwork; source archive from tkgbtc.com",
+    "license": "not established by archive; rights review required for public distribution",
+    "path": "assets/units/1183.png",
+    "present": true,
+    "sha256": "eca1a8eb3272ace614f8d10a91ef61d6299dea3f9d88e70132eb3361ca37f5a3",
+    "source_url": "https://gluttony.dev/characters/hero_db_files/p/1183.5188dbcdc9.webp"
+  },
+  {
+    "credit": "Tokyo Ghoul: Break the Chains artwork; source archive from tkgbtc.com",
+    "license": "not established by archive; rights review required for public distribution",
+    "path": "assets/units/1184.png",
+    "present": true,
+    "sha256": "a655ca51165e8809b2e9323eb79922c2bf30b5aeaa927b251e21b88330ef991e",
+    "source_url": "https://gluttony.dev/characters/hero_db_files/p/1184.08197fa170.webp"
   }
 ]

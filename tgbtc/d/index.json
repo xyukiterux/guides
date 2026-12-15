@@ -1,5 +1,5 @@
 {
-"version": "b780586b2ea932f0",
+"version": "4863d63a22ffb04c",
 "chunks": [
 "d/core.js",
 "d/g-start.js",
@@ -169,6 +169,12 @@
 "d/hero/1178.js",
 "d/hero/1179.js",
 "d/hero/1180.js",
+"d/hero/1115.js",
+"d/hero/1176.js",
+"d/hero/1181.js",
+"d/hero/1182.js",
+"d/hero/1183.js",
+"d/hero/1184.js",
 "d/d-coach.js",
 "d/d-teams.js",
 "d/d-bosses.js",

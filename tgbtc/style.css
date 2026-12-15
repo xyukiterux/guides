@@ -648,3 +648,53 @@ th[aria-sort=ascending] .th-sort:after{content:' ▲'}th[aria-sort=descending] .
 .data-first *{animation:none!important;transition:none!important}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
  button:hover,.button:hover,.guide-link:hover,.unit:hover,.character:hover{transform:none}}
+
+/* ---------- 12-15: build box on every character page (pictures first); LR cell list; Tactic board ---------- */
+.unit-build{border-top:3px solid var(--cyan)}
+.ub-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.ub-head h2,.ub-head .tag{margin:0}
+.unit-build>h3{margin:22px 0 10px;color:var(--cyan)}
+.ub-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ub-tile{display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel2);text-align:center;min-width:0}
+.ub-tile small{color:var(--muted);font-size:14px}
+.ub-tile strong{line-height:1.25;overflow-wrap:anywhere}
+.ub-tile p{margin:2px 0}
+.ub-tile .subtle{font-size:15px}
+.ub-pic{display:block;width:96px;height:96px}
+.ub-pic.is-lr{filter:drop-shadow(0 0 10px rgba(230,196,140,.45))}
+.cell-img,.ub-pic img{width:100%;height:100%;object-fit:contain}
+.tac-img{width:80px;height:90px;object-fit:contain}
+.ub-or{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:auto!important;padding-top:8px;font-size:15px;color:var(--soft)}
+.ub-or .tac-img{width:32px;height:36px}
+.ub-line{display:flex;flex-wrap:wrap;gap:2px 10px;margin:12px 0 4px}
+.ub-line span{color:var(--muted)}
+.ub-creator{margin:14px 0;padding:10px 16px;border-left:4px solid var(--gold);background:var(--panel2);border-radius:var(--r-sm)}
+.ub-creator p{margin:2px 0}
+.ub-creator strong{color:var(--gold)}
+.ub-lr{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;margin:10px 0}
+.ub-lr .cell-img{width:64px;height:64px}
+.ub-team .row-label{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+.lr-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:10px;margin:12px 0 24px}
+.lr-cell{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel)}
+.lr-cell img{width:72px;height:72px;object-fit:contain}
+.lr-cell p{margin:2px 0}
+.tac-tier{display:grid;grid-template-columns:130px minmax(0,1fr);gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.tac-tier>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px}
+.tac{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.tac .tac-img{width:60px;height:68px}
+.tac small{font-size:14px;line-height:1.2}
+.detail-hero+.panel,main>.panel+.panel{margin-top:16px}
+@media(max-width:560px){.ub-tiles{gap:8px}.ub-tile{padding:10px 6px}.ub-pic{width:72px;height:72px}.tac-img{width:60px;height:68px}.ub-tile strong{font-size:15px}.ub-tile .subtle,.ub-or{font-size:14px}.ub-or{flex-wrap:wrap}.tac-tier{grid-template-columns:1fr}.tac-tier>div{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.ub-tacs{grid-template-columns:1fr}.ub-tacs .ub-tile{display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:14px;text-align:left;align-items:start;justify-items:start}.ub-tacs .ub-tile>.tac-img{grid-row:1/5}.ub-tacs .ub-tile>:not(.tac-img){grid-column:2}.ub-or{justify-content:flex-start;margin-top:0!important;padding-top:4px}}
+.skill-text p{margin:4px 0}
+sup.src-n{margin-left:4px;color:var(--muted);font-size:13px}
+.ban-cell{text-decoration:none;color:var(--ink)}
+.ban-cell:hover{background:var(--panel3)}
+.ban-cell img{object-fit:cover;object-position:top;border-radius:var(--r-sm)}
+.ban-cell .tag{margin:0 0 0 8px}
+.all-pages{margin-top:22px}
+.all-pages>.directory{margin-top:14px}
+@media(max-width:380px){.v2-tnodes{gap:5px!important}.v2-tnode{min-width:0!important;flex:1 1 0!important;padding-left:4px!important;padding-right:4px!important;overflow-wrap:anywhere}.v2-tnode .v2-tag{right:0!important}}
+@media(max-width:400px){.v2-tier.gate{padding-bottom:54px}.v2-tnode small,.v2-tnode b+*,.v2-tnode{hyphens:none}}
+@media(max-width:380px){.v2-tnode{overflow-wrap:normal;letter-spacing:0}.v2-tnode *{letter-spacing:0!important}}
+@media(max-width:380px){.v2-tnodes{min-width:0}.v2-tnode>:last-child{font-size:11.5px!important}.v2-tnode{padding-left:2px!important;padding-right:2px!important}}

@@ -20,7 +20,7 @@ function cleanProfile(raw){
  if(!raw||raw.version!==1)throw Error('Unsupported profile version.');
  const p=fresh();p.region=['Unspecified','NA','EU','Asia','Other'].includes(raw.region)?raw.region:'Unspecified';p.serverDay=clampInt(raw.serverDay,1,9999,1);p.budget=(Number.isFinite(Number(raw.budget))&&Number(raw.budget)>=0&&Number(raw.budget)<=100000?Number(raw.budget):0);p.dataFirst=raw.dataFirst===true;
  for(const [k,v] of Object.entries(raw.owned||{}))if(playable(byKey.get(k)))p.owned[k]=clampInt(v,0,6,0);
- p.favorites=Array.isArray(raw.favorites)?[...new Set(raw.favorites.filter(k=>byKey.has(k)))].slice(0,143):[];
+ p.favorites=Array.isArray(raw.favorites)?[...new Set(raw.favorites.filter(k=>byKey.has(k)))].slice(0,149):[];
  p.teams=Array.isArray(raw.teams)?raw.teams.slice(0,30).map(validateTeam):[];
  for(const [k,v] of Object.entries(raw.stats&&typeof raw.stats==='object'?raw.stats:{}))if(byKey.has(k)&&v&&typeof v==='object'){const s={};for(const n of STAT_KEYS)if(Number.isSafeInteger(v[n])&&v[n]>=0&&v[n]<=1e9)s[n]=v[n];if(Object.keys(s).length)p.stats[k]=s;}
  p.notes=String(raw.notes||'').slice(0,5000);p.bannerNotes=String(raw.bannerNotes||'').slice(0,3000);
@@ -89,9 +89,9 @@ const lead=s=>{if(!s)return'';let r=s.trim();
  return'';};
 const T=id=>{const t=topic(id)||{},b=BUILTIN_LEAD[(t.cards||[])[0]];return['rules/'+id,t.title||id,lead(b?window.TGI18N.t(b):t.intro)];};
 const NAV=[
- {id:'start',label:'Start',pages:[['start','Start here','Six steps for a new account'],['coach','Coaching guide','What to do next at your stage'],['progression','Daily plan','Checklist and milestones'],T('daily'),['new','New unit','Hinami [Halloween]: kit and teams'],['account','My account','Mark your characters and stars, then build teams from them.']]},
+ {id:'start',label:'Start',pages:[['start','Start here','Six steps for a new account'],['coach','Coaching guide','What to do next at your stage'],['progression','Daily plan','Checklist and milestones'],T('daily'),['new','New unit','Steel Duo: skills and teams'],['account','My account','Mark your characters and stars, then build teams from them.']]},
  {id:'teams',label:'Teams',pages:[['meta','Meta teams','Pick your faction: a team for every fight'],['best-teams','Best teams','The team for each mode and boss'],['challenges','Challenges','Events with entry rules.'],['run','What should I run?','Tick what you own, get teams'],['teams','Team builder','Build and save teams'],['sim','Battle replay','Watch the simulator play a boss fight, card by card']]},
- {id:'build',label:'Characters',pages:[['characters','Characters','All 143, with skills'],['tiers','Tier list','Spend or free? 122 rated units'],['talents','Force Talents','The tree in four pictures'],T('lr'),['cells','Cells','Cells and potential.'],T('leveling'),T('org-tech')]},
+ {id:'build',label:'Characters',pages:[['characters','Characters','All 149, with skills and builds'],['tiers','Tier list','Spend or free? 127 rated units'],['talents','Force Talents','The tree in four pictures'],T('lr'),['cells','Cells','Cells and potential.'],T('leveling'),T('org-tech')]},
  {id:'modes',label:'Modes',pages:[['modes','Game modes','How to unlock and play each one.'],['bosses','Boss Lab','Boss skills and plans'],['stronghold','Stronghold','Maps, what each building pays, what top orgs earn'],T('arena'),T('weekly'),T('combat'),['rules','Game rules','RTA numbers, Weekly Challenge points calculator, Org Tech map']]},
  {id:'spend',label:'Spending',pages:[['buy','What to buy','Top picks, good and skip'],['plan','Gem planner','Free, VIP 5 or VIP 10: Diamonds in 1–4 weeks, and what to buy'],['spend','Tools','Diamond and pull math'],['banners','Banners','Live banner and history'],T('events'),T('shops')]},
  {id:'library',label:'Library',pages:[['videos','Videos','Search by topic, creator or title.'],['data','Data book','Game data only: characters, stats, skills, banners, shop prices and more.'],['coffee','Coffee','24 coffee recipes.'],['sources','Sources','Sources and full articles.']]},
@@ -163,26 +163,17 @@ function shell(r,id){
 }
 
 /* ---------- Home ---------- */
-/* Home's "New unit" panel follows the data: the written panel when the newest unit is the one the guide has a page for,
-   otherwise the newest unit's name and a link to its character page (no new wording). */
-function newUnitPanel(){const nu=newestUnit(),sp=D.spotlight_ids||[],N=D.newest_sea||[];
- /* 12-07: the newest units straight from game data (build.py, data book 01_characters), so this panel cannot go stale. */
- if(N.length)return panel(el('h3',{},'Newest units (SEA server)'),el('ul',{class:'list newest'},N.map(u=>el('li',{},u.page?link(fixName(u.name),'#hero/'+u.id):el('b',{'data-no-i18n':''},fixName(u.name)),el('span',{class:'muted'},' · ',el('span',{},u.org),' · ',el('span',{},u.role==='Balanced'?'Balance':u.role),' · '+day(u.release))))),
-  text('Game data SEA 13562. Your server gets them later: check your banner.','subtle'),link('Their skills in the data book →','#data/skills'),' ',link('Hinami [Halloween] write-up →','#new'));
- if(!nu||sp.includes(nu))return panel(el('h3',{},'New unit: Hinami [Halloween]'),text('The new Anteiku support. Meta for spenders; free players: only if you play Anteiku and can reach 300 pulls.','muted'),link('How she works and her teams →','#new'));
- return panel(el('h3',{},'New unit'),el('p',{'data-no-i18n':''},fixName(byKey.get(nu).name)),link('Character page →','#hero/'+nu));}
+/* Newest banners as pictures (build.py recent_banners, from game data): used on Home and on Banners. */
+function bannerTiles(){const R=D.recent_banners||[],today=new Date().toLocaleDateString('en-CA');return el('div',{class:'lr-list'},R.map(([id,sea,eu,kind])=>el('a',{class:'lr-cell ban-cell',href:'#hero/'+id},image(byKey.get(id)?.portrait,''),el('div',{},el('strong',{'data-no-i18n':''},fixName(byKey.get(id)?.name||id)),sea>today?tag('Coming next','gold'):null,el('p',{class:'subtle'},'SEA '+sea+' · EU '+eu),el('p',{},el('span',{},kind))))));}
 function home(){
  const hero=el('section',{class:'hero'},el('div',{class:'hero-art'},image('assets/units/1168.png','Ken Kaneki [√A]','hero-character',true),image('assets/units/1155.png','Ayato Kirishima [Black Rabbit]','hero-character rear',true)),el('p',{class:'eyebrow'},'TOKYO GHOUL: BREAK THE CHAINS'),el('h1',{},'Know your roster.',el('br'),el('em',{},'Break the chains.')),text('A guide for every player: what to do first, which teams to build and what to buy.'),searchForm(),el('nav',{class:'hero-crests','aria-label':'Teams by faction'},MF.map(f=>el('a',{href:'#meta/'+f.id,class:'crest','data-f':f.id,on:{click:()=>setFac(f.id)}},el('span',{class:'frame'},image(byKey.get(f.icon)?.portrait,'','')),el('span',{},f.name)))),el('span',{class:'hero-number'},'TOKYO / 20TH WARD'));
  main.append(hero);
  main.append(el('div',{class:'section-head'},el('h2',{},'Start here')));
- main.append(el('div',{class:'grid guide-tiles'},[['start','Start here','Six steps for a new account','1'],['meta','Meta teams','Pick your faction: a team for every fight','2'],['run','What should I run?','Tick what you own, get teams','3'],['best-teams','Best teams','The team for each mode and boss','4'],['buy','What to buy','Top picks, good and skip','5'],['tiers','Tier list','Spend or free? 122 rated units','6']].map(([r,n,s,i])=>el('a',{href:'#'+r,class:'panel guide-link'},el('span',{class:'guide-num','aria-hidden':'true'},i),el('h3',{},n),text(s,'muted'),el('span',{class:'text-link'},'Open →')))));
+ main.append(el('div',{class:'grid guide-tiles'},[['start','Start here','Six steps for a new account','1'],['meta','Meta teams','Pick your faction: a team for every fight','2'],['characters','Characters','Cells, Tactics and teams for all 149','3'],['best-teams','Best teams','The team for each mode and boss','4'],['buy','What to buy','Top picks, good and skip','5'],['tiers','Tier list','Spend or free? 127 rated units','6']].map(([r,n,s,i])=>el('a',{href:'#'+r,class:'panel guide-link'},el('span',{class:'guide-num','aria-hidden':'true'},i),el('h3',{},n),text(s,'muted'),el('span',{class:'text-link'},'Open →')))));
+ main.append(el('div',{class:'section-head'},el('h2',{},'New and coming units'),link('Skills and who should pull →','#rules/next','')),bannerTiles());
  howto('home');
- main.append(el('div',{class:'section-head'},el('h2',{},'Tools and library')),directory('directory home-directory'));
- main.append(el('div',{class:'section-head'},el('h2',{},'Popular characters'),link('Browse all 143 →','#characters','')));
- const picks=['1174','1102','1155','1173','1001','1169'].map(k=>byKey.get(k)).filter(Boolean);main.append(el('div',{class:'roster home-roster'},picks.map(card)));
- main.append(el('div',{class:'section-head'},el('h2',{},'More to explore')));
- main.append(grid(newUnitPanel(),panel(el('h3',{},'Coffee and cells'),text('24 coffee recipes and the equipment cells.','muted'),el('div',{class:'actions'},link('Coffee','#coffee','button'),link('Cells','#cells','button'))),panel(el('h3',{},D.counts.videos+' creator videos'),text('Search by topic, creator or title.','muted'),link('Video library →','#videos')),panel(el('h3',{},Object.keys(profile.owned).length?'Your collection':'Mark what you own'),text('Mark your characters and stars, then build teams from them.','muted'),link('Open your account →','#account'))));
- main.append(brief('Guide updated December 10, 2026. Prices as of October 19: check the in-game shop before you spend.',['Teams and boss tips: research of October 26, 2026. Game data: EU build of September 22, 2026.','Banners, prices and availability change by server, so confirm them in your game.',el('p',{},'The old full articles are on the ',link('Sources page','#sources'),'.')]));
+ main.append(el('details',{class:'more all-pages'},el('summary',{},'All pages'),directory('directory home-directory')));
+ main.append(brief('Prices as of October 19, 2026: check the in-game shop before you spend.',['Banners, prices and availability change by server, so confirm them in your game.',el('p',{},'The old full articles are on the ',link('Sources page','#sources'),'.')]));
 }
 
 /* ---------- Search: pages, rule topics and cards, characters, bosses, modes, teams, recipes, tables, videos ---------- */
@@ -219,7 +210,7 @@ function search(query=''){title('SEARCH','Search the guide.');
 }
 
 /* ---------- router ---------- */
-const TG=window.TG={D,G,E,heroes,byKey,main,NAV,SHOTS,topic,BUILTIN_LEAD,newestUnit,PLACEHOLDER,STAT_KEYS,MF,MKEY,setFac,playFaction,playable,validateTeam,cleanProfile,fresh,
+const TG=window.TG={bannerTiles,D,G,E,heroes,byKey,main,NAV,SHOTS,topic,BUILTIN_LEAD,newestUnit,PLACEHOLDER,STAT_KEYS,MF,MKEY,setFac,playFaction,playable,validateTeam,cleanProfile,fresh,
  get profile(){return profile;},set profile(p){profile=p;},save,notify,el,text,tag,panel,grid,button,link,arr,words,safeURL,external,srcLink,evidence,image,more,title,brief,field,select,input,
  fixName,regionLabel,headerContext,card,howBox,howto,render,pages:{home,search:(id,tab,p)=>search(p.slice(1).join('/'))}};
 let turn=0;
