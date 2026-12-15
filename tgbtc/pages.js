@@ -675,6 +675,18 @@ function enNote(r,id,tab){const L=window.TGI18N,f=EN_NOTE[r];if(!L||L.lang==='en
     if (focus === id) { node.dataset.scrollHere = ''; node.classList.add('focus'); }
     return node;
   }
+  /* Gift codes from the official EU/NA Discord (data/platform/gift_codes.json), newest first; one tap copies. */
+  function codeBoard() {
+    const C = D.gift_codes || { codes: [] };
+    const tile = ([c, d], i) => {
+      const say = el('span', { class: 'text-link' }, 'Copy');
+      const b = el('button', { type: 'button', class: 'code-tile' + (i === 0 ? ' newest' : '') }, i === 0 ? tag('Newest', 'gold') : null, el('b', { 'data-no-i18n': '' }, c), el('span', { class: 'subtle' }, d ? TG.day(d) : 'Welcome code of the official Discord'), say);
+      b.addEventListener('click', async () => { try { await navigator.clipboard.writeText(c); say.textContent = window.TGI18N.t('Copied'); } catch { say.textContent = c; } });
+      return b;
+    };
+    const rows = [...C.codes]; if (C.server) rows.splice(1, 0, [C.server, '']);
+    return panel(el('h2', {}, 'Codes, newest first'), el('div', { class: 'code-grid' }, rows.slice(0, 6).map(tile)), more([el('div', { class: 'code-grid' }, rows.slice(6).map((r, i) => tile(r, i + 6)))], 'Older codes'), text('Tap a code to copy it.', 'subtle'));
+  }
   function rules(id, cardId) {
     const topics = G.rule_topics || [], t = topics.find(x => x.id === id);
     if (t && t.id === 'force-talents') return talents(cardId);
@@ -689,6 +701,7 @@ function enNote(r,id,tab){const L=window.TGI18N,f=EN_NOTE[r];if(!L||L.lang==='en
     title('GAME RULES', t.title);
     if (t.cards.length > 1) main.append(el('nav', { class: 'jump', 'aria-label': 'On this topic' }, t.cards.map(c => { const d = ruleCards().find(k => k.id === c); return el('a', { class: 'button', href: '#rules/' + t.id + '/' + c }, d ? d.title : BUILTIN_TITLE[c] || c); })));
     if (t.id === 'lr') main.append(tacticBoard());
+    if (t.id === 'codes') main.append(codeBoard());
     /* New units: the two newest cards open, the older ones in one fold (12-15), so the page stays short. */
     const cut = t.id === 'next' ? 2 : t.cards.length, old = t.cards.slice(cut);
     main.append(...t.cards.slice(0, cut).map(c => ruleCard(t, c, cardId)).filter(Boolean));

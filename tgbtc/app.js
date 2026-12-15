@@ -89,7 +89,7 @@ const lead=s=>{if(!s)return'';let r=s.trim();
  return'';};
 const T=id=>{const t=topic(id)||{},b=BUILTIN_LEAD[(t.cards||[])[0]];return['rules/'+id,t.title||id,lead(b?window.TGI18N.t(b):t.intro)];};
 const NAV=[
- {id:'start',label:'Start',pages:[['start','Start here','Six steps for a new account'],['coach','Coaching guide','What to do next at your stage'],['progression','Daily plan','Checklist and milestones'],T('daily'),['new','New unit','Steel Duo: skills and teams'],['account','My account','Mark your characters and stars, then build teams from them.']]},
+ {id:'start',label:'Start',pages:[['start','Start here','Six steps for a new account'],['coach','Coaching guide','What to do next at your stage'],['progression','Daily plan','Checklist and milestones'],T('daily'),T('codes'),['new','New unit','Steel Duo: skills and teams'],['account','My account','Mark your characters and stars, then build teams from them.']]},
  {id:'teams',label:'Teams',pages:[['meta','Meta teams','Pick your faction: a team for every fight'],['best-teams','Best teams','The team for each mode and boss'],['challenges','Challenges','Events with entry rules.'],['run','What should I run?','Tick what you own, get teams'],['teams','Team builder','Build and save teams'],['sim','Battle replay','Watch the simulator play a boss fight, card by card']]},
  {id:'build',label:'Characters',pages:[['characters','Characters','All 149, with skills and builds'],['tiers','Tier list','Spend or free? 127 rated units'],['talents','Force Talents','The tree in four pictures'],T('lr'),['cells','Cells','Cells and potential.'],T('leveling'),T('org-tech')]},
  {id:'modes',label:'Modes',pages:[['modes','Game modes','How to unlock and play each one.'],['bosses','Boss Lab','Boss skills and plans'],['stronghold','Stronghold','Maps, what each building pays, what top orgs earn'],T('arena'),T('weekly'),T('combat'),['rules','Game rules','RTA numbers, Weekly Challenge points calculator, Org Tech map']]},
@@ -109,6 +109,7 @@ const KEYWORDS={coach:'coach coaching guide stage next steps new account first m
  'rules/arena':'rta real-time arena real time pvp org ranking strongest faction arena em tempo real ranking de orgs facção mais forte arena en tiempo real facción más fuerte pontos sequência vitórias puntos racha victorias',
  'rules/weekly':'weekly challenge points calculator borrowed desafio semanal pontos calculadora desafío semanal puntos de dano emprestado vantagem atributo daño prestado ventaja',
  'rules/org-tech':'org tech technology upgrade research tecnologia da org organização pesquisa melhorar tecnología de la org organización investigación mejorar árvore melhorias árbol mejoras',
+ 'rules/codes':'gift code codes redeem código códigos presente regalo resgatar canjear',
  'rules/lr':'lr cell cells lr tactics cell creation célula células lr táticas celda celdas lr tácticas criação creación equipamento equipo',
  'rules/leveling':'level cap promotion scenes limit levels past 200 nível níveis limite de nível promoção cenas nivel niveles límite de nivel promoción escenas subir máximo rank rango',
  'rules/events':'events group buy anniversary free paid eventos compra em grupo compra coletiva aniversário grátis pago compra grupal aniversario gratis de pago evento calendário recompensas calendario',
@@ -171,6 +172,7 @@ function home(){
  main.append(el('div',{class:'section-head'},el('h2',{},'Start here')));
  main.append(el('div',{class:'grid guide-tiles'},[['start','Start here','Six steps for a new account','1'],['meta','Meta teams','Pick your faction: a team for every fight','2'],['characters','Characters','Cells, Tactics and teams for all 149','3'],['best-teams','Best teams','The team for each mode and boss','4'],['buy','What to buy','Top picks, good and skip','5'],['tiers','Tier list','Spend or free? 127 rated units','6']].map(([r,n,s,i])=>el('a',{href:'#'+r,class:'panel guide-link'},el('span',{class:'guide-num','aria-hidden':'true'},i),el('h3',{},n),text(s,'muted'),el('span',{class:'text-link'},'Open →')))));
  main.append(el('div',{class:'section-head'},el('h2',{},'New and coming units'),link('Skills and who should pull →','#rules/next','')),bannerTiles());
+ const gc=(D.gift_codes||{codes:[]}).codes[0];if(gc)main.append(el('a',{class:'panel code-strip',href:'#rules/codes'},el('span',{},'Newest gift code'),el('b',{'data-no-i18n':''},gc[0]),el('span',{class:'text-link'},'All gift codes →')));
  howto('home');
  main.append(el('details',{class:'more all-pages'},el('summary',{},'All pages'),directory('directory home-directory')));
  main.append(brief('Prices as of October 19, 2026: check the in-game shop before you spend.',['Banners, prices and availability change by server, so confirm them in your game.',el('p',{},'The old full articles are on the ',link('Sources page','#sources'),'.')]));
@@ -210,7 +212,7 @@ function search(query=''){title('SEARCH','Search the guide.');
 }
 
 /* ---------- router ---------- */
-const TG=window.TG={bannerTiles,D,G,E,heroes,byKey,main,NAV,SHOTS,topic,BUILTIN_LEAD,newestUnit,PLACEHOLDER,STAT_KEYS,MF,MKEY,setFac,playFaction,playable,validateTeam,cleanProfile,fresh,
+const TG=window.TG={bannerTiles,day,D,G,E,heroes,byKey,main,NAV,SHOTS,topic,BUILTIN_LEAD,newestUnit,PLACEHOLDER,STAT_KEYS,MF,MKEY,setFac,playFaction,playable,validateTeam,cleanProfile,fresh,
  get profile(){return profile;},set profile(p){profile=p;},save,notify,el,text,tag,panel,grid,button,link,arr,words,safeURL,external,srcLink,evidence,image,more,title,brief,field,select,input,
  fixName,regionLabel,headerContext,card,howBox,howto,render,pages:{home,search:(id,tab,p)=>search(p.slice(1).join('/'))}};
 let turn=0;
