@@ -671,9 +671,17 @@ function enNote(r,id,tab){const L=window.TGI18N,f=EN_NOTE[r];if(!L||L.lang==='en
     const c = ruleCards().find(x => x.id === id), node = BUILTIN[id] ? BUILTIN[id]() : c ? grCard(c) : null;
     if (!node) return null;
     node.id = 'card-' + id; node.classList.add('rule-card');
+    if (id === 'worth-a-pull-1215') { pullTiles(c, node, node.querySelector('table')); }
     const h = node.querySelector('h2'); if (h) h.append(' ', cardLink(topicRoute(t) + '/' + id));
     if (focus === id) { node.dataset.scrollHere = ''; node.classList.add('focus'); }
     return node;
+  }
+  /* "Worth a pull?" as picture tiles (12-15): the rows of the card's own table, one tile per unit. */
+  const PULL_IDS = ['1176', '1183', '1184', '1182', '1115'];
+  function pullTiles(c, node, box) {
+    const tiles = el('div', { class: 'lr-list' }, c.table.rows.map((r, i) => el('a', { class: 'lr-cell ban-cell', href: '#hero/' + PULL_IDS[i] }, image('assets/units/' + PULL_IDS[i] + '.png', ''), el('div', {}, el('strong', {}, r[0]), el('p', {}, tag(r[1], ['cyan', 'cyan', 'gold', '', ''][i])), el('p', { class: 'subtle' }, r[2])))));
+    let w = box; while (w && w.parentElement !== node) w = w.parentElement;
+    if (w) w.replaceWith(tiles); else node.append(tiles);
   }
   /* Gift codes from the official EU/NA Discord (data/platform/gift_codes.json), newest first; one tap copies. */
   function codeBoard() {
@@ -699,11 +707,11 @@ function enNote(r,id,tab){const L=window.TGI18N,f=EN_NOTE[r];if(!L||L.lang==='en
     }
     main.append(link('← Game rules', '#rules', 'back'));
     title('GAME RULES', t.title);
-    if (t.cards.length > 1) main.append(el('nav', { class: 'jump', 'aria-label': 'On this topic' }, t.cards.map(c => { const d = ruleCards().find(k => k.id === c); return el('a', { class: 'button', href: '#rules/' + t.id + '/' + c }, d ? d.title : BUILTIN_TITLE[c] || c); })));
+    if (t.cards.length > 1 && t.id !== 'next') main.append(el('nav', { class: 'jump', 'aria-label': 'On this topic' }, t.cards.map(c => { const d = ruleCards().find(k => k.id === c); return el('a', { class: 'button', href: '#rules/' + t.id + '/' + c }, d ? d.title : BUILTIN_TITLE[c] || c); })));
     if (t.id === 'lr') main.append(tacticBoard());
     if (t.id === 'codes') main.append(codeBoard());
     /* New units: the two newest cards open, the older ones in one fold (12-15), so the page stays short. */
-    const cut = t.id === 'next' ? 2 : t.cards.length, old = t.cards.slice(cut);
+    const cut = t.id === 'next' ? 3 : t.cards.length, old = t.cards.slice(cut);
     main.append(...t.cards.slice(0, cut).map(c => ruleCard(t, c, cardId)).filter(Boolean));
     if (old.length) { const d = more(old.map(c => ruleCard(t, c, cardId)).filter(Boolean), 'Earlier units and creator notes'); d.open = old.includes(cardId); main.append(d); }
   }

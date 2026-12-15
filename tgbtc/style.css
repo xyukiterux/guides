@@ -706,3 +706,4 @@ sup.src-n{margin-left:4px;color:var(--muted);font-size:13px}
 .code-strip{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:14px;color:var(--ink);text-decoration:none}
 .code-strip b{font-size:20px;letter-spacing:.04em}
 .code-strip .text-link{margin-left:auto}
+.ban-cell p .tag{margin:0}
